@@ -209,7 +209,7 @@ London could not enforce the Acts across an ocean, so smuggling was common and t
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0053 (Topic 2.7)
+### Worked item 1 — Colonial Society and Culture
 
 Read this passage: The revivals of the 1730s and 1740s did more than fill churches. They taught ordinary colonists to judge religious authority for themselves — to trust a conversion they felt over a sermon they were told to accept. Once learned, that habit of judging authority for oneself was hard to confine to the church.
 
@@ -227,7 +227,7 @@ Model answer: Historians disagree because the evidence pulls both ways: the revi
 
 How to think about it: part a asks for a challenge, so name the itinerant preachers and the judgment they invited. Part b asks how the experience trained judgment, so put the test inside the hearer. Part c asks for a reason to disagree, so name the time gap or the unawakened leaders.
 
-### Worked item 2 — apush-saq-0057 (Topic 2.7)
+### Worked item 2 — Colonial Society and Culture
 
 The stimulus is John Locke's own words, from A Letter Concerning Toleration — written in 1685, published in 1689:
 
@@ -247,7 +247,7 @@ Model answer: Locke's argument shaped later 18th-century advocates of toleration
 
 How to think about it: part a asks for Locke's claim, so name the limit of the magistrate's power. Part b asks why, so contrast outward force with inward persuasion. Part c asks for an influence, so name the later advocates — and remember the dates, so the influence runs forward, never back to Penn or Williams.
 
-### Worked item 3 — apush-saq-0059 (Topic 2.8)
+### Worked item 3 — Comparison in Period 2
 
 The stimulus is the Maryland Toleration Act's own words, passed April 21, 1649:
 

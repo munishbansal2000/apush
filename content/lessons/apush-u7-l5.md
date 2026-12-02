@@ -216,7 +216,7 @@ One continuity ran through the whole period: fear of outsiders. The Red Scare, t
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0203 (Topic 7.12)
+### Worked item 1 — World War II: Mobilization
 
 Read this passage on how mobilization for World War II changed the American economy:
 
@@ -238,7 +238,7 @@ Model answer: The government forced about 120,000 Japanese Americans from their 
 
 How to think about it: part a asks for one economic change, so name the turn from civilian goods to war production. Part b asks for one new opportunity, so name the factory jobs that opened to women or Black workers. Part c asks for one limit on rights, so name the removal of Japanese Americans.
 
-### Worked item 2 — apush-saq-0205 (Topic 7.13)
+### Worked item 2 — World War II: Military
 
 Read this passage on the Battle of Midway, June 1942:
 
@@ -260,7 +260,7 @@ Model answer: The D-Day landings of June 6, 1944, opened the second front in Wes
 
 How to think about it: part a asks how Midway changed the Pacific war, so name Japan's move to the defensive. Part b asks why the United States could replace its losses, so name American industrial size. Part c asks for one other turning point, so name D-Day and what it opened.
 
-### Worked item 3 — apush-saq-0207 (Topic 7.14)
+### Worked item 3 — Postwar Diplomacy
 
 Read this passage on the Yalta Conference, February 1945:
 

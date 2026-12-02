@@ -152,7 +152,7 @@ That anger fed populist fury on both sides: the Tea Party on the right and Occup
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0299 (Topic 9.4)
+### Worked item 1 — A Changing Economy
 
 The stimulus is a paraphrase of President Ronald Reagan's address to a joint session of Congress, February 18, 1981: Reagan told Congress that taxes and regulations had grown so heavy that they were strangling American enterprise. He proposed deep cuts in taxes and federal spending, arguing that freeing businesses from the tax burden would unleash investment, create jobs, and restore growth.
 
@@ -170,7 +170,7 @@ Model answer: The tax cuts plus the military buildup left the government spendin
 
 How to think about it: part a asks for Reagan's view of the problem, so take it from the passage — taxes and rules strangling enterprise. Part b asks why he proposed tax cuts, so name what had failed before: the Keynesian answer to stagflation. Part c asks for an effect, so name a result of the program — the debt more than doubled.
 
-### Worked item 2 — apush-saq-0255 (Topic 9.4)
+### Worked item 2 — A Changing Economy
 
 Historians describe the Great Recession as a crisis built in layers: banks made risky subprime mortgages, Wall Street bundled them into investments sold worldwide, and the 1999 repeal of most of the Glass-Steagall Act had removed the wall between everyday banking and risky investing. When house prices fell in 2007, the layers collapsed together, freezing lending and throwing millions out of work.
 
@@ -188,7 +188,7 @@ Model answer: The Great Recession was the worst downturn since the Depression, w
 
 How to think about it: part a asks for one layer, so pick one from the passage — risky loans, bundling, or deregulation. Part b asks why the crisis spread, so follow the bundling: risk sold worldwide meant failure anywhere hit everywhere. Part c asks for a comparison, so name what the two downturns shared: the worst since the 1930s, and government stepping in on a large scale.
 
-### Worked item 3 — apush-saq-0257 (Topic 9.4)
+### Worked item 3 — A Changing Economy
 
 The stimulus is a photograph of an abandoned section of the Bethlehem Steel rail mill in Bethlehem, Pennsylvania, 1989. The mill's roof has been removed, weeds grow in the empty yard, and no workers or machinery are in sight. The photograph appears as Figure 2 in this lesson.
 

@@ -300,7 +300,7 @@ You should be able to explain why the federal government regulated business weak
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0175 (Topic 6.12)
+### Worked item 1 — Controversies over the Role of Government in the Gilded Age
 
 The passage below describes early federal efforts to regulate railroads and trusts in the Gilded Age.
 
@@ -324,7 +324,7 @@ Model answer: Federal regulation changed the economy only a little in this perio
 
 How to think about it: part a asks for one federal law, so name the Interstate Commerce Act of 1887 or the Sherman Antitrust Act of 1890. Part b asks why regulation proved weak, so name short funding and courts that narrowed the laws. Part c asks you to judge the extent of change, so weigh new federal power against business still setting the terms.
 
-### Worked item 2 — apush-saq-0178 (Topic 6.13)
+### Worked item 2 — Politics in the Gilded Age
 
 The stimulus is Section 2 of the Pendleton Civil Service Reform Act, January 16, 1883.
 
@@ -352,7 +352,7 @@ Model answer: The act ended the spoils system only partly. At first it covered o
 
 How to think about it: part a asks what the Pendleton Act changed, so name open competitive examinations for classified jobs. Part b asks how Garfield's assassination led to the Act, so link the killer's search for office to the demand for reform. Part c asks how far the Act ended the spoils system, so note that it covered only classified jobs at first.
 
-### Worked item 3 — apush-saq-0180 (Topic 6.14)
+### Worked item 3 — Continuity and Change in Period 6
 
 The stimulus is an excerpt from Booker T. Washington's Atlanta Exposition address, September 18, 1895.
 

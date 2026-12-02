@@ -217,7 +217,7 @@ The government sold the war through the Committee on Public Information, its pro
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0187 (Topic 7.4)
+### Worked item 1 — The Progressives
 
 The stimulus is a verbatim excerpt, abridged, from Theodore Roosevelt's speech "The Man with the Muck-Rake," April 14, 1906.
 
@@ -239,7 +239,7 @@ Model answer: Muckraking built public pressure that moved lawmakers to act. Upto
 
 How to think about it: part a asks who Roosevelt means, so name the group and give examples. Part b asks for his attitude, so hold both halves of the speech together: useful, but only if they know when to stop. Part c asks for one influence on reform, so trace one exposé to one law.
 
-### Worked item 2 — apush-saq-0190 (Topic 7.5)
+### Worked item 2 — World War I: Military and Diplomacy
 
 The stimulus is verbatim excerpts from President Woodrow Wilson's War Message to Congress, April 2, 1917.
 
@@ -267,7 +267,7 @@ Model answer: One additional factor was the Zimmermann telegram, in which German
 
 How to think about it: part a asks for one reason Wilson gives, so take it from his own words about submarine warfare. Part b asks how that warfare changed the relationship, so trace the broken pledges to the break in relations. Part c asks for one additional factor, so name the Zimmermann telegram.
 
-### Worked item 3 — apush-saq-0192 (Topic 7.6)
+### Worked item 3 — World War I: Home Front
 
 The stimulus is a verbatim excerpt from Section 3 of the Espionage Act, June 15, 1917.
 

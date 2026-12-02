@@ -135,7 +135,7 @@ Spain, meanwhile, planted its own flag on the North American coast. In 1565, Ped
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0008 (Topic 1.3)
+### Worked item 1 — European Exploration in the Americas
 
 Read this passage: In the late 1400s, Europeans wanted the spices and silks of Asia, but the overland routes ran through lands ruled by Muslim powers and grew costly after Constantinople fell in 1453, while new ships and tools, the caravel, the compass, the astrolabe, and portolan charts, made long ocean voyages possible.
 
@@ -153,7 +153,7 @@ Model answer: The search turned trade into a race between crowns, as Portugal bu
 
 How to think about it: part a asks for one motive, so name the demand for Asian spices and silks and the cost of the overland routes. Part b asks how a tool helped, so pick the caravel and explain what its lateen sails let ships do. Part c asks for a change in rivalries, so show how the search for routes turned trade into a race between crowns.
 
-### Worked item 2 — apush-saq-0009 (Topic 1.3)
+### Worked item 2 — European Exploration in the Americas
 
 The stimulus is a paraphrase of Columbus's letter to Luis de Santángel, written in 1493 after his first voyage: Columbus wrote that the islands were fertile and well watered, the people gentle, timid, and well built, with no iron weapons, giving freely what they had, and that gold could be found in great quantity.
 
@@ -171,7 +171,7 @@ Model answer: His reports of gold and gentle peoples encouraged Spain to fund mo
 
 How to think about it: part a asks for one claim, so take it straight from the letter: gentle, timid, unarmed, giving freely. Part b asks for a purpose, so ask what Columbus wanted from his readers: funding for more voyages. Part c asks for an effect, so follow the letter's picture of gold and gentle peoples to the voyages and claims that followed.
 
-### Worked item 3 — apush-saq-0010 (Topic 1.3)
+### Worked item 3 — European Exploration in the Americas
 
 The stimulus is a painting by Dioscoro Puebla, 1862, imagining Columbus's landing in 1492: Columbus stands at the center holding a Spanish flag, armed men around him, Indigenous people watching from the trees at the right, ships at anchor behind. The painting was made nearly four centuries after the event it shows.
 

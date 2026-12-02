@@ -270,7 +270,7 @@ In March 1865, Lincoln’s Second Inaugural looked past victory: "with malice to
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0137 (Topic 5.7)
+### Worked item 1 — Election of 1860 and Secession
 
 The stimulus is James Ford Rhodes’s account of the two sides at the start of the war, from his History of the Civil War (1917):
 
@@ -294,7 +294,7 @@ Model answer: The failure of the Crittenden Compromise shows unwillingness to co
 
 How to think about it: part a asks for Rhodes’s claim, so restate what each side misunderstood. Part b asks for an event from 1860 or 1861 that supports the claim, so name the Northern response to Fort Sumter. Part c asks for an unwillingness to compromise, so name the compromise that failed and who refused it.
 
-### Worked item 2 — apush-saq-0140 (Topic 5.8)
+### Worked item 2 — Military Conflict in the Civil War
 
 The stimulus is a paraphrase of historian James McPherson’s argument that Americans on both sides expected a short, glorious war in 1861, yet the conflict dragged on for four years. He writes that the South’s will to resist and the North’s need to conquer an entire society made anything swift impossible.
 
@@ -312,7 +312,7 @@ Model answer: One turning point came in July 1863, when the Union won at Gettysb
 
 How to think about it: parts a and b ask for two different reasons the war lasted, so name the size of the task first and the weapons second. Part c asks for one turning point, so name July 1863 and say what changed on both fronts.
 
-### Worked item 3 — apush-saq-0143 (Topic 5.9)
+### Worked item 3 — Government Policies During the Civil War
 
 The stimulus is Abraham Lincoln’s Emancipation Proclamation of January 1, 1863:
 

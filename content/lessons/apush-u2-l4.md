@@ -176,7 +176,7 @@ Figure 2: John Rolfe hoeing tobacco, engraving published 1874. A nineteenth-cent
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0049 (Topic 2.6)
+### Worked item 1 — Slavery in the British Colonies
 
 Read this passage: After Bacon's Rebellion in 1676, Virginia's planters turned increasingly to enslaved Africans as their primary labor force. The rebellion had united poor Virginians across race, and planters wanted a workforce that could never unite that way again. At the same time, the supply of English servants was shrinking, and the price of enslaved Africans fell after the Dutch monopoly on the slave trade ended in 1682.
 
@@ -194,7 +194,7 @@ Model answer: Virginia's laws made slavery hereditary and permanent: the 1662 la
 
 How to think about it: part a asks for one reason, so name the fear, the shrinking supply, or the falling price. Part b asks how the rebellion contributed, so name the united poor and the planters' answer. Part c asks for a legal change, so name the 1662 rule or the 1705 code.
 
-### Worked item 2 — apush-saq-0276 (Topic 2.6)
+### Worked item 2 — Slavery in the British Colonies
 
 The stimulus is the painting you have already seen as Figure 1: a 1670 painting showing enslaved African laborers working in tobacco sheds. Workers handle tobacco leaves under open-sided sheds, a planter's house stands in the center background, and a cook fire burns in the foreground. The painting's place and artist are unknown.
 
@@ -212,7 +212,7 @@ Model answer: The painting's place and artist are unknown, and the palm trees su
 
 How to think about it: part a asks what the painting shows, so describe the work you can see. Part b asks what it illustrates, so name who does the work. Part c asks for a limit, so name the unknown place and the palm trees.
 
-### Worked item 3 — apush-saq-0052 (Topic 2.6)
+### Worked item 3 — Slavery in the British Colonies
 
 The stimulus is the Virginia slave code's own words, from 1705:
 

@@ -236,7 +236,7 @@ The period closed with a new president. Ronald Reagan won the election of 1980, 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0235 (Topic 8.13)
+### Worked item 1 — The Environment and Natural Resources from 1968 to 1980
 
 The stimulus is a photograph of the first Earth Day, April 22, 1970, at the Washington Monument in Washington, D.C.
 
@@ -258,7 +258,7 @@ Model answer: Earth Day changed American politics by showing politicians that vo
 
 How to think about it: part a asks for one feature shown in the image, so name the large crowd, the American flag, or the protest sign. Part b asks why the movement grew, so use Silent Spring's warning, the Santa Barbara spill, or the teach-in model from the antiwar movement. Part c asks for one way Earth Day changed American politics, so name the EPA's creation or the Clean Air Act of 1970.
 
-### Worked item 2 — apush-saq-0238 (Topic 8.14)
+### Worked item 2 — Society in Transition
 
 The stimulus is a paraphrase of the Reverend Jerry Falwell, speaking at 'I Love America' rallies in the late 1970s and in founding the Moral Majority in 1979.
 
@@ -280,7 +280,7 @@ Model answer: The Religious Right helped Ronald Reagan win the presidency in 198
 
 How to think about it: part a asks for one problem Falwell said America faced, so name moral decay, abortion, pornography, or the decline of the family. Part b asks why evangelicals entered politics, so use the Roe decision of 1973 or the fight over the Equal Rights Amendment. Part c asks for one effect of the Religious Right by 1980, so name helping elect Reagan, registering evangelical voters, or moving the Republican Party against abortion and the ERA.
 
-### Worked item 3 — apush-saq-0239 (Topic 8.15)
+### Worked item 3 — Continuity and Change in Period 8
 
 Read this passage on whether the civil rights movement was top-down or grassroots:
 

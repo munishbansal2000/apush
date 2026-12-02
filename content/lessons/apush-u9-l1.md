@@ -183,7 +183,7 @@ Opposition to the health-care law helped fuel the Tea Party, a movement that ros
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0241 (Topic 9.1)
+### Worked item 1 — Contextualizing Period 9
 
 Read this passage: Between 1980 and the present, the United States passed through three great changes — a conservative turn after 1980, the end of the Cold War, and globalization, with new technology and the attacks of September 11 remaking American life.
 
@@ -201,7 +201,7 @@ Model answer: The United States stayed deeply engaged in the world throughout th
 
 How to think about it: part a asks for one change from the passage, so take it straight from the text — the conservative turn. Part b asks for a change in America's role, so name what the Cold War's end made possible: sole-superpower leadership. Part c asks for a continuity, so name something that ran through the whole period, such as engagement abroad or the argument over government's size.
 
-### Worked item 2 — apush-saq-0298 (Topic 9.2)
+### Worked item 2 — Reagan and Conservatism
 
 The stimulus is historian Lisa McGirr's argument, paraphrased: the late twentieth century saw a new conservatism triumph, as suburban activists, evangelical Christians, and free-market economists reshaped American politics from the grassroots up.
 
@@ -219,7 +219,7 @@ Model answer: President Nixon pursued detente with the Soviet Union, easing tens
 
 How to think about it: parts a and b ask for two different examples of the same direction, so pick one from government policy and one from grassroots politics. Part c asks for a Cold War approach, so name a president and what he did — Nixon's detente or Reagan's buildup both work.
 
-### Worked item 3 — apush-saq-0244 (Topic 9.2)
+### Worked item 3 — Reagan and Conservatism
 
 The stimulus is a paraphrase of President Bill Clinton's State of the Union address, January 1996: Clinton declared that the era of big government was over. He said the federal government should be smaller and smarter, working with states and citizens rather than directing their lives, and he called on Congress to finish the work of reforming welfare.
 

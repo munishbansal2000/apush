@@ -371,7 +371,7 @@ John Quincy Adams called the Missouri question, in his diary in January 1820, "a
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0111
+### Worked item 1 — The Second Great Awakening
 
 
 Read this passage on the Second Great Awakening:
@@ -392,7 +392,7 @@ Model answer: The passage describes Protestant revival preaching, mostly among w
 
 The reasoning to practice: part (a) reads the passage for a fact, part (b) gives a cause for the spread it describes, and part (c) tests the source by asking whose religion it leaves out.
 
-### Worked item 2 — apush-saq-0113
+### Worked item 2 — An Age of Reform
 
 
 In the first half of the nineteenth century, reform movements grew in importance. The largest was the temperance movement, which sought to limit or ban alcohol. The American Temperance Society, founded in 1826, claimed 1.5 million members by 1835, and drinking per person fell by about half between 1830 and 1860. Reformers also built new institutions, including asylums for people with mental illness and free public schools. The reform impulse came partly from the Second Great Awakening, whose perfectionism taught that people could improve themselves and then improve society.
@@ -411,7 +411,7 @@ Model answer: The passage describes Northern, mostly Protestant reform movements
 
 The reasoning to practice: part (a) reads the passage for a fact, part (b) gives a cause for the following it describes, and part (c) tests the source by asking whose reform it leaves out.
 
-### Worked item 3 — apush-saq-0119
+### Worked item 3 — Causation in Period 4
 
 The first half of the nineteenth century witnessed a series of economic, territorial, and demographic changes that led to struggles over the definition and limits of democratic control. The economy was rapidly changing and growing, as an older semi-subsistence economy gave way to a market economy with national, and even international, reach.
 

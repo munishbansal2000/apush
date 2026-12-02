@@ -151,7 +151,7 @@ Look at the map. The thirteen colonies run down the Atlantic coast in pink, Cana
 ![British North America, 1763–1775, Shepherd's Historical Atlas](u3/barrons-2027-ch05-02.png)
 Figure 3: British North America, 1763–1775, Shepherd's Historical Atlas. The Proclamation Line of 1763 runs along the Appalachians.
 
-The map shows the scale of Britain's problem. The empire was now vast, and governing it would be expensive. Britain's national debt had nearly doubled in the war, from about £75 million in 1754 to about £133 million in 1763, with annual interest of more than £4.4 million. Ministers concluded the colonies should help pay for their own defense, since the victory had removed the French threat.
+The map shows the scale of Britain's problem. The empire was now vast, and governing it would be expensive. Britain's national debt had nearly doubled in the war, from about £75 million in 1756 to about £133 million in 1763, with annual interest of more than £4.4 million. Ministers concluded the colonies should help pay for their own defense, since the victory had removed the French threat.
 
 The Treaty of Paris made Britain the dominant power in North America, but it also left Britain with new lands to govern, new peoples to manage, and a debt to pay. The victory created the empire that the next decade would strain — and the strain would fall first on the colonies.
 
@@ -177,7 +177,7 @@ John Dickinson's Letters from a Farmer in Pennsylvania (1767–68) drew the line
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0061 (Topic 3.1)
+### Worked item 1 — Contextualizing Period 3
 
 Read this passage: Between 1754 and 1800 the colonies passed through three great changes — imperial crisis, independence and a new Constitution, and the shaping of the republic — while slavery and westward expansion continued throughout.
 
@@ -195,7 +195,7 @@ Model answer: Slavery continued through the Revolution and the founding of the r
 
 How to think about it: Part a asks for one tightening measure from the passage, so name a tax or a restriction. Part b asks for a difference between the Articles and the Constitution, so name a power the Constitution added. Part c asks for a continuity, so name something that held steady through all three changes.
 
-### Worked item 2 — apush-saq-0063 (Topic 3.2)
+### Worked item 2 — The Seven Years' War (The French and Indian War)
 
 Read this passage: The Seven Years' War left Britain deeply in debt, ministers concluded the colonies should help pay for their own defense, and the colonists answered that they had already paid in blood, supplies, and their own assemblies' taxes.
 
@@ -213,7 +213,7 @@ Model answer: Colonists argued they had already paid for the war in blood and in
 
 How to think about it: Part a asks for one change the war caused, so name what London started doing differently. Part b asks for London's reason, so follow the money: who benefited from the victory. Part c asks for the colonists' objection, so name what they had already paid and who they said could tax them.
 
-### Worked item 3 — apush-saq-0065 (Topic 3.2)
+### Worked item 3 — The Seven Years' War (The French and Indian War)
 
 The stimulus is Shepherd's Historical Atlas map of North America in 1763–1775: British territory in pink along the coast, Canada, and Florida; France reduced to the green islands of Miquelon and St. Pierre; Spanish Louisiana in orange west of the Mississippi; and the Proclamation Line of 1763 in red along the Appalachians.
 

@@ -238,7 +238,7 @@ Poverty fell while the money flowed: the poverty rate dropped from 22.4 percent 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0223 (Topic 8.7)
+### Worked item 1 — America as a World Power
 
 Read this passage on the Marshall Plan:
 
@@ -260,7 +260,7 @@ Model answer: The Marshall Plan made the United States the economic anchor of We
 
 How to think about it: part a asks what the Marshall Plan did, so name the aid to rebuild Western Europe. Part b asks why the United States offered it, so use the fear that poverty would feed communism. Part c asks how the plan served containment, so connect recovery to resistance.
 
-### Worked item 2 — apush-saq-0296 (Topic 8.8)
+### Worked item 2 — The Vietnam War
 
 The stimulus is a paraphrase of Ho Chi Minh's Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945.
 
@@ -282,7 +282,7 @@ Model answer: The United States saw Ho as a Communist, and its policy of contain
 
 How to think about it: part a asks for one claim Ho makes, so name his claim that Vietnam is now free and independent. Part b asks why he quoted the American Declaration, so use his claim to the same rights and his appeal to American ideals. Part c asks why the United States later opposed him anyway, so use the Cold War lens that read him as a Communist first.
 
-### Worked item 3 — apush-saq-0227 (Topic 8.9)
+### Worked item 3 — The Great Society
 
 Read this passage on the Great Society programs of 1965 and 1966:
 

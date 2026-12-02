@@ -218,7 +218,7 @@ The Declaration's ideals reached beyond its authors' intentions. Its natural-rig
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0277 (Topic 3.3)
+### Worked item 1 — Taxation Without Representation
 
 Read this passage: The Stamp Act of 1765 was the first tax Parliament imposed directly on the colonies, nine colonies sent delegates to New York that October, and crowds, boycotts, and committees carried the argument into the streets.
 
@@ -236,7 +236,7 @@ Model answer: The crisis taught the colonies to act together: the Stamp Act Cong
 
 How to think about it: Part a asks for one action of the Stamp Act Congress, so name what the delegates agreed or sent. Part b asks for one reason colonists objected, so start with what made this tax different from earlier duties. Part c asks for one change in colonial politics, so name who joined the resistance and what pattern the Congress set.
 
-### Worked item 2 — apush-saq-0067 (Topic 3.3)
+### Worked item 2 — Taxation Without Representation
 
 The stimulus is Paul Revere's engraving The Bloody Massacre, printed in Boston in March 1770: a line of British soldiers firing a volley into a crowd in King Street, five men fallen in the foreground, the caption naming the dead and calling the event a massacre.
 
@@ -254,7 +254,7 @@ Model answer: The engraving is propaganda, not a record: the soldiers fired in c
 
 How to think about it: Part a asks for one feature of the engraving, so describe what you can see: the line, the officer, the fallen men. Part b asks why Patriots circulated it, so think about what an image can do that a report cannot. Part c asks for a limit, so ask who made it, when, and what the trial showed instead.
 
-### Worked item 3 — apush-saq-0068 (Topic 3.4)
+### Worked item 3 — Philosophical Foundations of the American Revolution
 
 Read this passage: Enlightenment thinkers argued government gains legitimacy from consent and exists to protect natural rights, Jefferson drew on Locke in the Declaration, yet slavery continued, women could not vote, and Native peoples lost land.
 

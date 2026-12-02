@@ -188,7 +188,7 @@ The consequences ran both ways, and they are still running. Europe got new foods
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0022 (Topic 1.6)
+### Worked item 1 — Cultural Interactions Between Europeans, Native Americans, and Africans
 
 Read this passage: In the 1500s, Spain built four missions in Florida near St. Augustine, and Franciscan missionaries worked to bring nearby Native peoples into the mission system, teaching Christianity and Spanish ways. The Guale people lived near one of these missions, and in 1597, as missionaries pressed the Guale into the mission system, a revolt known as Juanillo's Revolt broke out, and several missionaries were killed.
 
@@ -206,7 +206,7 @@ Model answer: The Guale answered mission pressure with Juanillo's Revolt in 1597
 
 How to think about it: part a asks for one reason, so name the mission's work: teaching Christianity and Spanish ways while holding Florida with few soldiers. Part b asks for a change, so say what the mission replaced and what it put under Spanish control. Part c asks for a response, so name the revolt, the year, and what it shows about resistance.
 
-### Worked item 2 — apush-saq-0028 (Topic 1.7)
+### Worked item 2 — Causation in Period 1
 
 Read this passage: American silver flowed into Spain through the 1500s, yet the crown grew poorer rather than richer. Taxes rose more than fivefold to pay for armies and wars, and the crown borrowed heavily from European bankers. At the same time, prices rose across Europe as the supply of silver money grew.
 
@@ -224,7 +224,7 @@ Model answer: Silver set off a long wave of inflation across Western Europe, rai
 
 How to think about it: part a asks for one effect, so name the price rise and say why more money meant higher prices. Part b asks why the silver did not enrich Spain, so follow the money: armies, wars, and interest, not farms or workshops. Part c asks for an effect beyond Spain, so name the inflation across Western Europe and the arms race it funded.
 
-### Worked item 3 — apush-saq-0029 (Topic 1.7)
+### Worked item 3 — Causation in Period 1
 
 The stimulus is a short passage from Christopher Columbus's Journal of the First Voyage, 12 October 1492, as copied by Bartolomé de Las Casas: "They do not bear arms, and do not know them, for I showed them a sword, they took it by the edge and cut themselves out of ignorance. They have no iron. Their spears are made of cane. They would make fine servants. With fifty men we could subjugate them all and make them do whatever we want."
 

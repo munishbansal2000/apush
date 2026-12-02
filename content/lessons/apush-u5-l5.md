@@ -274,7 +274,7 @@ The Lost Cause myth shaped the memory. After the war, Southern writers cast the 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0287 (Topic 5.10)
+### Worked item 1 — Reconstruction
 
 Read this passage on the plans for Reconstruction:
 
@@ -294,7 +294,7 @@ Model answer: One limit was that freedom came without land, so most freedpeople 
 
 How to think about it: part a asks for one way the government tried to help, so name the Bureau and what it did. Part b asks how Congress and Johnson disagreed, so name what each side wanted. Part c asks for one limit, so name the missing land and what it meant.
 
-### Worked item 2 — apush-saq-0147 (Topic 5.11)
+### Worked item 2 — Failure of Reconstruction
 
 Reconstruction failed because several forces acted together. An economic depression after the Panic of 1873 turned Northern voters toward hard times. The Supreme Court narrowed the new amendments in the Slaughter-House Cases, Cruikshank, and Reese. White Southerners used violence and “Redeemer” governments to retake power, while Northern voters grew tired of the effort. By 1877 the troops were gone, but the amendments, Black churches, and Black schools remained.
 
@@ -312,7 +312,7 @@ Model answer: One legacy that endured was the set of Black institutions built du
 
 How to think about it: part a asks for one cause named in the passage, so pick the depression and say what it did. Part b asks how the Court contributed, so name the narrowing cases. Part c asks for one legacy that endured, so name the institutions that survived.
 
-### Worked item 3 — apush-saq-0149 (Topic 5.12)
+### Worked item 3 — Comparison in Period 5
 
 Read this passage on the two compromises:
 

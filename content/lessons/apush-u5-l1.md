@@ -162,7 +162,7 @@ Every new territory raised the same question, and the next lesson follows it int
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0121 (Topic 5.1)
+### Worked item 1 — Contextualizing Period 5
 
 Read this passage, which traces three changes between 1844 and 1877: the nation spread across the continent, the slavery question tore it apart, and the war ended slavery and remade the Constitution with the 13th, 14th, and 15th Amendments, though much of what Reconstruction promised stayed undone by 1877.
 
@@ -180,7 +180,7 @@ Model answer: Even after slavery was abolished, white supremacy continued: Black
 
 How to think about it: part a asks for one gain from the passage, so name a place and a date. Part b asks how expansion caused conflict, so name the question each new territory raised and the developments that hardened the answers. Part c asks for a continuity, so name something that stayed the same while everything else changed.
 
-### Worked item 2 — apush-saq-0123 (Topic 5.2)
+### Worked item 2 — Manifest Destiny
 
 Read this passage, which says that by the 1840s many Americans believed the nation had a special mission to spread across the continent, that John L. O’Sullivan named the idea “manifest destiny” in 1845, and that Texas, Oregon, and the Mexican Cession followed, each raising the question of slavery.
 
@@ -198,7 +198,7 @@ Model answer: Each new territory raised the question of whether slavery would be
 
 How to think about it: part a asks for one gain, so take it straight from the passage. Part b asks how the idea encouraged expansion, so link the belief to the action it justified. Part c asks for a conflict, so name the slavery question and one fight it caused.
 
-### Worked item 3 — apush-saq-0125 (Topic 5.2)
+### Worked item 3 — Manifest Destiny
 
 The stimulus is a table of California’s population from the United States Census: 92,597 in 1850, 379,994 in 1860, and 560,247 in 1870.
 

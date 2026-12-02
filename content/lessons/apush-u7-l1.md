@@ -188,7 +188,7 @@ Figure 2: Louis Dalrymple, "School Begins," Puck, January 25, 1899. (Library of 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0185 (Topic 7.3)
+### Worked item 1 — The Spanish-American War
 
 Read this passage on the causes and consequences of the Spanish-American War:
 
@@ -210,7 +210,7 @@ Model answer: One consequence was that the United States became an overseas empi
 
 How to think about it: part a asks for one cause, so name reconcentration, the yellow press, or the Maine and say what it did. Part b asks how yellow journalism helped bring about the war, so show how the papers moved public opinion. Part c asks for one consequence, so name what the war won and how it changed America's place in the world.
 
-### Worked item 2 — apush-saq-0183 (Topic 7.2)
+### Worked item 2 — Imperialism: Debates
 
 Read this passage on the debate over imperialism between 1890 and 1914:
 
@@ -232,7 +232,7 @@ Model answer: The expansionists won: the United States took the Philippines, Pue
 
 How to think about it: part a asks for one motive, so pick markets or naval bases and say why it mattered. Part b asks how the anti-imperialist case challenged the idea of spreading liberty, so use consent of the governed. Part c asks for the outcome, so name what the United States took in 1898.
 
-### Worked item 3 — apush-saq-0186 (Topic 7.3)
+### Worked item 3 — The Spanish-American War
 
 The stimulus is a translated excerpt from a private letter by Enrique Dupuy de Lôme, the Spanish minister, to José Canalejas, February 1898.
 

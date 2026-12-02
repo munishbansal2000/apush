@@ -314,7 +314,7 @@ Emerson's call for intellectual independence — an American Declaration of Inde
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0104
+### Worked item 1 — Expanding Democracy
 
 
 As the electorate grew, candidates had to campaign more aggressively and tailor their appeal to reach a broader audience. Related to the democratization of voting was an increased focus on character and personality: voters judged candidates as men, not only as bearers of policies. The election of 1828 showed the new style, as Jackson's supporters painted John Quincy Adams as out of touch and elitist, while Adams's supporters portrayed Jackson as ill-tempered.
@@ -333,7 +333,7 @@ Model answer: The expanded electorate still covered only free white men. Women, 
 
 The reasoning to practice: part (a) names a change in how campaigns worked, part (b) gives a cause for that change, and part (c) tests the boundary by asking who was still left out.
 
-### Worked item 2 — apush-saq-0107
+### Worked item 2 — Jackson and Federal Power
 
 
 Jackson revived the old criticism of a national bank. Despite the fact that the bank was performing its function admirably, Jackson insisted that it put too much power into the hands of a small elite.
@@ -354,7 +354,7 @@ Model answer: The passage reports Jackson's charge that the Bank served an elite
 
 The reasoning to practice: part (a) names Jackson's reason in his own terms, part (b) turns the veto into a change in how the presidency worked, and part (c) tests the passage by asking what it shows about the Bank itself, not only about Jackson.
 
-### Worked item 3 — apush-saq-0109
+### Worked item 3 — The Development of an American Culture
 
 
 Read this passage on American literature in the decades before the Civil War:

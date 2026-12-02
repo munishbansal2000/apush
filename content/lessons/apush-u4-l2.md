@@ -244,7 +244,7 @@ John Quincy Adams, then a member of the House from Massachusetts, fought the rul
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0096
+### Worked item 1 — Politics and Regional Interests
 
 Regional interests often beat national interests, the North industrialized while slavery grew on cotton in the South, and the regions grew more linked and more divided at once.
 
@@ -262,7 +262,7 @@ Model answer: Clay’s American System promised roads, canals, tariffs, and a na
 
 The reasoning to practice: each part names one regional interest and ties it to one political outcome, so the two examples in parts (a) and (b) must come from different regions.
 
-### Worked item 2 — apush-saq-0099
+### Worked item 2 — America on the World Stage
 
 President James Monroe spoke to Congress on December 2, 1823:
 

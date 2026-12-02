@@ -255,7 +255,7 @@ You should be able to explain what changed and what stayed the same in the Unite
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0151 (Topic 6.1)
+### Worked item 1 — Contextualizing Period 6
 
 Read this passage on the end of Reconstruction and the start of the Gilded Age:
 
@@ -277,14 +277,14 @@ Model answer: Racial inequality continued: slavery was gone, but Black Southerne
 
 How to think about it: part a asks for one Southern change after 1877, so name disfranchisement, Jim Crow, or the loss of federal protection. Part b asks for one industrial change, so name cities, factories, or tenements. Part c asks for one continuity from before the Civil War, so name racial inequality, which outlived slavery.
 
-### Worked item 2 — apush-saq-0154 (Topic 6.2)
+### Worked item 2 — Westward Expansion: Economic Development
 
 The stimulus is a photograph: The photograph shows four sisters standing before their sod house on the Nebraska Plains in 1886, with two saddled horses and open grassland around them. The house is built of blocks of cut prairie sod, with grass still growing from its roof.
 
 ![Four young women in long dresses stand in tall prairie grass before a low house built of sod blocks, with two saddled horses at either side and open grassland behind](u6/5s24-ch17-mcq-01.jpg)
 Figure: The Chrisman sisters beside their sod house in Nebraska, photographed by Solomon Butcher, 1886
 
-Source: Photograph by Solomon Butcher, 1886. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chrisman_sisters_by_Solomon_Butcher.jpg
+Source: Photograph by Solomon Butcher, 1886 (Wikimedia Commons).
 
 a. Identify one challenge of farming on the Great Plains that is visible in the photograph.
 
@@ -300,7 +300,7 @@ Model answer: The Sioux and their Cheyenne allies destroyed Custer's command at 
 
 How to think about it: part a asks what the photograph shows, so start with the sod house itself: no trees meant houses of cut sod. Part b asks how settlement transformed the West, so use the Homestead Act, the railroad, and the new states. Part c asks how Native peoples resisted, so name Little Bighorn or the Ghost Dance.
 
-### Worked item 3 — apush-saq-0156 (Topic 6.3)
+### Worked item 3 — Westward Expansion: Social and Cultural Development
 
 Helen Hunt Jackson, A Century of Dishonor (1881) (ellipses mark omissions):
 

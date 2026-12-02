@@ -202,7 +202,7 @@ President Carter shifted the emphasis again, judging governments by how they tre
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0212 (Topic 8.1)
+### Worked item 1 — Contextualizing Period 8
 
 The stimulus is a paraphrase of President Truman's address to Congress, March 12, 1947.
 
@@ -224,7 +224,7 @@ Model answer: In the 1920s the United States kept its distance from Europe's qua
 
 How to think about it: part a asks for the policy, so name support for free peoples resisting subjugation, or containment. Part b asks why Greece needed help, so use the suffering Truman describes and Britain stepping back. Part c asks how the address changed foreign policy, so contrast lasting responsibility abroad with the 1920s habit of staying out.
 
-### Worked item 2 — apush-saq-0295 (Topic 8.2)
+### Worked item 2 — The Cold War from 1945 to 1980
 
 Read this passage on containment from 1947 to 1980:
 
@@ -248,7 +248,7 @@ Model answer: Early containment relied on aid and alliances in Europe, but later
 
 How to think about it: part a asks for one way America contained communism, so name the Truman Doctrine, the Marshall Plan, NATO, or the Korean War. Part b asks how Berlin or Korea tested containment, so show the test and the answer. Part c asks how containment changed between 1947 and 1980, so trace it from Truman through massive retaliation to detente.
 
-### Worked item 3 — apush-saq-0215 (Topic 8.3)
+### Worked item 3 — The Red Scare
 
 The stimulus is a paraphrase of the historian Richard Hofstadter's argument about the paranoid style in American politics.
 

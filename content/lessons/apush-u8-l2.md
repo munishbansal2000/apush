@@ -243,7 +243,7 @@ Figure 4: Rosa Parks is fingerprinted in Montgomery, 1956. (Associated Press pho
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0217 (Topic 8.4)
+### Worked item 1 — Economy after 1945
 
 The stimulus is a paraphrase of Michael Harrington's The Other America (1962).
 
@@ -265,7 +265,7 @@ Model answer: The federal government answered with the Great Society, creating t
 
 How to think about it: part a asks for a group, so name the city slums or the isolated rural towns. Part b asks how Harrington challenged the affluent image, so use his count of 40 to 50 million poor beside a growing middle class. Part c asks what the book's argument meant for the 1960s, so connect it to the War on Poverty.
 
-### Worked item 2 — apush-saq-0220 (Topic 8.5)
+### Worked item 2 — Culture after 1945
 
 The stimulus is a paraphrase of Betty Friedan's The Feminine Mystique (1963).
 
@@ -287,7 +287,7 @@ Model answer: Friedan's book gave a name to feelings many women shared, which he
 
 How to think about it: part a asks for a group, so name the suburban housewives. Part b asks how the book explained it, so use the culture that told women fulfillment came only through home and family. Part c asks what the book changed, so name the National Organization for Women, founded in 1966.
 
-### Worked item 3 — apush-saq-0221 (Topic 8.6)
+### Worked item 3 — Early Steps in the Civil Rights Movement (1940s and 1950s)
 
 Read this passage on the Montgomery Bus Boycott:
 

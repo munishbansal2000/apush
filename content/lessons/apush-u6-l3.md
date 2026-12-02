@@ -215,7 +215,7 @@ You should be able to explain why labor lost the big strikes at Homestead and Pu
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0161 (Topic 6.6)
+### Worked item 1 — The Rise of Industrial Capitalism
 
 The passage below describes how American businesses combined into larger firms after the Civil War.
 
@@ -239,7 +239,7 @@ Model answer: Reformers and the public feared that trusts and combinations had g
 
 How to think about it: part a asks for one way businesses combined, so name the trust or the holding company. Part b asks how a holding company worked, so explain control through stock ownership. Part c asks why Congress passed the Sherman Act in 1890, so name public fear of monopoly power.
 
-### Worked item 2 — apush-saq-0163 (Topic 6.7)
+### Worked item 2 — Labor in the Gilded Age
 
 The passage below compares the Knights of Labor and the American Federation of Labor in the Gilded Age.
 
@@ -263,7 +263,7 @@ Model answer: The AFL sought higher wages and shorter hours for its own skilled 
 
 How to think about it: part a asks for a group the Knights welcomed, so name the unskilled, women, or Black workers. Part b asks why the Knights lost members after 1886, so name Haymarket and the fear it spread. Part c asks how the AFL's goals differed, so contrast broad reform with higher wages and shorter hours for skilled crafts.
 
-### Worked item 3 — apush-saq-0165 (Topic 6.7)
+### Worked item 3 — Labor in the Gilded Age
 
 The stimulus is a photograph: Photograph of Illinois National Guard troops outside the Arcade Building in Pullman, Chicago, during the Pullman strike of 1894. A large brick building fills the frame, and a long line of uniformed Illinois National Guard troops stands in formation in front of it, with a band at the left. A crowd of onlookers watches from the foreground.
 

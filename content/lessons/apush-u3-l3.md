@@ -213,7 +213,7 @@ In France, the Declaration of the Rights of Man and of the Citizen of 1789 echoe
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0070 (Topic 3.5)
+### Worked item 1 — The American Revolution
 
 Read this passage: Historian Gordon Wood argues the Americans won less because their army was better than because the British never found a way to hold the country they marched through, and the Americans only had to outlast them.
 
@@ -231,7 +231,7 @@ Model answer: A second reason is the French alliance: after Saratoga, France sen
 
 How to think about it: Part a asks for one reason Wood gives, so name what the British could not do. Part b asks how British strategy failed, so ask what taking cities assumes about where a rebellion lives. Part c asks for another reason not in the passage, so name the French alliance and what it did at Yorktown.
 
-### Worked item 2 — apush-saq-0073 (Topic 3.5)
+### Worked item 2 — The American Revolution
 
 Read this passage: When Nathanael Greene took command in the South in December 1780 the cause looked lost, so he divided his small army, kept it moving, and forced the British to chase him across the Carolinas.
 
@@ -249,7 +249,7 @@ Model answer: The southern campaign drove Cornwallis north into Virginia, where 
 
 How to think about it: Part a asks for one strategy, so name what Greene did with his small army. Part b asks why it worked without a pitched victory, so count the cost of chasing: hunger, desertion, and small fights. Part c asks for the campaign's contribution, so follow Cornwallis north to where the chase ended.
 
-### Worked item 3 — apush-saq-0074 (Topic 3.6)
+### Worked item 3 — The Influence of Revolutionary Ideals
 
 Read this passage: After independence the northern states ended slavery slowly — Vermont banned it outright in 1777, Massachusetts courts ended it in 1783, and Pennsylvania, Connecticut, and Rhode Island chose gradual laws — while no southern state followed.
 

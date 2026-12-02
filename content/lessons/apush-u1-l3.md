@@ -156,7 +156,7 @@ Keep the order straight. The chains came first, on the Atlantic islands, before 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0013 (Topic 1.4)
+### Worked item 1 — Columbian Exchange, Spanish Exploration, and Conquest
 
 Read this passage: After 1492, plants, animals, and diseases crossed the Atlantic in both directions. Wheat, sugarcane, horses, cattle, and pigs sailed west to the Americas. Maize, potatoes, tomatoes, and tobacco sailed east to Europe. Smallpox, measles, and influenza sailed west with the colonists, striking Native peoples who had no immunity.
 
@@ -174,7 +174,7 @@ Model answer: Maize and potatoes from the Americas gave Europeans new foods that
 
 How to think about it: part a asks for one item moving east, so pick maize and say where it came from and where it went. Part b asks for a change for Native peoples, so name the diseases, the death rate, and what the dying broke. Part c asks for a change for Europeans, so run the chain from new foods to more people to more workers and soldiers.
 
-### Worked item 2 — apush-saq-0272 (Topic 1.4)
+### Worked item 2 — Columbian Exchange, Spanish Exploration, and Conquest
 
 The stimulus is a paraphrase of a Nahua account of smallpox in Tenochtitlan, recorded in the Florentine Codex, compiled by the Franciscan friar Bernardino de Sahagún with Nahua scholars in the 1500s: the sick lay in their houses and sleeping places, no longer able to move or stir, while the healthy could not bury the dead fast enough, and whole neighborhoods fell ill at once.
 
@@ -192,7 +192,7 @@ Model answer: The account was compiled by a Spanish friar working with Nahua sch
 
 How to think about it: part a asks for one feature, so take it straight from the account: the sick unable to move, the dead unburied. Part b asks how the epidemic helped conquest, so connect the emptied towns to the weakened resistance. Part c asks for a limit, so name the mediation: a Spanish friar compiled a Nahua account, so check it against other records.
 
-### Worked item 3 — apush-saq-0017 (Topic 1.4)
+### Worked item 3 — Columbian Exchange, Spanish Exploration, and Conquest
 
 The stimulus is the woodcut you have already seen as Figure 2: the Cerro de Potosí, the great silver mountain, rising over the mining town below, printed in Pedro Cieza de León's Chronicle of Peru in 1553. The slopes are labeled with the names of the ore veins, and the town at the foot of the mountain holds churches and houses.
 

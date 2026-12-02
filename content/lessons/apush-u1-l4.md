@@ -136,7 +136,7 @@ Resistance took quieter forms too. Native peoples kept their languages and ritua
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0018 (Topic 1.5)
+### Worked item 1 — Labor, Slavery, and Caste in the Spanish Colonial System
 
 Read this passage: Epidemic disease killed enormous numbers of Native people who had no immunity to European illnesses, and the encomienda depended on Native workers, so disease destroyed that workforce. With Native labor collapsing, Spain turned to enslaved Africans, brought in under the asiento, the crown's monopoly contract for supplying enslaved people to Spanish America.
 
@@ -154,7 +154,7 @@ Model answer: The shift made slavery a permanent, hereditary part of colonial li
 
 How to think about it: part a asks for one cause, so name epidemic disease and the lack of immunity. Part b asks for a reason, so link the destroyed Native workforce to the mines and plantations that still needed workers. Part c asks for a change, so name what the shift made permanent, hereditary slavery, and what it brought, large African populations.
 
-### Worked item 2 — apush-saq-0019 (Topic 1.5)
+### Worked item 2 — Labor, Slavery, and Caste in the Spanish Colonial System
 
 The stimulus is a paraphrase of Sepúlveda's argument: Native peoples were by nature inferior and incapable of governing themselves, and were therefore "natural slaves." The wars of conquest were "just wars," fought to bring Christianity and civilized rule to people who could not rule themselves.
 
@@ -172,7 +172,7 @@ Model answer: Sepulveda never visited the Americas, so his claims about Native p
 
 How to think about it: part a asks for the claim, so take it straight from the paraphrase: by nature inferior, natural slaves. Part b asks how the argument supported conquest, so show how it turned taking land and labor into a moral right. Part c asks for a limit, so name two: he never visited the Americas, and he was arguing a case before the Crown.
 
-### Worked item 3 — apush-saq-0273 (Topic 1.5)
+### Worked item 3 — Labor, Slavery, and Caste in the Spanish Colonial System
 
 The stimulus is the engraving you have already seen as Figure 2: an 18th-century engraving of a Dominican friar writing at a desk, with books behind him and a quill in his hand. The caption below reads "D. FR. BARTHOLOMÉ DE LAS CASAS," and calls him Bishop of Chiapa and "defender of the Indians."
 

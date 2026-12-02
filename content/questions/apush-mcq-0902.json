@@ -9,7 +9,7 @@
  "status": "final",
  "pool": "practice",
  "difficulty": 2,
- "answerKey": "D",
+ "answerKey": "B",
  "skills": [
   "1.B"
  ],
@@ -40,38 +40,38 @@
  },
  "stimulus": {
   "kind": "table",
-  "text": "Cotton in the American economy, 1830–1860:\n\n| Measure | 1830 | 1860 |\n|---|---|---|\n| Cotton bales produced | about 700,000 | nearly 5,000,000 |\n| Cotton as a share of American exports | — | 58 percent |\n\nBy 1860, American cotton also made up about three-quarters of the world's supply of cotton.",
-  "source_note": "Cotton in the American economy, 1830–1860. Figures are approximate."
+  "text": "| Measure | 1830 | 1860 |\n|---|---|---|\n| Cotton bales produced | about 700,000 | nearly 5,000,000 |\n| Cotton as a share of American exports | — | 58 percent |\n\nBy 1860, American cotton also made up about three-quarters of the world's supply of cotton.",
+  "source_note": "Cotton in the American economy, 1830–1860. Figures from Historical Statistics of the United States, cotton crop and export series; approximate."
  },
  "stimulus_set": "king-cotton-table",
  "source": "original; stimulus as described in the stimulus source note",
- "stem": "The growth shown in the table was made possible most directly by",
+ "stem": "If war had cut off American cotton exports in 1861, the table best supports which prediction about British textile mills?",
  "options": [
   {
    "key": "A",
-   "text": "the steel plow, which cleared new cotton land",
-   "misconception": "Credits a prairie plow with processing cotton."
+   "text": "They would quickly replace American cotton from many equal suppliers",
+   "misconception": "The table shows American cotton was most of the world supply, so equal replacements did not exist."
   },
   {
    "key": "B",
-   "text": "the telegraph, sending cotton prices instantly",
-   "misconception": "Credits price messages for a production boom."
+   "text": "They would face a severe shortage, with no supplier able to match the American scale"
   },
   {
    "key": "C",
-   "text": "the Erie Canal carrying cotton to New York",
-   "misconception": "Routes Southern cotton through a Great Lakes canal."
+   "text": "They would barely notice, because cotton was a small share of American exports",
+   "misconception": "The table shows cotton at 58 percent of exports, the opposite of a small share."
   },
   {
    "key": "D",
-   "text": "the cotton gin, which cleaned cotton seeds quickly"
+   "text": "They would switch to Southern factory-made cloth instead",
+   "misconception": "The South exported raw cotton; it did not supply finished cloth to Britain."
   }
  ],
  "rationales": {
-  "A": "John Deere's steel plow cut prairie soil for grain. Cotton's bottleneck was removing seeds, not plowing.",
-  "B": "Morse's telegraph first sent a message in 1844, linking places like New Orleans and New York later. The table's growth began decades earlier, in the 1790s and 1800s.",
-  "C": "The Erie Canal served the Great Lakes trade. Cotton left the South through its own rivers and ports.",
-  "D": "Eli Whitney's cotton gin of 1793 cleaned short-staple cotton fast. Once seeds came out quickly, planters could grow far more of it.",
-  "general": "1. Ask what held cotton back before 1793. Picking seeds out of short-staple cotton by hand was slow work.\n2. Ask what removed that limit. Whitney's gin cleaned the fiber fast, so one worker could process far more cotton.\n3. Put it together. The gin let production climb from thousands to millions of bales, as the table shows.\nThe gin was invented in 1793, and demand from British and Northern mills kept growing after it.\nRemember: find the bottleneck first; the invention that breaks it explains the growth."
+  "A": "Three-quarters of the world's supply came from one country. No group of equal suppliers stood ready to replace it.",
+  "B": "American cotton was about three-quarters of the world supply and 58 percent of American exports. Cutting it off left British mills without a source at that scale.",
+  "C": "Cotton was 58 percent of American exports by 1860. A cutoff would have been a major shock, not a small one.",
+  "D": "The South sold raw cotton abroad. British mills bought the fiber; Southern factories did not replace it.",
+  "general": "1. Read the world figure first. By 1860 American cotton made up about three-quarters of the world's supply.\n2. Read the export figure. Cotton was 58 percent of American exports, so the trade ran one way, in bulk.\n3. Test the cutoff. Removing three-quarters of world supply leaves buyers with no equal replacement.\nBritish mills depended on Southern cotton, which is why the supply mattered so much in 1861.\nRemember: a share near three-quarters means dependence; a cutoff then means shortage."
  }
 }

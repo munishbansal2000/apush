@@ -249,7 +249,7 @@ Southern women's lives ran on a different track: enslaved women worked field and
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0100
+### Worked item 1 — Market Revolution: Industrialization
 
 The market revolution affected the North and the South in different ways. The North developed banking, manufacturing, and shipping industries, while the South focused on increasing its cotton production. Both regions were growing economically in the first decades of the nineteenth century, and the growth of each region reinforced the growth of the other.
 
@@ -269,7 +269,7 @@ Model answer: Cotton made the South more committed to enslaved labor, since more
 
 The reasoning to practice: parts (a) and (b) must name two different Northern effects, and part (c) must tie a difference to cotton itself, not just list one.
 
-### Worked item 2 — apush-saq-0101
+### Worked item 2 — Market Revolution: Industrialization
 
 "Dignity of Labor," The Lowell Offering, 1842:
 
@@ -289,7 +289,7 @@ Model answer: The Offering was written by literate young women who chose to writ
 
 The reasoning to practice: part (a) names the authors, part (b) gives the essay's purpose from its own argument, and part (c) tests the source's limits by asking whose voices it leaves out.
 
-### Worked item 3 — apush-saq-0102
+### Worked item 3 — Market Revolution: Society and Culture
 
 Between 1800 and 1860, most immigrants came from northern and western Europe, the largest groups from Ireland and the German states. Four-fifths of Irish immigrants settled in Northeast port cities, while Germans often moved on to Midwestern cities. The market revolution also widened the rich-poor gap: on the eve of the Civil War, about 5 percent of Americans controlled half of the country's wealth.
 

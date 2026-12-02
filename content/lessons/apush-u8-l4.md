@@ -237,7 +237,7 @@ The young also won political power. The 26th Amendment, ratified on July 1, 1971
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0229 (Topic 8.10)
+### Worked item 1 — The African American Civil Rights Movement (1960s)
 
 Read this passage on the Birmingham campaign of 1963:
 
@@ -261,7 +261,7 @@ Model answer: The passage says the act did not end poverty or the everyday segre
 
 How to think about it: part a asks how Birmingham gained national attention, so name the television and newspaper pictures of police violence against demonstrators. Part b asks why Johnson was able to get the Civil Rights Act passed in 1964, so use sympathy after Kennedy's assassination, Johnson's skill in Congress, or the pressure of Birmingham and public opinion. Part c asks for one limit of the Act shown in the passage, so name what it did not end: poverty, or everyday segregation in housing and Northern cities.
 
-### Worked item 2 — apush-saq-0231 (Topic 8.11)
+### Worked item 2 — The Civil Rights Movement Expands
 
 Read this passage on how other groups pressed their claims after the Black civil rights movement:
 
@@ -285,7 +285,7 @@ Model answer: The Native activists demanded that the government honor its treati
 
 How to think about it: part a asks for one group described in the passage that pressed its own claims, so name the farmworkers, the Alcatraz activists, or the women of NOW. Part b asks why the grape boycott helped win contracts in 1970, so use shoppers refusing to buy grapes and the sales the growers could not afford to lose. Part c asks how the Native activists' goals differed from the Black movement's, so contrast treaty rights and tribal sovereignty with integration and an end to segregation.
 
-### Worked item 3 — apush-saq-0234 (Topic 8.12)
+### Worked item 3 — Youth Culture of the 1960s
 
 The stimulus is a paraphrase of Mario Savio's speech at the University of California, Berkeley, on December 2, 1964.
 

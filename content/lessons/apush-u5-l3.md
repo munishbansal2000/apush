@@ -228,7 +228,7 @@ In October 1859 John Brown attacked the federal arsenal at Harpers Ferry, Virgin
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0285 (Topic 5.5)
+### Worked item 1 — Sectional Conflict: Regional Differences
 
 The stimulus is the Declaration of Sentiments, from the Seneca Falls Convention of July 1848:
 
@@ -248,7 +248,7 @@ Model answer: Even among reformers, the vote seemed a step too far in 1848, so t
 
 How to think about it: part a asks for one grievance, so take it straight from the quoted lines. Part b asks how the convention grew from abolitionism, so name the organizers and the London meeting that excluded them. Part c asks why suffrage was the most controversial demand, so name who objected and who saved it.
 
-### Worked item 2 — apush-saq-0134 (Topic 5.6)
+### Worked item 2 — Failure of Compromise
 
 Read this passage:
 
@@ -268,7 +268,7 @@ Model answer: The Court ruled that Congress could not bar slavery from the terri
 
 How to think about it: part a asks for one development, so name an event from the passage and say what it showed. Part b asks how the act deepened hostility, so name what it repealed and what it set in motion. Part c asks for one reason the decision deepened hostility, so name a ruling and what it told Northerners.
 
-### Worked item 3 — apush-saq-0136 (Topic 5.6)
+### Worked item 3 — Failure of Compromise
 
 The stimulus is the map shown as Figure 2 above: Reynolds’s Political Map of the United States, published in New York in 1856. Frémont and Dayton stand at the top corners, the free states are pink, the slave states dark gray, and the open territories green, with Kansas left pale in the middle. Tables at the foot compare the free and slave states from the census of 1850.
 

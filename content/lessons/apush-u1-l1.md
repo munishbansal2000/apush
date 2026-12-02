@@ -151,7 +151,7 @@ Goods, crops, animals, diseases, and ideas soon crossed the Atlantic in both dir
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0001 (Topic 1.1)
+### Worked item 1 — Contextualizing Period 1
 
 Read this passage: Before 1492 the Americas held many different societies, from Cahokia to the Aztec and Inca empires, while Europeans sought a sea route to Asian spices, and Portuguese sailors had already sailed down the west coast of Africa, learning to use the winds and currents of the Atlantic.
 
@@ -169,7 +169,7 @@ Model answer: European arrival brought conquest and forced labor, and it also br
 
 How to think about it: part a asks for one fact from the passage, so name the variety and give examples. Part b asks for a cause, so link a European skill to a European motive. Part c asks for a change, so name conquest, forced labor, and disease together.
 
-### Worked item 2 — apush-saq-0271 (Topic 1.2)
+### Worked item 2 — Native American Societies Before European Contact
 
 Read this passage: Mississippian chiefdoms farmed maize in river valleys, Pueblo peoples farmed dry land in the Southwest, and Iroquois villagers farmed the three sisters in the Northeast.
 
@@ -187,7 +187,7 @@ Model answer: Both were settled farming peoples: Pueblo peoples farmed dry land 
 
 How to think about it: part a asks you to match one society to its land, so start with the environment. Part b asks for a chain, so run it from surplus to dense population to chiefs and building. Part c asks for a similarity, so name what both share, settled farming, before you name how they differ.
 
-### Worked item 3 — apush-saq-0007 (Topic 1.2)
+### Worked item 3 — Native American Societies Before European Contact
 
 The stimulus is the photograph you have already seen as Figure 1: the Great Cahokia Mound, also called Monks Mound, rising above a cultivated field near present-day St. Louis, photographed on October 16, 1907.
 

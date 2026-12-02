@@ -271,7 +271,7 @@ For Native peoples, the change ran the other way. In 1763, Britain's Proclamatio
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0279 (Topic 3.10)
+### Worked item 1 — Shaping a New Republic
 
 Read this passage: Hamilton's program funded the old debt, assumed the states' debts, and chartered a national bank, tying the wealthiest Americans to the federal government — and dividing the country into the first parties.
 
@@ -289,7 +289,7 @@ Model answer: The passage states the author’s judgment that the program divide
 
 How to think about it: Part a asks for one goal of Hamilton's program, so name tying creditors to the government. Part b asks how the program formed parties, so name who gathered in opposition and behind whom. Part c asks for a limit of the passage, so ask whose voices it leaves out.
 
-### Worked item 2 — apush-saq-0086 (Topic 3.11)
+### Worked item 2 — Developing an American Identity
 
 Read this passage: Republican motherhood gave women a civic duty to raise virtuous sons and shape the morals of the men around them, and it opened new arguments for educating girls, so female academies grew in the 1790s.
 
@@ -307,7 +307,7 @@ Model answer: Republican motherhood gave women no vote and no office, so it left
 
 How to think about it: Part a asks for one civic duty, so name raising virtuous sons. Part b asks how it expanded opportunities, so follow the argument for educating girls. Part c asks for a limit, so name what it did not give: vote, office, or equality.
 
-### Worked item 3 — apush-saq-0090 (Topic 3.13)
+### Worked item 3 — Continuity and Change in Period 3
 
 Read this passage: Between 1754 and 1800 Americans went from British subjects to citizens of a republic with constitutions and a Bill of Rights, yet most still farmed, slavery grew in the South, women gained no vote, and Native peoples lost land.
 

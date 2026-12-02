@@ -19,7 +19,7 @@
  ],
  "reasoning": "continuity-change",
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "source": "original; documents are public-domain primary sources (see each document's source line); Document 7 figures from published fiscal and campaign histories",
  "grounding": {
   "books": [
    {
@@ -38,7 +38,15 @@
     "section": "The Seven Years' War (1754–1763)"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Benjamin Franklin, Albany Plan of Union (1754)",
+   "George Washington to Robert Dinwiddie, July 18, 1755 (Founders Online)",
+   "William Pitt, circular letter to the colonial governors, December 9, 1758 (Archives of Maryland, vol. 56)",
+   "Treaty of Paris (1763), Article IV",
+   "Royal Proclamation of October 7, 1763",
+   "Diary of the Siege of Detroit, May 1763 (Hough, ed., 1860)",
+   "OpenStax, U.S. History, 'Confronting the National Debt' (debt figures)"
+  ]
  },
  "prompt": "Evaluate the extent to which British policy toward the American colonies changed between 1754 and 1763.",
  "documents": [
@@ -54,20 +62,20 @@
   {
    "n": 2,
    "kind": "text",
-   "date": "July 1755",
+   "date": "July 18, 1755",
    "title": "Washington reports Braddock's defeat",
-   "source": "George Washington, letter to Governor Robert Dinwiddie of Virginia, July 1755. Paraphrased.",
-   "sourcing": "Washington, a Virginia provincial officer, writing to his governor days after General Braddock's defeat near Fort Duquesne. Paraphrased from the letter.",
-   "text": "Washington reported that the Virginia provincials had stood their ground and fought bravely at the Monongahela, while the British regulars broke and ran. He added that the colonial troops had borne the heaviest losses of the day."
+   "source": "George Washington, letter to Governor Robert Dinwiddie of Virginia, July 18, 1755 (spelling modernized).",
+   "sourcing": "Washington, a Virginia provincial officer on Braddock's staff, writing to his governor nine days after the defeat at the Monongahela.",
+   "text": "\"Our numbers consisted of about 1,300 well-armed men, chiefly Regulars, who were immediately struck with such an inconceivable panic, that nothing but confusion and disobedience of orders prevailed among them. . . . The Virginia Companies behaved like men, and died like soldiers; for I believe out of three Companies that were on the ground that day, scarce thirty were left alive. . . . In short, the dastardly behaviour of the Regular Troops exposed all those who were inclined to do their duty, to almost certain death; and at length . . . broke and ran as sheep before hounds.\""
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "December 1758",
+   "date": "December 9, 1758",
    "title": "Pitt's circular letter to the colonial governors",
-   "source": "William Pitt, circular letter to the colonial governors, December 1758. Paraphrased.",
-   "sourcing": "Pitt, the British secretary of state directing the war, writing to the governors to secure colonial cooperation. Paraphrased from the circular letter.",
-   "text": "Pitt informed the colonial governors that Britain would send a large fleet and army to America in 1759, and that the Crown would repay the colonies for the cost of raising, clothing, and paying their own provincial troops."
+   "source": "William Pitt, circular letter to the colonial governors, Whitehall, December 9, 1758 (spelling modernized).",
+   "sourcing": "Pitt, the secretary of state directing the war, writing to the governors to secure men and money for the 1759 campaign.",
+   "text": "\"The King is further pleased to furnish all the men so raised with arms, ammunition, and tents, as well as to order provisions to be issued to them by His Majesty's commissaries . . . and a sufficient train of artillery will also be provided at His Majesty's expense. The whole therefore that the King expects and requires from the several Provinces is the levying, clothing, and pay of the men; and on these heads also . . . strong recommendations will be made to Parliament in their session next year, to grant a proper compensation for such expenses as above.\""
   },
   {
    "n": 4,
@@ -90,20 +98,20 @@
   {
    "n": 6,
    "kind": "text",
-   "date": "May 1763",
-   "title": "Gladwin reports from Fort Detroit",
-   "source": "Major Henry Gladwin, report from Fort Detroit, May 1763. Paraphrased.",
-   "sourcing": "Gladwin, the British officer commanding Fort Detroit, reporting to his superiors as Pontiac's warriors surrounded the fort. Paraphrased.",
-   "text": "Major Henry Gladwin reported that Pontiac and several hundred warriors had surrounded Fort Detroit, cut off its supplies, and demanded its surrender. Gladwin wrote that his garrison could hold only if relief reached Detroit from the east."
+   "date": "May 11–12, 1763",
+   "title": "Diary of the siege of Fort Detroit",
+   "source": "Diary kept at Fort Detroit during Pontiac's siege, entries for May 11–12, 1763 (spelling modernized).",
+   "sourcing": "A diary kept inside Fort Detroit by a member of the besieged garrison, recording Pontiac's demands and the firing on the fort.",
+   "text": "\"In the morning Pontiac sent another message desiring the Fort to be given up, as before. . . . [He demanded] that the Commandant must leave the Fort . . . to take provision enough with him to carry him to Niagara, but to leave all the merchandise. . . . The twelfth in the morning they surrounded the Fort and fired upon it and the vessels for about four hours very briskly. . . . The Garrison lay upon their arms on the rampart all night, as they had done for three nights before.\""
   },
   {
    "n": 7,
    "kind": "table",
-   "date": "1754-1763",
+   "date": "1756–1763",
    "title": "The cost of the war",
-   "source": "British national debt and forces in North America during the French and Indian War, 1754–1763. Debt figures from UK Parliament historical national debt figures.",
-   "sourcing": "A table of the war's costs to Britain and the forces that fought it in North America.",
-   "text": "| Item | Figure |\n| British national debt, 1754 | about £75 million |\n| British national debt, 1763 | about £133 million |\n| Annual interest on the debt, 1763 | more than £4.4 million |\n| British regular soldiers sent to North America | 25,000 |\n| Colonial provincial soldiers who served | about 24,000 |"
+   "source": "British national debt and forces in North America, 1756–1763. Debt figures from OpenStax, U.S. History, \"Confronting the National Debt\"; annual interest as reported to Parliament in 1763; troop strength from standard campaign histories.",
+   "sourcing": "A table of the war's costs to Britain and the scale of the forces that fought it in North America.",
+   "text": "| Item | Figure |\n|---|---|\n| British national debt, 1756 | about £75 million |\n| British national debt, 1763 | about £133 million |\n| Annual interest on the debt, 1763 | about £4.4 million |\n| British regulars and provincials in North America at peak strength, 1758 | about 46,500 |\n| Provincial (colonial) troops serving at the war's height | about 20,000 |"
   }
  ],
  "rubric": [
@@ -126,14 +134,14 @@
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change or continuity in British policy.",
    "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
-   "workedExample": "Document 3, Pitt's circular promising a large 1759 fleet and army and Crown repayment for provincial troops, supports the claim that London took direct charge of the war because Britain now financed and coordinated colonial forces. Document 5, the Proclamation reserving unceded Native hunting grounds, shows London governing western settlement by royal order. Document 7's debt rising from about £75 million to £133 million explains why victory pushed Britain toward tighter control."
+   "workedExample": "Document 3, Pitt's circular promising arms, provisions, and artillery at the King's expense and a parliamentary compensation for provincial costs, supports the claim that London took direct charge of the war because Britain now financed and coordinated colonial forces. Document 5, the Proclamation reserving unceded Native hunting grounds, shows London governing western settlement by royal order. Document 7's debt rising from about £75 million in 1756 to £133 million in 1763 explains why victory pushed Britain toward tighter control."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
    "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
-   "workedExample": "Document 1's Albany Plan for a Crown-appointed President General and Grand Council imagines empire as partnership; Document 2's Washington reporting provincials standing while regulars fled at the Monongahela shows colonies bearing war's cost; Document 3's Pitt circular promising repayment for provincial troops shows London directing that partnership; Document 4's Treaty of Paris confirming Britain's hold on Nova Scotia shows conquest enlarging responsibility; Document 5's Proclamation reserving Native hunting grounds shows London ordering the West; Document 6's Gladwin besieged at Detroit shows that order contested."
+   "workedExample": "Document 1's Albany Plan for a Crown-appointed President General and Grand Council imagines empire as partnership; Document 2's Washington reporting that the Virginia Companies 'behaved like men, and died like soldiers' while the Regulars 'ran as sheep before hounds' shows colonies bearing war's cost; Document 3's Pitt circular promising arms and compensation shows London directing that partnership; Document 4's Treaty of Paris confirming Britain's hold on Nova Scotia shows conquest enlarging responsibility; Document 5's Proclamation reserving Native hunting grounds shows London ordering the West; Document 6's diary of Pontiac besieging Detroit and demanding its surrender shows that order contested."
   },
   {
    "points": 1,
@@ -147,7 +155,7 @@
    "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
    "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
-   "workedExample": "Because Washington wrote as a Virginia provincial officer reporting to Governor Dinwiddie days after Braddock's defeat, Document 2's praise for provincials standing firm while regulars ran is useful for showing colonial sacrifice and resentment, though it also defends his own troops. Because Pitt wrote as the secretary directing the war and seeking colonial cooperation, Document 3's promise to repay provincial costs shows partnership offered from strength, not London surrendering control."
+   "workedExample": "Because Washington wrote as a Virginia provincial officer reporting to Governor Dinwiddie nine days after Braddock's defeat, Document 2's praise for the Virginia Companies that 'behaved like men, and died like soldiers' is useful for showing colonial sacrifice and resentment, though it also defends his own troops. Because Pitt wrote as the secretary directing the war and seeking colonial cooperation, Document 3's promise of arms at the King's expense and compensation from Parliament shows partnership offered from strength, not London surrendering control."
   },
   {
    "points": 1,
@@ -157,6 +165,6 @@
    "workedExample": "The change was profound but uneven, because Pitt's wartime partnership still depended on colonial assemblies raising troops, so cooperation preceded control rather than replacing it at once. Only after conquest removed France and debt nearly doubled did London improvise measures like the Proclamation to govern the West and pay for victory, making 1763 a turning point produced by war's consequences rather than a single imperial plan."
   }
  ],
- "modelOutline": "Thesis: British policy changed fundamentally between 1754 and 1763, from a loose empire that left the colonies largely to govern and tax themselves to an empire that planned, paid for, and then sought to control the continent — though the change was driven by war, not by a settled design.\nContext: Before 1754 Britain practiced salutary neglect; the colonies ran their own assemblies and taxes while France hemmed them in from the west. The Ohio Valley clash forced London to take direct charge of the war.\nEvidence: Documents 1-3 show the war years — colonial initiative in the Albany Plan, colonial sacrifice in Washington's letter, then Pitt's partnership with the assemblies. Documents 4-7 show the new order — conquest confirmed in the treaty, a settlement line drawn by the Proclamation, rebellion answered at Detroit, and a doubled debt.\nBeyond the documents: Grenville's Sugar Act of 1764 and Stamp Act of 1765 carried the new policy into taxation, and colonial resistance followed within months.\nSourcing: Document 2, Washington, a Virginia provincial officer writing to Governor Dinwiddie days after Braddock's July 1755 defeat, reports provincials stood firm while regulars broke and bore the heaviest losses, proving colonial sacrifice and resentment while defending his troops. Document 3, Pitt, the secretary directing the war, wrote colonial governors in December 1758 promising repayment of provincial costs to win cooperation, proving partnership offered from strength, not London surrendering control. Together they show fundamental change driven by wartime need, not settled design.\nComplexity: The change was real but uneven — Pitt's partnership years were cooperation, not control, and the postwar measures were improvisations to pay for victory, not a single design.",
+ "modelOutline": "Thesis: British policy changed fundamentally between 1754 and 1763, from a loose empire that left the colonies largely to govern and tax themselves to an empire that planned, paid for, and then sought to control the continent — though the change was driven by war, not by a settled design.\nContext: Before 1754 Britain practiced salutary neglect; the colonies ran their own assemblies and taxes while France hemmed them in from the west. The Ohio Valley clash forced London to take direct charge of the war.\nEvidence: Documents 1–3 show the war years — colonial initiative in the Albany Plan, colonial sacrifice in Washington's letter, then Pitt's partnership with the assemblies, arms and compensation promised from London. Documents 4–7 show the new order — conquest confirmed in the treaty, a settlement line drawn by the Proclamation, Pontiac besieging Detroit and demanding its surrender, and a debt nearly doubled, from about £75 million to £133 million.\nBeyond the documents: Grenville's Sugar Act of 1764 and Stamp Act of 1765 carried the new policy into taxation, and colonial resistance followed within months.\nSourcing: Document 2, Washington, a Virginia provincial officer writing to Governor Dinwiddie on July 18, 1755, reports that the Virginia Companies 'behaved like men, and died like soldiers' while the Regulars 'ran as sheep before hounds' — colonial sacrifice and resentment, from a man defending his own troops. Document 3, Pitt, directing the war, promised the governors arms at the King's expense and parliamentary compensation to win cooperation: partnership offered from strength, not London surrendering control.\nComplexity: The change was real but uneven — Pitt's partnership years were cooperation, not control, and the postwar measures were improvisations to pay for victory, not a single design.",
  "totalPoints": 7
 }

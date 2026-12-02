@@ -193,7 +193,7 @@ After 1689, England mostly left the colonies alone. From the 1720s, under Robert
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0031 (Topic 2.1)
+### Worked item 1 — Contextualizing Period 2
 
 Read this passage: In the century before 1607, Spain built an empire of conquest in the Americas, taking silver from mines and labor from Indigenous peoples. After 1607, three new rivals crossed the Atlantic to stay: England planted settler colonies along the coast, France built a fur-trading empire along the St. Lawrence, and the Netherlands built a trading post on the Hudson.
 
@@ -211,7 +211,7 @@ Model answer: One way Native peoples shaped the outcome is that their alliances 
 
 How to think about it: part a asks for a difference between the two periods, so name what changed — conquest became settlement. Part b asks for a reason, so link each colony to what it promised. Part c asks for an effect, so name an alliance or a resistance and the colony it decided.
 
-### Worked item 2 — apush-saq-0274 (Topic 2.2)
+### Worked item 2 — European Colonization
 
 Read this passage: English colonies in North America were founded for many reasons at once. Virginia began as a business venture in tobacco, Plymouth as a refuge for Separatists, Maryland as a refuge for Catholics, and Pennsylvania as a refuge for Quakers. Behind them all stood England itself: a crowded country where enclosure had fenced common land, where religious quarrels divided neighbors, and where younger sons with no inheritance looked across the ocean for land of their own.
 
@@ -229,7 +229,7 @@ Model answer: One difference is who did the founding. English colonies were foun
 
 How to think about it: part a asks for one motive from the passage, so take it straight from the text. Part b asks how the motive shaped its colony, so follow the money to the plantation. Part c asks for a comparison, so name who founded each empire's colonies.
 
-### Worked item 3 — apush-saq-0037 (Topic 2.2)
+### Worked item 3 — European Colonization
 
 The stimulus is William Penn's own words, from the preface to Pennsylvania's Frame of Government (1682):
 

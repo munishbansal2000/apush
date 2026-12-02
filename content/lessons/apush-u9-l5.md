@@ -183,7 +183,7 @@ The twenty-first century has not settled the twentieth century's questions. How 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0300 (Topic 9.6)
+### Worked item 1 — Challenges of the 21st Century
 
 The stimulus is a photograph of President George W. Bush speaking through a bullhorn at Ground Zero in New York City on September 14, 2001, three days after the attacks, standing beside a firefighter in a helmet marked 164, with rescue workers and heavy equipment behind them. The photograph appears as Figure 2 in this lesson.
 
@@ -201,7 +201,7 @@ Model answer: Congress passed the USA Patriot Act, which greatly expanded the go
 
 How to think about it: part a asks what the photograph shows, so describe only what you can see — Bush with the bullhorn at Ground Zero. Part b asks how foreign policy changed, so name the action: the invasion of Afghanistan. Part c asks for a domestic change, so name a law or a department — the Patriot Act or Homeland Security.
 
-### Worked item 2 — apush-saq-0266 (Topic 9.6)
+### Worked item 2 — Challenges of the 21st Century
 
 The stimulus is a paraphrase of President George W. Bush's State of the Union address, January 2002: Bush said Iraq, Iran, and North Korea formed a grouping of hostile states that threatened the United States and its allies. He said Iraq had defied the world for years over its weapons programs. He warned that the United States would not wait for such states to arm terrorists with weapons of mass destruction.
 
@@ -219,7 +219,7 @@ Model answer: The address laid out the case for striking first against nations s
 
 How to think about it: part a asks for one country Bush named, so take it from the address — Iraq, Iran, or North Korea. Part b asks why he named them, so name his reason: they threatened America and its allies, and might arm terrorists. Part c asks for an effect, so follow the idea to the action: the case for striking first, then the authorization and the invasion of Iraq.
 
-### Worked item 3 — apush-saq-0268 (Topic 9.7)
+### Worked item 3 — Causation in Period 9
 
 Read this passage: The 1990s brought the longest economic expansion the United States had seen to that point. Personal computers and then the internet created whole new industries, and trade agreements such as the North American Free Trade Agreement linked American firms to suppliers and customers abroad. The federal budget, which had run deficits for decades, moved into surplus from 1998 to 2001 as tax revenue grew.
 

@@ -165,7 +165,7 @@ The rebellion itself belongs to the next lesson, where it changed Virginia's lab
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0038 (Topic 2.3)
+### Worked item 1 — The Regions of British Colonies
 
 Read this passage: By 1662, the children of the first Puritans were having children of their own — but fewer of them had joined the church, and only church members could vote or have their children baptized. The Halfway Covenant of 1662 let the children of church members be baptized even if their parents had not joined the church. Thirty years later, in Salem, more than 100 people were accused of witchcraft and 20 were executed.
 
@@ -183,7 +183,7 @@ Model answer: Salem shows that Puritan authority could turn fear into deadly pun
 
 How to think about it: part a asks for a change, so name the loosening and the fear together. Part b asks for a reason, so start with the shrinking membership. Part c asks for a limit, so name what the authority did and where it stopped.
 
-### Worked item 2 — apush-saq-0040 (Topic 2.3)
+### Worked item 2 — The Regions of British Colonies
 
 The stimulus is the painting you have already seen as Figure 2: Howard Pyle's The Burning of Jamestown, painted in 1905 — more than two centuries after the event it shows. Armed rebels with torches and muskets march through a burning town at night. Flames light the streets and the faces of the men, while smoke rises over the houses.
 
@@ -201,7 +201,7 @@ Model answer: The rebellion frightened Virginia's leaders because former servant
 
 How to think about it: part a asks what the painting shows, so name the rebellion and the year. Part b asks for a cause, so name Berkeley's refusal. Part c asks for a consequence, so follow the fright to the laws that divided the poor by race.
 
-### Worked item 3 — apush-saq-0041 (Topic 2.3)
+### Worked item 3 — The Regions of British Colonies
 
 Read this passage: Georgia was founded in 1732 as a colony for the "deserving poor" — debtors and others who had fallen on hard times in England. Its founder, James Oglethorpe, meant it as a buffer between South Carolina and Spanish Florida, and its settlers were expected to serve as soldiers. Georgia had no assembly at first, and in 1752 it was ceded to the Crown.
 

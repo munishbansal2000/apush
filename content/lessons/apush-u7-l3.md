@@ -195,7 +195,7 @@ President Herbert Hoover insisted at first that the economy was sound, and he re
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0193 (Topic 7.7)
+### Worked item 1 — 1920s: Innovations in Communication and Technology
 
 Read this passage on the Model T, the radio, and buying on credit in the 1920s:
 
@@ -217,7 +217,7 @@ Model answer: Installment buying let families take goods home and pay over many 
 
 How to think about it: part a asks for one consumer good, so name the car and show how common it became. Part b asks how mass production changed prices, so use the assembly-line time and the Model T price. Part c asks how installment buying or advertising helped, so explain how families could buy before they could pay in full.
 
-### Worked item 2 — apush-saq-0196 (Topic 7.8)
+### Worked item 2 — 1920s: Cultural and Political Controversies
 
 The stimulus is a verbatim excerpt from Section 1 of the Tennessee Butler Act, passed March 13, 1925.
 
@@ -239,7 +239,7 @@ Model answer: The American Civil Liberties Union offered to defend any teacher w
 
 How to think about it: part a asks what the act forbade, so take it from the section's own words. Part b asks why many Americans supported such a law, so name the belief about the Bible and the schools. Part c asks how the act was challenged, so name the ACLU's offer and Scopes.
 
-### Worked item 3 — apush-saq-0292 (Topic 7.9)
+### Worked item 3 — The Great Depression
 
 The stimulus is a verbatim excerpt from President Herbert Hoover's statement of October 25, 1929.
 

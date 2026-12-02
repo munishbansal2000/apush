@@ -38,13 +38,13 @@
   ]
  },
  "stimulus": {
-  "kind": "image",
-  "text": "The portrait shows Henry David Thoreau as a bearded man in a dark jacket and bow tie, looking straight at the camera. It is a daguerreotype made in 1856, two years after he published Walden; or, Life in the Woods, his account of the two years he lived alone in a cabin at Walden Pond outside Concord, Massachusetts. Thoreau also wrote the essay \"Resistance to Civil Government\" (1849), urging readers not to obey unjust government orders.",
-  "source_note": "Portrait: daguerreotype of Henry David Thoreau by Benjamin D. Maxham, 1856."
+  "kind": "text",
+  "source_note": "Henry David Thoreau, Walden; or, Life in the Woods (1854), and \"Resistance to Civil Government\" (1849).",
+  "text": "\"I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.\" Thoreau's account of two years in a cabin at Walden Pond outside Concord, Massachusetts. In \"Resistance to Civil Government\" (1849) he asked: \"Must the citizen ever for a moment, or in the least degree, resign his conscience to the legislator? Why has every man a conscience, then? I think that we should be men first, and subjects afterward.\""
  },
  "stimulus_set": "thoreau-walden",
- "source": "original; stimulus describes a public-domain 1856 daguerreotype of Thoreau",
- "stem": "Thoreau's essay \"Resistance to Civil Government\" most directly argues which of the following?",
+ "source": "original; stimulus is a verbatim public-domain excerpt from Thoreau, Walden (1854), and 'Resistance to Civil Government' (1849)",
+ "stem": "In the passage, Thoreau's question about conscience most directly argues which of the following?",
  "options": [
   {
    "key": "A",
@@ -72,14 +72,5 @@
   "C": "Thoreau opposed the Mexican War and slavery; he refused the poll tax because the tax paid for the war. Annexation and slavery are what he resisted.",
   "D": "Thoreau distrusted voting as too slow and too compromised. His essay calls for personal refusal, not for a better ballot.",
   "general": "1. Start with the act: Thoreau spent a night in jail for refusing a poll tax during the Mexican War.\n2. Ask why he refused: the tax paid for a war he judged unjust, so paying it would make him part of the wrong.\n3. State the rule: conscience outranks law, and refusal is the citizen's duty.\nThe essay was written in 1849; the night in jail came in 1846, during the Mexican War.\nRemember: civil disobedience is not lawlessness; it is obedience to conscience over law."
- },
- "figures": [
-  {
-   "id": "fig-apush-mcq-1054",
-   "file": "u4/original-misc-us-culture-10.jpg",
-   "license": "Public domain",
-   "caption": "Henry David Thoreau, daguerreotype, 1856. Thoreau looks straight at the camera.",
-   "alt": "An 1856 daguerreotype portrait of a bearded Henry David Thoreau in a dark jacket and bow tie"
-  }
- ]
+ }
 }

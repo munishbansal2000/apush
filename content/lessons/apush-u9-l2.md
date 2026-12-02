@@ -150,7 +150,7 @@ The Cold War's end had not ended conflict. It had changed the question. America 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0250 (Topic 9.3)
+### Worked item 1 — The End of the Cold War
 
 The stimulus is a paraphrase of President Ronald Reagan's address at the Brandenburg Gate, Berlin, June 12, 1987: Speaking beside the Berlin Wall, Reagan challenged Soviet leader Mikhail Gorbachev to prove his commitment to openness by removing the Wall. Reagan described the Wall as a scar across the city and a test of whether Moscow truly sought freedom for Eastern Europe.
 
@@ -168,7 +168,7 @@ Model answer: In his first term Reagan had denounced the Soviet Union as an evil
 
 How to think about it: part a asks for the situation, so set the scene — Gorbachev's reforms, the thaw, the Wall still standing. Part b asks why Reagan challenged Gorbachev in public, so name his purpose: testing whether the reforms were real. Part c asks what changed, so compare the two terms — denunciation gave way to direct engagement.
 
-### Worked item 2 — apush-saq-0251 (Topic 9.3)
+### Worked item 2 — The End of the Cold War
 
 The table below shows what happened to Communist governments in Eastern Europe in 1989:
 
@@ -194,7 +194,7 @@ Model answer: Germany reunified in October 1990, ending the division that had de
 
 How to think about it: part a asks for a pattern, so look across the whole table, not one row — every government fell in the same year. Part b asks for a cause, so name what changed in Moscow: Gorbachev would not send troops. Part c asks for a consequence, so name what the pattern made possible: reunification and the Soviet Union's end.
 
-### Worked item 3 — apush-saq-0252 (Topic 9.3)
+### Worked item 3 — The End of the Cold War
 
 Historians describe the Cold War's end as the meeting of two forces: a Soviet system that could no longer pay for its empire, and American pressure that raised the price of competing. The debate is over which force mattered more: the rot within the Soviet Union, or the push from Washington.
 

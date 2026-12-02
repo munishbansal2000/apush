@@ -200,7 +200,7 @@ You should be able to explain how Carnegie and the Social Darwinists defended gr
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0157 (Topic 6.4)
+### Worked item 1 — The "New South"
 
 The stimulus is a paraphrase of the argument in C. Vann Woodward, Origins of the New South, 1877–1913 (1951).
 
@@ -222,7 +222,7 @@ Model answer: The growth of Southern textile mills qualifies his argument becaus
 
 How to think about it: part a asks for Woodward's argument in your own words, so say the New South kept much of the old order's shape. Part b asks for supporting evidence, so name sharecropping or white supremacy. Part c asks for evidence against it, so name real industry like the textile mills.
 
-### Worked item 2 — apush-saq-0159 (Topic 6.5)
+### Worked item 2 — Technological Innovation
 
 The passage below describes the beginnings of the American oil industry.
 
@@ -246,7 +246,7 @@ Model answer: Railroads carried crude oil and refined kerosene to markets across
 
 How to think about it: part a asks for one use of petroleum, so name kerosene lamps or machine lubrication. Part b asks how kerosene changed daily life, so think about light after dark. Part c asks how oil connected to railroads, so think about what the railroads carried and lubricated.
 
-### Worked item 3 — apush-saq-0160 (Topic 6.5)
+### Worked item 3 — Technological Innovation
 
 The stimulus is an excerpt from Andrew Carnegie, 'Wealth,' North American Review, June 1889.
 

@@ -209,7 +209,7 @@ American artists began to paint their own landscape as a national symbol. Thomas
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0091
+### Worked item 1 — Contextualizing Period 4
 
 Between 1800 and 1848, the United States changed more in fifty years than it had in the century before. A market economy replaced much of the old semi-subsistence farming: canals, steamboats, and railroads tied distant regions into one commercial web, and factory towns like Lowell drew young women off farms into wage work.
 
@@ -229,7 +229,7 @@ Model answer: Slavery did not fade as the nation grew; it grew stronger in the S
 
 The reasoning to practice: part (a) names a change from the passage, part (b) gives one effect of expansion, and part (c) names something that stayed the same across the whole period — change and continuity are different answers.
 
-### Worked item 2 — apush-saq-0093
+### Worked item 2 — The Rise of Political Parties and the Era of Jefferson
 
 By 1800 two parties had formed in the United States, though the founders had never planned for them. The Federalists, following Alexander Hamilton, wanted a strong national government that would promote commerce and manufacturing through a national bank and tariffs. The Democratic-Republicans, following Thomas Jefferson, wanted a limited national government, with most power kept in the states, and a republic of independent farmers.
 

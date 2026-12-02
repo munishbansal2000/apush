@@ -291,7 +291,7 @@ The Eighth bars excessive fines and cruel punishments. The Ninth says that listi
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0077 (Topic 3.7)
+### Worked item 1 — The Articles of Confederation
 
 Read this passage: The Articles gave Congress the job of running a war and paying for it but almost none of the tools, and the 1780s showed the cost — Shays's Rebellion alarmed leaders, yet the Articles also produced the Northwest Ordinance. Historians still argue over the balance: some, following Charles Beard's 1913 study, stress that wealthy leaders wanted a stronger government to protect their property; others stress that ordinary farmers feared any distant power.
 
@@ -309,7 +309,7 @@ Model answer: One limit is that Beard stresses only the property interests of we
 
 How to think about it: Part a asks for one power Congress lacked, so name taxing, trade, or raising an army. Part b asks how the 1780s showed the weakness, so name the rebellion Congress could not stop. Part c asks for a limit of Beard's argument, so name a motive his property story leaves out.
 
-### Worked item 2 — apush-saq-0079 (Topic 3.8)
+### Worked item 2 — The Constitutional Convention and Debates over Ratification
 
 Read this passage: The delegates sent to fix the Articles agreed instead to write a new government, fought hardest over representation and slavery, and sent the finished Constitution to the states, where ratification was far from certain. Massachusetts ratified only after Federalists promised to recommend amendments, and the promise of a bill of rights carried the day.
 
@@ -327,7 +327,7 @@ Model answer: The promise won over wavering states such as Massachusetts, which 
 
 How to think about it: Part a asks for one compromise, so name the Great Compromise or the Three-Fifths Compromise. Part b asks how the ratification debate showed a disagreement, so name the fear on each side. Part c asks how the promise of a bill of rights mattered, so name the state it won over.
 
-### Worked item 3 — apush-saq-0081 (Topic 3.9)
+### Worked item 3 — The Constitution
 
 Read this passage: The Constitution built a national government of three branches that check each other, divided power between the national government and the states, and could be amended — and the Bill of Rights added further limits.
 

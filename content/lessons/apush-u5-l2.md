@@ -188,7 +188,7 @@ The novel turned many indifferent Northerners against slavery. Southerners answe
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0284 (Topic 5.3)
+### Worked item 1 — The Mexican-American War
 
 Read this passage, which says the war ended in 1848 with the Treaty of Guadalupe Hidalgo, that the United States paid $15 million for California and the Southwest, and that the Wilmot Proviso made slavery in the new lands the central question of American politics.
 
@@ -206,7 +206,7 @@ Model answer: The Free-Soil Party formed in 1848 around opposition to slavery's 
 
 How to think about it: part a asks for one gain from the passage, so name a place the United States took. Part b asks what the Proviso showed, so look at how the vote split. Part c asks for a political result, so name the party that formed around the argument.
 
-### Worked item 2 — apush-saq-0128 (Topic 5.4)
+### Worked item 2 — The Compromise of 1850
 
 The stimulus is a paraphrase of historian David Potter’s account of the 1850s: the slavery question stopped being a subject for debate and became a test of loyalty, with each section demanding the other prove its good faith.
 
@@ -224,7 +224,7 @@ Model answer: The Fugitive Slave Act showed the settlement had failed because it
 
 How to think about it: part a asks for one issue, so name the fight over slavery in the Mexican Cession. Part b asks how one measure tried to settle it, so name the measure and what each side got. Part c asks how the Fugitive Slave Act showed the failure, so name what it forced Northerners to do and how they answered.
 
-### Worked item 3 — apush-saq-0130 (Topic 5.4)
+### Worked item 3 — The Compromise of 1850
 
 The stimulus is the title page of Uncle Tom’s Cabin, shown as Figure 2 above. It reads “UNCLE TOM’S CABIN; OR, LIFE AMONG THE LOWLY. BY HARRIET BEECHER STOWE.” Below the title, an engraving shows a woman standing in the doorway of a log cabin, with children and a man carrying an axe nearby. The page also states “VOL. I.” and “TENTH THOUSAND,” meaning ten thousand copies had already been printed.
 

@@ -44,8 +44,9 @@ toward the bank questions for its topics. Lessons live under
 5. **Worked items (2-3 per lesson).** SAQ-style items that teach toward
    the lesson's bank questions, each as an H3 subsection titled "Worked
    item 1", "Worked item 2", etc., under an H2 "Worked items" heading.
-   Where a bank SAQ exists for the lesson's topics, the worked item IS that SAQ (named by id, with its model
-   answer). Otherwise a lesson-only worked item, marked `lesson-only`
+   Where a bank SAQ exists for the lesson's topics, the worked item IS that SAQ, with its model
+   answer. The heading names the topic in plain words ("Worked item 1 — Contextualizing Period 1");
+   bank ids never appear in student-visible text and live in frontmatter only. Otherwise a lesson-only worked item, marked `lesson-only`
    (it is teaching, not bank stock, and never counts toward the 3,500).
    Each worked item shows the reasoning, not just the answer.
 6. **Closing check (3-5 lines).** What the student should now be able to

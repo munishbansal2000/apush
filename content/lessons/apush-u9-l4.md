@@ -122,7 +122,7 @@ The pattern is an old one. Each new wave of arrivals has raised the same questio
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0258 (Topic 9.5)
+### Worked item 1 — Migration and Immigration in the 1990s and 2000s
 
 The stimulus is a historian's account, paraphrased: The Immigration and Nationality Act of 1965 ended the national-origins quotas that had favored Europe since the 1920s. Its authors expected the flow to stay mostly European, but the end of the quotas and family reunification opened the door wider. By 2000, the foreign-born population had risen from 10 million to 31 million, and just over half had been born in Latin America. Immigration, once a small share of population growth, now accounted for about a third of it.
 
@@ -140,7 +140,7 @@ Model answer: As Hispanic and Asian populations grew, both parties began competi
 
 How to think about it: part a asks for one change the law made, so name what ended — the quota system — and what replaced it. Part b asks for a cause of the growth, so name what the law opened: Asia and Latin America, then family reunification multiplying the flow. Part c asks for an effect on politics, so name what the growth changed: parties competing for new votes, and seats shifting south and west.
 
-### Worked item 2 — apush-saq-0259 (Topic 9.5)
+### Worked item 2 — Migration and Immigration in the 1990s and 2000s
 
 The stimulus is a paraphrase of President Ronald Reagan's statement on signing the Immigration Reform and Control Act, November 6, 1986: Reagan called the law the most far-reaching reform of immigration law since 1952. He said it would grant legal status to people who had lived in the United States for years while barring employers from hiring workers without legal papers. He also warned that the law would work only if its enforcement provisions were carried out.
 
@@ -158,7 +158,7 @@ Model answer: Unauthorized immigration continued after 1986, because employer pe
 
 How to think about it: part a asks for one provision, so take it from the statement — legal status, or the hiring ban. Part b asks why Reagan supported the law, so name the pairing: fair to longtime residents, firm on future crossings. Part c asks how the law fell short, so name the failure: penalties were rarely enforced, and the unauthorized population kept growing.
 
-### Worked item 3 — apush-saq-0260 (Topic 9.5)
+### Worked item 3 — Migration and Immigration in the 1990s and 2000s
 
 The stimulus is a photograph of the beach at the United States-Mexico border, seen from the Mexican side near Tijuana in 2006. A tall metal fence runs across the sand and out into the Pacific Ocean. People gather on the beach on both sides of the fence. The photograph appears as Figure 3 in this lesson.
 

@@ -246,7 +246,7 @@ You should be able to explain how the middle class grew, and how department stor
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0166 (Topic 6.8)
+### Worked item 1 — Immigration and Migration in the Gilded Age
 
 The passage below describes how immigration to the United States changed after 1880.
 
@@ -270,7 +270,7 @@ Model answer: The new immigrants crowded into tenements in the big coastal citie
 
 How to think about it: part a asks for one old-versus-new difference, so name origin, language, or religion. Part b asks for a push factor, so name poverty, land hunger, or persecution. Part c asks how the new immigrants changed cities, so name tenements, factories, and new neighborhoods.
 
-### Worked item 2 — apush-saq-0167 (Topic 6.8)
+### Worked item 2 — Immigration and Migration in the Gilded Age
 
 The stimulus is an excerpt from Lee Chew, 'The Biography of a Chinaman,' The Independent, February 19, 1903.
 
@@ -294,7 +294,7 @@ Model answer: Lee Chew says more than half the Chinese in the country would beco
 
 How to think about it: part a asks for one job Lee Chew held, so take it from the passage: house servant or laundry worker. Part b asks why so many Chinese worked in laundries, so use his reason: little capital and few openings. Part c asks how Exclusion affected them, so name what it blocked: citizenship and a real home.
 
-### Worked item 3 — apush-saq-0170 (Topic 6.10)
+### Worked item 3 — Development of the Middle Class
 
 The passage below describes the growth of white-collar work and the middle class in the late nineteenth century.
 

@@ -212,7 +212,7 @@ The Catawba adapted instead of fighting: they traded deerskins and welcomed pedd
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0275 (Topic 2.4)
+### Worked item 1 — Transatlantic Trade
 
 The stimulus is Olaudah Equiano's own words, from The Interesting Narrative (1789):
 
@@ -232,7 +232,7 @@ Model answer: The ship waited at the African coast for its cargo of enslaved peo
 
 How to think about it: part a asks for one thing from the passage, so name what Equiano saw or felt. Part b asks how the account shows inspection, so follow the crew's hands. Part c asks for a link, so name the ship's two ends — the African coast and the Americas.
 
-### Worked item 2 — apush-saq-0045 (Topic 2.5)
+### Worked item 2 — Interactions Between American Indians and Europeans
 
 Read this passage: The fur trade remade Native societies in the North. Beaver pelts bought European kettles, guns, and cloth, and villages that trapped furs grew rich while villages that did not fell behind. But the trade also carried disease along its routes: after 1634, measles and smallpox killed between half and two-thirds of the Huron people. And as beaver grew scarce, the Iroquois — armed with Dutch guns — pushed into Huron territory, burning their villages in 1649.
 
@@ -250,7 +250,7 @@ Model answer: One effect of epidemic disease was the collapse of the Huron: meas
 
 How to think about it: part a asks for a change, so name the new inequality the trade created. Part b asks for a cause, so run the chain from scarce beaver to war. Part c asks for an effect, so name the collapse and what it left the Huron unable to do.
 
-### Worked item 3 — apush-saq-0046 (Topic 2.5)
+### Worked item 3 — Interactions Between American Indians and Europeans
 
 The stimulus is Mary Rowlandson's own words, from her Narrative of the Captivity and Restoration (1682):
 

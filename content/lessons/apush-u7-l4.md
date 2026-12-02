@@ -158,7 +158,7 @@ Congress then tried to keep the country out of war. The **Neutrality Acts** of 1
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0199 (Topic 7.10)
+### Worked item 1 — The New Deal
 
 The stimulus is a paraphrase of Senator Huey Long's Share Our Wealth radio address, February 1934.
 
@@ -180,7 +180,7 @@ Model answer: Pressure from the left pushed Roosevelt toward the Second New Deal
 
 How to think about it: part a asks for one proposal in Long's plan, so name the cap on fortunes or a guarantee for families. Part b asks why Long threatened Roosevelt, so count his following and his talk of running in 1936. Part c asks for one effect on the New Deal, so connect the pressure from the left to the Second New Deal.
 
-### Worked item 2 — apush-saq-0200 (Topic 7.10)
+### Worked item 2 — The New Deal
 
 The stimulus is a photograph of Norris Dam under construction on the Clinch River in Tennessee, 1936.
 
@@ -202,7 +202,7 @@ Model answer: The TVA was the federal government's first experiment in regional 
 
 How to think about it: part a asks which agency built the dam, so name the TVA and its date. Part b asks for one purpose beyond jobs, so name electricity or flood control. Part c asks how the agency showed a new federal role, so name regional planning: Washington built and ran the dams itself.
 
-### Worked item 3 — apush-saq-0201 (Topic 7.11)
+### Worked item 3 — Interwar Foreign Policy
 
 Read this passage on American internationalism without entanglement in the 1920s:
 
