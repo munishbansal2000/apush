@@ -100,11 +100,11 @@ status: final
 
 When did slavery become the law in Virginia — and was it built all at once, or one ruling at a time? This lesson answers that question. The answer is that it was built gradually: in court cases, in assembly laws, and in a rebellion that frightened planters into finishing the job.
 
-## Seven years and a small grant
+## A term of years and a small grant
 
-Most people who crossed to the Chesapeake in the 1600s did not come free. They came as **indentured servants**, signing away years of their lives for passage across the ocean. The usual term was seven years, and the work was hard — field labor from dawn to dark, under a master who owned the contract and could sell it on.
+Most people who crossed to the Chesapeake in the 1600s did not come free. They came as **indentured servants**, signing away years of their lives for passage across the ocean. The usual term was four or five years — longer for the youngest servants, who often served until age twenty-four — and the work was hard — field labor from dawn to dark, under a master who owned the contract and could sell it on.
 
-Nearly half of them died before their terms ended. Disease, hunger, and overwork killed servants in their first years, so most never lived to collect the small land grant and tools promised at freedom's end. Virginia ran on people it used up and replaced.
+Disease, hunger, and overwork killed servants in their first years; in the colony's early decades, close to half died before their terms ended, never collecting the small land grant and tools promised at freedom's end. Virginia ran on people it used up and replaced.
 
 The **headright** system fed the flow. From 1618, anyone who paid for a passage to Virginia received 50 acres of land per person brought over. Planters who shipped servants collected the land; the servants collected the risk. The system made servants profitable twice over — once as labor, once as land.
 
@@ -141,7 +141,7 @@ The rebellion ended as suddenly as it began. Bacon died of dysentery, and Berkel
 
 Historians argue about what the planters learned. Edmund Morgan argued that the rebellion taught planters to divide their workers by race — to give poor whites a stake in slavery so they would never unite with Black laborers again. Others argue that race ideas came first, and the laws only followed. Either way, after 1676 the laws moved fast toward a system that divided workers by race.
 
-The economics moved the same way. The supply of English servants was shrinking, and the price of enslaved Africans fell after the Dutch monopoly on the slave trade ended in 1682. Planters who wanted labor that could never leave, never age out, and never unite against them found it in enslaved Africans — and the law gave them the system to hold it.
+The economics moved the same way. The supply of English servants was shrinking, and the price of enslaved Africans fell after England's Royal African Company lost its monopoly on the African trade in 1698, opening the trade to private merchants. Planters who wanted labor that could never leave, never age out, and never unite against them found it in enslaved Africans — and the law gave them the system to hold it.
 
 ## Slavery, North and South
 
@@ -178,7 +178,7 @@ Figure 2: John Rolfe hoeing tobacco, engraving published 1874. A nineteenth-cent
 
 ### Worked item 1 — Slavery in the British Colonies
 
-Read this passage: After Bacon's Rebellion in 1676, Virginia's planters turned increasingly to enslaved Africans as their primary labor force. The rebellion had united poor Virginians across race, and planters wanted a workforce that could never unite that way again. At the same time, the supply of English servants was shrinking, and the price of enslaved Africans fell after the Dutch monopoly on the slave trade ended in 1682.
+Read this passage: After Bacon's Rebellion in 1676, Virginia's planters turned increasingly to enslaved Africans as their primary labor force. The rebellion had united poor Virginians across race, and planters wanted a workforce that could never unite that way again. At the same time, the supply of English servants was shrinking, and the price of enslaved Africans fell after England's Royal African Company lost its monopoly on the African trade in 1698, opening the trade to private merchants.
 
 a. Identify one reason Virginia planters shifted from indentured servants to enslaved Africans after 1676.
 
@@ -236,7 +236,7 @@ How to think about it: part a asks what the code declared, so quote the real est
 
 ## Key terms
 
-- **indentured servant** — a person who signed away years of labor for passage to America, usually for a seven-year term.
+- **indentured servant** — a person who signed away years of labor for passage to America, usually for a term of four or five years.
 
 - **headright** — the grant of 50 acres per person brought to Virginia, paid to whoever paid for the passage, from 1618.
 

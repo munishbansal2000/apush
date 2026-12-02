@@ -118,7 +118,7 @@ Roosevelt's first act was to close the banks. On March 6 he declared a bank holi
 
 The first hundred days of Roosevelt's presidency produced a flood of laws. The Civilian Conservation Corps put young men to work planting trees and building parks. The **AAA**, the Agricultural Adjustment Administration, paid farmers to grow less so that crop prices would rise. The National Industrial Recovery Act set codes for industry, fixing prices and wages. Each program aimed at one part of the economy, and together they put Washington into farming, industry, and work.
 
-Banking reform came first in importance. The Glass-Steagall Act of 1933 separated commercial banks from investment banks, and it created the **FDIC**, the Federal Deposit Insurance Corporation, which insured individual bank deposits. A bank failure would no longer wipe out a family's savings. The runs on banks that had spread panic in 1933 faded, because depositors now trusted that their money was safe.
+Banking reform came first in importance. The Glass-Steagall Act of 1933 separated commercial banks from investment banks, and it created the **FDIC**, the Federal Deposit Insurance Corporation, which insured individual bank deposits. A bank failure would no longer wipe out a family's savings. The bank runs of early 1933 had already been stopped by Roosevelt's bank holiday and the Emergency Banking Act that March; when deposit insurance took effect on January 1, 1934, it kept that restored confidence from collapsing again.
 
 The **TVA**, the Tennessee Valley Authority, showed the new reach of the federal government. Congress created it in 1933 to develop the Tennessee River Valley through dams and electricity. Look at the photograph: Norris Dam under construction on the Clinch River in 1936, its concrete face rising above the water while workers cross narrow walkways. The dam made power, controlled floods, and brought work to a poor region that had little of any of these.
 
@@ -142,7 +142,9 @@ The New Deal changed the government, but it did not end the Depression. Unemploy
 
 The New Deal also left much undone. Farm and domestic workers, who were disproportionately Black and Latino, were left out of Social Security and the Wagner Act's protections. Roosevelt, needing Southern Democrats in Congress, did not push an anti-lynching bill. Black Americans still backed him: the New Deal's jobs and relief reached them, and Eleanor Roosevelt spoke for civil rights. But the racial order of the South stayed mostly intact.
 
-Roosevelt's biggest defeat came from his own overreach. After the Court struck down the NIRA and the AAA, he proposed in 1937 to add a justice to the Supreme Court for every justice over seventy, a **court-packing plan** that would have let him name six new justices. Even many Democrats called it an attack on the Court's independence, and Congress refused. The Court then began upholding New Deal laws anyway, but Roosevelt had spent political capital he never got back.
+Roosevelt's biggest defeat came from his own overreach. After the Court struck down the NIRA and the AAA, he proposed in 1937 to add a justice to the Supreme Court for every justice over seventy, a **court-packing plan** that would have let him name six new justices.
+
+Even many Democrats called it an attack on the Court's independence, and Congress refused. While the plan was still before Congress, the Court began upholding New Deal laws — the famous 'switch in time' of spring 1937 — and Congress then refused the plan, but Roosevelt had spent political capital he never got back.
 
 ## A world drifting toward war
 
@@ -150,7 +152,7 @@ Abroad, the 1920s and 1930s showed the limits of leadership without commitment. 
 
 Americans stayed out of the League itself. Weary of war and afraid membership would drag the country into foreign wars, the Senate had refused to ratify the Treaty of Versailles in 1919.
 
-The promises failed fast. Japan invaded Manchuria in 1931 without consequence. Italy conquered Ethiopia in 1935. Germany rearmed, took the Rhineland in 1936, and annexed Austria in March 1938. The League of Nations protested and did nothing. Treaties without enforcement could not bind a power determined to break them.
+The promises failed fast. Japan invaded Manchuria in 1931 without consequence. Italy invaded Ethiopia in 1935 and completed its conquest in May 1936. Germany rearmed, took the Rhineland in 1936, and annexed Austria in March 1938. The League of Nations protested and imposed economic sanctions on Italy, but the sanctions excluded oil and were too weak to stop the conquest. Treaties without enforcement could not bind a power determined to break them.
 
 The United States pulled back from its hemisphere first. The **Good Neighbor Policy**, announced by Roosevelt in 1933, renounced armed intervention in Latin America. At Montevideo that year, the United States signed a convention against intervention, and the occupations of Haiti and Nicaragua were wound down. The policy mixed principle and economics: the Depression made foreign adventures expensive, and Washington wanted Latin American markets and cooperation, not resentment.
 

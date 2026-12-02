@@ -147,11 +147,11 @@ What happens when a country that farms for itself starts buying and selling acro
 
 The change began with a quarrel. In 1807, President Jefferson's Embargo Act cut off trade with Britain and France, and the War of 1812 kept British goods out of American ports. Jefferson had meant to punish Europe. Instead, he forced Americans to make their own cloth, tools, and household goods.
 
-When the war ended in 1815, British goods flowed back. Congress answered with the Tariff of 1816, a 25 percent duty on imported manufactured goods. The tariff gave American makers room to grow.
+When the war ended in 1815, British goods flowed back. Congress answered with the Tariff of 1816, a duty of about 20 percent on imported manufactured goods. The tariff gave American makers room to grow.
 
 Before factories, most manufacturing ran through the **putting-out system**. Merchants gave raw materials to farm families, who spun thread or stitched shoe parts at home for pay. The factory gathered that scattered work under one roof, where machines spun and wove and workers tended them.
 
-Two inventions by one man show how fast the change ran. Eli Whitney's cotton gin, built in 1793, cleaned short-staple cotton far faster than human hands. Southern planters could then grow cotton for the mills. Whitney's second idea was **interchangeable parts**: musket parts made to exact patterns, so any part fit any musket. Clock, watch, and tool makers soon used it.
+Two inventions by one man show how fast the change ran. Eli Whitney's cotton gin, built in 1793, cleaned short-staple cotton far faster than human hands. Southern planters could then grow cotton for the mills. Whitney's second idea was **interchangeable parts**: musket parts made to exact patterns, so any part would fit any musket. Whitney promoted the idea more than he achieved it — his own muskets still needed hand-fitting — but clock, watch, and tool makers spent the following decades making parts truly interchangeable.
 
 Look at the print below: Lowell, Massachusetts, a factory town whose brick mills stand along the Merrimack River, whose falling water powered them.
 
@@ -169,7 +169,9 @@ Look at the canal boat below, traveling at night, lanterns lit.
 ![View on the Erie Canal, 1832](u4/pr25e-ch08-q10.jpg)
 Figure 2: View on the Erie Canal, 1832.
 
-Steam did the same work on the rivers: Fulton's Clermont ran up the Hudson in 1807, and within twenty years steamboats dominated river and canal shipping. Railroads came next; by 1853 New York and Chicago were linked by rail — though different track widths kept cars from running line to line. The telegraph, first used by Samuel Morse in 1844, moved news in minutes along lines usually built beside railroad tracks.
+Steam did the same work on the rivers: Fulton's Clermont ran up the Hudson in 1807, and within twenty years steamboats dominated river shipping. Canals stayed horse-drawn — canal boats were towed by horses and mules along towpaths — but steamboats carried the heavy freight on the great rivers.
+
+Railroads came next; by 1853 New York and Chicago were linked by rail — though different track widths kept cars from running line to line. The telegraph, first used by Samuel Morse in 1844, moved news in minutes along lines usually built beside railroad tracks.
 
 Each region sold what it produced best — regional specialization: the North built banks, mills, and ships, the South grew cotton — **King Cotton**. Production rose from about 700,000 bales in 1830 to nearly five million by 1860, 58 percent of exports.
 

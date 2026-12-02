@@ -19,6 +19,7 @@
  ],
  "reasoning": "causation",
  "stimulus_set": null,
+ "title": "Technology Transforms America, 1865–1898",
  "prompt": "Evaluate the extent to which technological innovation transformed the United States between 1865 and 1898.",
  "documents": [
   {
@@ -27,7 +28,7 @@
    "date": "1876",
    "title": "Bell's telephone patent",
    "source": "U.S. Patent No. 174,465, granted to Alexander Graham Bell, March 7, 1876.",
-   "sourcing": "The patent's claim language, written by Bell himself to define what he had invented; shows how the invention was legally described.",
+   "sourcing": "The patent's claim language, written by Bell himself to define what he had invented.",
    "text": "\"The method of, and apparatus for, transmitting vocal or other sounds telegraphically, as herein described, by causing electrical undulations, similar in form to the vibrations of the air accompanying the said vocal or other sounds, substantially as set forth.\""
   },
   {
@@ -36,7 +37,7 @@
    "date": "1889",
    "title": "Carnegie on the duty of wealth",
    "source": "Andrew Carnegie, \"Wealth,\" North American Review, June 1889.",
-   "sourcing": "A steel magnate's own argument for what great fortunes were for; shows how the men who made the new wealth justified it.",
+   "sourcing": "A steel magnate's own argument for what great fortunes were for.",
    "text": "\"Individualism will continue, but the millionaire will be but a trustee for the poor; intrusted for a season with a great part of the increased wealth of the community, but administering it for the community far better than it could or would have done for itself.\""
   },
   {
@@ -45,7 +46,7 @@
    "date": "1870s",
    "title": "A Bessemer converter at work",
    "source": "Nineteenth-century engraving of a Bessemer converter in operation.",
-   "sourcing": "A contemporary image of the new steelmaking process; shows the scale and heat of the work, and the workers beside the vessel.",
+   "sourcing": "A contemporary image of the new steelmaking process.",
    "figure": "u6/original-u6-tech-07.jpg"
   },
   {
@@ -54,7 +55,7 @@
    "date": "1865-1900",
    "title": "Miles of railroad in operation",
    "source": "Emory R. Johnson, American Railway Transportation (1908), using Interstate Commerce Commission figures.",
-   "sourcing": "Official railroad figures across the period; shows the scale and the pace of the network's growth.",
+   "sourcing": "Official railroad figures across the period.",
    "text": "| Year | Miles of railroad |\n| 1865 | 35,085 |\n| 1870 | 52,922 |\n| 1880 | 93,296 |\n| 1890 | 163,597 |\n| 1900 | 193,346 |"
   },
   {
@@ -63,7 +64,7 @@
    "date": "1870-1900",
    "title": "United States steel production",
    "source": "Encyclopaedia Britannica, 11th edition (1911), Table IX, Production of Steel.",
-   "sourcing": "Production figures across the period; shows how fast steel output grew once the Bessemer process spread.",
+   "sourcing": "Production figures across the period.",
    "text": "| Year | Steel produced, thousands of long tons |\n| 1870 | 69 |\n| 1880 | 1,247 |\n| 1890 | 4,277 |\n| 1900 | 10,188 |"
   },
   {
@@ -72,7 +73,7 @@
    "date": "1883",
    "title": "Summary: The railroads adopt standard time",
    "source": "Summary of the General Time Convention's decision, October-November 1883, as reported by the Library of Congress. The facts are from the Library of Congress, \"Today in History — November 18.\"",
-   "sourcing": "A summary of the railroads' own decision; shows a private industry setting a standard the whole nation then followed.",
+   "sourcing": "A summary of the railroads' own decision.",
    "text": "On November 18, 1883, at noon, the railroads of the United States and Canada set their clocks to a new system of four standard time zones: Eastern, Central, Mountain, and Pacific. Before that day, railroads had run on more than fifty different local times, and no two towns agreed on the hour. Within days, American cities adopted the railroad zones as their own local time."
   },
   {
@@ -81,7 +82,7 @@
    "date": "1883",
    "title": "Lashing the stays of the Brooklyn Bridge",
    "source": "Frank Leslie's Illustrated Newspaper, April 28, 1883.",
-   "sourcing": "A newspaper engraving of the bridge's construction; shows the dangerous work, high above the river, that steel made possible.",
+   "sourcing": "A newspaper engraving of the bridge's construction.",
    "figure": "u6/original-u6-tech-09.jpg"
   }
  ],
@@ -103,15 +104,15 @@
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
-   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "criterion": "Earns the point for describing the content of at least three documents in a way that addresses the topic of the prompt.",
+   "notEarned": "Using fewer than three documents, or describing documents in a way that does not address the topic of the prompt, does not earn the point.",
    "workedExample": "Document 4, railroad mileage growing from 35,085 miles in 1865 to 163,597 in 1890, supports the claim that innovation knitted the continent together because the network more than quadrupled within a generation. Document 5, steel production rising from sixty-nine thousand tons in 1870 to over four million tons in 1890, shows Bessemer steel transforming production scale. Document 6, railroads adopting four standard time zones on November 18, 1883, replacing over fifty local times, shows technology reorganizing daily life itself as cities adopted railroad time within days."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
-   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "criterion": "Earns the point for using at least four documents to support the argument, with specific evidence from each.",
+   "notEarned": "Using fewer than four documents, or listing documents without using their content, does not earn the point.",
    "workedExample": "The documents together show connection, production, and human cost expanding together. Document 1, Bell's patent for transmitting vocal sounds through electrical undulations, legalizes instant voice communication, Document 4 charts railroad growth, and Document 6 imposes standard time on a continent of local hours. Document 3, the Bessemer engraving showing scale, heat, and workers beside the vessel, and Document 5, steel output multiplying sixtyfold by 1890, reveal industrial power, while Document 7, workers lashing Brooklyn Bridge stays, shows steel making skylines through dangerous labor."
   },
   {
@@ -124,7 +125,7 @@
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Earns the point for explaining how at least one document's point of view, purpose, historical situation, or audience matters to the argument.",
+   "criterion": "Earns the point for explaining how at least two documents' point of view, purpose, historical situation, or audience matters to the argument.",
    "notEarned": "Identifying a document's author without explaining why that matters does not earn the point.",
    "workedExample": "Because Andrew Carnegie wrote Document 2 as a steel magnate justifying great fortunes, his claim that the millionaire acts as trustee administering wealth better than the community could is useful for proving concentration's ideology from inside, not for proving concentrated wealth actually served the public. Because Document 4 compiles Interstate Commerce Commission railroad figures, its mileage growth proves connection's scale and pace precisely while saying nothing about who gained or paid, which is why transformation appears profound and uneven at once."
   },

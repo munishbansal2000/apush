@@ -150,12 +150,12 @@ By 1865 the United States owned a continent it had not yet settled. By 1898 the 
 
 The Civil War ended in 1865, and Reconstruction followed. For twelve years the federal government kept troops in the South and argued over the rights of freed people. That argument ended with the **Compromise of 1877**: Republican Rutherford B. Hayes took the presidency, and the last federal troops left the South. Washington turned its energy elsewhere, and much of it went west.
 
-Four years later, the **Transcontinental railroad** joined the coasts. On May 10, 1869, two locomotives met nose to nose at Promontory Summit, Utah, and a golden spike joined the Union Pacific and Central Pacific lines. Look at the photograph: a crowd of workers and officials stands between the two engines on bare ground. The line meant fast, cheap travel and shipping between the two coasts, and it meant settlers could reach the Plains in days instead of months.
+The westward drive was already under way. On May 10, 1869, eight years before the compromise, two locomotives met at Promontory Summit, Utah, completing the **Transcontinental railroad**. Look at the photograph: workers and officials stand between the two engines. The line meant fast, cheap travel between the coasts, and settlers could reach the Plains in days instead of months.
 
 ![Two locomotives meet nose to nose at Promontory Summit, Utah, May 10, 1869](u6/5s24-ch17-mcq-07.jpg)
 Figure 1: The golden spike ceremony at Promontory Summit, Utah, May 10, 1869. (Andrew J. Russell photograph, National Archives).
 
-The government paid for this growth with land. The Pacific Railway Acts gave railroad companies more than 175 million acres, which they sold to finance the lines. Railroad track grew from about 35,000 miles in 1865 to over 190,000 miles by 1900. Every new mile of track pulled settlers, towns, and markets further west.
+The government paid for this growth with land. The Pacific Railway Acts gave railroad companies 131 million federal acres (175 million with state grants), which they sold to finance the lines. Railroad track grew from about 35,000 miles in 1865 to over 190,000 miles by 1900. Every new mile of track pulled settlers, towns, and markets further west.
 
 The government also made treaties as it built. The 1868 Treaty of Fort Laramie ended Red Cloud's War and promised the Lakota the Great Sioux Reservation, including the Black Hills. Gold found there in 1874 broke the promise: miners poured in, the army could not keep them out, and the treaty land was carved away.
 
@@ -163,7 +163,9 @@ The government also made treaties as it built. The 1868 Treaty of Fort Laramie e
 
 The **Homestead Act** of 1862 offered 160 acres to any settler who would live on the land for five years and improve it. Millions of acres passed into private hands, and the railroads carried settlers west while carrying wheat and cattle east. Farming on the Plains was hard in ways eastern farmers never faced: little rain, few trees, and thick prairie sod that had to be cut before seed could go in.
 
-Machines made the hard work pay. Steel plows, reapers, and threshers let fewer farmers grow far more grain. Look at the chart: American wheat production rose from 254 million bushels in 1870 to 599 million in 1900, more than doubling while the number of farmers fell. The Plains became the breadbasket of a nation that was learning to feed itself and sell grain abroad.
+Machines made the hard work pay. Steel plows, reapers, and threshers let fewer farmers grow far more grain.
+
+American wheat production rose from 254 million bushels in 1870 to 599 million in 1900, even as farming's share of the workforce fell. Farms grew from about 2.7 million in 1870 to 5.7 million in 1900, but the nation industrialized faster than it added farmers. The Plains became the nation's breadbasket.
 
 ![Bar chart of United States wheat production, 1870 to 1900](u6/u6-wheat-production-1870-1900.png)
 Figure 2: United States wheat production, 1870-1900, in millions of bushels. Source: USDA data.
@@ -178,7 +180,7 @@ Where miners struck gold or silver, a **Boomtown** appeared almost overnight. Th
 
 Mining boomtowns drew Chinese, Irish, Mexican, and Cornish workers beside native-born Americans, mixing fortunes made in a week with violence, disease, and sudden busts. When the ore ran out, the towns emptied just as fast. Buffalo Bill's Wild West later turned that West into a show of cowboys, sharpshooters, and staged battles.
 
-The Homestead Act also reached New Mexico, where Hispano villagers held common land under Spanish titles. Anglo squatters took the commons, and the Act gave them federal legitimacy, while courts rejected the Spanish titles for want of English documentation. Las Gorras Blancas, the White Caps, cut fences, burned property, and won legislative seats in 1890 — direct action and politics, yet the land was still lost.
+The Homestead Act also reached New Mexico, where Hispano villagers held common land under Spanish titles. Anglo squatters and speculators took much of the commons, and the Act gave their claims federal legitimacy, while federal confirmation hearings, costly surveys, partition lawsuits, and tax sales broke up the old grants and shrank or denied many Spanish and Mexican titles. Las Gorras Blancas, the White Caps, cut fences, burned property, and won legislative seats in 1890 — direct action and politics, yet the land was still lost.
 
 Cattle gave the Plains a second economy: Texas ranchers drove herds north to Kansas rail towns, where the beef shipped east, worked by Mexican vaqueros and Black and white cowboys on the long drives. **Barbed wire**, patented in 1874, let farmers fence the open range, and the long drives faded by the late 1880s. The open range closed into fenced farms and ranches.
 
@@ -259,13 +261,13 @@ You should be able to explain what changed and what stayed the same in the Unite
 
 Read this passage on the end of Reconstruction and the start of the Gilded Age:
 
-> Historians often describe the Compromise of 1877 as the hinge between Reconstruction and the Gilded Age. In that bargain, Republican Rutherford B. Hayes took the presidency and the last federal troops left the South. With Washington's attention turned elsewhere, Southern states rewrote their laws and constitutions to strip Black citizens of political power, while the nation's energy poured into railroads, factories, and cities.
+> Historians often describe the Compromise of 1877 as the hinge between Reconstruction and the Gilded Age. In that bargain, Republican Rutherford B. Hayes took the presidency and the last federal troops left the South. With Washington's attention turned elsewhere, Southern states moved over the following decades to strip Black citizens of political power — the great wave of disfranchising constitutions came in 1890–1908 — while the nation's energy poured into railroads, factories, and cities.
 
 Source: Summary account of the end of Reconstruction and the start of the Gilded Age.
 
 a. Identify ONE way the end of Reconstruction changed the South after 1877.
 
-Model answer: With federal troops gone, Southern white leaders moved quickly to restore white rule: states rewrote constitutions with poll taxes and literacy tests that stripped Black men of the vote, and Jim Crow laws soon divided daily life by race. The federal government, which had once protected Black rights, no longer stood in the way.
+Model answer: With federal troops gone, Southern white leaders moved to restore white rule: over the next three decades, peaking in 1890–1908, states rewrote constitutions with poll taxes and literacy tests that stripped Black men of the vote, and Jim Crow laws divided daily life by race. The federal government, which had once protected Black rights, no longer stood in the way.
 
 b. Explain ONE way industrialization changed American life in the decades after the Civil War.
 

@@ -49,6 +49,7 @@
  "status": "final",
  "stimulus_set": null,
  "stimulus": null,
+ "title": "Immigration Responses Reshape the Nation, 1865–1898",
  "prompt": "Evaluate the extent to which responses to immigration changed the United States between 1865 and 1898.",
  "documents": [
   {
@@ -57,7 +58,7 @@
    "date": "1882",
    "title": "Congress suspends Chinese labor immigration",
    "source": "Chinese Exclusion Act, May 6, 1882 (22 Stat. 58), Section 1 and preamble.",
-   "sourcing": "The law itself; shows Congress banning entry by nationality for the first time.",
+   "sourcing": "The law itself.",
    "text": "“Whereas in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof: Therefore, Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended; and during such suspension it shall not be lawful for any Chinese laborer to come, or having so come after the expiration of said ninety days to remain within the United States.”"
   },
   {
@@ -66,7 +67,7 @@
    "date": "1883",
    "title": "Sumner on survival of the fittest",
    "source": "William Graham Sumner, What Social Classes Owe to Each Other (1883).",
-   "sourcing": "A Yale sociologist's argument; shows an idea that justified leaving the poor unaided.",
+   "sourcing": "A Yale sociologist's argument.",
    "text": "“The struggle for existence is aimed against nature. . . . Competition, therefore, is a law of nature. Nature is entirely neutral; she submits to him who most energetically and resolutely assails her. She grants her rewards to the fittest, therefore, without regard to other considerations of any kind. . . . Let it be understood that we cannot go outside of this alternative: liberty, inequality, survival of the fittest; not-liberty, equality, survival of the unfittest.”"
   },
   {
@@ -75,7 +76,7 @@
    "date": "1891",
    "title": "Lodge demands restriction",
    "source": "Henry Cabot Lodge, “The Restriction of Immigration,” North American Review, vol. 152 (January 1891), p. 32.",
-   "sourcing": "A congressman's case for restriction; shows nativism framed as a judgment on race and literacy.",
+   "sourcing": "A congressman's case for restriction.",
    "text": "“Thus it is proved, first, that immigration to this country is increasing, and, second, that it is making its greatest relative increase from races most alien to the body of the American people and from the lowest and most illiterate classes among those races. In other words, it is apparent that, while our immigration is increasing, it is showing at the same time a marked tendency to deteriorate in character.”"
   },
   {
@@ -84,7 +85,7 @@
    "date": "1894",
    "title": "Summary: The Immigration Restriction League",
    "source": "Summarized from the founding statement of the Immigration Restriction League, Boston, 1894.",
-   "sourcing": "Nativists' own program; shows restriction moving from one group to all new immigrants.",
+   "sourcing": "Nativists' own program.",
    "text": "Paraphrased from the League's founding statement: the League called for a literacy test for all arriving immigrants, arguing that the flood of illiterate newcomers from southern and eastern Europe threatened American institutions and that only a reading test could keep out those unfit for citizenship."
   },
   {
@@ -93,7 +94,7 @@
    "date": "1890",
    "title": "Immigration by decade",
    "source": "U.S. Immigration Commission, 1911, Table 2, “Immigration to the United States, 1820 to 1910, by Decade,” compiled from official sources. Public data.",
-   "sourcing": "Immigration counts; shows the 1880s surge that fed the nativist response.",
+   "sourcing": "Immigration counts.",
    "text": "| Decade | Immigrants |\n| 1871–1880 | 2,812,191 |\n| 1881–1890 | 5,246,613 |"
   },
   {
@@ -102,7 +103,7 @@
    "date": "1893",
    "title": "Addams on the settlement",
    "source": "Jane Addams, “The Subjective Necessity for Social Settlements,” in Philanthropy and Social Progress (1893).",
-   "sourcing": "A settlement founder's own account; shows reformers answering immigration with aid, not exclusion.",
+   "sourcing": "A settlement founder's own account.",
    "text": "“The Settlement, then, is an experimental effort to aid in the solution of the social and industrial problems which are engendered by the modern conditions of life in a great city. . . . It must be hospitable and ready for experiment.”"
   },
   {
@@ -111,7 +112,7 @@
    "date": "1898",
    "title": "Schurz answers the literacy test",
    "source": "Carl Schurz, “Restricting Immigration,” Harper's Weekly, January 8, 1898.",
-   "sourcing": "A critic of restriction writing for a general magazine; shows the literacy test opposed on its own terms.",
+   "sourcing": "A critic of restriction writing for a general magazine.",
    "text": "“No educational test is needed to that end. Nor will any educational test keep out unknown anarchists or other dangerous characters, for such persons are sure to be able to read and write twenty words of our Constitution in one language or more. . . . It is more than grotesque to exclude by law persons with two strong arms and an honest willingness to work because they are unable to read and write twenty words of the Federal Constitution.”"
   }
  ],
@@ -131,15 +132,15 @@
    "skill": "4.B"
   },
   {
-   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
-   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "criterion": "Earns the point for describing the content of at least three documents in a way that addresses the topic of the prompt.",
+   "notEarned": "Using fewer than three documents, or describing documents in a way that does not address the topic of the prompt, does not earn the point.",
    "workedExample": "Document 5 shows the scale that forced a response: immigration nearly doubled from 2,812,191 in 1871–1880 to 5,246,613 in 1881–1890. Document 1 shows the sharpest response, as Congress in 1882 suspended the entry of Chinese laborers for ten years, banning immigration by nationality for the first time. Document 3 shows restriction widening, with Henry Cabot Lodge calling the new immigrants 'the lowest and most illiterate classes among those races' and warning of deterioration in character.",
    "points": 1,
    "skill": "6.B"
   },
   {
-   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
-   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "criterion": "Earns the point for using at least four documents to support the argument, with specific evidence from each.",
+   "notEarned": "Using fewer than four documents, or listing documents without using their content, does not earn the point.",
    "workedExample": "Exclusion and aid grew side by side. Document 1 suspended Chinese labor immigration for ten years, Document 3 shows Lodge branding new immigrants the lowest and most illiterate classes, and Document 4 shows the Immigration Restriction League demanding a literacy test for all newcomers. Document 2 supplies the idea of leaving the poor unaided, with Sumner calling competition a law of nature, while Document 6 shows Addams building settlements as 'an experimental effort to aid' the city and Document 7 shows Schurz mocking the literacy test as grotesque.",
    "points": 1,
    "skill": "6.B"
@@ -152,7 +153,7 @@
    "skill": "6.B"
   },
   {
-   "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
+   "criterion": "Earns the point for explaining how at least two documents’ point of view, purpose, historical situation, or audience matters to the argument.",
    "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
    "workedExample": "Document 3 is Congressman Henry Cabot Lodge arguing for restriction in 1891, calling new immigrants 'the lowest and most illiterate classes among those races.' Because Lodge wrote to persuade readers to support restriction, his article proves nativism framed as a judgment on race and literacy, not a measured description of the immigrants themselves. Document 6 is Jane Addams, a settlement-house founder, describing the settlement in 1893 as 'an experimental effort to aid' the city. Because Addams wrote from inside Hull House, she proves the other response, institutions planted in immigrant neighborhoods, as its builders understood it: restriction changed the law while settlements changed the cities.",
    "points": 1,

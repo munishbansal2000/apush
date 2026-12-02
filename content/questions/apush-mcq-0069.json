@@ -1,5 +1,5 @@
 {
- "answerKey": "C",
+ "answerKey": "A",
  "difficulty": 4,
  "figures": [],
  "grounding": {
@@ -37,31 +37,31 @@
  "options": [
   {
    "key": "A",
-   "text": "It was written by Mexica rulers to warn other cities about the Spanish.",
-   "misconception": "Misattributes collaborative compilation to Mexica rulers issuing a warning."
+   "text": "The epidemic struck so widely that the sick could not move and the healthy could not bury the dead fast enough"
   },
   {
    "key": "B",
-   "text": "It is the only source that mentions smallpox in the Americas at all.",
-   "misconception": "Treats a distinctive Indigenous perspective as sole mention of smallpox."
+   "text": "Smallpox affected only a few isolated households",
+   "misconception": "The account says whole neighborhoods fell ill at once, with the dead unburied."
   },
   {
    "key": "C",
-   "text": "It records the epidemic as the Native peoples who lived through it saw it."
+   "text": "Nahua healers had found a cure by the time the account was recorded",
+   "misconception": "The account describes helplessness — the sick unable to move — not a cure."
   },
   {
    "key": "D",
-   "text": "It proves that Sahagun himself treated smallpox victims in Tenochtitlan.",
-   "misconception": "Turns compiler into bedside caregiver without textual support."
+   "text": "The epidemic began after the Spanish had left the city for good",
+   "misconception": "The account is of the epidemic during the conquest period; smallpox struck Tenochtitlan in 1520 while Cortés besieged it."
   }
  ],
  "pool": "practice",
  "rationales": {
-  "general": "1. Listen for the other side of the story. Most accounts of the conquest were written by Spaniards.\n2. Check this one. The Codex records Nahua accounts, gathered with Nahua scholars.\n3. Ask what that adds. It shows the epidemic as the people who lived through it described it.\n4. Rule out the rest. Other sources mention smallpox too; Sahagun compiled, he did not treat victims; rulers did not write it as a warning.\nRemember: a source is valuable when it gives you a voice other sources leave out.",
-  "C": "Most conquest accounts were written by Spaniards. The Codex records how the Native peoples who lived through the epidemic described it.",
-  "A": "The accounts were recorded with Nahua scholars under Sahagun. They were not written by rulers as a warning.",
-  "B": "Many sources mention smallpox. The Codex is special because it carries the Nahua viewpoint.",
-  "D": "Sahagun compiled the accounts with Nahua scholars. The text does not say he treated victims."
+  "A": "The account describes the sick lying unable to move or stir while the healthy could not bury the dead fast enough, with whole neighborhoods ill at once.",
+  "B": "'Whole neighborhoods fell ill at once' contradicts an outbreak confined to a few households.",
+  "C": "Nothing in the account mentions a cure; it records paralysis and unburied dead.",
+  "D": "Smallpox devastated Tenochtitlan in 1520 during the siege, before the city's fall, not after a Spanish departure.",
+  "general": "Stay with what the account describes.\n1. The sick lay in their houses, unable to move or stir.\n2. The healthy could not bury the dead fast enough.\n3. Whole neighborhoods fell ill at once.\n4. Together those details show an epidemic overwhelming the city's ability to care for its people.\nRemember: A vivid primary account supports conclusions about scale and experience, not about causes it never mentions."
  },
  "reasoning": "comparison",
  "skills": [
@@ -69,7 +69,7 @@
  ],
  "source": "original",
  "status": "final",
- "stem": "The Florentine Codex preserves Nahua accounts of the smallpox epidemic, compiled by the Franciscan friar Bernardino de Sahagun working with Nahua scholars. Why is this source especially valuable for understanding the epidemic?",
+ "stem": "The Nahua account in the passage best supports which conclusion about the smallpox epidemic in Tenochtitlan?",
  "stimulus": {
   "kind": "text",
   "source_note": "Summary: A Nahua account in the Florentine Codex (16th century), compiled by Bernardino de Sahagun with Nahua scholars.",

@@ -125,7 +125,7 @@ The **New Right** was the name for the conservative movement that rose in the 19
 
 The movement had three wings that sometimes worked together and sometimes pulled apart. Cold War conservatives wanted to confront communism abroad. Pro-business conservatives wanted lower taxes and fewer rules on business. The religious and cultural wing, the largest at the grassroots, wanted a return to traditional positions on family, abortion, and school prayer.
 
-The **Moral Majority**, founded by Jerry Falwell in 1979, turned evangelical Christians into a political force. Its voters helped elect Reagan in 1980 and pushed the Republican Party toward traditional positions on family life. Religion, once kept apart from party politics, now helped decide elections.
+The **Moral Majority**, founded by Jerry Falwell in 1979, turned evangelical Christians into a political force. Its voters helped elect Reagan in 1980 and pushed the Republican Party toward traditional positions on family life. Religious voters had shaped American politics before — in the antislavery and temperance crusades and the 1928 campaign against Al Smith — but evangelical voters now organized as a durable bloc inside one party, and that bloc helped decide elections.
 
 Reagan also changed who sat on the bench. In 1981 he appointed **Sandra Day O'Connor**, the first woman to serve on the Supreme Court. In 1984 the Democrats answered with their own first: Walter Mondale chose **Geraldine Ferraro** as his running mate, the first woman on a major party's national ticket. Both parties now knew that women voters were watching.
 
@@ -161,10 +161,10 @@ Reagan left office in 1989, but the turn he led kept going. His vice president, 
 
 The 1992 election showed how divided the country had become. Bill Clinton won, but the independent Ross Perot took 18.9 percent of the popular vote and no electoral votes. Landslide victories were giving way to narrow, closely divided elections, a pattern that would hold for decades.
 
-Clinton governed as a centrist. He embraced the North American Free Trade Agreement, which removed trade barriers among the United States, Canada, and Mexico, breaking with organized labor. Look at the photograph: Clinton signs the agreement in December 1993, with former presidents Ford, Carter, and Bush standing behind him. Free trade, the photograph shows, had support across party lines.
+Clinton governed as a centrist. He embraced the North American Free Trade Agreement, which removed trade barriers among the United States, Canada, and Mexico, breaking with organized labor. Look at the photograph: at a White House ceremony on September 14, 1993, Clinton signs the NAFTA side agreements on labor and the environment, with former presidents Ford, Carter, and Bush standing behind him. Congress approved the agreement that fall, and Clinton signed the implementation bill on December 8, 1993. Free trade, the photograph shows, had support across party lines.
 
-![President Clinton signs NAFTA, December 8, 1993](u9/original-ctx-u9-04.jpg)
-Figure 3: President Clinton signs the North American Free Trade Agreement on December 8, 1993, with three former presidents behind him.
+![President Clinton signs the NAFTA side agreements, September 14, 1993](u9/original-ctx-u9-04.jpg)
+Figure 3: Clinton signs the NAFTA side agreements, September 14, 1993, with former presidents Ford, Carter, and Bush behind him.
 
 In 1994 Republicans won control of both houses of Congress behind the **Contract with America**, a platform promising smaller government and **welfare reform**. Clinton answered by moving further to the center. In 1996 he signed the welfare reform law, ending the federal guarantee of welfare aid and adding work requirements, and he declared that the era of big government was over.
 
@@ -193,7 +193,7 @@ Model answer: The passage describes a conservative turn after 1980, as Ronald Re
 
 b. Explain one way the end of the Cold War changed the United States' role in the world.
 
-Model answer: With the Soviet Union gone, the United States stood alone as the world's only superpower. It used that position to lead coalitions abroad, as in the Gulf War of 1991, when it expelled Iraq from Kuwait.
+Model answer: The Cold War's end left the United States as the world's only superpower. Even before the Soviet Union dissolved in December 1991, Washington led a broad coalition in the Gulf War of early 1991 to expel Iraq from Kuwait, and afterward it acted abroad without a rival superpower to check it.
 
 c. Explain one continuity in American life across the period 1980 to the present.
 

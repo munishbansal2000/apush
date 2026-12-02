@@ -179,7 +179,7 @@ The civil rights movement began with lawsuits and boycotts, and by the early 196
 
 On February 1, 1960, four freshmen from North Carolina A&T sat down at the lunch counter of a Woolworth's store in Greensboro and asked to be served. They were refused, and they came back the next day, and the next. The **sit-in** spread to more than fifty cities in two months, and students who had never protested before found that a lunch counter could be a battlefield. The students formed their own organization, the Student Nonviolent Coordinating Committee, known as SNCC.
 
-In May 1961, the Congress of Racial Equality sent the **Freedom Rides**: Black and white riders traveling together through the South to test whether bus stations obeyed the Supreme Court's Boynton decision of 1960, which had outlawed segregation in interstate travel. In Anniston, Alabama, a mob burned a bus with riders still inside. The Kennedy administration first asked the riders to stop, then sent federal marshals to protect them, and the Interstate Commerce Commission finally ordered bus stations desegregated.
+In May 1961, the Congress of Racial Equality sent the **Freedom Rides**: Black and white riders traveling together through the South to test whether bus stations obeyed the Supreme Court's Boynton decision of 1960, which had outlawed segregation in interstate travel. In Anniston, Alabama, a mob firebombed a bus; the riders escaped before it burned. The Kennedy administration sent federal marshals to Montgomery to protect the riders after further mob attacks, then asked the movement for a cooling-off period, and the Interstate Commerce Commission finally ordered bus stations desegregated.
 
 Birmingham, Alabama, was the movement's hardest test. In the spring of 1963, Martin Luther King Jr. led marches against the city's segregation, and the police answered with dogs and fire hoses. King was jailed, and from his cell he wrote the Letter from a Birmingham Jail, on April 16, 1963, answering white ministers who told him to wait. Children marched too, filling the jails in the Children's Crusade, and the pictures of dogs and hoses shocked the nation.
 
@@ -202,7 +202,9 @@ Not everyone agreed on how the movement should go forward. Malcolm X, who had be
 
 In June 1966, Stokely Carmichael used the words **Black Power** at a march in Greenwood, Mississippi, calling for Black people to build their own political and economic strength instead of asking white liberals for help. The Black Panther Party, founded in Oakland the same year, carried guns to watch the police and ran free breakfast programs and health clinics in Black neighborhoods. For many young Black Americans, pride and self-defense mattered more than integration.
 
-The cities burned while the laws passed. In August 1965, the Watts neighborhood of Los Angeles erupted in six days of rioting after a traffic stop. President Johnson appointed the Kerner Commission, which reported that the nation was moving toward two societies, one Black and one white, separate and unequal. In April 1968, Martin Luther King Jr. was assassinated in Memphis, and riots broke out in more than a hundred cities. Congress answered with the Fair Housing Act of 1968, outlawing discrimination in housing.
+The cities burned while the laws passed. In August 1965, the Watts neighborhood of Los Angeles erupted in six days of rioting after a traffic stop. Two summers later, riots in Newark and Detroit in July 1967 killed dozens and destroyed whole neighborhoods.
+
+President Johnson then appointed the Kerner Commission on July 28, 1967, and its report the next March warned that the nation was moving toward two societies, one Black and one white, separate and unequal. In April 1968, Martin Luther King Jr. was assassinated in Memphis, and riots broke out in more than a hundred cities. Congress answered with the Fair Housing Act of 1968, outlawing discrimination in housing.
 
 ## New voices claim equality
 
@@ -226,12 +228,12 @@ Mario Savio's speech about bodies upon the gears became the anthem of the **Free
 ![Mario Savio speaking on Sproul Hall steps](u8/mario-savio-sproul-1966.jpg)
 Figure 3: Mario Savio speaks at Berkeley, 1966.
 
-Music carried the new culture further than politics did. On February 9, 1964, the Beatles played on the Ed Sullivan Show, Bob Dylan's electric set at Newport in 1965 told folk fans that the old acoustic sound was gone. Rock music had become the voice of a generation.
+Music carried the new culture further than politics did. On February 9, 1964, the Beatles played on the Ed Sullivan Show. Bob Dylan's electric set at Newport in 1965 told folk fans that the old acoustic sound was gone. Rock music had become the voice of a generation.
 
 ![Four portraits of the Beatles in dark suits](u8/beatles-ed-sullivan-1964.jpg)
 Figure 4: The Beatles in 1964. (Library of Congress photograph).
 
-The **counterculture** went further still. Hippies gathered in San Francisco's Haight-Ashbury in 1967, rejecting materialism, careers, marriage, and the suburban routine. In August 1969, more than 400,000 people gathered at Woodstock, a festival the promoters had expected to draw 50,000. Four months later, a man was killed at Altamont, and the dream of a peaceful counterculture cracked.
+The **counterculture** went further still. Hippies gathered in San Francisco's Haight-Ashbury in 1967, rejecting materialism, careers, marriage, and the suburban routine. In August 1969, more than 400,000 people gathered at Woodstock, a festival whose promoters had sold about 186,000 advance tickets and expected perhaps 200,000. Four months later, a man was killed at Altamont, and the dream of a peaceful counterculture cracked.
 
 The young also won political power. The 26th Amendment, ratified on July 1, 1971, lowered the voting age to eighteen, and eighteen-year-olds voted in 1972. Yet the movement's political impact stayed limited. The New Left distrusted the Old Left's parties and unions, and its energy went into protest and culture rather than into winning elections.
 

@@ -194,15 +194,15 @@ Congress wanted more. The **Wade-Davis Bill** of 1864 demanded a majority oath a
 
 Andrew Johnson, who became president after Lincoln's assassination, kept the lenient course. He pardoned most former Confederates, accepted new Southern governments, and let them write **Black Codes**, laws that restricted freedpeople's movement, work, and rights, binding them to the land by vagrancy laws and labor contracts.
 
-The Black Codes showed that freedom without protection meant little. Freedpeople had left slavery but could not own land, vote, or testify against white men in court. Congress, returning in December 1865, refused to seat the Southern delegations. **Reconstruction**, the rebuilding of the South and the nation after the war, would now be Congress's work.
+The Black Codes showed that freedom without protection meant little. Freedpeople had left slavery but faced bars on owning or renting land in several states, vote, or testify against white men in court. Congress, returning in December 1865, refused to seat the Southern delegations. **Reconstruction**, the rebuilding of the South and the nation after the war, would now be Congress's work.
 
 The nation had changed since 1844. Then it held 26 states, slavery legal in 13, and nearly 3 million enslaved. By 1877, 38 states, the Thirteenth Amendment had abolished slavery, and transcontinental railroad since 1869 and telegraph since 1861 joined the coasts.
 
 ## Congress takes charge
 
-The Radical Republicans, led in the House by Thaddeus Stevens and in the Senate by Charles Sumner, pushed Congress to act. They created the Freedmen’s Bureau in March 1865 to give freedpeople food, clothing, and shelter, open schools, and help them sign labor contracts. It was the first large federal agency for ordinary people starting new lives.
+Congress created the Freedmen’s Bureau in March 1865, and President Lincoln signed it into law in the war's last month, to give freedpeople food, clothing, and shelter, open schools, and help them sign labor contracts. After Lincoln's death, Radical Republicans led in the House by Thaddeus Stevens and in the Senate by Charles Sumner fought to extend and strengthen it. It was the first large federal agency for ordinary people starting new lives.
 
-Johnson vetoed the Bureau's extension and the Civil Rights Act of 1866, and Congress overrode both vetoes, the first time Congress had overridden a presidential veto on major legislation. The Civil Rights Act declared freedpeople citizens, and the **Fourteenth Amendment**, ratified in 1868, wrote citizenship and equal protection into the Constitution.
+Johnson vetoed the Bureau's extension in February 1866, and Congress's first attempt to override him fell short. When he vetoed the Civil Rights Act of 1866 that spring, Congress overrode him — an override of a presidential veto on major legislation, something Congress had rarely achieved — and in July it passed a renewed Bureau bill over his veto as well. The Civil Rights Act declared freedpeople citizens, and the **Fourteenth Amendment**, ratified in 1868, wrote citizenship and equal protection into the Constitution.
 
 The Reconstruction Acts of 1867 divided the South into five military districts, required new state constitutions with Black suffrage, and made ratification of the Fourteenth Amendment the price of readmission. Johnson fought them, and in 1868 the House impeached him for violating the Tenure of Office Act. Look at the engraving. Davis’s "The Senate as a court of impeachment" shows the trial in the Senate chamber.
 
@@ -286,7 +286,7 @@ Model answer: One way was the Freedmen’s Bureau, created in 1865 to give freed
 
 b. Explain ONE way Congress and President Johnson disagreed about Reconstruction.
 
-Model answer: Johnson wanted a quick, lenient reunion, pardoning former Confederates and accepting their new state governments. Congress wanted stronger guarantees for freedpeople, so it passed the Civil Rights Act and the Fourteenth Amendment over his vetoes. The fight was over who would set the terms of reunion, the president or Congress.
+Model answer: Johnson wanted a quick, lenient reunion, pardoning former Confederates and accepting their new state governments. Congress wanted stronger guarantees for freedpeople, so it passed the Civil Rights Act over his veto and sent the Fourteenth Amendment to the states for ratification — amendments go to the states, not to the president, so Johnson had no veto to use against it. The fight was over who would set the terms of reunion, the president or Congress.
 
 c. Explain ONE limit of Reconstruction’s help to formerly enslaved people.
 
