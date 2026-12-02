@@ -1,92 +1,89 @@
 {
  "id": "apush-saq-0158",
  "type": "saq",
- "unit": 5,
- "topics": [
-  "5.9"
- ],
- "lesson": "apush-u5-l4",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 6,
+ "topics": [
+  "6.4"
+ ],
  "skills": [
-  "2.B",
-  "3.B"
+  "1.B",
+  "2.B"
  ],
  "themes": [
-  "PCE",
-  "WOR"
+  "PCE"
  ],
  "reasoning": "causation",
+ "difficulty": 3,
+ "status": "final",
+ "lesson": "apush-u6-l2",
+ "saq_slot": 2,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Constitution of the State of Mississippi, Article 12, Sections 243–244, adopted November 1, 1890.",
+  "text": "Sec. 243. A uniform poll tax of two dollars . . . is hereby imposed on every male inhabitant of this State between the ages of twenty-one and sixty years. . . .\n\nSec. 244. On and after the first day of January, A. D., 1892, every elector shall, in addition to the foregoing qualifications, be able to read any section of the constitution of this State; or he shall be able to understand the same when read to him, or give a reasonable interpretation thereof."
+ },
+ "stimulus_set": null,
+ "source": "original; stimulus is a verbatim public-domain state constitution",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.9 Government Policies During the Civil War"
+    "chapter": "Chapter 8",
+    "section": "Topic 6.4 The “New South”"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 15",
-    "section": "Union Divided: The Civil War (1861–1865)"
+    "chapter": "Chapter 16",
+    "section": "Era of Reconstruction (1865–1877)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
+    "chapter": "Chapter 10"
    }
   ],
   "primary_sources": [
-   "James McPherson, Battle Cry of Freedom (1988), paraphrased",
-   "Abraham Lincoln, Emancipation Proclamation (January 1, 1863)"
+   "Constitution of the State of Mississippi (1890), Article 12, Sections 243–244"
   ]
  },
- "source": "original; stimulus as noted in stimulus.source_note",
- "saq_slot": 1,
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of historian James McPherson’s argument in Battle Cry of Freedom (1988) that the Emancipation Proclamation changed the war’s purpose and kept Europe out. Wording is a paraphrase, not a quotation.",
-  "text": "The Emancipation Proclamation did more than free enslaved people in rebel territory. It changed what the war was about: the Union now fought against slavery as well as for the Union. That change made it politically impossible for Britain or France to aid the Confederacy, and it opened the Union army to Black soldiers."
- },
- "stimulus_set": null,
- "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify and briefly explain ONE way the Emancipation Proclamation changed the purpose of the Civil War.",
-   "modelAnswer": "One change was that the war became a fight against slavery as well as a fight to restore the Union. Before the proclamation, Lincoln had said his only goal was to save the Union, but the proclamation tied Union victory to freedom. That new purpose gave the war a moral cause that the whole world could see.",
+   "prompt": "Briefly describe the purpose of the provisions in the excerpt.",
+   "modelAnswer": "The provisions set new requirements for voting in Mississippi: a poll tax and a literacy or understanding test. Their purpose was to shrink the electorate by keeping poor and illiterate men off the voter rolls. Because Black men were far more likely to be poor and unschooled, the rules fell hardest on them.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying and explaining one change in the war’s purpose, such as the war becoming a fight against slavery as well as for the Union.",
-     "notEarned": "Naming the proclamation with no explanation of how the purpose changed does not earn the point."
+     "criterion": "Earns the point for describing the purpose: new voting requirements meant to shrink the electorate, falling hardest on Black men.",
+     "notEarned": "Restating the provisions without naming their purpose does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason Lincoln waited until after the Battle of Antietam to issue the preliminary Emancipation Proclamation.",
-   "modelAnswer": "Lincoln waited for a Union victory so emancipation would look like the act of a winning government, not a desperate plea. Antietam in September 1862 turned back Lee’s invasion of Maryland and gave him that victory. He issued the preliminary proclamation five days later, on September 22, 1862.",
+   "prompt": "Briefly explain how ONE specific historical development between 1865 and 1890 led to provisions such as those in the excerpt.",
+   "modelAnswer": "The end of Reconstruction in 1877 led to these provisions because federal troops left the South and white Democrats regained control of Southern state governments. Without federal enforcement of Black voting rights, Southern legislatures were free to rewrite their election laws. Mississippi’s 1890 convention used that freedom to build barriers against Black voters.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason Lincoln waited, such as needing a victory so emancipation would not look desperate.",
-     "notEarned": "Naming Antietam with no explanation of why a victory mattered does not earn the point."
+     "criterion": "Earns the point for naming one specific development, such as the end of Reconstruction and the withdrawal of federal troops, and explaining how it opened the way for the 1890 provisions.",
+     "notEarned": "Naming the end of Reconstruction with no explanation of how it led to the provisions does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE limitation of the Emancipation Proclamation as a measure to end slavery.",
-   "modelAnswer": "One limitation was that it freed enslaved people only in states and parts of states in rebellion, so slavery continued in the loyal border states. It also freed no one where Union armies had not yet arrived, since Confederate leaders ignored it. Only the Thirteenth Amendment in December 1865 ended slavery everywhere in the country.",
+   "prompt": "Briefly explain how ONE specific historical development after 1890 resulted from provisions such as those in the excerpt.",
+   "modelAnswer": "Black voter registration in Mississippi fell from 52,705 in 1876 to 3,573 in 1898, once the new constitution’s requirements took hold. The poll tax and the understanding test gave local registrars the tools to turn Black men away. That collapse locked in one-party white rule in Mississippi for generations.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limitation, such as its reach to rebel territory only or its dependence on Union victory.",
-     "notEarned": "Saying the proclamation was limited, with no specific limit explained, does not earn the point."
+     "criterion": "Earns the point for naming one specific result, such as the collapse of Black voter registration, and explaining how the provisions produced it.",
+     "notEarned": "Naming a later development with no explanation of how it resulted from the provisions does not earn the point."
     }
    ]
   }

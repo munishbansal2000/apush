@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Secession dates verified against the Ordinance of Secession table (en.wikipedia.org/wiki/Ordinance_of_Secession), the American Battlefield Trust Civil War timeline (battlefields.org), and Digital History, University of Houston (digitalhistory.uh.edu). Texas adopted its ordinance February 1, 1861, confirmed by popular referendum February 23; Virginia's ordinance was ratified by referendum May 23, 1861.",
+  "source_note": "Ordinances of secession, December 1860–May 1861. Dates: Ordinance of Secession record; American Battlefield Trust Civil War timeline; Digital History, University of Houston.",
   "text": "Ordinances of secession, in the order the states adopted them. Seven states seceded before Lincoln's inauguration on March 4, 1861; four more followed after the firing on Fort Sumter.\n\n| State | Date of ordinance |\n| South Carolina | December 20, 1860 |\n| Mississippi | January 9, 1861 |\n| Florida | January 10, 1861 |\n| Alabama | January 11, 1861 |\n| Georgia | January 19, 1861 |\n| Louisiana | January 26, 1861 |\n| Texas | February 1, 1861 |\n| Virginia | April 17, 1861 |\n| Arkansas | May 6, 1861 |\n| Tennessee | May 6, 1861 |\n| North Carolina | May 20, 1861 |\n\nDelaware, Kentucky, Maryland, and Missouri were slave states that stayed in the Union and are not listed."
  },
  "stimulus_set": "secession-order-1861",
@@ -49,22 +49,22 @@
  "options": [
   {
    "key": "A",
-   "text": "Virginia",
-   "misconception": "Virginia's ordinance came April 17, 1861, months after the first secession."
+   "text": "State of Virginia",
+   "misconception": "Chooses a spring secession over the earliest first."
   },
   {
    "key": "B",
-   "text": "Mississippi",
-   "misconception": "Mississippi seceded January 9, 1861, twenty days after South Carolina."
+   "text": "State of Mississippi",
+   "misconception": "Picks the second state in the table's order."
   },
   {
    "key": "C",
-   "text": "South Carolina"
+   "text": "State of South Carolina"
   },
   {
    "key": "D",
-   "text": "Texas",
-   "misconception": "Texas adopted its ordinance February 1, 1861, the last of the first seven."
+   "text": "The State of Texas",
+   "misconception": "Chooses a February ordinance over the earliest December one."
   }
  ],
  "rationales": {
@@ -72,6 +72,6 @@
   "B": "Mississippi seceded January 9, 1861, twenty days after South Carolina.",
   "C": "The table lists South Carolina first, with an ordinance dated December 20, 1860 — weeks before any other state.",
   "D": "Texas adopted its ordinance February 1, 1861, the last of the first seven.",
-  "general": "1. Read the table top to bottom: the dates run in order.\n2. December 20, 1860 is the earliest date on the list.\n3. Background: South Carolina's convention voted unanimously, and six states followed within six weeks.\n4. First matters, because the first state tested whether secession would be answered.\nRemember: in a dated list, the earliest date is the answer — do not let a famous name later in the list pull you forward."
+  "general": "1. Read the table top to bottom: the dates run in order.\n2. December 20, 1860 is the earliest date on the list.\n3. South Carolina's convention voted unanimously, and six states followed within six weeks.\n4. First matters, because the first state tested whether secession would be answered.\nRemember: in a dated list, the earliest date is the answer — do not let a famous name later in the list pull you forward."
  }
 }

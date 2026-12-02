@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Abraham Lincoln, “A House Divided” speech, Springfield, Illinois, June 16, 1858. Public domain. Wording verified against the Collected Works of Abraham Lincoln (Miller Center transcript). Omissions between the quoted passages are marked.",
+  "source_note": "Abraham Lincoln, “A House Divided” speech, Springfield, Illinois, June 16, 1858.",
   "text": "We are now far into the fifth year, since a policy was initiated, with the avowed object, and confident promise, of putting an end to slavery agitation. Under the operation of that policy, that agitation has not only, not ceased, but has constantly augmented. In my opinion, it will not cease, until a crisis shall have been reached, and passed — “A house divided against itself cannot stand.” I believe this government cannot endure, permanently half slave and half free. . . . It will become all one thing, or all the other."
  },
  "stimulus_set": "house-divided-1858-u5",
@@ -54,25 +54,25 @@
   },
   {
    "key": "B",
-   "text": "slavery should spread into every territory.",
-   "misconception": "Douglas never said slavery should spread everywhere; he said the settlers should decide."
+   "text": "slavery should spread into every territory of the West.",
+   "misconception": "Gives Douglas a pro-slavery mandate he never claimed."
   },
   {
    "key": "C",
-   "text": "the Supreme Court should decide for the territories.",
-   "misconception": "Douglas trusted the settlers’ vote, not the Supreme Court, to settle the territories."
+   "text": "the Supreme Court should decide the territories' slavery question instead",
+   "misconception": "Swaps Douglas's settler vote for a court ruling."
   },
   {
    "key": "D",
-   "text": "Illinois voters favored abolition.",
-   "misconception": "Background from the books: Lincoln never claimed Illinois favored abolition; he promised not to touch slavery where it existed."
+   "text": "Illinois voters favored abolition of slavery in 1858.",
+   "misconception": "Credits Lincoln with an abolition claim he disavowed."
   }
  ],
  "rationales": {
   "A": "Lincoln argued that five years of popular sovereignty had only made the agitation worse, not ended it.",
   "B": "Douglas never said slavery should spread everywhere; he said the settlers should decide.",
   "C": "Douglas trusted the settlers’ vote, not the Supreme Court, to settle the territories.",
-  "D": "Background from the books: Lincoln never claimed Illinois favored abolition; he promised not to touch slavery where it existed.",
+  "D": "Lincoln never claimed Illinois favored abolition; he promised not to touch slavery where it existed.",
   "general": "1. Read Lincoln’s clock: five years since the policy began, and agitation has only grown.\n2. Read his verdict: it will not cease until a crisis is reached and passed.\n3. See the challenge: a policy that promised peace and delivered more quarrel has failed.\n4. Check the record: the Kansas-Nebraska Act had promised the agitation would end, yet the quarrel only widened.\nRemember: to judge a policy, count what it promised against what it produced."
  }
 }

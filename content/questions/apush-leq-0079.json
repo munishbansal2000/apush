@@ -3,9 +3,9 @@
  "type": "leq",
  "unit": 8,
  "topics": [
-  "8.3"
+  "8.13"
  ],
- "lesson": "apush-u8-l1",
+ "lesson": "apush-u8-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -15,27 +15,52 @@
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "GEO"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 10",
-    "section": "Topic 8.3 The Red Scare"
+    "section": "Topic 8.13 The environment and natural resources from 1968 to 1980"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Environmental Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Love Canal and the Establishment of the Superfund"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Dangers of Nuclear Energy and Three Mile Island"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 25",
-    "section": "The Second Red Scare"
+    "chapter": "Chapter 27",
+    "section": "The Expansion of Rights Movements"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 28",
+    "section": "The Presidency of Richard Nixon"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 28",
+    "section": "Jimmy Carter"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "McCarthyism"
+    "chapter": "Chapter 12"
    }
-  ]
+  ],
+  "primary_sources": []
  },
  "source": "original; prompt written for this question",
  "stimulus": {
@@ -43,45 +68,45 @@
   "source_note": "No stimulus; LEQ prompt only."
  },
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which the fear of communism changed American government and society from 1947 to 1960. In your response, analyze the causes of the changes you describe.",
+ "prompt": "Evaluate the extent to which concerns about the environment and natural resources changed American politics from 1968 to 1980. In your response, analyze the continuities and changes in American politics and society.",
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the fear of communism changed American government and society from 1947 to 1960, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which concerns about the environment and natural resources changed American politics from 1968 to 1980, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the wartime alliance with the Soviet Union, the Cold War abroad, or the First Red Scare of 1919-1920.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the postwar growth of federal power, the rights movements of the 1960s, or the energy crises of the 1970s.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of change in government, such as the loyalty program, HUAC investigations, the McCarran Act, or the Smith Act prosecutions.",
-   "notEarned": "General statements about change with no specific example do not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of change, such as the first Earth Day in 1970, the creation of the EPA in 1970, the Clean Air Act of 1970, or the Clean Water Act of 1972.",
+   "notEarned": "Naming a change without a specific example does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of change in society, such as the Hollywood blacklist, the Taft-Hartley loyalty oath, the dismissal of gay federal workers, or civil defense drills in schools.",
-   "notEarned": "Repeating the same government example, or naming a social change with no specific detail, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of continuity or limits, such as the Sagebrush Rebellion, the jobs-versus-environment debate, or the political cost of Carter's conservation appeal.",
+   "notEarned": "Naming a limit without a specific example does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Analysis and reasoning (causation): earns the point for explaining the causes of the changes, linking examples to the fear of communism and to specific causes such as Soviet espionage, the Soviet atomic test, or partisan attacks on Democrats as soft on communism.",
-   "notEarned": "Listing causes with no explanation of how they produced the changes does not earn the point."
+   "criterion": "Analysis (first point): earns the point for explaining how the evidence supports the argument about the extent of change, such as showing how public concern turned into new federal laws and agencies.",
+   "notEarned": "Listing evidence without explaining how it supports the argument does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by period, explaining why the changes were uneven, or weighing the government's power against the limits set by Truman's veto, the Senate censure, and the Yates decision.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Analysis (second point): earns the point for showing a complex understanding, such as explaining both change and continuity, or qualifying the argument with evidence that cuts the other way.",
+   "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point."
   }
  ],
- "modelOutline": "Thesis: The fear of communism changed American government and society deeply from 1947 to 1960, building a loyalty apparatus that reached from federal offices into Hollywood and labor unions, though the change was driven by real espionage cases and checked by the Constitution.\nContext: The United States and the Soviet Union had been wartime allies, and the First Red Scare of 1919-1920 had already shown how fear of radicals could cost Americans their jobs and freedom.\nEvidence of change in government: Truman's loyalty program investigated millions of federal workers, HUAC held hearings on the government and Hollywood, the McCarran Act required Communist groups to register, and Smith Act prosecutions jailed party leaders.\nEvidence of change in society: The Hollywood blacklist kept accused writers out of work until 1960, the Taft-Hartley Act forced union leaders to swear they were not communists, gay federal workers were dismissed as security risks, and schools drilled children to duck and cover.\nCauses: The Soviet atomic test of 1949 and the Hiss and Rosenberg cases made the spy threat seem real, while Republican charges that Democrats were soft on communism pushed Truman and Congress to act tough.\nComplexity: The change was real but uneven. The government grew powerful enough to investigate millions, yet Truman vetoed the McCarran Act, the Senate censured McCarthy in 1954, and the Supreme Court overturned Smith Act convictions in Yates in 1957.",
- "totalPoints": 6
+ "totalPoints": 6,
+ "modelOutline": "Thesis: Concerns about the environment and natural resources changed American politics greatly from 1968 to 1980, but resistance over jobs, energy, and western land kept the change unfinished.\nBackground: The Santa Barbara oil spill of January 1969 horrified the public, and the first Earth Day on April 22, 1970 drew about 20 million Americans.\nBackground: Congress answered with the National Environmental Policy Act in January 1970, the Clean Air Act of 1970, the Clean Water Act of 1972, and the Endangered Species Act of 1973, and President Nixon created the Environmental Protection Agency in December 1970.\nBackground: The 1973 oil embargo then made energy a national political issue, and Congress created the Department of Energy in 1977 at President Carter's urging.\nBackground: The Federal Land Policy and Management Act of 1976 kept western lands federal, and the Sagebrush Rebellion answered with Nevada's 1979 claim to 48 million acres.\nBackground: The Three Mile Island accident of March 28, 1979 deepened fear of nuclear power, and Carter's July 15, 1979 call for conservation as patriotism cost him politically.\nBackground: The same years that built the EPA also built the backlash against it, so the environment remade what the federal government did while leaving Americans divided over how far it should go."
 }

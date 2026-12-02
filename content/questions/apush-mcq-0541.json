@@ -20,7 +20,7 @@
  "stimulus": {
   "kind": "table",
   "text": "Saint-Domingue (the French colony on the western part of Hispaniola), about 1791:\n\n| Group | Number |\n|---|---|\n| Enslaved Africans | about 500,000 |\n| Free whites | about 30,000 |\n| Free people of mixed race (gens de couleur) | about 30,000 |\n\nFree people of mixed race owned about a third of the enslaved people on the island but were barred from political participation.",
-  "source_note": "Figures as given in Barron's AP U.S. History Premium, 2027, Chapter 5, Topic 3.6."
+  "source_note": "Population of Saint-Domingue, about 1791. Figures are approximate."
  },
  "source": "original; stimulus table from figures in Barron's AP U.S. History Premium, 2027, Chapter 5, Topic 3.6.",
  "grounding": {
@@ -49,30 +49,30 @@
  "options": [
   {
    "key": "A",
-   "text": "Two to one",
-   "misconception": "The table's numbers are far more lopsided than two to one; 500,000 enslaved people face only 60,000 free people."
+   "text": "Two to one, meaning about 500,000 enslaved people for every 250,000 free people",
+   "misconception": "Understates an eight-to-one imbalance as only two to one."
   },
   {
    "key": "B",
-   "text": "Four to one",
-   "misconception": "Four to one would mean 240,000 free people; the table counts only about 60,000 free people in all."
+   "text": "Four to one, meaning 500,000 enslaved people for every 125,000 free people",
+   "misconception": "Shrinks an eightfold imbalance to fourfold."
   },
   {
    "key": "C",
-   "text": "Six to one",
-   "misconception": "Six to one would mean about 83,000 free people; the table counts about 60,000, so the gap is wider still."
+   "text": "Six to one, meaning about 500,000 enslaved people for every 83,000 free people",
+   "misconception": "Understates the ratio as six-to-one rather than roughly eight-to-one."
   },
   {
    "key": "D",
-   "text": "Eight to one"
+   "text": "Eight to one, or about 500,000 enslaved to 60,000 free people"
   }
  ],
  "answerKey": "D",
  "rationales": {
-  "D": "About 500,000 enslaved people faced about 60,000 free people \u2014 whites and free people of mixed race together \u2014 a ratio of roughly eight to one.",
+  "D": "About 500,000 enslaved people faced about 60,000 free people — whites and free people of mixed race together — a ratio of roughly eight to one.",
   "A": "Two to one is far too small; the enslaved outnumbered the free by hundreds of thousands.",
   "B": "Four to one understates the gap; 500,000 against 60,000 is more than eight to one.",
   "C": "Six to one still understates it; the table's numbers give roughly eight enslaved people for every free person.",
-  "general": "1. Add the free. About 30,000 whites plus about 30,000 free people of mixed race: 60,000 in all.\n2. Compare. About 500,000 enslaved people against 60,000 free people.\n3. Divide. 500,000 divided by 60,000 is a little over eight \u2014 about eight to one.\nRemember: a ratio needs both sides added up first \u2014 total the free before you divide."
+  "general": "1. Add the free. About 30,000 whites plus about 30,000 free people of mixed race: 60,000 in all.\n2. Compare. About 500,000 enslaved people against 60,000 free people.\n3. Divide. 500,000 divided by 60,000 is a little over eight — about eight to one.\nRemember: a ratio needs both sides added up first — total the free before you divide."
  }
 }

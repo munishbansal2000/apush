@@ -44,7 +44,7 @@
  "stimulus": {
   "kind": "text",
   "text": "“…some man who seemed to be a stranger (a United States officer, I presume) made a little speech and then read a rather long paper—the Emancipation Proclamation, I think. After the reading we were told that we were all free, and could go when and where we pleased. My mother, who was standing by my side, leaned over and kissed her children, while tears of joy ran down her cheeks. She explained to us what it all meant, that this was the day for which she had been so long praying, but fearing that she would never live to see.”\n\n—Booker T. Washington, Up From Slavery: An Autobiography (1901), Chapter 1",
-  "source_note": "Booker T. Washington, Up From Slavery: An Autobiography (1901), Chapter 1, “A Slave Among Slaves.” Public domain (Project Gutenberg eBook #2376). Wording verified against the Gutenberg text; the excerpt begins mid-sentence, marked with a leading ellipsis."
+  "source_note": "Booker T. Washington, Up From Slavery: An Autobiography (1901), Chapter 1, “A Slave Among Slaves.” (Project Gutenberg). The excerpt begins mid-sentence, marked with a leading ellipsis."
  },
  "stimulus_set": "washington-emancipation",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -52,18 +52,18 @@
  "options": [
   {
    "key": "A",
-   "text": "The Emancipation Proclamation freed enslaved people in every state at once.",
-   "misconception": "Background: the Proclamation applied only to Confederate-held territory, not to the border states."
+   "text": "The Emancipation Proclamation freed enslaved people in every state at once in 1863.",
+   "misconception": "Extends a rebel-territory order to every state at once."
   },
   {
    "key": "B",
-   "text": "The Thirteenth Amendment was ratified before the Proclamation was read.",
-   "misconception": "Background: the amendment came in December 1865, after the Proclamation of January 1863."
+   "text": "The Thirteenth Amendment was ratified before the Proclamation was read in Virginia.",
+   "misconception": "Places later ratification before the earlier proclamation."
   },
   {
    "key": "C",
    "text": "Washington’s family left Virginia for Kansas in 1879.",
-   "misconception": "Background: Washington went to Hampton Institute in Virginia, not to Kansas with the Exodusters."
+   "misconception": "Sends Washington to Kansas instead of Hampton Institute."
   },
   {
    "key": "D",
@@ -71,10 +71,10 @@
   }
  ],
  "rationales": {
-  "A": "Background: the Proclamation applied only to Confederate-held territory, not to the border states.",
-  "B": "Background: the Thirteenth Amendment came in December 1865, after the Proclamation of January 1863.",
-  "C": "Background: Washington went to Hampton Institute in Virginia, not to Kansas with the Exodusters.",
+  "A": "The Proclamation applied only to Confederate-held territory, not to the border states.",
+  "B": "The Thirteenth Amendment came in December 1865, after the Proclamation of January 1863.",
+  "C": "Washington went to Hampton Institute in Virginia, not to Kansas with the Exodusters.",
   "D": "The joy was real: slavery was over and the family was free. But freedom’s meaning — land, wages, voting, safety — was still fought over for decades, so a joyful memory and a hard history fit together.",
-  "general": "1. Washington’s joy is about one day: the day his family learned they were free.\n2. Background: the decades after that day decided what freedom would mean in work, voting, and safety.\n3. Those decades brought sharecropping, violence, and laws that narrowed Black rights.\n4. A true memory of joy and a true history of limits describe two different things.\nRemember: an event can be real and wonderful while its promise stays unfinished."
+  "general": "1. Washington’s joy is about one day: the day his family learned they were free.\n2. The decades after that day decided what freedom would mean in work, voting, and safety.\n3. Those decades brought sharecropping, violence, and laws that narrowed Black rights.\n4. A true memory of joy and a true history of limits describe two different things.\nRemember: an event can be real and wonderful while its promise stays unfinished."
  }
 }

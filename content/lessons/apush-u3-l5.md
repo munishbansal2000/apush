@@ -50,9 +50,9 @@ grounding:
     - Noah Webster, American Spelling Book (1783)
     - Judith Sargent Murray, "On the Equality of the Sexes" (1790)
 questions:
-  - apush-dbq-0014
-  - apush-dbq-0015
-  - apush-leq-0032
+  - apush-dbq-0012
+  - apush-dbq-0013
+  - apush-leq-0029
   - apush-mcq-0653
   - apush-mcq-0654
   - apush-mcq-0655
@@ -87,11 +87,11 @@ questions:
   - apush-mcq-0684
   - apush-mcq-0685
   - apush-mcq-0686
-  - apush-saq-0092
-  - apush-saq-0093
-  - apush-saq-0094
-  - apush-dbq-0016
-  - apush-leq-0033
+  - apush-saq-0279
+  - apush-saq-0084
+  - apush-saq-0085
+  - apush-dbq-0014
+  - apush-leq-0030
   - apush-mcq-0687
   - apush-mcq-0688
   - apush-mcq-0689
@@ -124,9 +124,9 @@ questions:
   - apush-mcq-0716
   - apush-mcq-0717
   - apush-mcq-0718
-  - apush-saq-0095
-  - apush-saq-0096
-  - apush-dbq-0017
+  - apush-saq-0086
+  - apush-saq-0087
+  - apush-dbq-0015
   - apush-mcq-0719
   - apush-mcq-0720
   - apush-mcq-0721
@@ -159,8 +159,8 @@ questions:
   - apush-mcq-0748
   - apush-mcq-0749
   - apush-mcq-0750
-  - apush-saq-0097
-  - apush-saq-0098
+  - apush-saq-0088
+  - apush-saq-0089
   - apush-mcq-0751
   - apush-mcq-0752
   - apush-mcq-0753
@@ -178,7 +178,7 @@ questions:
   - apush-mcq-0765
   - apush-mcq-0766
   - apush-mcq-0767
-  - apush-saq-0099
+  - apush-saq-0090
 status: final
 ---
 
@@ -195,7 +195,7 @@ The bank fight made the split a constitutional one. Jefferson argued in February
 Look at the engraving of the Bank of the United States in Third Street, Philadelphia, drawn by W. Birch and Son in 1799. The grand white building shows Hamilton's vision in stone: a strong national government tied to commerce and stable money.
 
 ![Bank of the United States, Philadelphia, W. Birch & Son, 1799](u3/bank-of-the-united-states-birch-1799.jpg)
-Figure 1: Bank of the United States, Philadelphia, W. Birch & Son, 1799. Public domain.
+Figure 1: Bank of the United States, Philadelphia, W. Birch & Son, 1799.
 
 ## A nation between France and Britain
 
@@ -216,7 +216,7 @@ Both warnings reflected the division of the 1790s between Federalists, who leane
 In 1794, farmers of western Pennsylvania refused to pay Hamilton's excise tax on whiskey, in what became the **Whiskey Rebellion**. Whiskey mattered because distilling grain made it compact and easy to carry — their cash crop. Washington reviewed about 13,000 militiamen from four states at Fort Cumberland, then returned to Philadelphia while Henry Lee led them on, showing the national government could now enforce its laws.
 
 ![Washington reviewing the Western Army at Fort Cumberland, 1794](u3/washington-reviews-western-army-1794.jpg)
-Figure 2: Washington reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795. Public domain.
+Figure 2: Washington reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795.
 
 By the late 1790s the two parties stood for different Americas. Federalists stood for strong government, commerce, and Britain; Democratic-Republicans for farming, states' rights, and France. In 1798, the Federalist Congress passed the **Alien and Sedition Acts** to silence Democratic-Republican criticism and weaken the opposition party. The Sedition Act made it a crime to publish false, scandalous, and malicious writings against the government.
 
@@ -253,7 +253,7 @@ The country grew: the 1790 census counted 3,929,214 people, including 697,681 en
 Look at George Caleb Bingham's painting of Daniel Boone escorting settlers through the Cumberland Gap, made in 1851–52. The painting is a later imagining, not a record.
 
 ![George Caleb Bingham, Daniel Boone Escorting Settlers through the Cumberland Gap, 1851–52](u3/boone-cumberland-gap-bingham-1851.jpg)
-Figure 3: George Caleb Bingham, "Daniel Boone Escorting Settlers through the Cumberland Gap," 1851–52. Boone leads settlers through the pass. Public domain.
+Figure 3: George Caleb Bingham, "Daniel Boone Escorting Settlers through the Cumberland Gap," 1851–52. Boone leads settlers through the pass.
 
 ## What changed and what stayed the same
 
@@ -271,9 +271,9 @@ For Native peoples, the change ran the other way. In 1763, Britain's Proclamatio
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0092 (Topic 3.10)
+### Worked item 1 — apush-saq-0279 (Topic 3.10)
 
-The stimulus is a short secondary passage: Hamilton's program funded the old debt, assumed the states' debts, and chartered a national bank, tying the wealthiest Americans to the federal government — and dividing the country into the first parties.
+Read this passage: Hamilton's program funded the old debt, assumed the states' debts, and chartered a national bank, tying the wealthiest Americans to the federal government — and dividing the country into the first parties.
 
 a. Identify ONE goal of Hamilton’s financial program described in the passage.
 
@@ -289,9 +289,9 @@ Model answer: The passage states the author’s judgment that the program divide
 
 How to think about it: Part a asks for one goal of Hamilton's program, so name tying creditors to the government. Part b asks how the program formed parties, so name who gathered in opposition and behind whom. Part c asks for a limit of the passage, so ask whose voices it leaves out.
 
-### Worked item 2 — apush-saq-0095 (Topic 3.11)
+### Worked item 2 — apush-saq-0086 (Topic 3.11)
 
-The stimulus is a short secondary passage: republican motherhood gave women a civic duty to raise virtuous sons and shape the morals of the men around them, and it opened new arguments for educating girls, so female academies grew in the 1790s.
+Read this passage: Republican motherhood gave women a civic duty to raise virtuous sons and shape the morals of the men around them, and it opened new arguments for educating girls, so female academies grew in the 1790s.
 
 a. Identify ONE civic duty that republican motherhood assigned to women.
 
@@ -307,9 +307,9 @@ Model answer: Republican motherhood gave women no vote and no office, so it left
 
 How to think about it: Part a asks for one civic duty, so name raising virtuous sons. Part b asks how it expanded opportunities, so follow the argument for educating girls. Part c asks for a limit, so name what it did not give: vote, office, or equality.
 
-### Worked item 3 — apush-saq-0099 (Topic 3.13)
+### Worked item 3 — apush-saq-0090 (Topic 3.13)
 
-The stimulus is a short secondary passage: between 1754 and 1800 Americans went from British subjects to citizens of a republic with constitutions and a Bill of Rights, yet most still farmed, slavery grew in the South, women gained no vote, and Native peoples lost land.
+Read this passage: Between 1754 and 1800 Americans went from British subjects to citizens of a republic with constitutions and a Bill of Rights, yet most still farmed, slavery grew in the South, women gained no vote, and Native peoples lost land.
 
 a. Identify ONE change in American government between 1754 and 1800.
 

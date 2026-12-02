@@ -3,86 +3,87 @@
  "type": "saq",
  "unit": 7,
  "topics": [
-  "7.4"
+  "7.14"
  ],
- "lesson": "apush-u7-l2",
+ "lesson": "apush-u7-l5",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.B",
-  "4.A"
+  "2.B",
+  "3.B"
  ],
  "themes": [
-  "PCE",
-  "WXT"
+  "WOR",
+  "PCE"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 9",
-    "section": "Topic 7.4 The Progressives — The Progressive Movement"
+    "section": "Topic 7.14 Postwar Diplomacy"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 20",
-    "section": "Roots of Progressivism"
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 11",
-    "section": "The Progressive Era and World War I (1900-1920)"
+    "section": "New Deal and WWII (1934-1945)"
    }
-  ]
+  ],
+  "primary_sources": []
  },
- "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9.",
-  "text": "Paraphrase of 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9: Progressive reformers worked at every level of government. Reform mayors like Tom Johnson of Cleveland took over city utilities to serve citizens better, and governors like Robert La Follette of Wisconsin regulated railroads and pushed direct primaries. At the national level, Theodore Roosevelt broke up trusts and strengthened railroad regulation, while Congress passed the Pure Food and Drug Act and the Meat Inspection Act in 1906. Progressives also pushed the initiative, referendum, recall, and direct election of senators, and the women's suffrage movement finally won the Nineteenth Amendment in 1920."
+  "text": "Historians describe the Yalta Conference of February 1945 as the high point of wartime cooperation and the seed of the Cold War. At Yalta the three leaders agreed to divide Germany into occupation zones, promised free elections in the nations freed from German rule, and agreed to create the United Nations. Within months, Soviet-backed governments held power in Eastern Europe, and the free elections never came. The United States, which had refused to join the League of Nations after World War I, became a founding member of the United Nations in 1945.",
+  "source_note": "Yalta and the founding of the United Nations, 1945"
  },
  "stimulus_set": null,
+ "source": "original; stimulus is original secondary text grounded in Barron's Chapter 9 and Princeton Chapter 11",
  "saq_slot": 1,
  "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one example of Progressive action to reform the American economy.",
-   "modelAnswer": "One example was Theodore Roosevelt's use of the Sherman Antitrust Act against the Northern Securities Company, a railroad holding company that had eliminated competition in the Northwest. The Supreme Court upheld the breakup in 1904, showing that the federal government could restrain monopolies. A second example was the Hepburn Act of 1906, which gave the Interstate Commerce Commission greater power to set railroad rates.",
+   "prompt": "Identify ONE decision made at the Yalta Conference.",
+   "modelAnswer": "At Yalta the leaders agreed to divide Germany into four occupation zones, one run by each of the four Allied powers. The division was meant to keep Germany from threatening Europe again.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific Progressive economic reform, such as the Northern Securities suit, the Hepburn or Elkins Act, the Pure Food and Drug Act, or the Meat Inspection Act.",
-     "notEarned": "A vague statement that Progressives 'reformed the economy' without naming a specific action."
+     "criterion": "Names a decision made at Yalta, such as the four occupation zones, the promise of free elections, or the creation of the United Nations.",
+     "notEarned": "Naming a fact about the war with no decision made at Yalta."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain a second example of Progressive action to reform the American economy.",
-   "modelAnswer": "A second example was the Pure Food and Drug Act and the Meat Inspection Act of 1906, which gave the federal government power to inspect meat and regulate food and drugs. These laws followed the public outcry over Upton Sinclair's The Jungle, which described filthy conditions in Chicago's packing plants. They showed the government protecting consumers from unsafe products rather than leaving the market alone.",
+   "prompt": "Explain ONE reason the United States supported creating the United Nations in 1945.",
+   "modelAnswer": "The United States had learned from the 1930s that staying out of world affairs did not keep it safe, since isolation had not prevented Pearl Harbor or the war. The United Nations offered a way to settle disputes without war while the American veto protected the United States from being forced into action it opposed.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a second, distinct economic reform, such as food and drug regulation, railroad regulation, or the Federal Reserve, and says what the reform did.",
-     "notEarned": "Repeats the part (a) example, or names a reform without explaining what it did."
+     "criterion": "Explains a reason for American support, such as the lesson of the 1930s, the veto protecting American freedom of action, or the wish to settle disputes without war.",
+     "notEarned": "Stating that the United States joined the United Nations, with no reason it did so."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one example of Progressive action to reform American politics.",
-   "modelAnswer": "One example was the Seventeenth Amendment, ratified in 1913, which took the election of senators from state legislatures and gave it directly to voters. Progressives had argued that legislatures were controlled by party bosses and corporations. Direct election was meant to make the Senate answer to the people instead.",
+   "prompt": "Explain ONE way the American approach to the postwar world in 1945 differed from its approach after World War I.",
+   "modelAnswer": "After World War I the Senate rejected the League of Nations and the United States stayed out of the new world organization. In 1945 the Senate approved the United Nations Charter by a wide margin, and the United States became a founding member with a permanent seat on the Security Council.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific political reform, such as the Seventeenth Amendment, the initiative, referendum, recall, or direct primary, and says how it changed politics.",
-     "notEarned": "Names a political reform without explaining how it changed politics."
+     "criterion": "Explains a difference between 1919 and 1945, such as rejecting the League versus joining the United Nations, with a specific contrast.",
+     "notEarned": "Naming one year alone, or describing the United Nations with no contrast to 1919."
     }
    ]
   }

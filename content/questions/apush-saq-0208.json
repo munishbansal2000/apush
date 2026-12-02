@@ -3,19 +3,18 @@
  "type": "saq",
  "unit": 7,
  "topics": [
-  "7.4"
+  "7.14"
  ],
- "lesson": "apush-u7-l2",
+ "lesson": "apush-u7-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "2.A",
-  "1.B"
+  "2.B",
+  "3.B"
  ],
  "themes": [
-  "PCE",
-  "SOC"
+  "WOR"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -23,69 +22,69 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 9",
-    "section": "Topic 7.4 The Progressives — Muckrakers and the Birth of Investigative Journalism"
+    "section": "Topic 7.14 Postwar Diplomacy"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 20",
-    "section": "Roots of Progressivism"
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 11",
-    "section": "The Progressive Era and World War I (1900-1920)"
+    "section": "New Deal and WWII (1934-1945)"
    }
   ],
   "primary_sources": [
-   "Theodore Roosevelt, 'The Man with the Muck-Rake' (1906)"
+   "Paraphrase of the Potsdam Declaration, July 26, 1945"
   ]
  },
- "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9",
  "stimulus": {
   "kind": "text",
-  "source_note": "Verbatim excerpt (abridged) from Theodore Roosevelt, 'The Man with the Muck-Rake,' April 14, 1906, public domain.",
-  "text": "The men with the muck-rakes are often indispensable to the well-being of society; but only if they know when to stop raking the muck, and to look upward... — Theodore Roosevelt, 'The Man with the Muck-Rake,' April 14, 1906 (abridged)"
+  "text": "The declaration called on Japan to surrender without conditions. It warned that refusal would bring swift and total ruin upon Japan. It promised that the Japanese people would not be enslaved or wiped out as a nation, but it said the military leaders who had led Japan into war would have to give up power for good. The Soviet Union had not signed the declaration. At the same conference, the United States and the Soviet Union disagreed over Germany: the Soviets took heavy reparations from their zone, while the Western Allies wanted Germany rebuilt enough to feed itself. Truman, who distrusted Stalin more than Roosevelt had, now spoke for the United States.",
+  "source_note": "After the Potsdam Declaration, July 26, 1945 (United States, Britain, and China)."
  },
  "stimulus_set": null,
+ "source": "original; stimulus is a paraphrase of the Potsdam Declaration, July 26, 1945",
  "saq_slot": 2,
  "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify the group Roosevelt calls 'the men with the muck-rakes.'",
-   "modelAnswer": "The 'men with the muck-rakes' were the muckrakers, the investigative journalists who exposed corruption and unsafe business practices in popular magazines. Roosevelt gave them the name in this 1906 speech, borrowing the image from Bunyan's Pilgrim's Progress. Writers like Upton Sinclair, Ida Tarbell, and Lincoln Steffens were the best-known examples.",
+   "prompt": "Identify the demand the Potsdam Declaration made of Japan.",
+   "modelAnswer": "The declaration demanded that Japan surrender unconditionally to the Allies. It offered no negotiated terms and warned that refusal would bring swift and total ruin.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Identifies the muckrakers as investigative journalists who exposed corruption or unsafe business practices.",
-     "notEarned": "Names a reform group without connecting it to investigative journalism or exposure."
+     "criterion": "Names the demand: unconditional surrender.",
+     "notEarned": "Naming a fact about the Potsdam Conference with no demand made of Japan."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain Roosevelt's attitude toward the muckrakers.",
-   "modelAnswer": "Roosevelt thought muckrakers were often indispensable because their exposés forced the country to face corruption and unsafe products. But he warned them to know when to stop raking the muck and look upward, meaning criticism should serve reform rather than become endless attack. He valued their work while warning that constant scandal-mongering could do more harm than good.",
+   "prompt": "Explain ONE reason the Allies issued the declaration before invading Japan.",
+   "modelAnswer": "The Allies hoped a clear demand for surrender might end the war without an invasion, which American planners feared would cost hundreds of thousands of lives. A public declaration also let Japan's leaders see the terms before the atomic bombs were used in August.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains that Roosevelt valued muckrakers' exposés but warned them against endless, indiscriminate attack.",
-     "notEarned": "Says only that Roosevelt liked or disliked muckrakers, without explaining the qualified attitude in the passage."
+     "criterion": "Explains a reason for issuing the declaration, such as avoiding a costly invasion or giving Japan a chance to surrender first.",
+     "notEarned": "Stating that the declaration demanded surrender, with no reason it was issued first."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way muckraking influenced Progressive reform.",
-   "modelAnswer": "Muckraking built public pressure that moved lawmakers to act. Upton Sinclair's The Jungle disgusted readers with its account of Chicago's packing plants, and the outcry helped Congress pass the Meat Inspection Act and the Pure Food and Drug Act in 1906. Without the exposés, the public would have had little reason to demand the laws.",
+   "prompt": "Explain ONE way the Potsdam Conference showed growing tension between the United States and the Soviet Union.",
+   "modelAnswer": "At Potsdam the leaders disagreed over Germany's future, with the Soviets taking heavy reparations from their zone while the Western Allies wanted Germany rebuilt enough to feed itself. The change of leaders also mattered: Truman, who distrusted Stalin more than Roosevelt had, now spoke for the United States.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains how a specific exposé built public pressure that led to a specific reform, such as the meat and food acts.",
-     "notEarned": "Names a muckraker or a law without explaining how the exposé led to the reform."
+     "criterion": "Explains a sign of tension at Potsdam, such as disagreement over Germany or reparations, or the change from Roosevelt to Truman.",
+     "notEarned": "Naming a Potsdam decision with no link to American-Soviet tension."
     }
    ]
   }

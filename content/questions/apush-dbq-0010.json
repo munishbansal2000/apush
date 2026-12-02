@@ -1,179 +1,195 @@
 {
  "id": "apush-dbq-0010",
- "type": "dbq",
- "unit": 3,
  "lesson": "apush-u3-l4",
- "status": "final",
+ "type": "dbq",
  "pool": "practice",
- "difficulty": 4,
+ "unit": 3,
  "topics": [
-  "3.7"
+  "3.8"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "PCE"
+  "PCE",
+  "NAT"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
+ "difficulty": 4,
  "stimulus_set": null,
- "source": "original; documents viewed before writing \u2014 all pre-1930 public-domain sources or tables drawn from public record.",
+ "source": "original; documents viewed before writing — all pre-1930 public-domain sources or tables drawn from public record.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.7 The Articles of Confederation, B. The Articles of Confederation and the Critical Period"
+    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, A. Compromise and the Framing of the Constitution"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.7 The Articles of Confederation, C. Organizing the Northwest Territory"
+    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, B. The Constitution and Slavery—Compromise and Postponement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 5",
+    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, C. Federalists, Anti-Federalists, and the Adoption of the Bill of Rights"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 11"
+    "chapter": "Chapter 11",
+    "section": "The Constitutional Convention"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "The Articles of Confederation"
+    "section": "A New Constitution"
    }
   ],
   "primary_sources": [
-   "Articles of Confederation, Articles III and VIII (1777)",
-   "Northwest Ordinance, Article VI (July 13, 1787)",
-   "George Washington to Henry Lee, Jr. (October 31, 1786)",
-   "Report of the Commissioners to Remedy Defects of the Federal Government (Annapolis, September 14, 1786)",
-   "C. Kendrick, Shays's forces fleeing troops at Springfield (c. 1902)"
+   "Virginia Plan (1787)",
+   "New Jersey Plan (1787)",
+   "Constitution of the United States, Article I, Section 2 and Preamble (1787)",
+   "George Washington to David Humphreys, October 22, 1786",
+   "Publius (James Madison), Federalist No. 10 (November 22, 1787)",
+   "Brutus, No. 1 (October 18, 1787)",
+   "George Heap, An East Prospect of the City of Philadelphia, engraved by Gerard Vandergucht (1755)"
   ]
  },
+ "status": "final",
  "totalPoints": 7,
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1777-1902. See documents."
+  "source_note": "Seven documents, 1755-1787. See documents."
  },
- "prompt": "Evaluate the extent to which the government under the Articles of Confederation was effective in addressing the challenges facing the United States in the period 1781-1789.",
+ "prompt": "Evaluate the extent to which the compromises of the Constitutional Convention shaped the government created by the Constitution in the period 1787–1789.",
  "documents": [
   {
    "n": 1,
-   "kind": "text",
-   "date": "November 1777",
-   "title": "Articles of Confederation, Article III",
-   "source": "Articles of Confederation, Article III, adopted by Congress November 15, 1777. Public domain.",
-   "sourcing": "The frame of government itself, written as the states broke from Britain and wary of any distant authority.",
-   "text": "\u201cThe said States hereby severally enter into a firm league of friendship with each other, for their common defence, the security of their Liberties, and their mutual and general welfare, binding themselves to assist each other, against all force offered to, or attacks made upon them, or any of them, on account of religion, sovereignty, trade, or any other pretence whatever.\u201d"
+   "kind": "table",
+   "date": "1787",
+   "title": "The Virginia Plan and the New Jersey Plan",
+   "source": "Table drawn from the plans debated at the Constitutional Convention, Philadelphia, summer 1787.",
+   "sourcing": "A table of the two rival plans for the legislature, showing what the Convention had to reconcile.",
+   "text": "|  | Virginia Plan | New Jersey Plan |\n|---|---|---|\n| Proposed by | James Madison, for Virginia | William Paterson, for New Jersey |\n| Houses of the legislature | Two | One |\n| Representation | By each state's population | One vote for each state |\n| National government | A new government with three branches and broad powers | Congress kept as it was, with added power to tax and regulate trade |"
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "November 1777",
-   "title": "Articles of Confederation, Article VIII",
-   "source": "Articles of Confederation, Article VIII, adopted by Congress November 15, 1777 (abridged). Public domain.",
-   "sourcing": "The revenue article of the same frame of government, showing how Congress was meant to pay for itself.",
-   "text": "\u201cAll charges of war, and all other expenses that shall be incurred for the common defense or general welfare, and allowed by the United States in Congress assembled, shall be defrayed out of a common treasury, which shall be supplied by the several States in proportion to the value of all land within each State. . . . The taxes for paying that proportion shall be laid and levied by the authority and direction of the legislatures of the several States within the time agreed upon by the United States in Congress assembled.\u201d"
+   "date": "September 17, 1787",
+   "title": "Constitution of the United States, Article I, Section 2",
+   "source": "Constitution of the United States, Article I, Section 2, signed September 17, 1787.",
+   "sourcing": "The Constitution's own words on representation, showing what the compromises produced.",
+   "text": "“Representatives and direct Taxes shall be apportioned among the several States which may be included within this Union, according to their respective Numbers, which shall be determined by adding to the whole Number of free Persons, including those bound to Service for a Term of Years, and excluding Indians not taxed, three fifths of all other Persons. . . . The Number of Representatives shall not exceed one for every thirty Thousand, but each State shall have at Least one Representative; and until such enumeration shall be made, the State of New Hampshire shall be entitled to chuse three, Massachusetts eight, Rhode Island and Providence Plantations one, Connecticut five, New York six, New Jersey four, Pennsylvania eight, Delaware one, Maryland six, Virginia ten, North Carolina five, South Carolina five, and Georgia three.”"
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "July 13, 1787",
-   "title": "Northwest Ordinance, Article VI",
-   "source": "Northwest Ordinance, Article VI, July 13, 1787. Public domain.",
-   "sourcing": "A law passed by the Confederation Congress itself, two months before the Constitution was signed.",
-   "text": "\u201cThere shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes, whereof the party shall have been duly convicted: Provided, always, That any person escaping into the same, from whom labor or service is lawfully claimed in any one of the original States, such fugitive may be lawfully reclaimed, and conveyed to the person claiming his or her labor or service as aforesaid.\u201d"
+   "date": "October 22, 1786",
+   "title": "George Washington to David Humphreys",
+   "source": "George Washington to David Humphreys, Mount Vernon, October 22, 1786.",
+   "sourcing": "A private letter from Washington, written as disorders in Massachusetts alarmed national leaders.",
+   "text": "“But for God's sake tell me what is the cause of all these commotions: do they proceed from licentiousness, British influence disseminated by the tories, or real grievances which admit of redress? . . . Commotions of this sort, like snow-balls, gather strength as they roll, if there is no opposition in the way to divide and crumble them. . . . I am mortified beyond expression that in the moment of our acknowledged independence we should by our conduct verify the predictions of our transatlantic foe, and render ourselves ridiculous and contemptible in the eyes of all Europe.”"
   },
   {
    "n": 4,
-   "kind": "image",
-   "date": "c. 1902",
-   "title": "Shays's forces fleeing troops at Springfield",
-   "source": "C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902. Public domain (pre-1930 publication).",
-   "sourcing": "An engraving made about a century after the event, picturing how the rebellion ended at Springfield in 1787.",
-   "figure": "u3/barrons-2027-ch05-07.jpg",
-   "text": "The engraving shows armed farmers fleeing through a village street in Springfield, Massachusetts, as uniformed troops with a cannon advance behind them. The farmers, many carrying muskets, run past bare winter trees and a white house."
+   "kind": "text",
+   "date": "November 22, 1787",
+   "title": "Publius (James Madison), Federalist No. 10",
+   "source": "Publius (James Madison), Federalist No. 10, New York Daily Advertiser, November 22, 1787.",
+   "sourcing": "A Federalist essay defending the new frame of government to New York readers during ratification.",
+   "text": "“Among the numerous advantages promised by a well constructed Union, none deserves to be more accurately developed than its tendency to break and control the violence of faction. . . . Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens.”"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "October 31, 1786",
-   "title": "George Washington on the tumults in Massachusetts",
-   "source": "George Washington to Henry Lee, Jr., Mount Vernon, October 31, 1786. Public domain.",
-   "sourcing": "A private letter from the most respected American, written at the height of Shays's Rebellion to a member of Congress.",
-   "text": "\u201cYou talk, my good Sir, of employing influence to appease the present tumults in Massachusetts. I know not where that influence is to be found, or, if attainable, that it would be a proper remedy for the disorders. Influence is no government. Let us have one by which our lives, liberties, and properties will be secured, or let us know the worst at once.\u201d"
+   "date": "October 18, 1787",
+   "title": "Brutus, No. 1",
+   "source": "Brutus, No. 1, New-York Journal, October 18, 1787.",
+   "sourcing": "An Anti-Federalist essay warning that a free republic cannot stretch across so large a country.",
+   "text": "“If respect is to be paid to the opinion of the greatest and wisest men who have ever thought or wrote on the science of government, we shall be constrained to conclude, that a free republic cannot succeed over a country of such immense extent, containing such a number of inhabitants, and these increasing in such rapid progression as that of the whole United States. . . . These are some of the reasons by which it appears that a free republic cannot long subsist over a country of the great extent of these states. If then this new constitution is calculated to consolidate the thirteen states into one, as it evidently is, it ought not to be adopted.”"
   },
   {
    "n": 6,
-   "kind": "text",
-   "date": "September 14, 1786",
-   "title": "Report of the Annapolis Convention",
-   "source": "Report of the Commissioners to Remedy Defects of the Federal Government, Annapolis, September 14, 1786 (abridged). Public domain.",
-   "sourcing": "The report of commissioners from five states who met to discuss trade and found they could not act.",
-   "text": "\u201cYour Commissioners did not conceive it advisable to proceed on the business of their mission, under the Circumstance of so partial and defective a representation. . . . Your Commissioners, with the most respectful deference, beg leave to suggest their unanimous conviction, that it may essentially tend to advance the interests of the union, if the States . . . would themselves concur, and use their endeavours to procure the concurrence of the other States, in the appointment of Commissioners, to meet at Philadelphia on the second Monday in May next, to take into consideration the situation of the United States, to devise such further provisions as shall appear to them necessary to render the constitution of the Federal Government adequate to the exigencies of the Union.\u201d"
+   "kind": "image",
+   "date": "1755",
+   "title": "An East Prospect of the City of Philadelphia",
+   "source": "George Heap, An East Prospect of the City of Philadelphia, engraved by Gerard Vandergucht, 1755.",
+   "sourcing": "A view of Philadelphia from the Jersey shore, with the State House at lower right, where the Convention met in 1787.",
+   "figure": "u3/philadelphia-east-prospect-1755.jpg",
+   "text": "The engraving shows Philadelphia from across the Delaware River, with ships on the water and the city behind them. Below the view sits a plan of the city, and at lower right a drawing of the State House, the building where the Constitutional Convention met in the summer of 1787."
   },
   {
    "n": 7,
-   "kind": "table",
-   "date": "1781-1787",
-   "title": "Western land cessions to the national government",
-   "source": "Table compiled from the Journals of the Continental Congress: New York, March 1, 1781; Virginia, March 1, 1784; Massachusetts, April 19, 1785; Connecticut, September 13-14, 1786; South Carolina, August 9, 1787. Public domain.",
-   "sourcing": "A table drawn from the Journals of the Continental Congress, recording each state's cession of its western claims.",
-   "text": "| State | Date of cession |\n|---|---|\n| New York | March 1, 1781 |\n| Virginia | March 1, 1784 |\n| Massachusetts | April 19, 1785 |\n| Connecticut | September 13-14, 1786 |\n| South Carolina | August 9, 1787 |"
+   "kind": "text",
+   "date": "September 17, 1787",
+   "title": "Preamble to the Constitution",
+   "source": "Constitution of the United States, Preamble, signed September 17, 1787.",
+   "sourcing": "The opening words of the finished Constitution, stating whose authority it rests on.",
+   "text": "“We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.”"
   }
  ],
  "figures": [
   {
-   "id": "fig-apush-dbq-0010",
-   "file": "u3/barrons-2027-ch05-07.jpg",
-   "caption": "Shays's forces fleeing troops at Springfield, C. Kendrick, c. 1902",
-   "alt": "Engraving of armed farmers fleeing through a Springfield street as uniformed troops with a cannon advance behind them",
+   "id": "fig-apush-dbq-0012",
+   "file": "u3/philadelphia-east-prospect-1755.jpg",
+   "caption": "George Heap, An East Prospect of the City of Philadelphia, engraved by Gerard Vandergucht, 1755",
+   "alt": "Panoramic view of Philadelphia from across the Delaware River, with a plan of the city below and the State House drawn at lower right",
    "license": "Public domain",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Shays_forces_flee_Continental_troops%2C_Springfield.jpg"
+   "source_url": "https://commons.wikimedia.org/wiki/File:An_East_Prospect_of_the_City_of_Philadelphia.jpg"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the government under the Articles was effective in addressing the challenges of 1781-1789, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Convention's compromises shaped the government created by the Constitution, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The Constitutional Convention's compromises shaped the government created in 1787 to a great extent, because bargaining over representation, slavery, and national authority fixed the legislature's structure, the counting of enslaved people, and the claim that power came from the people, while the same bargains postponed slavery's future and provoked Anti-Federalist opposition that made a promised bill of rights necessary for ratification."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the war for independence and its debts, the fear of distant authority after British rule, or the writing of new state constitutions.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the weaknesses of the Articles of Confederation, Shays's Rebellion, or the fear of distant authority after British rule.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Articles of Confederation had left Congress unable to tax reliably, raise troops, or suppress disorders such as Shays's Rebellion, convincing many leaders that the Union was dissolving into rival states. At the same time, Americans who had just fought British central power feared a distant national government. Philadelphia delegates therefore had to create authority strong enough to govern without recreating the tyranny independence had rejected, and every major provision required a bargain."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about how effective the Articles government was.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about how the compromises shaped the government.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, the table contrasting Madison's Virginia Plan for population-based representation with Paterson's New Jersey Plan for equal state votes, supports the claim that compromise was unavoidable because large and small states began from opposite principles. Document 2's Article I apportioning representatives by free persons plus three fifths of all other persons, with Virginia at ten seats and Delaware at one, shows bargaining written into law. Document 7's Preamble ordaining the Constitution as We the People shows the settlement claiming popular authority."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both effectiveness and failure.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both what the compromises built and what they left unresolved.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's rival Virginia and New Jersey plans show representation requiring compromise; Document 2's three-fifths apportionment giving Virginia ten representatives and Delaware one shows slavery and population settled together; Document 3's Washington fearing commotions gathering like snowballs shows disorder pushing delegates toward stronger government; Document 4's Madison arguing an extended sphere breaks faction shows the settlement defended in ratification; Document 5's Brutus warning a free republic cannot survive immense extent shows it attacked as consolidation; Document 7's We the People preamble shows authority relocated to the people."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the failure of Robert Morris's 5 percent impost, Britain keeping its western forts, Spain closing the Mississippi to American trade, or the Land Ordinance of 1785.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the twenty-year protection of the slave trade, the Great Compromise's Senate, or the promise of a bill of rights during ratification.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The Constitution barred Congress from prohibiting the importation of enslaved people before 1808, protecting the international slave trade for twenty years as the price of Deep South support. The clause proves compromise shaped the new government by limiting its power over slavery at the moment of creation, buying union in 1787 by postponing a confrontation that would return with greater force once the protected trade and slavery itself expanded westward."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington's private alarm, the Annapolis report's call for a new convention, or the Kendrick engraving as a later picture of the rebellion.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington's private alarm, the Federalist essay written to win New York, or the 1755 engraving as a view of the Convention's city.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Madison wrote Federalist No. 10 for New York readers during ratification, Document 4's argument that extending the sphere controls faction is useful for showing how the compromises were justified publicly, though it does not record bargaining inside the Convention. Because Brutus answered that same audience as an Anti-Federalist, Document 5's warning against consolidation over an immense country is useful for showing why the settlement remained contested, proving ratification depended on winning an argument about scale and liberty."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by challenge, showing where the Articles government succeeded with western lands and where it failed with money, order, and trade.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing that the compromises built a workable government while postponing the hardest question, slavery, or that the same compromises drew Anti-Federalist fire.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The compromises were simultaneously a creation and a postponement, because they built a legislature, executive, and judiciary capable of governing while counting enslaved people for southern representation and shielding slavery from immediate national interference. Madison could present size as liberty’s safeguard while Brutus presented the same size as liberty's grave, so the government survived not because bargaining ended disagreement but because it institutionalized disagreement inside a stronger Union."
   }
  ],
- "modelOutline": "Thesis: The government under the Articles was effective at only one of its great challenges: it organized the western lands, but it failed at money, order, and trade, so its effectiveness was narrow and its failures forced its replacement.\nContext: The United States came out of the war for independence in debt and wary of distant authority. The Articles were written to keep power close to home, with a league of sovereign states and no power to tax.\nEvidence of failure: Document 2 shows the revenue system depended on the states, and the states paid late or not at all. Document 5 shows Washington calling influence no government during Shays's Rebellion. Document 4 shows the rebellion put down by force outside Congress's power. Document 6 shows reformers at Annapolis unable to act on trade and calling for a new convention.\nEvidence of effectiveness: Document 7 shows the states ceding their western claims to create a national domain. Document 3 shows the Northwest Ordinance banning slavery north of the Ohio and setting a path to statehood. Document 1 shows the league the states agreed to, which held them together through the war.\nBeyond the documents: Robert Morris's 5 percent impost failed because amendments needed all thirteen states, and Britain kept its western forts while Spain closed the Mississippi to American trade.\nComplexity: The Articles succeeded exactly where the states agreed to give up something, the western lands, and failed everywhere the government needed to act on its own, with money, troops, and trade."
+ "modelOutline": "Thesis: The Convention's compromises shaped the new government to a great extent, because they fixed its structure, its representation, and its treatment of slavery, though they also left the hardest questions open and drew the opposition that forced the Bill of Rights.\nContext: The Articles had left Congress unable to tax, raise troops, or stop disorders, and Washington's letters show national leaders alarmed that the Union was verging on anarchy. Document 6 shows Philadelphia from across the Delaware, with the State House at lower right where the Convention met in 1787.\nStructure: Document 1 shows the two rival plans for the legislature. The Great Compromise settled them with a House by population and a Senate of two per state, and Document 2 shows that settlement written into Article I, Section 2, with Virginia at ten seats and Delaware at one.\nSlavery: Document 2 shows the three-fifths rule counting enslaved people for representation, a bargain that gave the South seats for people who could not vote.\nThe argument for the result: Document 4 shows Madison defending the extended republic as a cure for faction. Document 7 shows the new frame resting its authority on We the People rather than on the states.\nThe argument against: Document 5 shows Brutus warning that a free republic cannot stretch across so large a country and that consolidation would follow.\nSourcing: Document 4 is Madison's Federalist No. 10, written after the Convention to defend the new frame to New York readers during ratification, so it shows how the compromises had to be justified in public theory, especially on faction. Document 5 is Brutus, an Anti-Federalist essay warning the same audience that a free republic could not stretch across so large a country. Neither records the Convention's bargaining directly; together they prove the settlement survived only by winning a public argument about scale and liberty.\nBeyond the documents: The twenty-year protection of the slave trade and the promise of a bill of rights during ratification were further bargains that shaped the government.\nComplexity: The compromises made a government strong enough to work, but they bought southern support with slavery's protection and bought ratification with a promised bill of rights, so the settlement was both a creation and a postponement."
 }

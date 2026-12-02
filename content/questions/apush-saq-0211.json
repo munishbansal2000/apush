@@ -1,90 +1,89 @@
 {
  "id": "apush-saq-0211",
  "type": "saq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.5"
+  "8.1"
  ],
- "lesson": "apush-u7-l2",
+ "lesson": "apush-u8-l1",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
+ "saq_slot": 1,
+ "totalPoints": 3,
  "skills": [
   "1.B",
-  "2.A"
+  "5.A"
  ],
  "themes": [
-  "WOR"
+  "WOR",
+  "SOC"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.5 World War I: Military and Diplomacy"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.1 Contextualizing Period 8"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.4 The Economy After 1945"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 21",
-    "section": "United States and World War I (1914-1921)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "The Progressive Era and World War I (1900-1920)"
+    "chapter": "Chapter 26",
+    "section": "Prosperity and Anxiety: The 1950s"
    }
   ],
-  "primary_sources": [
-   "Woodrow Wilson, War Message to Congress, April 2, 1917"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus quoted verbatim from Woodrow Wilson, War Message to Congress, April 2, 1917",
  "stimulus": {
   "kind": "text",
-  "source_note": "Verbatim excerpts from Woodrow Wilson, War Message to Congress, April 2, 1917 (public domain).",
-  "text": "President Woodrow Wilson, War Message to Congress, April 2, 1917 (verbatim excerpts):\n\n\"The present German submarine warfare against commerce is a warfare against mankind. It is a war against all nations.\"\n\n. . .\n\n\"With a profound sense of the solemn and even tragical character of the step I am taking and of the grave responsibilities which it involves, but in unhesitating obedience to what I deem my constitutional duty, I advise that the Congress declare the recent course of the Imperial German Government to be in fact nothing less than war against the Government and people of the United States...\""
+  "source_note": "America after World War II: power abroad, change at home",
+  "text": "After World War II, the United States stood as the world's strongest power, with its cities untouched by war and its factories turning out goods for a world that needed rebuilding. At home, sixteen million veterans returned, the GI Bill sent millions to college and into new homes, and birthrates rose sharply in the baby boom. Abroad, the wartime alliance with the Soviet Union broke apart, and the United States took the lead in containing communism through aid, alliances, and the new United Nations.\n\nYet the postwar order left old patterns standing. African Americans continued to move from the rural South to northern and western cities, seeking work and a fuller share of American life, and they met segregation in housing and schools. Women who had worked in wartime factories were pressed back toward housework and suburban family life."
  },
  "stimulus_set": null,
- "saq_slot": 2,
- "totalPoints": 3,
+ "source": "original; stimulus is an original secondary passage written for this question",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one reason Wilson gives for asking Congress to declare war on Germany.",
-   "modelAnswer": "Wilson says German submarine warfare is a warfare against mankind and a war against all nations. He presents the submarine campaign as an attack not only on the United States but on the rights of all neutral nations. That claim turns a German campaign at sea into a cause for war.",
+   "prompt": "Identify one way the United States took a leading role in the world after World War II.",
+   "modelAnswer": "The United States led the containment of communism by giving aid to rebuild friendly nations, as it did through the Marshall Plan in Western Europe. It also helped build lasting alliances such as NATO and took a leading place in the new United Nations.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a reason Wilson gives in the passage, such as submarine warfare against mankind and all nations, or Germany's course amounting to war against the United States.",
-     "notEarned": "A reason Wilson does not give in the passage, such as a wish for colonies or revenge for a single sinking."
+     "criterion": "Earns the point for identifying one leading world role from the passage, such as Marshall Plan aid, building alliances such as NATO, or leading in the United Nations.",
+     "notEarned": "Naming a domestic change instead of a world role, or a vague answer with no role identified, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how German submarine warfare changed the relationship between the United States and Germany.",
-   "modelAnswer": "Submarine warfare ended the pledges of restraint Germany had made after the Lusitania, Arabic, and Sussex sinkings. When Germany resumed unrestricted submarine warfare in January 1917, Wilson broke off diplomatic relations and then asked Congress for war. The campaign moved the two countries from tense neutrality to open war in a few months.",
+   "prompt": "Explain one way returning veterans changed American life at home after the war.",
+   "modelAnswer": "Millions of veterans used the GI Bill to attend college and buy homes, which widened the middle class and filled new suburbs. Their marriages also helped start the baby boom, as birthrates rose sharply from 1946 into the early 1960s.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains how submarine warfare changed the relationship, such as ending the pledges of restraint, breaking off diplomatic relations, or moving the countries from neutrality to war.",
-     "notEarned": "Names a sinking without explaining how it changed the relationship between the two countries."
+     "criterion": "Earns the point for explaining one home-front change caused by returning veterans, such as GI Bill college or home buying, suburban growth, or the baby boom.",
+     "notEarned": "Restating that veterans came home, with no change explained, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one additional factor, besides submarine warfare, that pushed the United States toward war in 1917.",
-   "modelAnswer": "One additional factor was the Zimmermann telegram, in which Germany offered Mexico help to reconquer Texas, New Mexico, and Arizona if Mexico attacked the United States. British intelligence intercepted the telegram and gave it to Washington, and American newspapers printed it in early 1917. The offer made many Americans see Germany as a direct threat to American territory.",
+   "prompt": "Explain one continuity in American life from the prewar years into the postwar period.",
+   "modelAnswer": "Racial segregation continued after the war, even as the United States claimed to lead the free world. African Americans still faced barred neighborhoods and segregated schools, and the migration north did not end discrimination.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a distinct additional factor, such as the Zimmermann telegram, economic ties to the Allies, or the fall of the Russian czar making the Allies look like the democratic side.",
-     "notEarned": "Repeats submarine warfare, or names a factor without explaining how it pushed the United States toward war."
+     "criterion": "Earns the point for explaining one continuity, such as segregation in housing or schools continuing, or the limits placed on women's roles.",
+     "notEarned": "Naming a change instead of a continuity, or giving a continuity with no explanation, does not earn the point."
     }
    ]
   }

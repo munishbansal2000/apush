@@ -67,13 +67,13 @@ grounding:
   - Nixon, address to the nation, November 3, 1969
   - War Powers Resolution, November 7, 1973
 questions:
-- apush-dbq-0091
-- apush-dbq-0092
-- apush-dbq-0093
-- apush-dbq-0094
-- apush-leq-0082
-- apush-leq-0083
-- apush-leq-0084
+- apush-dbq-0082
+- apush-dbq-0100
+- apush-dbq-0083
+- apush-dbq-0084
+- apush-leq-0075
+- apush-leq-0076
+- apush-leq-0077
 - apush-mcq-2592
 - apush-mcq-2593
 - apush-mcq-2594
@@ -168,13 +168,13 @@ questions:
 - apush-mcq-2848
 - apush-mcq-2849
 - apush-mcq-2850
-- apush-saq-0248
-- apush-saq-0249
-- apush-saq-0250
-- apush-saq-0251
-- apush-saq-0252
-- apush-saq-0253
-- apush-saq-0254
+- apush-saq-0223
+- apush-saq-0224
+- apush-saq-0225
+- apush-saq-0296
+- apush-saq-0226
+- apush-saq-0227
+- apush-saq-0228
 status: final
 ---
 By 1960 the United States had spent fifteen years containing communism, and the next fifteen would test that policy harder than the first. The tests came in Vietnam, where a war grew beyond control, and at home, where President Johnson tried to build a Great Society while fighting that war. This lesson answers how America became a world power, why Vietnam broke its confidence, and what the Great Society built.
@@ -186,7 +186,7 @@ The United States became a world power by taking on duties it had always refused
 Korea showed the limits of that power. The photograph shows American Marines in the snow during the winter fighting, resting beside a jeep on a snowy road. The war was fought under the United Nations flag, and President Truman called it a police action, not a war. When General MacArthur pressed to widen the fighting into China, Truman removed him from command in April 1951. The war ended in July 1953 with an armistice, not a peace treaty, and the two Koreas remain divided.
 
 ![Marines resting in snow beside a jeep](u8/pr25e-ch12-q06.jpg)
-Figure 1: American Marines in the snow during the Korean War. Public domain (U.S. Marine Corps photograph).
+Figure 1: American Marines in the snow during the Korean War. (U.S. Marine Corps photograph).
 
 Korea taught three lessons that stayed with American leaders. First, the United States would fight to hold the line, but it would not risk a wider war with China or the Soviet Union. Second, presidents could send troops without asking Congress for a declaration of war. Third, a limited war could still cost more than fifty thousand American lives and end in a stalemate. Each of these lessons would matter again in Vietnam.
 
@@ -215,7 +215,7 @@ The war had no front lines. Communist forces fought as guerrillas, hiding among 
 In January 1968, Communist forces struck cities across South Vietnam in the **Tet Offensive**, attacking during the lunar new year holiday. The photograph shows Cholon, the Chinese district of Saigon, after the fighting: burned-out buildings and civilians picking through the rubble. American and South Vietnamese forces won the battles, but the scale of the attack shocked Americans at home, who had been told the enemy was beaten.
 
 ![Burned-out buildings and civilians in Cholon, 1968](u8/5s24-ch27-mcq-02.jpg)
-Figure 2: Cholon, Saigon, after the Tet Offensive, 1968. Public domain (U.S. Army photograph).
+Figure 2: Cholon, Saigon, after the Tet Offensive, 1968. (U.S. Army photograph).
 
 Tet turned American opinion against the war. In March 1968, President Johnson announced he would not seek reelection, and peace talks began in Paris. News of the My Lai massacre, where American soldiers killed hundreds of unarmed villagers in March 1968, deepened the anger. The antiwar movement grew on campuses and in the streets, and in 1971 the Pentagon Papers showed that the government had misled the public about the war for years.
 
@@ -230,7 +230,7 @@ While the war grew, Johnson promised a second front at home. At the University o
 The **Great Society** reached into health care and schools. In July 1965, Johnson signed **Medicare** and **Medicaid** into law, with former President Truman at his side as the first Medicare beneficiary. By July 1, 1966, more than 19 million older Americans had enrolled in Medicare. The Elementary and Secondary Education Act sent federal money to poor school districts for the first time.
 
 ![Johnson signing Medicare with Truman beside him, 1965](u8/pr25e-test1-q52.jpg)
-Figure 3: Johnson signs Medicare into law, July 30, 1965. Public domain (U.S. government photograph).
+Figure 3: Johnson signs Medicare into law, July 30, 1965. (U.S. government photograph).
 
 The Great Society also changed who could come to America. The Immigration Act of 1965 ended the national-origins quotas that had favored northern Europe since the 1920s, setting caps of 170,000 immigrants a year from the Eastern Hemisphere and 120,000 from the Western Hemisphere. The authors expected little change, but it opened the country to Asia, Africa, and Latin America, and the population grew more diverse.
 
@@ -238,13 +238,13 @@ Poverty fell while the money flowed: the poverty rate dropped from 22.4 percent 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0248 (Topic 8.7)
+### Worked item 1 — apush-saq-0223 (Topic 8.7)
 
-The stimulus is a short secondary passage on the Marshall Plan.
+Read this passage on the Marshall Plan:
 
 > After World War II, much of Western Europe lay in ruins, with factories idle, farms broken, and people short of food and fuel. American leaders feared that hunger and unemployment would push voters toward Communist parties, especially in France and Italy. The Marshall Plan, passed by Congress in 1948, sent about 13 billion dollars of American food, fuel, machinery, and loans to sixteen Western European countries over four years. The aid helped factories reopen and trade revive, and the countries that received it stayed outside the Soviet orbit.
 
-Source: Original secondary passage written for this question; facts from the grounding books.
+Source: Summary account of the Marshall Plan.
 
 a. Identify one aim of the Marshall Plan stated or implied in the passage.
 
@@ -260,13 +260,13 @@ Model answer: The Marshall Plan made the United States the economic anchor of We
 
 How to think about it: part a asks what the Marshall Plan did, so name the aid to rebuild Western Europe. Part b asks why the United States offered it, so use the fear that poverty would feed communism. Part c asks how the plan served containment, so connect recovery to resistance.
 
-### Worked item 2 — apush-saq-0251 (Topic 8.8)
+### Worked item 2 — apush-saq-0296 (Topic 8.8)
 
 The stimulus is a paraphrase of Ho Chi Minh's Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945.
 
 > Paraphrase of Ho Chi Minh, Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945. Ho opens by quoting the American Declaration of Independence: "All men are created equal." He says the Vietnamese people have fought the French for decades to win that equality and freedom. He declares that Vietnam is now free and independent, and that the Vietnamese people are determined to defend that independence against any attempt to take it away.
 
-Source: Paraphrase of Ho Chi Minh, Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945. The quoted words "All men are created equal" are from the United States Declaration of Independence, 1776, public domain.
+Source: Paraphrase of Ho Chi Minh, Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945. The quoted words "All men are created equal" are from the United States Declaration of Independence, 1776.
 
 a. Identify one claim Ho Chi Minh makes in the passage.
 
@@ -282,13 +282,13 @@ Model answer: The United States saw Ho as a Communist, and its policy of contain
 
 How to think about it: part a asks for one claim Ho makes, so name his claim that Vietnam is now free and independent. Part b asks why he quoted the American Declaration, so use his claim to the same rights and his appeal to American ideals. Part c asks why the United States later opposed him anyway, so use the Cold War lens that read him as a Communist first.
 
-### Worked item 3 — apush-saq-0253 (Topic 8.9)
+### Worked item 3 — apush-saq-0227 (Topic 8.9)
 
-The stimulus is a short secondary passage on the Great Society programs of 1965 and 1966.
+Read this passage on the Great Society programs of 1965 and 1966:
 
 > The laws passed in 1965 and 1966 were the most sweeping change to the federal government since the New Deal. Medicare and Medicaid gave health coverage to older Americans and to the poor. Federal aid reached schools in poor areas, and Head Start prepared disadvantaged preschool children for school. The poverty rate fell from 19.0 percent in 1964 to 12.1 percent in 1969. Yet poverty did not end, and critics said the programs cost too much and made people dependent on government.
 
-Source: Original secondary passage written for this question; facts from the grounding books.
+Source: Summary account of the Great Society programs of 1965 and 1966.
 
 a. Identify one Great Society program described in the passage.
 

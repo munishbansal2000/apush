@@ -43,7 +43,7 @@
  "source": "original; stimulus Paraphrase of Executive Order 9981, July 26, 1948 (National Archives); Truman's Committee on Civil Rights reported in 1947.",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of Executive Order 9981, July 26, 1948 (National Archives); Truman's Committee on Civil Rights reported in 1947.",
+  "source_note": "Executive Order 9981, July 26, 1948 (National Archives); Truman's Committee on Civil Rights reported in 1947.",
   "text": "Paraphrase of Executive Order 9981, signed by President Harry S. Truman on July 26, 1948. The order declared that there should be equality of treatment and opportunity for all persons in the armed forces, without regard to race, color, religion, or national origin. It said the policy should take effect as rapidly as possible, and it created a committee to study service rules and recommend changes. Truman acted after Congress refused to pass the civil rights laws his Committee on Civil Rights had recommended in 1947."
  },
  "stimulus_set": "truman-eo-9981-1948",
@@ -52,12 +52,12 @@
   {
    "key": "A",
    "text": "Congress passed a new desegregation law for the armed forces in 1950",
-   "misconception": "Background from the books: Congress passed no new desegregation law in 1950."
+   "misconception": "Invents a 1950 congressional desegregation law."
   },
   {
    "key": "B",
-   "text": "The Supreme Court ordered the Army to integrate its combat units in 1951",
-   "misconception": "Background from the books: no Supreme Court order told the Army to integrate in 1951."
+   "text": "The Supreme Court ordered the Army to integrate combat units in 1951",
+   "misconception": "Invents a 1951 Supreme Court integration order."
   },
   {
    "key": "C",
@@ -66,15 +66,15 @@
   {
    "key": "D",
    "text": "Southern governors asked the Army to integrate its units at once",
-   "misconception": "Background from the books: Southern governors opposed desegregation, so they did not ask for it."
+   "misconception": "Requests integration governors opposed instead."
   }
  ],
  "answerKey": "C",
  "rationales": {
-  "A": "Background from the books: Congress passed no new desegregation law in 1950.",
-  "B": "Background from the books: no Supreme Court order told the Army to integrate in 1951.",
-  "C": "Background from the books: wartime need for soldiers pushed the Army to place Black soldiers in integrated units, and by the war's end the military was nearly all integrated.",
-  "D": "Background from the books: Southern governors opposed desegregation, so they did not ask the Army to integrate.",
-  "general": "1. Background from the books: the order set the policy in 1948, but the services moved slowly at first.\n2. A war changes that pace, because an army at war needs every soldier it can use.\n3. Background from the books: during the Korean War the Army began using Black soldiers in integrated units, and by the war's end nearly all of the military was integrated.\n4. Need, not a new law or court order, drove the fastest change.\nRemember: wartime need often finishes a reform that a peacetime order only starts."
+  "A": "Congress passed no new desegregation law in 1950.",
+  "B": "No Supreme Court order told the Army to integrate in 1951.",
+  "C": "Wartime need for soldiers pushed the Army to place Black soldiers in integrated units, and by the war's end the military was nearly all integrated.",
+  "D": "Southern governors opposed desegregation, so they did not ask the Army to integrate.",
+  "general": "1. The order set the policy in 1948, but the services moved slowly at first.\n2. A war changes that pace, because an army at war needs every soldier it can use.\n3. During the Korean War the Army began using Black soldiers in integrated units, and by the war's end nearly all of the military was integrated.\n4. Need, not a new law or court order, drove the fastest change.\nRemember: wartime need often finishes a reform that a peacetime order only starts."
  }
 }

@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Figures from the United States census of 1860 and Historical Statistics of the United States. Rounded figures.",
+  "source_note": "Free states and slave states in 1860: population, railroad miles, and cotton. Figures: United States census of 1860 and Historical Statistics of the United States. Figures are rounded.",
   "text": "| | Free states | Slave states |\n| Total population, 1860 | about 19 million | about 12 million |\n| Railroad miles, 1860 | about 22,000 | about 9,000 |\n| Cotton bales grown, 1860 | almost none | about 4.9 million |"
  },
  "stimulus_set": "two-sections-1860-table",
@@ -50,18 +50,18 @@
  "options": [
   {
    "key": "A",
-   "text": "Cotton bales grown.",
-   "misconception": "The table gives cotton to the slave states, about 4.9 million bales, and almost none to the free states."
+   "text": "Cotton bales grown there.",
+   "misconception": "Credits Northern states with Southern cotton production."
   },
   {
    "key": "B",
    "text": "Enslaved people.",
-   "misconception": "Background from the books: nearly 4 million enslaved people lived in the slave states in 1860; the free states held almost none."
+   "misconception": "Places the enslaved population in states that had abolished slavery."
   },
   {
    "key": "C",
-   "text": "Land devoted to plantation agriculture.",
-   "misconception": "The table shows cotton, the plantation crop, grown in the slave states; the free states lead in people and railroads, not plantations."
+   "text": "Plantation agriculture land.",
+   "misconception": "Assigns plantation acreage leadership to free states."
   },
   {
    "key": "D",
@@ -70,7 +70,7 @@
  ],
  "rationales": {
   "A": "The table gives cotton to the slave states, about 4.9 million bales, and almost none to the free states.",
-  "B": "Background from the books: nearly 4 million enslaved people lived in the slave states in 1860; the free states held almost none.",
+  "B": "Nearly 4 million enslaved people lived in the slave states in 1860; the free states held almost none.",
   "C": "The table shows cotton, the plantation crop, grown in the slave states; the free states lead in people and railroads, not plantations.",
   "D": "The free states lead on both rows the table counts for them: about 19 million people to 12 million, and about 22,000 railroad miles to 9,000.",
   "general": "1. Read each row across: people, railroads, cotton.\n2. Mark the winner in each row: free states take the first two, slave states take cotton.\n3. Answer from the table, not from memory: people and railroads are the free states’ lead, and cotton is the slave states’.\n4. Check the numbers once more: 19 million against 12 million, and 22,000 miles against 9,000.\nRemember: a two-column table answers by rows; read across before you decide."

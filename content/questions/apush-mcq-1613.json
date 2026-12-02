@@ -20,13 +20,13 @@
  "options": [
   {
    "key": "A",
-   "misconception": "The table shows mileage rising by about three-quarters between 1870 and 1880; building slowed but continued.",
-   "text": "Railroad building stopped after the Panic of 1873"
+   "misconception": "Reads a slowdown in building as a permanent stop.",
+   "text": "Railroad building stopped after the Panic of 1873 for good in America and never resumed again"
   },
   {
    "key": "B",
-   "misconception": "Background: the table counts the national network, and the transcontinental lines carried rails deep into the West.",
-   "text": "Railroads grew only in the eastern states"
+   "misconception": "Confines a national network to the East.",
+   "text": "Railroads grew only in the eastern states and their cities"
   },
   {
    "key": "C",
@@ -34,17 +34,17 @@
   },
   {
    "key": "D",
-   "misconception": "No such ban existed; wagons, ships, and canals continued, while railroads won on speed and cost.",
-   "text": "Railroad mileage grew because the government banned all other forms of transport"
+   "misconception": "Invents a transport ban railroads never needed.",
+   "text": "Railroad mileage grew because the government banned all other forms of transport in the nation"
   }
  ],
  "pool": "test",
  "rationales": {
   "A": "The table shows mileage rising by about three-quarters between 1870 and 1880. Building slowed after the Panic of 1873 but did not stop.",
-  "B": "Background: the table counts the whole national network, and the transcontinental lines carried rails deep into the West.",
-  "C": "Background: mileage rose from about 35,000 to over 193,000 miles while steel, coal, and factory output soared. The rails carried wheat, cattle, ore, and goods between every part of the country, binding them into one market.",
-  "D": "Background: no such ban existed. Wagons, ships, and canals kept running; railroads won because they were faster and cheaper.",
-  "general": "Let the numbers tell the story: a network that grows more than fivefold is not a side detail.\n1. Measure the growth. Mileage rises from about 35,000 in 1865 to over 193,000 by 1900.\n2. Ask what rode on those rails. Background: wheat and cattle, ore and goods, from every part of the country.\n3. Name the conclusion. Railroads were the backbone of industrial growth, joining farms, mines, and factories into one market.\nRemember: when one number grows more than fivefold, look for the system it carries."
+  "B": "The table counts the whole national network, and the transcontinental lines carried rails deep into the West.",
+  "C": "Mileage rose from about 35,000 to over 193,000 miles while steel, coal, and factory output soared. The rails carried wheat, cattle, ore, and goods between every part of the country, binding them into one market.",
+  "D": "No such ban existed. Wagons, ships, and canals kept running; railroads won because they were faster and cheaper.",
+  "general": "Let the numbers tell the story: a network that grows more than fivefold is not a side detail.\n1. Measure the growth. Mileage rises from about 35,000 in 1865 to over 193,000 by 1900.\n2. Ask what rode on those rails. Wheat and cattle, ore and goods, from every part of the country.\n3. Name the conclusion. Railroads were the backbone of industrial growth, joining farms, mines, and factories into one market.\nRemember: when one number grows more than fivefold, look for the system it carries."
  },
  "reasoning": "causation",
  "skills": [

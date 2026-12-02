@@ -91,10 +91,10 @@ questions:
   - apush-mcq-0855
   - apush-mcq-0856
   - apush-mcq-0857
-  - apush-saq-0106
-  - apush-saq-0107
-  - apush-dbq-0020
-  - apush-leq-0035
+  - apush-saq-0096
+  - apush-saq-0097
+  - apush-dbq-0018
+  - apush-leq-0032
   - apush-mcq-0858
   - apush-mcq-0859
   - apush-mcq-0860
@@ -127,10 +127,10 @@ questions:
   - apush-mcq-0887
   - apush-mcq-0888
   - apush-mcq-0889
-  - apush-saq-0108
-  - apush-saq-0109
-  - apush-dbq-0021
-  - apush-leq-0036
+  - apush-saq-0098
+  - apush-saq-0099
+  - apush-dbq-0019
+  - apush-leq-0033
 status: final
 ---
 
@@ -154,7 +154,7 @@ The plan was not new. Alexander Hamilton had proposed most of it in the 1790s �
 Look at the canal in the picture below. The Erie Canal joined the Great Lakes to New York City when it opened in 1825, and it made western grain cheap to ship east. But New York State built it, not Congress.
 
 ![View on the Erie Canal, published 1832](u4/pr25e-ch08-q10.jpg)
-Figure 1: View on the Erie Canal, published 1832. A canal boat on the waterway that tied the Midwest to New York City. Public domain.
+Figure 1: View on the Erie Canal, published 1832. A canal boat on the waterway that tied the Midwest to New York City.
 
 The third part of Clay's plan lagged behind the other two. Presidents doubted the Constitution allowed the federal government to build roads and canals, and Madison vetoed the Bonus Bill for internal improvements in 1817. So the great canal of the age was a state project, not a federal one.
 
@@ -173,7 +173,7 @@ Jefferson feared the line itself: a geographical line drawn over a moral questio
 Look at the map below. Republicans made it in 1856, and it still draws the line across the West, with the territories beyond it labeled as lands whose destiny is yet to be decided.
 
 ![Republican campaign broadside map showing the Missouri Compromise line, 1856](u5/5s24-ch14-mcq-01.jpg)
-Figure 2: Republican campaign broadside map of 1856 showing the Missouri Compromise line. Public domain.
+Figure 2: Republican campaign broadside map of 1856 showing the Missouri Compromise line.
 
 ## War with Britain, again
 
@@ -188,7 +188,7 @@ But British troops seized Washington in August 1814 and burned the Capitol and t
 Look at the map below: the war's three theaters — Canada, where American invasions failed; the Chesapeake, where British ships raided the coast; and New Orleans, where Jackson won his victory in early 1815. The **Treaty of Ghent**, signed in late 1814, gave back all seized territory and said nothing about impressment or the seizures that had caused the war. New England Federalists, who had met at Hartford in December 1814 to protest the war, never recovered from the charge of disloyalty.
 
 ![Principal campaigns of the War of 1812](u4/saq-set-14-q3.gif)
-Figure 3: Principal campaigns of the War of 1812, in the Canadian, Chesapeake, and New Orleans theaters. Public domain.
+Figure 3: Principal campaigns of the War of 1812, in the Canadian, Chesapeake, and New Orleans theaters.
 
 ## A doctrine and a continent
 
@@ -244,9 +244,9 @@ John Quincy Adams, then a member of the House from Massachusetts, fought the rul
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0106
+### Worked item 1 — apush-saq-0096
 
-A secondary text paraphrases Barron's on Topic 4.3: regional interests often beat national interests, the North industrialized while slavery grew on cotton in the South, and the regions grew more linked and more divided at once.
+Regional interests often beat national interests, the North industrialized while slavery grew on cotton in the South, and the regions grew more linked and more divided at once.
 
 a) Briefly explain ONE way the growth of industry in the North shaped national politics in the period 1816-1840.
 
@@ -262,7 +262,7 @@ Model answer: Clay’s American System promised roads, canals, tariffs, and a na
 
 The reasoning to practice: each part names one regional interest and ties it to one political outcome, so the two examples in parts (a) and (b) must come from different regions.
 
-### Worked item 2 — apush-saq-0109
+### Worked item 2 — apush-saq-0099
 
 President James Monroe spoke to Congress on December 2, 1823:
 

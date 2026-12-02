@@ -51,11 +51,11 @@ grounding:
   - Helsinki Final Act, August 1, 1975
   - Carter, State of the Union address, January 23, 1980
 questions:
-- apush-dbq-0085
-- apush-dbq-0086
-- apush-dbq-0087
-- apush-leq-0078
-- apush-leq-0079
+- apush-dbq-0076
+- apush-dbq-0077
+- apush-dbq-0078
+- apush-leq-0071
+- apush-leq-0072
 - apush-mcq-2436
 - apush-mcq-2437
 - apush-mcq-2438
@@ -132,13 +132,13 @@ questions:
 - apush-mcq-2509
 - apush-mcq-2510
 - apush-mcq-2511
-- apush-saq-0235
-- apush-saq-0236
-- apush-saq-0237
-- apush-saq-0238
-- apush-saq-0239
-- apush-saq-0240
-- apush-saq-0241
+- apush-saq-0211
+- apush-saq-0212
+- apush-saq-0295
+- apush-saq-0213
+- apush-saq-0214
+- apush-saq-0215
+- apush-saq-0216
 status: final
 ---
 In 1945 the United States stood alone at the top of the world: its cities unbombed, its factories running, its army spread across two oceans. Yet within two years its leaders were warning of a new danger. This lesson answers how that danger took shape, how America answered it abroad with containment, and how the fear of communism changed life at home.
@@ -148,7 +148,7 @@ In 1945 the United States stood alone at the top of the world: its cities unbomb
 The war ended with the United States stronger than any nation in history. Its factories had supplied the Allies, its cities had never been bombed, and it alone held the atomic bomb. The photograph shows what that bomb could do: a mushroom cloud rising over Nagasaki after the second atomic bombing, on August 9, 1945. One bomb had destroyed a city, and American leaders knew the weapon would shape every quarrel to come.
 
 ![Mushroom cloud over Nagasaki, August 9, 1945](u8/saq-set-26-q3.jpg)
-Figure 1: The mushroom cloud over Nagasaki, August 9, 1945. Public domain (U.S. government photograph).
+Figure 1: The mushroom cloud over Nagasaki, August 9, 1945. (U.S. government photograph).
 
 The winners tried to build a better peace than the one that followed the First World War. In 1945 they founded the United Nations, a place where nations could settle disputes together instead of acting alone. But the wartime alliance was already breaking. At Yalta, Stalin had promised free elections in Poland and across Eastern Europe. The elections never came. Soviet armies stayed, and Communist governments took power country by country.
 
@@ -161,7 +161,7 @@ In March 1946, Winston Churchill warned that an **iron curtain** had fallen acro
 Look at the first page of the **Truman Doctrine** address. In March 1947, Truman told Congress that Greece needed aid against a Communist-led rebellion; Turkey needed support against Soviet pressure. Britain could no longer afford them. Truman asked for $400 million, and Congress agreed. That promise broke with the 1920s, when America had stayed out of Europe's quarrels and avoided lasting commitments abroad.
 
 ![Truman Doctrine address, first page, March 12, 1947](u8/barrons-2027-pt1-16.jpg)
-Figure 2: Truman's address to Congress, March 12, 1947. Public domain (U.S. government document).
+Figure 2: Truman's address to Congress, March 12, 1947. (U.S. government document).
 
 The **Marshall Plan** carried containment into economics. From 1948 to 1951, the United States sent about $13 billion to Western Europe: Britain took $3.3 billion, France $2.7 billion, Italy $1.5 billion, West Germany $1.4 billion, and the Netherlands $1.1 billion. Eastern Europe was offered aid too, but Moscow barred its satellites from taking it. Western Europe recovered, blunting Communist appeals.
 
@@ -186,7 +186,7 @@ Congress hunted for Communists too. **HUAC**, the House Un-American Activities C
 Look at the poster. The word SABOTAGE stands over a collapsed bridge and a burning building, warning Americans of enemy agents striking factories. Whittaker Chambers produced documents he said came from Alger Hiss, and Hiss went to prison for perjury. Julius and Ethel Rosenberg were convicted of passing atomic secrets to the Soviet Union on March 29, 1951, and executed on June 19, 1953.
 
 ![Civil defense poster headed SABOTAGE, 1952](u8/pr25e-ch12-q02.jpg)
-Figure 3: The SABOTAGE civil defense poster, 1952. Public domain (U.S. government poster).
+Figure 3: The SABOTAGE civil defense poster, 1952. (U.S. government poster).
 
 Senator Joseph McCarthy gave the fear its name. At Wheeling, West Virginia, in February 1950, he claimed that 205 Communists worked in the State Department. The number kept changing. **McCarthyism** came to mean accusing people of communism without proof. In the televised Army-McCarthy hearings of 1954, the Army's lawyer, Joseph Welch, asked McCarthy whether he had any sense of decency left. The Senate censured McCarthy that December, and his power broke.
 
@@ -202,13 +202,13 @@ President Carter shifted the emphasis again, judging governments by how they tre
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0236 (Topic 8.1)
+### Worked item 1 — apush-saq-0212 (Topic 8.1)
 
 The stimulus is a paraphrase of President Truman's address to Congress, March 12, 1947.
 
 > Paraphrased from President Harry S. Truman's address to Congress, March 12, 1947: The president told Congress that the world faced a grave moment and that American foreign policy and national security were at stake. Greece had asked urgently for financial and economic help, and American reports agreed that help was imperative if Greece was to survive as a free nation. Truman said the United States must support free peoples who were resisting subjugation, and he asked Congress to approve aid to Greece and Turkey.
 
-Source: Paraphrased from President Harry S. Truman's address to Congress, March 12, 1947 (House Document No. 171), public domain (U.S. government document).
+Source: Paraphrased from President Harry S. Truman's address to Congress, March 12, 1947 (House Document No. 171) (U.S. government document).
 
 a. Identify the policy Truman announced in this address.
 
@@ -224,15 +224,15 @@ Model answer: In the 1920s the United States kept its distance from Europe's qua
 
 How to think about it: part a asks for the policy, so name support for free peoples resisting subjugation, or containment. Part b asks why Greece needed help, so use the suffering Truman describes and Britain stepping back. Part c asks how the address changed foreign policy, so contrast lasting responsibility abroad with the 1920s habit of staying out.
 
-### Worked item 2 — apush-saq-0237 (Topic 8.2)
+### Worked item 2 — apush-saq-0295 (Topic 8.2)
 
-The stimulus is a short secondary passage on containment from 1947 to 1980.
+Read this passage on containment from 1947 to 1980:
 
 > After World War II, the United States and the Soviet Union emerged as the world's two superpowers, but their wartime alliance broke apart over the future of Europe. The United States answered Soviet expansion with containment: the Truman Doctrine promised aid to free peoples, the Marshall Plan rebuilt Western Europe, and NATO bound America to Europe's defense.
 
 > Containment was tested in Berlin, where an airlift defeated a Soviet blockade, and in Korea, where American forces fought to restore the border between North and South. Over the next three decades, containment guided American policy through crises in Cuba and the Middle East, and it ended only when the Soviet Union itself collapsed.
 
-Source: Original secondary passage written for this question; facts from the grounding books.
+Source: Summary account of containment from 1947 to 1980.
 
 a. Identify one way the United States tried to contain communism after World War II.
 
@@ -248,13 +248,13 @@ Model answer: Early containment relied on aid and alliances in Europe, but later
 
 How to think about it: part a asks for one way America contained communism, so name the Truman Doctrine, the Marshall Plan, NATO, or the Korean War. Part b asks how Berlin or Korea tested containment, so show the test and the answer. Part c asks how containment changed between 1947 and 1980, so trace it from Truman through massive retaliation to detente.
 
-### Worked item 3 — apush-saq-0240 (Topic 8.3)
+### Worked item 3 — apush-saq-0215 (Topic 8.3)
 
 The stimulus is a paraphrase of the historian Richard Hofstadter's argument about the paranoid style in American politics.
 
 > The historian Richard Hofstadter argued that American politics has often shown a paranoid style, marked by heated exaggeration, suspiciousness, and conspiratorial fantasy. He traced this style through movements from the Anti-Masonic Party of the 1820s to the Ku Klux Klan of the 1920s, and he saw it again in the anti-communist politics of the 1950s.
 
-Source: Paraphrase of the historian Richard Hofstadter's argument about the paranoid style in American politics. Paraphrased, not quoted.
+Source: After Richard Hofstadter’s argument about the paranoid style in American politics.
 
 a. Identify one feature of the paranoid style that Hofstadter names.
 

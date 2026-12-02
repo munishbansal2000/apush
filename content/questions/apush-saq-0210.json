@@ -3,86 +3,88 @@
  "type": "saq",
  "unit": 7,
  "topics": [
-  "7.5"
+  "7.15"
  ],
- "lesson": "apush-u7-l2",
+ "lesson": "apush-u7-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
   "1.B",
-  "4.A"
+  "2.A"
  ],
  "themes": [
-  "PCE",
-  "WOR"
+  "PCE"
  ],
- "reasoning": "causation",
+ "reasoning": "comparison",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 9",
-    "section": "Topic 7.5 World War I: Military and Diplomacy"
+    "section": "Topic 7.4 The Progressives"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 21",
-    "section": "United States and World War I (1914-1921)"
+    "chapter": "Chapter 20",
+    "section": "Progressive Era (1895-1914)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 11",
-    "section": "The Progressive Era and World War I (1900-1920)"
+    "section": "Progressive Era and WWI (1900-1920)"
    }
+  ],
+  "primary_sources": [
+   "President Theodore Roosevelt, \"The New Nationalism,\" Osawatomie, Kansas, August 31, 1910"
   ]
  },
- "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 21, and Barron's Premium 2027, Chapter 9",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of 5 Steps to a 5 2024, Chapter 21, and Barron's Premium 2027, Chapter 9.",
-  "text": "Paraphrase of 5 Steps to a 5 2024, Chapter 21, and Barron's Premium 2027, Chapter 9: After the Paris Peace Conference, President Wilson brought the Treaty of Versailles home to the Senate, where it needed a two-thirds vote. Twelve senators called irreconcilables refused the treaty and the League in any form. Most Republicans followed Senator Henry Cabot Lodge, who wanted reservations attached to ratification, above all a reservation that only Congress could commit American forces to League action. Wilson refused to compromise and told loyal Democrats to vote against the treaty with reservations. The treaty failed in the Senate in 1919 and again in 1920, and the United States never joined the League of Nations."
+  "text": "President Theodore Roosevelt, \"The New Nationalism,\" Osawatomie, Kansas, August 31, 1910: \"The New Nationalism regards the executive power as the steward of the public welfare. It demands of the judiciary that it shall be interested primarily in human welfare rather than in property, just as it demands that the representative body shall represent all the people rather than any one class or section of the people.\"",
+  "source_note": "President Theodore Roosevelt, \"The New Nationalism,\" Osawatomie, Kansas, August 31, 1910."
  },
  "stimulus_set": null,
- "saq_slot": 1,
+ "source": "original; stimulus is a verbatim public-domain quotation from Theodore Roosevelt, 1910",
+ "saq_slot": 2,
  "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one reason senators opposed American membership in the League of Nations.",
-   "modelAnswer": "One reason was the fear that the League would take away Congress's power to declare war. Article X of the League Covenant asked members to preserve each other's territory against attack, and senators worried that the League could commit American troops to foreign wars. Lodge's reservations were written to keep that decision with Congress alone.",
+   "prompt": "Identify the claim Roosevelt makes about the executive power.",
+   "modelAnswer": "Roosevelt claims the president should act as the steward of the public welfare, using executive power for the good of all the people. The president's job is to serve human welfare, not any one class or section.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific reason for Senate opposition, such as the loss of Congress's war power under Article X, the threat to sovereignty, or the protection of the Monroe Doctrine.",
-     "notEarned": "A vague statement that senators 'did not like the League' without naming a specific reason."
+     "criterion": "Names the claim: the executive power is the steward of the public welfare.",
+     "notEarned": "Naming a fact about Roosevelt with no claim about the executive power."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain a second reason senators opposed American membership in the League of Nations.",
-   "modelAnswer": "A second reason was the wish to protect American sovereignty and the Monroe Doctrine. Senators such as Lodge argued that the United States should think of itself first and should not let other nations decide its policies. They also resented that Wilson had left Republicans out of the Paris peace delegation.",
+   "prompt": "Explain ONE way the New Deal went further than Roosevelt's New Nationalism.",
+   "modelAnswer": "The New Deal went further by having the federal government provide direct relief, jobs, and income security, such as the Works Progress Administration and Social Security, rather than mainly regulating business. Roosevelt's New Nationalism asked government to referee the economy, while Franklin Roosevelt's New Deal asked it to rescue and support people directly.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a second, distinct reason for Senate opposition, such as sovereignty, the Monroe Doctrine, or Wilson's exclusion of Republicans from Paris, and says how it shaped opposition.",
-     "notEarned": "Repeats the part (a) reason, or names a reason without explaining how it shaped opposition."
+     "criterion": "Explains a way the New Deal went further, such as direct relief, jobs programs, or Social Security.",
+     "notEarned": "Naming a New Deal program with no comparison to Roosevelt's New Nationalism."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one consequence of the Senate's rejection of the Treaty of Versailles.",
-   "modelAnswer": "One consequence was that the League of Nations began without the United States, its strongest advocate, and proved too weak to keep the peace. The rejection also shaped American foreign policy for the next decade, as the country avoided binding commitments while still taking part in disarmament talks and trade. Wilson left office in 1921 a broken man, and the United States made a separate peace with Germany.",
+   "prompt": "Explain ONE continuity between Roosevelt's New Nationalism and the New Deal.",
+   "modelAnswer": "Both trusted an active federal government to solve national problems that states and markets could not solve alone. Both used presidential leadership and federal power to protect ordinary people against concentrated economic power.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific consequence, such as a weakened League, a decade of avoiding binding commitments, or the separate American peace with Germany.",
-     "notEarned": "A vague statement that the rejection 'mattered' without naming a specific consequence."
+     "criterion": "Explains a continuity, such as trusting an active federal government or using presidential leadership to protect ordinary people.",
+     "notEarned": "Naming a feature of one movement with no link to the other movement."
     }
    ]
   }

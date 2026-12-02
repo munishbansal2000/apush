@@ -43,8 +43,8 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Constitution of the State of California, Article I, Section 18, adopted at Monterey, 1849. Public domain.",
-  "text": "Neither slavery, nor involuntary servitude, unless for the punishment of crimes, shall ever be tolerated in this State.\n\n[Original summary: California's convention wrote this constitution at Monterey in the fall of 1849, after gold drew tens of thousands of settlers to the territory in a single year. The convention asked Congress to admit California as a free state.]"
+  "source_note": "Constitution of the State of California, Article I, Section 18, adopted at Monterey, 1849.",
+  "text": "Neither slavery, nor involuntary servitude, unless for the punishment of crimes, shall ever be tolerated in this State.\n\nCalifornia's convention wrote this constitution at Monterey in the fall of 1849, after gold drew tens of thousands of settlers to the territory in a single year. The convention asked Congress to admit California as a free state."
  },
  "stimulus_set": "california-constitution-1849",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -52,8 +52,8 @@
  "options": [
   {
    "key": "A",
-   "text": "in the gold mines, where labor was scarce.",
-   "misconception": "Gold mines appear nowhere in the section; the only exception is punishment for crimes."
+   "text": "in the gold mines alone",
+   "misconception": "Invents gold-mine exception section never names."
   },
   {
    "key": "B",
@@ -61,13 +61,13 @@
   },
   {
    "key": "C",
-   "text": "on land owned by Californians before 1849.",
-   "misconception": "The section names no exception for earlier landowners; its only exception is punishment for crimes."
+   "text": "on pre-1849 Californian land",
+   "misconception": "Invents prior-owner exception section never names."
   },
   {
    "key": "D",
-   "text": "until Congress voted to admit California.",
-   "misconception": "The section bans slavery in the state itself; it does not make the ban wait for Congress."
+   "text": "until Congress admits California",
+   "misconception": "Postpones state ban until congressional admission."
   }
  ],
  "rationales": {

@@ -61,9 +61,9 @@ questions:
 - apush-mcq-2206
 - apush-mcq-2207
 - apush-mcq-2208
-- apush-saq-0214
-- apush-saq-0215
-- apush-dbq-0074
+- apush-saq-0193
+- apush-saq-0194
+- apush-dbq-0066
 - apush-mcq-2209
 - apush-mcq-2210
 - apush-mcq-2211
@@ -92,10 +92,10 @@ questions:
 - apush-mcq-2234
 - apush-mcq-2235
 - apush-mcq-2236
-- apush-saq-0216
-- apush-saq-0217
-- apush-dbq-0075
-- apush-leq-0072
+- apush-saq-0195
+- apush-saq-0196
+- apush-dbq-0067
+- apush-leq-0066
 - apush-mcq-2237
 - apush-mcq-2238
 - apush-mcq-2239
@@ -128,12 +128,12 @@ questions:
 - apush-mcq-2266
 - apush-mcq-2267
 - apush-mcq-2268
-- apush-saq-0218
-- apush-saq-0219
-- apush-saq-0220
-- apush-dbq-0076
-- apush-dbq-0077
-- apush-leq-0073
+- apush-saq-0197
+- apush-saq-0292
+- apush-saq-0198
+- apush-dbq-0068
+- apush-dbq-0069
+- apush-leq-0067
 status: final
 ---
 The 1920s looked like triumph: assembly lines, radios, cars, a consumer economy built on credit. This lesson answers a question the decade itself could not settle: who shared in the prosperity, and what happened when the credit ran out? The answer runs from the factory floor to the farm, and from the radio studio to the bank door.
@@ -147,7 +147,7 @@ Cheaper goods meant more buyers. The price of a Model T touring car fell from 85
 Look at the photograph: Model T chassis ride a conveyor line at Ford's Highland Park plant in 1913, each one waiting for its next part. Nothing in the picture is finished, and that is the point. The line never stopped, and the worker never chased the work. The factory had become a machine for making machines, and the price of a car had become a price a working family could pay.
 
 ![Model T chassis on a conveyor line at Ford's Highland Park plant, 1913](u7/ford-assembly-line-1913.jpg)
-Figure 1: Model T chassis on the moving line at Ford's Highland Park plant, 1913. Public domain (Library of Congress).
+Figure 1: Model T chassis on the moving line at Ford's Highland Park plant, 1913. (Library of Congress).
 
 ## Radio, movies, and the airwaves
 
@@ -156,7 +156,7 @@ The car changed where Americans lived, and the radio changed what they heard. In
 Look at the photograph: Conrad's station 8XK fills a garage with wires, dials, and a large horn, the work of one man in his spare time. Within a few years, radio had become a national business, with networks carrying programs across the country. The movies grew the same way, from storefront nickelodeons to Hollywood studios. In May 1927, Charles Lindbergh flew alone across the Atlantic, and radio carried the news of his landing to a country that waited together.
 
 ![Frank Conrad's radio station 8XK in his garage, July 1920](u7/frank-conrad-8xk-1920.jpg)
-Figure 2: Frank Conrad's radio station 8XK, Wilkinsburg, Pennsylvania, July 1920. Public domain.
+Figure 2: Frank Conrad's radio station 8XK, Wilkinsburg, Pennsylvania, July 1920.
 
 The new media also changed business. Advertising taught Americans to want the newest car, radio, or appliance, and companies used psychology to sell goods by appealing to status and desire. President Calvin Coolidge praised wealth as the product of industry and ambition, and businessmen were treated as heroes. The decade trusted private enterprise more than government, and the government returned the trust by cutting taxes and leaving business mostly alone.
 
@@ -179,7 +179,7 @@ Congress turned the fear into law. The Emergency Quota Act of 1921 limited immig
 The reborn Ku Klux Klan gave the fear a mass movement. The Klan of the 1920s was not only Southern: it recruited across the country, claimed millions of members by 1925, and briefly controlled the politics of Indiana. It opposed Black Americans, immigrants, and Catholics, and it called its program "100 percent Americanism." Look at the photograph: robed Klansmen march in formation in Washington in August 1925, with the Capitol dome in the distance.
 
 ![Robed Ku Klux Klan members marching in formation in Washington, August 1925](u7/kkk-parade-washington-1925.jpg)
-Figure 3: Ku Klux Klan parade, Washington, D.C., August 8, 1925. Public domain (Library of Congress).
+Figure 3: Ku Klux Klan parade, Washington, D.C., August 8, 1925. (Library of Congress).
 
 **Prohibition** was the other great experiment in using law to fix morals. The 18th Amendment, ratified in 1919, banned the making and selling of alcohol. Speakeasies sold illegal liquor, and organized crime grew rich supplying it. Prohibition showed the limits of a law that millions of Americans refused to obey, and it was repealed by the 21st Amendment in 1933.
 
@@ -195,13 +195,13 @@ President Herbert Hoover insisted at first that the economy was sound, and he re
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0214 (Topic 7.7)
+### Worked item 1 — apush-saq-0193 (Topic 7.7)
 
-The stimulus is a paraphrase of Barron's Premium 2027, Chapter 9, and 5 Steps to a 5 2024, Chapter 22, on the Model T, the radio, and buying on credit.
+Read this passage on the Model T, the radio, and buying on credit in the 1920s:
 
-> Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.7, and 5 Steps to a 5 2024, Chapter 22: In the 1920s, Henry Ford's moving assembly line cut the time and cost of building cars, and the price of a Model T touring car fell from $850 in 1908 to $290 by 1925. Radios, refrigerators, and other electric appliances also reached ordinary homes. Most cars were bought on the installment plan, and advertising urged Americans to buy the newest goods.
+> In the 1920s, Henry Ford's moving assembly line cut the time and cost of building cars, and the price of a Model T touring car fell from $850 in 1908 to $290 by 1925. Radios, refrigerators, and other electric appliances also reached ordinary homes. Most cars were bought on the installment plan, and advertising urged Americans to buy the newest goods.
 
-Source: Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.7, and 5 Steps to a 5 2024, Chapter 22.
+Source: Summary account of consumer goods and buying on credit in the 1920s.
 
 a. Identify one consumer good that became widely available in the 1920s.
 
@@ -217,13 +217,13 @@ Model answer: Installment buying let families take goods home and pay over many 
 
 How to think about it: part a asks for one consumer good, so name the car and show how common it became. Part b asks how mass production changed prices, so use the assembly-line time and the Model T price. Part c asks how installment buying or advertising helped, so explain how families could buy before they could pay in full.
 
-### Worked item 2 — apush-saq-0217 (Topic 7.8)
+### Worked item 2 — apush-saq-0196 (Topic 7.8)
 
 The stimulus is a verbatim excerpt from Section 1 of the Tennessee Butler Act, passed March 13, 1925.
 
 > “That it shall be unlawful for any teacher in any of the Universities, Normals and all other public schools of the State which are supported in whole or in part by the public school funds of the State, to teach any theory that denies the story of the Divine Creation of man as taught in the Bible, and to teach instead that man has descended from a lower order of animals.” — Tennessee Butler Act, Section 1, passed March 13, 1925; signed March 21, 1925.
 
-Source: Tennessee Butler Act (Public Acts, 1925, Chapter 27), Section 1. Verbatim excerpt, public domain.
+Source: Tennessee Butler Act (Public Acts, 1925, Chapter 27), Section 1. Verbatim excerpt.
 
 a. Identify the teaching that the Butler Act forbade in Tennessee's public schools.
 
@@ -239,13 +239,13 @@ Model answer: The American Civil Liberties Union offered to defend any teacher w
 
 How to think about it: part a asks what the act forbade, so take it from the section's own words. Part b asks why many Americans supported such a law, so name the belief about the Bible and the schools. Part c asks how the act was challenged, so name the ACLU's offer and Scopes.
 
-### Worked item 3 — apush-saq-0219 (Topic 7.9)
+### Worked item 3 — apush-saq-0292 (Topic 7.9)
 
 The stimulus is a verbatim excerpt from President Herbert Hoover's statement of October 25, 1929.
 
-> “The fundamental business of the country, that is, the production and distribution of commodities, is on a sound and prosperous basis.” — President Herbert Hoover, statement of October 25, 1929. Verbatim excerpt; public domain.
+> “The fundamental business of the country, that is, the production and distribution of commodities, is on a sound and prosperous basis.” — President Herbert Hoover, statement of October 25, 1929. Verbatim excerpt.
 
-Source: Herbert Hoover, statement of October 25, 1929. Verbatim excerpt; public domain (pre-1930).
+Source: Herbert Hoover, statement of October 25, 1929. Verbatim excerpt.
 
 a. Identify Hoover's claim about the American economy in October 1929.
 

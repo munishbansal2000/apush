@@ -43,7 +43,7 @@
  "stimulus": {
   "kind": "table",
   "text": "| Year | U.S. exports |\n| 1929 | $5.24 billion |\n| 1933 | $1.67 billion |\n\nU.S. exports fell by about two-thirds between 1929 and 1933. In June 1930 President Hoover signed the Hawley-Smoot Tariff, which raised tariffs on imported goods to near record levels, and other countries answered with tariffs of their own.",
-  "source_note": "Export figures from the Bureau of the Census, as cited in Senate Resolution 281 (2025). Tariff account per 5 Steps to a 5 2024, Chapter 23."
+  "source_note": "U.S. exports, 1929 and 1933 (Bureau of the Census)"
  },
  "source": "original; stimulus table built from Bureau of the Census export figures",
  "stem": "The Hawley-Smoot Tariff was intended to",
@@ -51,7 +51,7 @@
   {
    "key": "A",
    "text": "lower prices for American consumers",
-   "misconception": "A tariff taxes imported goods, which raises their prices. It was meant to protect producers, not to lower prices."
+   "misconception": "Recasts producer protection as consumer price relief."
   },
   {
    "key": "B",
@@ -60,19 +60,19 @@
   {
    "key": "C",
    "text": "raise money to pay unemployment relief",
-   "misconception": "The tariff was written to protect farmers and manufacturers from foreign competition, not to fund relief."
+   "misconception": "Turns a trade shield into unemployment-relief funding."
   },
   {
    "key": "D",
    "text": "open foreign markets to American farmers",
-   "misconception": "The tariff closed markets, it did not open them. Other countries answered with tariffs of their own."
+   "misconception": "Opens foreign markets retaliation actually closed."
   }
  ],
  "rationales": {
-  "A": "Background from the books: the tariff made foreign-made products more expensive, which raises prices for buyers rather than lowering them.",
-  "B": "Background from the books: the tariff raised duties to near record levels to protect American jobs by making foreign goods more expensive.",
-  "C": "Background from the books: Hoover refused direct federal relief, and the tariff was a trade measure, not a relief fund.",
-  "D": "Background from the books: other nations raised their tariffs on American goods in response, shrinking the market for American farmers.",
+  "A": "The tariff made foreign-made products more expensive, which raises prices for buyers rather than lowering them.",
+  "B": "The tariff raised duties to near record levels to protect American jobs by making foreign goods more expensive.",
+  "C": "Hoover refused direct federal relief, and the tariff was a trade measure, not a relief fund.",
+  "D": "Other nations raised their tariffs on American goods in response, shrinking the market for American farmers.",
   "general": "1. Ask what a tariff does: it taxes goods coming in.\n2. Ask why Congress would do that in 1930: to shield American producers from foreign competition.\n3. Ask who that helps: American workers and farmers, at least in theory.\n4. The tariff was meant to protect American jobs by taxing imports.\nRemember: a tariff is a tax on imports, so ask whose goods it makes dearer."
  },
  "stimulus_set": "smoot-hawley-exports"

@@ -103,12 +103,12 @@ questions:
   - apush-mcq-1534
   - apush-mcq-1535
   - apush-mcq-1536
-  - apush-saq-0161
-  - apush-saq-0162
-  - apush-saq-0163
-  - apush-dbq-0048
-  - apush-dbq-0051
-  - apush-leq-0053
+  - apush-saq-0287
+  - apush-saq-0145
+  - apush-saq-0146
+  - apush-dbq-0043
+  - apush-dbq-0096
+  - apush-leq-0049
   - apush-mcq-1537
   - apush-mcq-1538
   - apush-mcq-1539
@@ -145,11 +145,11 @@ questions:
   - apush-mcq-1570
   - apush-mcq-1571
   - apush-mcq-1572
-  - apush-saq-0164
-  - apush-saq-0165
-  - apush-dbq-0049
-  - apush-dbq-0050
-  - apush-leq-0054
+  - apush-saq-0147
+  - apush-saq-0148
+  - apush-dbq-0044
+  - apush-dbq-0045
+  - apush-leq-0050
   - apush-mcq-1573
   - apush-mcq-1574
   - apush-mcq-1575
@@ -175,8 +175,8 @@ questions:
   - apush-mcq-1595
   - apush-mcq-1596
   - apush-mcq-1597
-  - apush-saq-0166
-  - apush-saq-0167
+  - apush-saq-0149
+  - apush-saq-0150
 status: final
 ---
 
@@ -207,12 +207,12 @@ Johnson vetoed the Bureau's extension and the Civil Rights Act of 1866, and Cong
 The Reconstruction Acts of 1867 divided the South into five military districts, required new state constitutions with Black suffrage, and made ratification of the Fourteenth Amendment the price of readmission. Johnson fought them, and in 1868 the House impeached him for violating the Tenure of Office Act. Look at the engraving. Davis’s "The Senate as a court of impeachment" shows the trial in the Senate chamber.
 
 ![The Senate as a court of impeachment for the trial of Andrew Johnson, 1868](u5/5s24-ch16-mcq-02.jpg)
-Figure 1: The Senate tries Andrew Johnson, 1868. The House managers stand at right. Public domain.
+Figure 1: The Senate tries Andrew Johnson, 1868. The House managers stand at right.
 
 The Senate fell one vote short, and Johnson finished his term. But the amendment stood, and in 1870 the **Fifteenth Amendment** was ratified, barring states from denying the vote because of race. Look at the lithograph. "The Fifteenth Amendment. Celebrated May 19th, 1870" shows a parade and portraits of Grant, Colfax, and Lincoln, with vignettes of a Black schoolroom, a wedding, voting, a church, and Black legislators.
 
 ![The Fifteenth Amendment. Celebrated May 19th, 1870](u5/5s24-ch16-mcq-05.jpg)
-Figure 2: The Fifteenth Amendment lithograph, 1870. A parade celebrates the vote. Public domain.
+Figure 2: The Fifteenth Amendment lithograph, 1870. A parade celebrates the vote.
 
 ## Freedom without land
 
@@ -223,7 +223,7 @@ Most freedpeople became **sharecroppers**, farming white-owned land for a share 
 Black Southerners used the opening to vote, hold office, and build institutions. About 2,000 Black men held office during Reconstruction, including 16 in Congress, and Hiram Revels of Mississippi took a seat in the Senate in 1870. Look at the portrait. Blanche Bruce, photographed by Mathew Brady's studio, served in the Senate from 1875 to 1881, the only Black senator to serve a full term in the nineteenth century.
 
 ![Blanche K. Bruce, portrait, Brady-Handy collection](u5/5s24-ch16-mcq-06.jpg)
-Figure 3: Blanche K. Bruce, senator from Mississippi, 1875–1881. Public domain.
+Figure 3: Blanche K. Bruce, senator from Mississippi, 1875–1881.
 
 The institutions mattered most. Black churches became centers of community life and politics. Black schools, including Howard and Fisk Universities, trained teachers and leaders. Southern whites who cooperated with Reconstruction were called scalawags, and Northern newcomers carpetbaggers, by their enemies, but both helped run the new governments.
 
@@ -236,7 +236,7 @@ White Southerners fought back with terror. The **Ku Klux Klan**, founded in 1866
 Look at the cartoon. Thomas Nast’s Harper’s Weekly cartoon of 1874, "The Union as it was / The lost cause, worse than slavery," shows a White League man and a Klansman flanking a cowering Black family, with a lynched man and a burning schoolhouse behind them. Nast, a longtime supporter of Reconstruction, was now showing what it had become.
 
 ![The Union as it was / The lost cause, worse than slavery, Thomas Nast, 1874](u5/5s24-exam2-mcq-17.jpg)
-Figure 4: Nast's cartoon, October 24, 1874. A White League man and a Klansman menace a Black family. Public domain.
+Figure 4: Nast's cartoon, October 24, 1874. A White League man and a Klansman menace a Black family.
 
 The Court narrowed the amendments. In the Slaughter-House Cases (1873) it read the Fourteenth Amendment to cover only federal rights; in United States v. Reese (1876) it limited the Fifteenth. With the amendments narrowed, neither Congress nor the courts could reach the violence and laws undoing Black rights.
 
@@ -274,9 +274,9 @@ The Lost Cause myth shaped the memory. After the war, Southern writers cast the 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0161 (Topic 5.10)
+### Worked item 1 — apush-saq-0287 (Topic 5.10)
 
-The stimulus is an original secondary passage on the plans for Reconstruction:
+Read this passage on the plans for Reconstruction:
 
 > Reconstruction was the nation’s second founding in miniature. The war had ended slavery, but nobody agreed on what freedom should mean. President Lincoln wanted the Southern states back quickly, asking only a small oath of loyalty. President Johnson kept Lincoln’s lenient course, pardoning former Confederates and accepting new Southern governments. Congress answered with a sterner program: the Freedmen’s Bureau, the Civil Rights Act, the Fourteenth Amendment, and military rule for the South. Black Southerners used the opening to vote, hold office, and build schools and churches. Yet by 1877, federal troops had left the South, and the promises of Reconstruction were already fading.
 
@@ -294,9 +294,9 @@ Model answer: One limit was that freedom came without land, so most freedpeople 
 
 How to think about it: part a asks for one way the government tried to help, so name the Bureau and what it did. Part b asks how Congress and Johnson disagreed, so name what each side wanted. Part c asks for one limit, so name the missing land and what it meant.
 
-### Worked item 2 — apush-saq-0164 (Topic 5.11)
+### Worked item 2 — apush-saq-0147 (Topic 5.11)
 
-The stimulus is a paraphrase of the Barron’s Chapter 7, Topic 5.11, and Princeton Review Chapter 9 accounts: Reconstruction failed because several forces acted together. An economic depression after the Panic of 1873 turned Northern voters toward hard times. The Supreme Court narrowed the new amendments in the Slaughter-House Cases, Cruikshank, and Reese. White Southerners used violence and “Redeemer” governments to retake power, while Northern voters grew tired of the effort. By 1877 the troops were gone, but the amendments, Black churches, and Black schools remained.
+Reconstruction failed because several forces acted together. An economic depression after the Panic of 1873 turned Northern voters toward hard times. The Supreme Court narrowed the new amendments in the Slaughter-House Cases, Cruikshank, and Reese. White Southerners used violence and “Redeemer” governments to retake power, while Northern voters grew tired of the effort. By 1877 the troops were gone, but the amendments, Black churches, and Black schools remained.
 
 a. Identify ONE cause of the failure of Reconstruction named in the passage.
 
@@ -312,9 +312,9 @@ Model answer: One legacy that endured was the set of Black institutions built du
 
 How to think about it: part a asks for one cause named in the passage, so pick the depression and say what it did. Part b asks how the Court contributed, so name the narrowing cases. Part c asks for one legacy that endured, so name the institutions that survived.
 
-### Worked item 3 — apush-saq-0166 (Topic 5.12)
+### Worked item 3 — apush-saq-0149 (Topic 5.12)
 
-The stimulus is an original secondary-style passage on the two compromises:
+Read this passage on the two compromises:
 
 > Historians often pair the Compromise of 1850 with the Compromise of 1877. Each ended a crisis that threatened to break the Union or block a presidency, and each did so by trading something one side wanted for something the other side wanted. But the two bargains pointed in opposite directions: the first kept the Union together for another decade, while the second brought Reconstruction to an end.
 

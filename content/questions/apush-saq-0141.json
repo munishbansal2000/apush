@@ -3,34 +3,32 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.3"
+  "5.8"
  ],
- "lesson": "apush-u5-l2",
+ "lesson": "apush-u5-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 3,
- "totalPoints": 3,
  "skills": [
-  "3.A",
-  "4.A"
+  "2.A",
+  "3.A"
  ],
  "themes": [
-  "GEO",
-  "WOR"
+  "PCE",
+  "NAT"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.3 The Mexican-American War"
+    "section": "Topic 5.8 Military Conflict in the Civil War"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 15",
+    "section": "Union Divided: The Civil War (1861–1865)"
    },
    {
     "book": "princeton-25e",
@@ -39,65 +37,57 @@
    }
   ],
   "primary_sources": [
-   "E. Gilman, map of the United States after the Treaty of Guadalupe Hidalgo, 1848"
+   "Abraham Lincoln, Second Inaugural Address (March 4, 1865)"
   ]
  },
+ "source": "original; stimulus as noted in stimulus.source_note",
+ "saq_slot": 2,
  "stimulus": {
-  "kind": "image",
-  "source_note": "E. Gilman, map of the United States after the Treaty of Guadalupe Hidalgo, published 1848. Public domain.",
-  "text": "A hand-colored map of the United States published in 1848, the year of the Treaty of Guadalupe Hidalgo. California and New Mexico Territory stretch across the Southwest, with Texas below them and Oregon at the upper left. Tables on the left and right list the areas of the states and territories in square miles and acres, with separate columns for free states and slave states."
+  "kind": "text",
+  "source_note": "Abraham Lincoln, Second Inaugural Address, March 4, 1865.",
+  "text": "“With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation’s wounds, to care for him who shall have borne the battle and for his widow and his orphan, to do all which may achieve and cherish a just and lasting peace among ourselves and with all nations.”\n\n—Abraham Lincoln, Second Inaugural Address, March 4, 1865"
  },
  "stimulus_set": null,
- "source": "original; stimulus as noted in stimulus.source_note",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one territory shown on the map as newly part of the United States after the Mexican-American War.",
-   "modelAnswer": "California is shown as part of the United States on the 1848 map, as is New Mexico Territory. Either territory answers the question.",
+   "prompt": "Identify one goal Lincoln sets for the nation in this passage.",
+   "modelAnswer": "One goal Lincoln sets is to bind up the nation’s wounds, caring for the soldiers who fought and for their widows and orphans. He calls for a peace built on charity rather than revenge, with firmness in the right but malice toward none.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one territory from the map, such as California or New Mexico Territory.",
-     "notEarned": "Naming a territory that was already American before the war, such as Oregon, does not earn the point."
+     "criterion": "Earns the point for identifying one goal in the passage, such as binding up the nation’s wounds, caring for veterans and their families, or achieving a just and lasting peace.",
+     "notEarned": "Quoting the passage with no goal identified does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain what the map shows about the result of the Mexican-American War.",
-   "modelAnswer": "The map shows the United States stretching to the Pacific, with California and the Southwest inside its borders. The war had turned Mexico's northern provinces into American territory, completing the nation's reach across the continent.",
+   "prompt": "Explain how the experience of the Civil War shaped the goals Lincoln states in this passage.",
+   "modelAnswer": "Four years of killing had left hundreds of thousands dead and wounded and much of the South in ruins, and more than 3 million men had fought. That cost demanded a peace that healed rather than punished, so Lincoln promises care for the wounded and the bereaved.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that the map shows California and the Southwest as American territory after the war.",
-     "notEarned": "Describing the map without explaining what it shows about the war's result does not earn the point."
+     "criterion": "Earns the point for explaining how the war’s experience shaped Lincoln’s goals, such as the death toll, the wounded, or the ruin of the South requiring healing and care.",
+     "notEarned": "Restating Lincoln’s words with no link to the war’s experience does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one question the new territory shown on the map raised for the United States.",
-   "modelAnswer": "The new lands raised the question of whether slavery would be allowed in them. Northerners tried to ban it with the Wilmot Proviso, Southerners insisted Congress could not ban it, and the fight over the answer divided the country.",
+   "prompt": "Explain how Lincoln’s call for “malice toward none” differed from the views of many Northerners in 1865.",
+   "modelAnswer": "Many Northerners wanted the South punished for secession and the war, with its leaders tried and its states kept under strict rule. Radical Republicans in Congress wanted a reconstruction that punished the South, while Lincoln offered reconciliation and a quick return to the Union.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that the new territory raised the question of slavery's status, with at least one specific development named.",
-     "notEarned": "Naming a question with no explanation of how the new territory raised it does not earn the point."
+     "criterion": "Earns the point for explaining how Lincoln’s call differed from harsher Northern views, such as Radical Republican demands to punish the South or try its leaders.",
+     "notEarned": "Naming the Radical Republicans with no explanation of the difference does not earn the point."
     }
    ]
-  }
- ],
- "figures": [
-  {
-   "id": "fig-apush-saq-0141",
-   "file": "u4/pr25e-ch09-q01.jpg",
-   "caption": "E. Gilman, map of the United States after the Treaty of Guadalupe Hidalgo, 1848",
-   "alt": "Gilman's 1848 hand-colored map of the United States: California and New Mexico Territory stretch across the Southwest, with Texas below and Oregon at the upper left, and tables listing the areas of the states and territories",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Gilman_%28United_States_%28after_the_Treaty_of_Guadalupe_Hidalgo%29%29_1848_UTA.jpg",
-   "license": "Public domain"
   }
  ]
 }

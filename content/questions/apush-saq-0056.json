@@ -1,96 +1,96 @@
 {
  "id": "apush-saq-0056",
- "lesson": "apush-u2-l4",
+ "lesson": "apush-u2-l5",
  "type": "saq",
- "pool": "test",
+ "pool": "practice",
  "unit": 2,
  "topics": [
-  "2.6"
+  "2.7"
  ],
  "skills": [
   "3.A",
-  "2.C"
+  "1.B"
  ],
  "themes": [
-  "WXT",
+  "PCE",
   "SOC"
  ],
  "reasoning": "causation",
  "difficulty": 3,
  "stimulus_set": null,
  "stimulus": {
-  "kind": "image",
-  "text": "A 1670 painting showing enslaved African laborers working in tobacco sheds: workers handle tobacco leaves under open-sided sheds, a planter's house stands in the center background, and a cook fire burns in the foreground. The painting's place and artist are unknown.",
-  "source_note": "1670 painting, artist unknown; public domain. The painting's place is not established \u2014 do not claim Virginia specifically."
+  "kind": "text",
+  "text": "In 1728, the Massachusetts House refused to vote Governor Burnet a fixed salary of £1,700, paying him year by year instead. The representatives understood what the governor did not: whoever controlled the purse controlled the government.",
+  "source_note": "The Massachusetts House and the governor's salary, 1728"
  },
- "source": "original; stimulus is a real historical image from the shared pool",
+ "source": "original; stimulus is a secondary account written for this question",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "Topic 2.6 Slavery in the British Colonies"
+    "section": "Topic 2.7 Colonial Society and Culture"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "E. The Development of Self-Government in Britain's New World Colonies"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "Slavery in the Early Colonies"
+    "section": "Colonial Governments"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 8",
+    "section": "Part of an Empire"
    }
   ],
   "primary_sources": []
  },
  "status": "final",
- "saq_slot": 3,
+ "saq_slot": 1,
  "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one thing the painting shows about labor on a tobacco plantation.",
-   "modelAnswer": "The painting shows enslaved African laborers doing the hand work of tobacco: handling and curing leaves under open-sided sheds. The work is done by hand, in groups, leaf by leaf.",
+   "prompt": "Identify the power the Massachusetts House used against the governor.",
+   "modelAnswer": "The House used the power of the purse: it refused the governor a fixed salary and voted his pay year by year. By controlling the money, the assembly controlled the governor.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming one accurate thing the painting shows, such as hand labor, curing tobacco under sheds, or enslaved workers doing the work.",
-     "notEarned": "Stating only that the painting shows a plantation, with nothing about the labor, does not earn the point."
+     "criterion": "Earns the point for identifying the power of the purse, or control over the governor's salary.",
+     "notEarned": "Stating only that the House opposed the governor, with no power named, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain what the painting illustrates about the labor system on tobacco plantations.",
-   "modelAnswer": "The painting shows Black workers, not white servants, doing the tobacco work by hand under the sheds. It illustrates the enslaved African labor planters increasingly relied on as the demand for tobacco hands grew.",
+   "prompt": "Explain how control of salaries gave the assembly leverage over a royal governor.",
+   "modelAnswer": "A governor who must ask the assembly for his pay each year cannot afford to defy it. The assembly could withhold the salary until the governor yielded, turning the purse into a lever over royal authority.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how the image shows the enslaved workforce that replaced indentured servants in tobacco labor.",
-     "notEarned": "Stating only that slavery existed, with no link to the shift from servants, does not earn the point."
+     "criterion": "Earns the point for explaining how yearly salary votes let the assembly pressure or constrain the governor.",
+     "notEarned": "Stating only that the assembly controlled money, with no leverage explained, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one limitation of the painting as evidence about tobacco labor in Virginia.",
-   "modelAnswer": "The painting's place and artist are unknown, and the palm trees suggest it may show a Caribbean plantation rather than the Chesapeake. It cannot prove where the scene was painted or that Virginia's sheds looked exactly like these.",
+   "prompt": "Explain one way the assemblies' growing power showed colonists governing themselves.",
+   "modelAnswer": "The assemblies' growing power showed self-government because elected representatives, not royal officials, decided how the colony's money was spent. Colonists were making their own political choices through their own institutions.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limitation, such as the unknown place or artist, or that the scene may not be Virginian.",
-     "notEarned": "Stating only that the painting is old, with no limitation explained, does not earn the point."
+     "criterion": "Earns the point for explaining how assembly power — over money, laws, or appointments — showed colonial self-government.",
+     "notEarned": "Stating only that assemblies grew stronger, with no link to self-government, does not earn the point."
     }
    ]
-  }
- ],
- "figures": [
-  {
-   "id": "fig-apush-saq-0056",
-   "file": "u2/tobacco-sheds-1670.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Slaves_working_in_the_tobacco_sheds_on_a_plantation_(1670_painting).jpg",
-   "license": "Public domain",
-   "caption": "Enslaved laborers working in tobacco sheds, 1670 painting, artist unknown",
-   "alt": "A 1670 painting of enslaved African laborers handling tobacco leaves under open-sided sheds, with a planter's house in the background"
   }
  ]
 }

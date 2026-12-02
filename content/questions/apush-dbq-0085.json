@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 8,
  "topics": [
-  "8.2"
+  "8.10"
  ],
- "lesson": "apush-u8-l1",
+ "lesson": "apush-u8-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,7 +14,7 @@
   "6.B"
  ],
  "themes": [
-  "WOR",
+  "SOC",
   "PCE"
  ],
  "reasoning": "continuity-change",
@@ -23,143 +23,169 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 10",
-    "section": "Topic 8.2 The Cold War from 1945 to 1980"
+    "section": "Topic 8.10 The African-American Civil Rights Movement (1960s)"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 25",
-    "section": "Origins of the Cold War (1945-1960)"
+    "chapter": "Chapter 27",
+    "section": "The Civil Rights Movement in the 1960s: From Integration to Black Power"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 12",
-    "section": "Truman and the Beginning of the Cold War (1945-1953)"
+    "section": "The Civil Rights Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Lunch Counter Sit-ins (1960)"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Civil Rights Act (1964)"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Voting Rights Act (1965)"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "From \"Freedom Now!\" to \"Black Power!\""
    }
   ],
   "primary_sources": [
-   "Winston Churchill, 'Sinews of Peace' address, March 5, 1946",
-   "George Kennan, Long Telegram, February 1946",
-   "Harry S. Truman, address to Congress, March 12, 1947",
-   "North Atlantic Treaty, April 4, 1949",
-   "John F. Kennedy, address on the Cuban Missile Crisis, October 22, 1962"
+   "Martin Luther King Jr., Letter from a Birmingham Jail, April 16, 1963 (paraphrased)",
+   "Civil Rights Act of 1964, Public Law 88-352 (paraphrased)",
+   "Stokely Carmichael, speech at Greenwood, Mississippi, June 16, 1966 (paraphrased)",
+   "U.S. Commission on Civil Rights, Political Participation (1968)"
   ]
  },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the table is from the U.S. Commission on Civil Rights; the photograph is public domain",
  "stimulus": {
   "kind": "none",
   "source_note": "DBQ: documents below are the stimulus."
  },
  "stimulus_set": null,
- "source": "original; documents are paraphrases of public sources or compiled tables (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which the Cold War changed American foreign policy between 1945 and 1962.",
+ "prompt": "Evaluate the extent to which the civil rights movement changed the lives of Black Americans from 1960 to 1968.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "March 1946",
-   "title": "Churchill warns of an 'iron curtain'",
-   "source": "Winston Churchill, 'Sinews of Peace' address, Fulton, Missouri, March 5, 1946. Paraphrased.",
-   "sourcing": "Churchill, the former British prime minister, speaking in the United States months after the war's end, warning Americans about Soviet control of Eastern Europe. Paraphrased from the address.",
-   "text": "Churchill warned that a line of Communist-controlled states now cut Europe in two, from the Baltic Sea in the north to the Adriatic Sea in the south, and that the free nations of the West should take notice of the danger."
+   "date": "February 1960",
+   "title": "Four students sit down",
+   "source": "Account of the Greensboro sit-ins, February 1, 1960.",
+   "sourcing": "The account describes the first sit-in from the students' side, so it shows the tactic as the students themselves understood it.",
+   "text": "On February 1, 1960, four Black freshmen from North Carolina Agricultural and Technical College sat at the whites-only lunch counter of a Woolworth's store in Greensboro, North Carolina, and asked to be served. They were refused and stayed in their seats until the store closed. Within weeks students in other Southern cities held sit-ins of their own."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "February 1946",
-   "title": "Kennan's Long Telegram",
-   "source": "George Kennan, Long Telegram from Moscow, February 1946. Paraphrased.",
-   "sourcing": "Kennan, an American diplomat in Moscow, reporting to Washington on Soviet motives and what American policy should be. Paraphrased from the telegram.",
-   "text": "Kennan argued that the Soviet Union was driven by ideology and old Russian insecurity to press outward wherever it met no firm resistance, and he urged the United States to answer with firm and patient containment over many years."
+   "date": "May 1961",
+   "title": "Testing the law on the buses",
+   "source": "Paraphrase of the Congress of Racial Equality's account of the Freedom Rides, 1961.",
+   "sourcing": "CORE organized the rides, so its account stresses the purpose of testing the law rather than the violence that followed.",
+   "text": "In May 1961 the Congress of Racial Equality sent Black and white riders together on buses through the South to test whether the Supreme Court's ruling against segregated bus terminals was being enforced. Near Anniston, Alabama, a mob firebombed one of the buses. The Interstate Commerce Commission then ordered segregation ended in interstate bus terminals, effective November 1, 1961."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "March 1947",
-   "title": "The Truman Doctrine",
-   "source": "Harry S. Truman, address to a joint session of Congress, March 12, 1947. Paraphrased.",
-   "sourcing": "Truman, speaking to Congress to request aid for Greece and Turkey, stating the wider rule behind the request. Paraphrased from the address.",
-   "text": "Truman said the United States must support free peoples who were resisting attempted subjugation by armed minorities or by outside pressures, and he asked Congress for aid to Greece and Turkey, warning that the fall of Greece would spread disorder through the Middle East."
+   "date": "April 1963",
+   "title": "Why we cannot wait",
+   "source": "Paraphrase of Martin Luther King Jr., Letter from a Birmingham Jail, written April 16, 1963.",
+   "sourcing": "King writes from a jail cell to white clergymen who urged him to wait, so he defends direct action to an audience that favors patience.",
+   "text": "Paraphrase of Martin Luther King Jr., Letter from a Birmingham Jail, April 16, 1963. King answered white clergymen who had urged him to let the local political system address racial injustice. He wrote that \"'Wait' has almost always meant 'Never',\" and that the Black community had waited long enough for change."
   },
   {
    "n": 4,
-   "kind": "table",
-   "date": "1948-1952",
-   "title": "Marshall Plan aid to Western Europe",
-   "source": "Aid figures: U.S. Department of State, Office of the Historian, Marshall Plan figures (approximate).",
-   "sourcing": "A table of Marshall Plan aid by country, drawn from State Department figures, showing where American rebuilding money went.",
-   "text": "| Country | Aid received (billions of dollars) |\n| United Kingdom | 3.3 |\n| France | 2.7 |\n| Italy | 1.5 |\n| West Germany | 1.4 |\n| Netherlands | 1.1 |\n| All other recipients | 3.3 |\n| Total | about 13 |"
+   "kind": "image",
+   "date": "August 1963",
+   "title": "Marching for jobs and freedom",
+   "source": "Photograph: March on Washington, August 28, 1963 (National Archives).",
+   "sourcing": "The photograph shows the march as the marchers presented it, with their own signs stating their demands.",
+   "figure": "u8/barrons-2027-pt2-12.jpg"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "April 1949",
-   "title": "The North Atlantic Treaty, Article 5",
-   "source": "North Atlantic Treaty, signed April 4, 1949. Paraphrased.",
-   "sourcing": "The founding treaty of NATO, signed by the United States, Canada, and ten Western European nations, setting out the alliance's central promise. Paraphrased from the treaty.",
-   "text": "The treaty said that an armed attack against one member in Europe or North America would be treated as an attack against them all, and that each member would help the one attacked with such action as it judged necessary."
+   "date": "July 1964",
+   "title": "The law changes",
+   "source": "Paraphrase of the Civil Rights Act of 1964, Public Law 88-352, signed July 2, 1964.",
+   "sourcing": "The act is a law, so its words show what Congress required, not only what the movement hoped for.",
+   "text": "Paraphrase of the Civil Rights Act of 1964, signed July 2, 1964. The act banned discrimination based on race, color, religion, sex, or national origin. Title II barred segregation in public accommodations such as hotels, restaurants, and theaters. Title VII barred discrimination in employment and created the Equal Employment Opportunity Commission."
   },
   {
    "n": 6,
-   "kind": "text",
-   "date": "April 1950",
-   "title": "NSC-68 calls for a military buildup",
-   "source": "National Security Council Paper 68 (NSC-68), April 1950. Paraphrased.",
-   "sourcing": "A secret government planning paper, drafted under Secretary of State Dean Acheson and Paul Nitze, urging a much larger American military effort. Paraphrased from the paper.",
-   "text": "The paper argued that the Soviet Union sought to expand its power everywhere and that the United States must assume leadership of the free world, raising taxes and spending far more on its military to meet the threat."
+   "kind": "table",
+   "date": "1964-1967",
+   "title": "Registration rises",
+   "source": "Table: African American voter registration, percent of voting-age population, U.S. Commission on Civil Rights, Political Participation (1968).",
+   "sourcing": "The table comes from a federal commission report, so it measures the Voting Rights Act's results rather than arguing for the act.",
+   "text": "African American voter registration, percent of voting-age population. Mississippi: 6.7% in 1964, 59.8% in 1967. Alabama: 23.0% in 1964, 51.6% in 1967. Georgia: 27.4% in 1964, 52.6% in 1967. Louisiana: 31.6% in 1964, 58.9% in 1967. South Carolina: 37.3% in 1964, 51.2% in 1967. Virginia: 38.3% in 1964, 55.6% in 1967."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "October 1962",
-   "title": "Kennedy announces the quarantine of Cuba",
-   "source": "John F. Kennedy, address on the Cuban Missile Crisis, October 22, 1962. Paraphrased.",
-   "sourcing": "Kennedy, speaking on television to announce the discovery of Soviet missiles in Cuba and the American answer. Paraphrased from the address.",
-   "text": "Kennedy announced a naval quarantine of Cuba and demanded the removal of the Soviet missiles, warning that any missile launched from Cuba against the Western Hemisphere would be treated as an attack by the Soviet Union itself."
+   "date": "June 1966",
+   "title": "A new slogan",
+   "source": "Paraphrase of Stokely Carmichael, speech at Greenwood, Mississippi, June 16, 1966.",
+   "sourcing": "Carmichael speaks to a rally of marchers on the Meredith March, so he states the new slogan in its most forceful form to rally a crowd.",
+   "text": "Paraphrase of Stokely Carmichael, Greenwood, Mississippi, June 16, 1966. Carmichael told the crowd, \"We been saying freedom for six years and we ain't got nothin'. What we got to start saying now is Black Power!\" He later explained that Black Power meant Black people uniting, recognizing their heritage, building community, and defining their own goals."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Cold War changed American foreign policy between 1945 and 1962, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or of federal advance, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The civil rights movement changed the lives of Black Americans greatly in law and voting between 1960 and 1968, dismantling legal segregation in public accommodations and sharply raising Southern Black voter registration. The change was unfinished in daily economic life, however, because legal victories did not end poverty, unequal schools, or everyday discrimination, producing frustration alongside triumph."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as American isolationism before World War II, the wartime alliance with the Soviet Union, or the postwar position of the United States as a superpower.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Jim Crow South, the Cold War pressure on American democracy, or the postwar growth of federal power.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Jim Crow segregation still governed much of the South in 1960, with separate lunch counters, buses, schools, and barriers that kept most Black Southerners from voting. The Cold War sharpened the contradiction, since the United States presented itself as leader of the free world while Black citizens were denied freedoms promised by its own Constitution."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in American foreign policy.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific examples from at least three documents that support the argument.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, four students sitting at Greensboro's whites-only Woolworth counter until closing, shows direct action challenging segregation in daily life. Document 2, Freedom Riders testing bus-terminal desegregation until the Interstate Commerce Commission ordered it ended in interstate terminals, shows protest forcing federal enforcement. Document 5, the Civil Rights Act barring segregation in hotels, restaurants, and theaters and discrimination in employment, shows movement pressure becoming national law. Document 4, the March on Washington photograph with marchers' own signs demanding jobs and freedom, shows that pressure gathered at national scale."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for using the content of at least six documents to support the argument.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "Document 1, the Greensboro sit-ins spreading to other Southern cities, shows student protest multiplying. Document 2, the firebombed Freedom Ride bus near Anniston followed by federal desegregation of terminals, shows violence answered by regulation. Document 3, King's insistence that 'wait' had meant 'never,' shows patience rejected. Document 5, Titles II and VII of the 1964 act, shows public accommodations and jobs opened by law. Document 6, Mississippi Black registration rising from 6.7 percent to 59.8 percent, shows voting transformed. Document 7, Carmichael's Black Power call, shows legal gains judged insufficient."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Berlin airlift of 1948-1949, the Korean War, or the creation of the Warsaw Pact in 1955.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence (outside evidence): earns the point for describing at least one specific piece of evidence beyond the documents that supports the argument.",
+   "notEarned": "Repeating a document's content as outside evidence does not earn the point.",
+   "workedExample": "The Voting Rights Act of 1965 deepened the transformation of Black political life. The law banned literacy tests and authorized federal examiners to register voters in jurisdictions where discrimination had kept Black registration low. It supports the argument because Washington no longer relied only on lawsuits after the fact, but intervened directly in Southern elections, which helps explain why registration rose so sharply by 1967 while economic inequality still required separate remedies."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the point of view, purpose, historical situation, or audience of at least one document shapes what it says.",
+   "notEarned": "Naming a document's author without explaining how that shapes the document does not earn the point.",
+   "workedExample": "Because King wrote Document 3 from a Birmingham jail to white clergymen who had urged him to wait, his defense of direct action is useful for showing how the movement answered moderate calls for patience, though it presents the movement's case to skeptics rather than measuring white opinion. Because Document 6 comes from a federal commission counting registration rather than arguing for a law, its Mississippi rise from 6.7 to 59.8 percent is useful for proving voting change as a measured result, while saying little about jobs or housing."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why change was uneven, or connecting the early Cold War to the crises of the 1960s.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining both change and continuity, or qualifying the argument with evidence that cuts the other way.",
+   "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point.",
+   "workedExample": "The same movement that won major laws produced a sharper critique of their limits. Document 5 outlawed segregation in public accommodations and employment discrimination, and Document 6 shows Black registration surging across the South, yet Document 7 shows Carmichael telling marchers in 1966 that six years of saying freedom had brought 'nothin'' and demanding Black Power instead. Legal citizenship therefore advanced faster than economic power, so the movement transformed rights while redefining what freedom still required."
   }
  ],
- "modelOutline": "Thesis: The Cold War changed American foreign policy fundamentally between 1945 and 1962, turning a country that had avoided peacetime alliances into the leader of a permanent military alliance and the world's policeman against communism, though the change was driven by Soviet actions as much as by American choice.\nContext: Before World War II the United States avoided permanent alliances and kept a small peacetime military. The war left America the strongest power on earth, with the Soviet Union as the only rival, and the two allies broke apart over Eastern Europe.\nEvidence: Documents 1-3 show the new thinking, Churchill's warning, Kennan's containment, and Truman's Doctrine. Documents 4-6 show the new instruments, Marshall Plan aid, the NATO alliance, and the NSC-68 buildup. Document 7 shows the new reach, a president blockading Cuba and threatening war over missiles ninety miles away.\nBeyond the documents: The Berlin airlift of 1948-1949 showed the new policy working without war, and the Korean War showed its cost, with American forces fighting under the United Nations flag to hold a border.\nSourcing: Kennan writes as a diplomat in Moscow warning Washington, so his call for patience carries the weight of an eyewitness. Kennedy speaks on television to the nation and the world, so his quarantine is both a policy and a public warning.\nComplexity: The change was real but uneven. The United States built alliances and a huge military, yet it also practiced restraint, refusing to roll back communism in Hungary and settling the missile crisis by negotiation.",
+ "modelOutline": "Thesis: The movement changed Black lives greatly in law and voting by 1968, but much less in daily economic life, so the change was real and unfinished.\nGrouping: Documents 1-4 show grassroots pressure (sit-ins, Freedom Rides, Letter, March); Documents 5-6 show legal and voting gains (Civil Rights Act, registration table); Document 7 shows the turn to Black Power.\nSourcing: Document 3 is King writing from jail in April 1963 to white clergymen urging him to wait. Defending direct action to a patience-favoring audience, King proves movement pressure as its leader framed it for moderates, not how far white opinion had moved. Document 6 is a federal commission's voter-registration table, 1964–1967. Counting registrations rather than arguing for the Voting Rights Act, it proves voting gain as measured result — why law and voting changed greatly, daily economic life much less.\nOutside evidence: The Voting Rights Act of 1965 banned literacy tests and sent federal examiners to register voters; the Kerner Commission in 1968 blamed poverty and segregation for the urban riots.\nComplexity: The same movement that won the 1964 and 1965 laws produced Black Power, because legal victories did not end poverty or everyday segregation, so the argument qualifies the change it claims.",
  "totalPoints": 7
 }

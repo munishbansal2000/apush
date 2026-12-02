@@ -19,10 +19,10 @@
  "stimulus_set": "bank-building-1799",
  "stimulus": {
   "kind": "image",
-  "text": "The engraving, drawn and published by W. Birch & Son in 1799, shows the Bank of the United States in Third Street, Philadelphia: a grand white building with tall columns and a pediment reading \u201cFOUNDED A.D. MDCCXCV.\u201d Carts, horses, and passersby fill the street in front of it.",
-  "source_note": "Bank of the United States in Third Street, Philadelphia, W. Birch & Son, 1799, New York Public Library. Public domain."
+  "text": "The engraving, drawn and published by W. Birch & Son in 1799, shows the Bank of the United States in Third Street, Philadelphia: a grand white building with tall columns and a pediment reading “FOUNDED A.D. MDCCXCV.” Carts, horses, and passersby fill the street in front of it.",
+  "source_note": "Bank of the United States in Third Street, Philadelphia, W. Birch & Son, 1799, New York Public Library."
  },
- "source": "original; stimulus viewed before writing \u2014 Bank of the United States in Third Street, Philadelphia, W. Birch & Son, 1799, New York Public Library. Public domain.",
+ "source": "original; stimulus viewed before writing — Bank of the United States in Third Street, Philadelphia, W. Birch & Son, 1799, New York Public Library. Public domain.",
  "grounding": {
   "books": [
    {
@@ -46,12 +46,12 @@
   ]
  },
  "status": "final",
- "stem": "The Roman numerals on the building\u2019s pediment read MDCCXCV. What year does that name?",
+ "stem": "The Roman numerals on the building’s pediment read MDCCXCV. What year does that name?",
  "options": [
   {
    "key": "A",
    "text": "1695, the year the first American bank opened.",
-   "misconception": "MDCCXCV means 1795, not 1695; no American bank opened in 1695."
+   "misconception": "Misreads numerals naming a later founding year."
   },
   {
    "key": "B",
@@ -60,12 +60,12 @@
   {
    "key": "C",
    "text": "1789, the year the Constitution took effect.",
-   "misconception": "1789 would read MDCCLXXXIX, not MDCCXCV."
+   "misconception": "Substitutes Constitution year for pediment numerals."
   },
   {
    "key": "D",
    "text": "1800, the year the government moved to Washington.",
-   "misconception": "1800 would read MDCCC, not MDCCXCV."
+   "misconception": "Substitutes capital-move year for pediment numerals."
   }
  ],
  "answerKey": "B",

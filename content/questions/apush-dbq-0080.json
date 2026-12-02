@@ -1,158 +1,173 @@
 {
-  "id": "apush-dbq-0080",
-  "type": "dbq",
-  "unit": 7,
-  "topics": [
-    "7.11"
+ "id": "apush-dbq-0080",
+ "type": "dbq",
+ "unit": 8,
+ "topics": [
+  "8.5"
+ ],
+ "lesson": "apush-u8-l2",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "SOC",
+  "ARC"
+ ],
+ "reasoning": "continuity-change",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.5 Culture After 1945"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 26",
+    "section": "Life in Suburbia"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "The New Left, Feminism, and the Counterculture"
+   }
   ],
-  "lesson": "apush-u7-l4",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "WOR",
-    "PCE"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.11 Interwar Foreign Policy"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": [
-      "Kellogg-Briand Pact, Article I, Paris, August 27, 1928",
-      "Five-Power Treaty, Washington Naval Conference, February 1922"
-    ]
+  "primary_sources": [
+   "Dr. Benjamin Spock, The Common Sense Book of Baby and Child Care (1946)",
+   "Jack Kerouac, On the Road (1957)",
+   "Betty Friedan, The Feminine Mystique (1963)",
+   "Jimmy Carter, 'Crisis of Confidence' speech, July 15, 1979"
+  ]
+ },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); images are public-domain or licensed photographs viewed before writing",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "DBQ: documents below are the stimulus."
+ },
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which American culture changed between 1945 and 1980.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "table",
+   "date": "1950-1960",
+   "title": "Television ownership",
+   "source": "U.S. Census Bureau, Statistical Abstract, table HS-42.",
+   "sourcing": "Government data on how fast television spread, showing the rise of a shared mass medium.",
+   "text": "Share of American households owning at least one television set: 1950, 9.0 percent; 1955, 64.5 percent; 1960, 87.1 percent."
   },
-  "stimulus_set": null,
-  "source": "original; documents drawn from public-domain sources, paraphrases, and book-grounded data",
-  "prompt": "Evaluate the extent to which United States foreign policy changed between 1920 and 1941, from isolationism toward intervention in world affairs.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "table",
-      "date": "1922",
-      "title": "The Five-Power Treaty ratios",
-      "source": "Five-Power Treaty, Washington Naval Conference, signed February 1922.",
-      "text": "| Nation | Capital-ship tonnage ratio |\n| United States | 5 |\n| Great Britain | 5 |\n| Japan | 3 |\n| France | 1.75 |\n| Italy | 1.75 |",
-      "sourcing": "A treaty table agreed by five naval powers. The numbers show the bargain each navy accepted."
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "1928",
-      "title": "The Kellogg-Briand Pact",
-      "source": "Kellogg-Briand Pact, Article I, Paris, August 27, 1928.",
-      "text": "The High Contracting Parties solemnly declare in the names of their respective peoples that they condemn recourse to war for the solution of international controversies, and renounce it as an instrument of national policy in their relations with one another.",
-      "sourcing": "A treaty text signed by the United States and more than sixty other nations. Its words promise peace; it names no penalty for breaking the promise."
-    },
-    {
-      "n": 3,
-      "kind": "text",
-      "date": "1932",
-      "title": "The Stimson Doctrine",
-      "source": "Paraphrase of Secretary of State Henry Stimson's notes to China and Japan, January 1932.",
-      "text": "Paraphrase: The United States will not recognize any territorial change brought about by force. Japan's seizure of Manchuria will not be treated as lawful, even though the United States takes no military action against Japan.",
-      "sourcing": "A diplomatic note from the Secretary of State. It states a position without committing troops or sanctions."
-    },
-    {
-      "n": 4,
-      "kind": "text",
-      "date": "1933",
-      "title": "The Montevideo declaration",
-      "source": "Paraphrase of the Convention on Rights and Duties of States, signed at Montevideo, Uruguay, December 1933.",
-      "text": "Paraphrase: No state has the right to intervene in the internal or external affairs of another state. Secretary of State Cordell Hull signed the declaration for the United States, reversing the claim that the United States could police Latin America.",
-      "sourcing": "An agreement signed by the United States at an international conference. It binds the signer to the same rule it asks of others."
-    },
-    {
-      "n": 5,
-      "kind": "text",
-      "date": "1935",
-      "title": "The Neutrality Act",
-      "source": "Paraphrase of the Neutrality Act of 1935.",
-      "text": "Paraphrase: When war breaks out between foreign nations, the United States will sell no arms or munitions to any of the warring nations. The ban applies to every side alike, so that trade in weapons cannot draw the United States into war.",
-      "sourcing": "A law passed by Congress. It states what the government must do, not what one president wanted."
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "1937",
-      "title": "The Quarantine Speech",
-      "source": "Paraphrase of President Franklin D. Roosevelt's speech in Chicago, October 1937.",
-      "text": "Paraphrase: Aggressive nations threaten the peace of the whole world, and the community of nations should quarantine them, as a sick patient is kept apart so the disease cannot spread. The president names no country and promises no American action.",
-      "sourcing": "A presidential speech to the public. It tests an idea with voters before any policy follows."
-    },
-    {
-      "n": 7,
-      "kind": "text",
-      "date": "1941",
-      "title": "The Lend-Lease Act",
-      "source": "Paraphrase of the Lend-Lease Act, March 1941.",
-      "text": "Paraphrase: The president may lend or lease arms, ships, and other defense articles to any country whose defense he judges vital to the defense of the United States. The aid goes first to Britain, which no longer has money to buy American arms.",
-      "sourcing": "A law passed by Congress. It gives the president power to aid a warring nation while the United States is still officially at peace."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which United States foreign policy changed between 1920 and 1941 from isolationism toward intervention, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Senate's rejection of the League of Nations, the cost of the First World War, or the Great Depression.",
-      "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-      "notEarned": "Naming documents without describing their content does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
-      "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Atlantic Charter, the Destroyers for Bases Agreement, the repeal of the Platt Amendment, or the attack on Pearl Harbor.",
-      "notEarned": "A vague reference to foreign policy with no specific example does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a treaty text that promises peace without a penalty, or a law that binds the government rather than one president.",
-      "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the change by showing its limits, or weighing how far the change lasted.",
-      "notEarned": "A second example with no qualification or weighing does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: American foreign policy changed a great deal between 1920 and 1941, from staying out of entanglements to openly aiding Britain, but the change was gradual and uneven, and the country entered the war only when attacked.\nContext: The First World War left Americans weary of foreign wars, the Senate rejected the League of Nations, and the Depression turned attention homeward.\nEvidence: Documents 1-2 show the 1920s pattern of internationalism without entanglement: naval limits and a pact renouncing war, both without any promise to enforce them.\nEvidence: Documents 3-5 show the 1930s pullback: non-recognition of Manchuria, the Montevideo declaration against intervention, and the Neutrality Act's arms embargo.\nEvidence: Documents 6-7 show the turn: Roosevelt's Quarantine Speech tested intervention with the public, and Lend-Lease let the president arm Britain while America stayed officially at peace.\nBeyond the documents: the Destroyers for Bases Agreement of 1940, the Atlantic Charter of 1941, and the oil embargo on Japan show the same step-by-step shift, ending with Pearl Harbor on December 7, 1941.\nSourcing: the treaty texts promise peace without penalties, while the laws show what Congress would actually enforce, so each document's form shapes what it can prove.\nComplexity: The change was real but not a straight line: the United States led disarmament talks in the 1920s, pulled back in the 1930s, and aided Britain in 1940-1941, yet stayed out of the war until Japan attacked.",
-  "totalPoints": 7
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1946",
+   "title": "Advice for new parents",
+   "source": "Dr. Benjamin Spock, The Common Sense Book of Baby and Child Care (1946). Paraphrased.",
+   "sourcing": "A pediatrician's best-selling guide, written for the millions of parents of the baby boom.",
+   "text": "Spock told parents to trust their own judgment, writing that 'you know more than you think you do.' He called child-rearing a natural process and urged a relaxed, permissive approach instead of strict schedules and harsh discipline."
+  },
+  {
+   "n": 3,
+   "kind": "image",
+   "date": "1956",
+   "title": "The new rock star",
+   "source": "Photograph: Elvis Presley, 1956 publicity portrait (Wikimedia Commons).",
+   "sourcing": "A publicity portrait of the singer who carried rock 'n' roll to a mass audience.",
+   "figure": "u8/elvis-presley-1956.jpg",
+   "text": "The photograph shows a young Elvis Presley with slicked-back hair, a white singer from Memphis, Tennessee, who became the most famous performer of the new rock 'n' roll music."
+  },
+  {
+   "n": 4,
+   "kind": "text",
+   "date": "1957",
+   "title": "On the road",
+   "source": "Jack Kerouac, On the Road (1957). Paraphrased.",
+   "sourcing": "A Beat novel celebrating travel and freedom, written against suburban and consumer life.",
+   "text": "Kerouac's novel follows two friends driving across America, living by spontaneity and freedom. The Beats rejected the suburban lifestyle, the consumer society, and cold war patriotism, and they praised jazz, travel, and Eastern spirituality."
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "1963",
+   "title": "The problem that has no name",
+   "source": "Betty Friedan, The Feminine Mystique (1963). Paraphrased.",
+   "sourcing": "A book naming the dissatisfaction of suburban housewives, written to start a movement.",
+   "text": "Friedan wrote that many suburban housewives felt a deep dissatisfaction they could not name. These women had homes, husbands, and children, yet they felt empty and asked, in effect, 'Is this all?'"
+  },
+  {
+   "n": 6,
+   "kind": "image",
+   "date": "August 1969",
+   "title": "Woodstock",
+   "source": "Photograph: crowd at the Woodstock Music Festival, August 15, 1969. Photograph by Derek Redmond and Paul Campbell, CC BY-SA 3.0, via Wikimedia Commons.",
+   "sourcing": "A photograph of the festival crowd, showing the counterculture gathered at its largest.",
+   "figure": "u8/woodstock-crowd-1969.jpg",
+   "text": "The photograph shows part of the huge crowd at the Woodstock Music Festival on a dairy farm in Bethel, New York. More than 400,000 young people gathered for three days of rock music."
+  },
+  {
+   "n": 7,
+   "kind": "text",
+   "date": "1979",
+   "title": "A crisis of confidence",
+   "source": "President Jimmy Carter, televised address, July 15, 1979. Paraphrased.",
+   "sourcing": "A president speaking to the nation on television, describing a mood of doubt after a decade of shocks.",
+   "text": "Carter said the nation faced a crisis of confidence, a sense that Americans no longer believed their country could solve its problems. He said the crisis came from doubting the meaning of American life, and he urged a return to faith, family, and hard work."
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which American culture changed between 1945 and 1980, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of cultural change does not earn the point.",
+   "workedExample": "American culture changed deeply between 1945 and 1980, as a shared mass culture formed in the 1950s and then broke open into rebellion over music, sex roles, and authority during the 1960s. The change reached everyday life because television, suburbs, and youth culture reshaped what Americans watched, valued, and questioned, even though traditional values remained a powerful counterweight."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as postwar prosperity and the baby boom, the Cold War, or the social movements of the 1960s.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "Postwar prosperity and the baby boom filled new suburbs with young families in the late 1940s and 1950s, while the Cold War rewarded conformity and patriotic unity. That setting helps explain the decade's tension: Americans shared more media and consumer goods than ever before, yet the children raised inside that consensus came of age ready to challenge it."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant content from at least three documents, such as television ownership, Spock's advice, or Friedan's book.",
+   "notEarned": "Naming documents without describing their content does not earn the point.",
+   "workedExample": "Document 1, television ownership rising from 9.0 percent of households in 1950 to 87.1 percent in 1960, supports a new shared culture because one medium entered nearly every home. Document 3, the 1956 portrait of Elvis Presley, who carried rock 'n' roll to a mass audience, shows youth music challenging older tastes. Document 5, Friedan's suburban housewives asking 'Is this all?' despite homes, husbands, and children, shows the postwar family ideal cracking because material comfort did not satisfy the women expected to embody it."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about cultural change.",
+   "notEarned": "Using fewer than six documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, television in 87.1 percent of households by 1960, shows a common national audience forming. Document 2, Spock urging parents to trust their judgment over strict schedules, shows expert advice loosening discipline. Document 3, Elvis Presley's rise, shows rock 'n' roll breaking musical boundaries. Document 4, Kerouac's travelers rejecting suburban and consumer life for spontaneity and jazz, shows literary revolt against conformity. Document 6, more than 400,000 young people at Woodstock, shows the counterculture at mass scale. Document 7, Carter's crisis of confidence, shows the period ending in doubt."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Beats, abstract expressionism, the birth control pill, or the conservative backlash of the 1970s.",
+   "notEarned": "A general statement about culture with no specific example does not earn the point.",
+   "workedExample": "The birth control pill quietly rewired American courtship and family life. The Food and Drug Administration approved Enovid as a contraceptive in 1960, and within the decade millions of women used the pill to prevent pregnancy. The pill supports the argument because reliable contraception separated sex from childbearing more completely than before, reshaping courtship, marriage timing, and women's ability to plan education and work."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation for at least two documents, such as Friedan's purpose in starting a movement or Carter's purpose in speaking to a doubtful nation.",
+   "notEarned": "Describing what a document says without explaining why its source matters does not earn the point.",
+   "workedExample": "Because Friedan wrote Document 5, The Feminine Mystique, to name suburban housewives' dissatisfaction and start a movement, it is useful for showing private discontent becoming a public challenge, though she framed women's emptiness to mobilize readers rather than to measure every housewife's experience. Because Carter spoke on television in Document 7 in 1979 as a president addressing a doubtful nation, his call to return to faith, family, and hard work is useful for showing traditional values invoked as a remedy, revealing both cultural unease and the older ideal's persistence."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the thesis by period, explaining why change was deep in some areas and shallow in others, or weighing the mass culture against the dissent it provoked.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change looks different in each decade, which qualifies any simple story of liberation. Document 2 shows 1950s mass culture already carrying a permissive message, since Spock told parents they knew more than they thought and urged relaxed child-rearing over harsh discipline. Document 5 then shows that loosening did not free suburban wives from the housewife ideal. American culture therefore moved toward permissiveness in child-rearing and youth life faster than it changed women's expected place in the home."
+  }
+ ],
+ "modelOutline": "Thesis: American culture changed deeply between 1945 and 1980, as a shared mass culture formed and then broke open into rebellion and doubt, though the pull of conformity and traditional values never disappeared.\nContext: Postwar prosperity, the baby boom, and the Cold War made the 1950s a decade of suburbs, television, and pressure to fit in.\nEvidence: Documents 1 and 2 show the new mass culture forming, through television in nearly every home and expert advice guiding new parents. Documents 3, 4, and 5 show the challenges, through rock 'n' roll, Beat writing, and Friedan's attack on the housewife ideal. Document 6 shows the counterculture at its peak at Woodstock, and Document 7 shows the decade ending in doubt, with Carter naming a crisis of confidence.\nSourcing: Document 2 is Dr. Benjamin Spock's best-selling 1946 guide for millions of new baby-boom parents. Writing for a mass parent audience, Spock proves a shared national advice culture forming in new suburbs, though his relaxed, permissive message shows it was not simply strict conformity. Document 5 is Betty Friedan's The Feminine Mystique (1963), naming suburban housewives' dissatisfaction to start a movement. Writing to mobilize women she described, Friedan proves the challenge to the housewife ideal as framed for them — private discontent becoming public cultural break.\nOutside evidence: Abstract expressionism broke from realistic art, the birth control pill helped change attitudes toward sex, and the conservative backlash of the 1970s pushed back toward traditional values.\nComplexity: The change was real but uneven. Mass culture spread fast in the 1950s, rebellion spread fast in the 1960s, and by the 1970s both the rebels and their critics doubted the country, so the extent of change looks different in each decade.",
+ "totalPoints": 7
 }

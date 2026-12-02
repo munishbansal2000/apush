@@ -1,91 +1,91 @@
 {
  "id": "apush-saq-0222",
  "type": "saq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.10"
+  "8.6"
  ],
- "lesson": "apush-u7-l4",
+ "lesson": "apush-u8-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
   "1.B",
-  "2.B"
+  "3.B"
  ],
  "themes": [
   "PCE",
-  "SOC"
+  "WOR"
  ],
  "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.10 The New Deal"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 23",
-    "section": "Great Depression and the New Deal (1929-1939)"
+    "chapter": "Chapter 26",
+    "section": "Prosperity and Anxiety: The 1950s"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "New Deal and WWII (1934-1945)"
+    "chapter": "Chapter 12",
+    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
    }
   ],
   "primary_sources": [
-   "Huey P. Long, Share Our Wealth radio address, February 1934 (paraphrased)"
+   "President Harry S. Truman, address to the NAACP, Lincoln Memorial, June 29, 1947 (paraphrased)"
   ]
  },
- "stimulus": {
-  "kind": "text",
-  "text": "Paraphrase of Senator Huey Long, Share Our Wealth radio address, February 1934: Long charged that a tiny elite hoarded the nation's wealth while millions suffered in the Depression. He proposed capping personal fortunes, guaranteeing every family a homestead and a minimum yearly income, shortening the workweek, and providing free college and old-age pensions, all paid for by steep taxes on the rich.",
-  "source_note": "Paraphrase of Senator Huey Long, Share Our Wealth radio address, February 1934. Post-1929 source, paraphrased, not quoted."
- },
- "stimulus_set": null,
- "source": "original; stimulus paraphrased from Senator Huey Long, Share Our Wealth radio address, February 1934",
+ "source": "original; stimulus paraphrased from President Truman's address to the NAACP, June 29, 1947",
  "saq_slot": 2,
  "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "President Harry S. Truman's address to the National Association for the Advancement of Colored People at the Lincoln Memorial, June 29, 1947.",
+  "text": "Paraphrase of President Harry S. Truman's address to the NAACP at the Lincoln Memorial, June 29, 1947. Truman said that the United States could not claim to lead the free world while denying rights to its own citizens at home. He said the federal government had a duty to protect the civil rights of all Americans, and that the nation must act to secure those rights rather than wait."
+ },
+ "stimulus_set": null,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE proposal in Long's Share Our Wealth plan.",
-   "modelAnswer": "Long proposed capping personal fortunes so that no one could hoard vast wealth. The money taken from large fortunes would fund guarantees for ordinary families.",
+   "prompt": "Identify one claim Truman makes in the passage about the United States and civil rights.",
+   "modelAnswer": "Truman claims that the United States cannot lead the free world while denying rights to its own citizens. He says the federal government has a duty to protect the civil rights of all Americans.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific proposal, such as capping fortunes, guaranteeing a homestead and minimum income, shortening the workweek, or free college and old-age pensions.",
-     "notEarned": "A vague statement that Long wanted to help the poor, with no specific proposal named."
+     "criterion": "Earns the point for identifying one claim from the passage, such as the United States cannot lead the free world while denying rights at home, or the federal government has a duty to protect civil rights.",
+     "notEarned": "Naming a claim Truman does not make in the passage, such as a promise to end the Cold War, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain why Long's movement threatened Roosevelt's position.",
-   "modelAnswer": "Long built a national following of millions through Share Our Wealth clubs, and he talked of running against Roosevelt in 1936. His following sat to Roosevelt's left, so it could pull Democratic voters away from the president.",
+   "prompt": "Explain one reason Truman spoke out on civil rights in 1947.",
+   "modelAnswer": "Truman spoke out because the Cold War made American racism a weakness abroad, since the Soviet Union pointed to segregation as proof that American democracy was false. Speaking for civil rights let Truman answer that charge and defend American leadership.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains the threat, such as a mass following, Share Our Wealth clubs, or a possible 1936 challenge from the left.",
-     "notEarned": "A vague statement that Long disagreed with Roosevelt, with no reason the disagreement threatened him."
+     "criterion": "Earns the point for explaining one reason, such as Cold War pressure and the need for credibility abroad, the findings of his Committee on Civil Rights, or pressure from Black voters and civil rights groups.",
+     "notEarned": "Restating Truman's claim without explaining why he spoke out in 1947 does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE effect of pressure from Long and other critics on the left on the New Deal.",
-   "modelAnswer": "Pressure from the left pushed Roosevelt toward the Second New Deal of 1935. The Social Security Act answered the demand for old-age pensions by putting government pensions into law.",
+   "prompt": "Explain one action Truman took to carry out the view expressed in the passage.",
+   "modelAnswer": "Truman issued Executive Order 9981 on July 26, 1948, ordering equality of treatment and opportunity in the armed forces. He acted by executive order after Congress refused to pass the civil rights laws his committee had recommended.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific effect, such as the Second New Deal, the Social Security Act, or the Wagner Act's support for labor.",
-     "notEarned": "A vague statement that Roosevelt changed his policies, with no specific effect named."
+     "criterion": "Earns the point for explaining one action, such as Executive Order 9981 desegregating the armed forces, Executive Order 9980 on fair employment in the federal workforce, or his February 1948 civil rights message to Congress.",
+     "notEarned": "Naming an action by another president, or naming Truman's speech itself as the action, does not earn the point."
     }
    ]
   }

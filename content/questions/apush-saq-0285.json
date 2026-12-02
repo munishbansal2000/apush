@@ -1,93 +1,93 @@
 {
  "id": "apush-saq-0285",
  "type": "saq",
- "pool": "practice",
- "unit": 9,
+ "unit": 5,
  "topics": [
-  "9.4"
+  "5.5"
  ],
+ "lesson": "apush-u5-l3",
+ "status": "final",
+ "pool": "test",
+ "difficulty": 3,
  "skills": [
-  "2.B",
-  "5.B"
+  "1.B",
+  "2.B"
  ],
  "themes": [
-  "WXT",
+  "SOC",
   "PCE"
  ],
- "reasoning": "comparison",
- "difficulty": 3,
- "status": "final",
- "lesson": "apush-u9-l3",
- "source": "original; stimulus from the shared image pool or paraphrased from the grounding books",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "D. Debates over the Scope of Government and International Trade"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.11 An Age of Reform"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 29",
-    "section": "Prosperity and a New World Order (1988\u20132000)"
+    "chapter": "Chapter 14",
+    "section": "Union Expanded and Challenged (1835–1860)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Reagan, H. W., Clinton, and W. (1980-2001)"
+    "chapter": "Chapter 9",
+    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
   "primary_sources": [
-   "Declaration for Global Democracy, Seattle, November 1999 (paraphrased)"
+   "Declaration of Sentiments, Seneca Falls Convention, 1848"
   ]
  },
+ "saq_slot": 2,
+ "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of the Declaration for Global Democracy, Seattle, November 1999. Post-1929 material is paraphrased, not quoted.",
-  "text": "Paraphrase of the Declaration for Global Democracy, issued by protesters at the World Trade Organization meeting in Seattle, November 1999: The declaration argued that free-trade rules let corporations move factories to countries with the lowest wages and the weakest environmental laws. It demanded that trade agreements protect workers' rights and the environment, and that ordinary people, not corporations, should set the rules of the world economy."
+  "source_note": "Declaration of Sentiments, Seneca Falls Convention, July 1848.",
+  "text": "He has taken from her all right in property, even to the wages she earns. He has compelled her to submit to laws, in the formation of which she had no voice."
  },
  "stimulus_set": null,
- "saq_slot": 2,
+ "source": "original; stimulus as noted in stimulus.source_note",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly describe the protesters' view of free trade, as shown in the passage.",
-   "modelAnswer": "The protesters believed free-trade rules served corporations, letting them move factories to countries with the lowest wages and weakest environmental laws. They saw the rules as written for business, not for workers or the environment.",
+   "prompt": "Identify one grievance the Declaration of Sentiments raises about married women’s legal rights.",
+   "modelAnswer": "One grievance is that a married woman lost all right to property, even to the wages she earned. Under the law, her husband controlled what she owned and earned, leaving her no property of her own.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for describing the protesters' view that free trade served corporations at the expense of workers and the environment.",
-     "notEarned": "Quoting the passage with no description, or describing a supporter's view, does not earn the point."
+     "criterion": "Earns the point for identifying one grievance about married women’s legal rights, such as the loss of property or wages.",
+     "notEarned": "Naming a grievance about something else, or a vague answer, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason the protests happened in 1999.",
-   "modelAnswer": "The 1990s had brought a wave of free-trade deals, from NAFTA in 1993 to the new World Trade Organization in 1995. By 1999 labor and environmental groups had come to see the Seattle meeting as the moment to fight back.",
+   "prompt": "Explain how the Seneca Falls Convention grew out of the abolitionist movement.",
+   "modelAnswer": "Its organizers, Elizabeth Cady Stanton and Lucretia Mott, were veterans of abolitionism who had been barred from the World Anti-Slavery Convention in London in 1840 because they were women. That exclusion pushed them to hold their own meeting, carrying abolitionism’s language of natural rights into the fight for women’s equality.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason, such as the spread of free-trade agreements in the 1990s or the WTO meeting itself.",
-     "notEarned": "Naming a reason with no explanation, or describing a later protest, does not earn the point."
+     "criterion": "Earns the point for explaining the abolitionist roots of the convention, such as Stanton and Mott’s barring in London in 1840.",
+     "notEarned": "Naming abolitionism with no explanation of the link to Seneca Falls does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE way the Seattle protests resembled earlier American protest movements.",
-   "modelAnswer": "Like the movements of the 1960s, the Seattle protesters used street demonstrations to connect foreign policy with corporate power, and they demanded a greater democratic voice in decisions. Both linked economic power to questions of who governs.",
+   "prompt": "Explain one reason the convention’s demand for women’s suffrage was its most controversial.",
+   "modelAnswer": "Even among reformers, the vote seemed a step too far in 1848, so the suffrage resolution was the only one that faced serious opposition. It passed only after Frederick Douglass spoke in its favor, showing that the ballot marked the edge of what reformers would accept.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one resemblance, such as street demonstrations, linking corporate power to democracy, or demanding wider participation.",
-     "notEarned": "Naming a movement with no resemblance explained does not earn the point."
+     "criterion": "Earns the point for explaining one reason suffrage was the most controversial demand, such as the opposition it faced even among reformers or Douglass’s role in carrying it.",
+     "notEarned": "Restating that suffrage was controversial, with no reason, does not earn the point."
     }
    ]
   }
- ],
- "totalPoints": 3
+ ]
 }

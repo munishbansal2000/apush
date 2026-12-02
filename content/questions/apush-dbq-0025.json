@@ -3,7 +3,7 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.7"
+  "4.9"
  ],
  "lesson": "apush-u4-l4",
  "status": "final",
@@ -14,9 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "NAT",
-  "SOC"
+  "ARC",
+  "NAT"
  ],
  "reasoning": "continuity-change",
  "grounding": {
@@ -24,143 +23,157 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.7 Expanding Democracy, A. Participatory Democracy and an Expanding Electorate"
+    "section": "Topic 4.9 The Development of an American Culture, A. The Emergence of a National Culture"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
+    "section": "Topic 4.9 The Development of an American Culture, B. European Romanticism and American Culture"
    },
    {
-    "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "Jacksonian Democracy"
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.10 The Second Great Awakening, Transcendentalism"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 8",
+    "section": "Religious and Social Movements"
    }
   ],
   "primary_sources": [
-   "Daniel Webster, speech to the Massachusetts Constitutional Convention, 1820-1821",
-   "Andrew Jackson, letter to Henry Lee, October 7, 1825",
-   "Alexis de Tocqueville, Democracy in America, vol. 1 (1835)"
+   "Noah Webster, An American Dictionary of the English Language, 1828",
+   "Washington Irving, \"Rip Van Winkle,\" 1819",
+   "James Fenimore Cooper, The Last of the Mohicans, 1826",
+   "Ralph Waldo Emerson, \"The American Scholar,\" 1837",
+   "Ralph Waldo Emerson, \"Self-Reliance,\" 1841",
+   "Margaret Fuller, Woman in the Nineteenth Century, 1845"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1821-1841. See documents."
+  "source_note": "Seven documents, 1819-1845. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Jackson and Tocqueville wording verified against the Library of Congress citation and the Bill of Rights Institute excerpts",
- "prompt": "Evaluate the extent to which American politics became more democratic in the period 1800-1848.",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "prompt": "Evaluate the extent to which a distinct American culture developed in the period 1800-1848.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1821",
-   "title": "Webster defends property",
-   "source": "Daniel Webster, speech to the Massachusetts Constitutional Convention, 1820-1821, paraphrased; short phrase quoted. Public domain.",
-   "sourcing": "A leading conservative speaks against wider voting at a state convention called to revise the constitution.",
-   "text": "Webster argued that “power naturally and necessarily follows property,” and led the opponents of the convention's more egalitarian proposals. Massachusetts did end its property requirement for voting, but it kept the rule that voters must be taxpayers."
+   "date": "1828",
+   "title": "Webster's American dictionary",
+   "source": "Paraphrase of Noah Webster, An American Dictionary of the English Language, 1828.",
+   "sourcing": "A dictionary maker states his purpose: American words spelled the American way.",
+   "text": "Webster published a dictionary of American English, giving American words American spellings: color for colour, center for centre, defense for defence. He meant the book to belong to the United States, not to Britain, and to teach American children to spell as Americans."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1825",
-   "title": "Jackson charges a corrupt bargain",
-   "source": "Andrew Jackson, letter to Henry Lee, October 7, 1825. Public domain.",
-   "sourcing": "The losing candidate in the election of 1824 writes to a friend about how Adams won the presidency.",
-   "text": "“Mr. Adams is the Constitutional President and as such I would myself be the last man in the Commonwealth to oppose him upon any other ground than that of principle. How he reached the office is an enquiry for the succeeding canvass, when the principles of the Constitution, apart from his ministerial acts, or at least without necessary opposition to them, will sanction the investigation.”"
+   "date": "1819",
+   "title": "Rip Van Winkle wakes up",
+   "source": "Paraphrase of Washington Irving, \"Rip Van Winkle,\" 1819.",
+   "sourcing": "A popular story writer sets a fantasy in an American village after the Revolution.",
+   "text": "A Dutch settler in the Catskill Mountains falls asleep for twenty years and wakes to a changed village: the portrait of King George III has become one of George Washington, and his neighbors argue about the new republic. The tale mixes humor, fantasy, and a fond look at a simpler past."
   },
   {
    "n": 3,
-   "kind": "image",
-   "date": "1832",
-   "title": "King Andrew the First",
-   "source": "Political cartoon “King Andrew the First,” published 1832, artist unknown (Library of Congress). Public domain.",
-   "sourcing": "Opponents of Jackson publish a cartoon attacking his use of presidential power.",
-   "figure": "u4/pr25e-test2-q27.jpg",
-   "text": "The cartoon shows President Andrew Jackson in royal robes and a crown, holding a scepter and a scroll labeled “VETO.” He stands on torn papers, including one labeled “CONSTITUTION of the UNITED STATES.” The caption reads “KING ANDREW THE FIRST.”"
+   "kind": "text",
+   "date": "1826",
+   "title": "Cooper's frontier novels",
+   "source": "Paraphrase of James Fenimore Cooper, The Last of the Mohicans, 1826.",
+   "sourcing": "A novelist describes his own frontier stories, which sold widely at home and abroad.",
+   "text": "Cooper's Leatherstocking Tales follow the frontiersman Natty Bumppo through the forests of New York during the wars of the 1700s. The novels mixed adventure with descriptions of the wilderness and sold widely in the United States and in Europe."
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "1835",
-   "title": "Tocqueville on equality",
-   "source": "Alexis de Tocqueville, Democracy in America, vol. 1 (1835), Introduction. Public domain.",
-   "sourcing": "A French visitor describes what struck him most about American society after his 1831 tour.",
-   "text": "“Amongst the novel objects that attracted my attention during my stay in the United States, nothing struck me more forcibly than the general equality of conditions. . . . The more I advanced in the study of American society, the more I perceived that the equality of conditions is the fundamental fact from which all others seem to be derived.”"
+   "kind": "image",
+   "date": "1836",
+   "title": "Cole paints The Oxbow",
+   "source": "Thomas Cole, The Oxbow (View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm), 1836 (Metropolitan Museum of Art).",
+   "sourcing": "A landscape painter shows the American wilderness meeting settled farmland.",
+   "text": "The painting looks down from a storm-darkened hillside. On the left, a gnarled tree leans over wild forest under black clouds. On the right, the Connecticut River bends through sunny, cleared farmland. A tiny figure with an easel stands on the rocks at lower right.",
+   "figure": "u4/original-misc-us-culture-13.jpg"
   },
   {
    "n": 5,
-   "kind": "image",
-   "date": "1836",
-   "title": "General Jackson slaying the many headed monster",
-   "source": "Henry R. Robinson, “General Jackson Slaying the Many Headed Monster,” lithograph, 1836 (Library of Congress). Public domain.",
-   "sourcing": "A pro-Jackson print celebrates his attack on the Bank of the United States.",
-   "figure": "u4/5s24-ch13-mcq-08.jpg",
-   "text": "The cartoon shows President Andrew Jackson, at left, raising a cane marked “VETO” against a many-headed serpent. The serpent's heads carry state names, and the largest head is Nicholas Biddle, president of the Second Bank of the United States. The caption reads “GENERAL JACKSON SLAYING THE MANY HEADED MONSTER.”"
+   "kind": "text",
+   "date": "1837",
+   "title": "Emerson's American Scholar",
+   "source": "Ralph Waldo Emerson, \"The American Scholar,\" address at Cambridge, Massachusetts, August 31, 1837.",
+   "sourcing": "A lecturer tells Harvard's Phi Beta Kappa Society that American learning must stand on its own.",
+   "text": "\"Our day of dependence, our long apprenticeship to the learning of other lands, draws to a close. The millions that around us are rushing into life cannot always be fed on the sere remains of foreign harvests. Events, actions arise, that must be sung, that will sing themselves.\""
   },
   {
    "n": 6,
-   "kind": "table",
-   "date": "1840",
-   "title": "Voter turnout, 1824-1840",
-   "source": "U.S. Bureau of the Census, Historical Statistics of the United States, Colonial Times to 1970. Public domain.",
-   "sourcing": "Official turnout figures for presidential elections, compiled by the Census Bureau.",
-   "text": "Share of eligible voters who voted: 1824, 26.9%; 1828, 57.6%; 1832, 55.4%; 1836, 57.8%; 1840, 80.2%."
+   "kind": "text",
+   "date": "1841",
+   "title": "Emerson on self-reliance",
+   "source": "Ralph Waldo Emerson, \"Self-Reliance,\" Essays: First Series, 1841.",
+   "sourcing": "An essayist tells readers to trust their own judgment over custom and conformity.",
+   "text": "\"Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events.\""
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "1841",
-   "title": "The People's Convention in Rhode Island",
-   "source": "Account of the Dorr Rebellion, 1841, paraphrased from Barron's Premium 2027, Chapter 6, Topic 4.7 A. Public domain.",
-   "sourcing": "A description of the Dorr Rebellion from the reformers' point of view.",
-   "text": "Rhode Island held onto property qualifications for voting longer than any other state. In 1841, democratic reformers organized a People's Convention, wrote a new, more democratic state constitution, and held an unsanctioned statewide referendum on it, which passed overwhelmingly. They then tried to put the new constitution into effect and inaugurate Thomas Dorr as governor. President Tyler promised federal support and sent an observer, but no federal troops were sent; Dorr was briefly imprisoned, and the state militia quickly put the rebellion down."
+   "date": "1845",
+   "title": "Fuller on women",
+   "source": "Paraphrase of Margaret Fuller, Woman in the Nineteenth Century, 1845.",
+   "sourcing": "A writer in Emerson's circle extends the idea of self-trust to women.",
+   "text": "Fuller argued that women, like men, should be free to develop their minds and characters. She wrote as a member of the transcendentalist circle in Concord, and her book fed the generation that met for women's rights at Seneca Falls in 1848."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which a distinct American culture developed, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "A distinct American culture developed to a great extent between 1800 and 1848, because Webster standardized American spellings, Irving and Cooper made American villages and frontier forests into literature sold abroad, Cole painted wilderness meeting farmland as a national subject, and Emerson demanded intellectual independence and self-trust, yet that culture borrowed European romantic forms and spoke chiefly to white, educated readers while Fuller only began extending its promise to women."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Era of Good Feelings, the fall of property qualifications, or the rise of mass parties.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as national pride after the War of 1812, the market revolution, or the expansion of white male democracy.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Victory in the War of 1812 stirred national pride after decades of dependence on British books, fashions, and cultural judgment, while the market revolution and expanding white male democracy created new readers eager to know what made them American. Writers and painters answered by choosing American speech, landscapes, and history as subjects. Their project was nationalist in content from the start, even when the literary and artistic forms they used came from Europe."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Webster's 1828 dictionary giving color, center, and defense in place of British spellings to teach American children as Americans, supports the claim that distinctness was deliberately built because language itself was nationalized in print. Document 2's Rip Van Winkle waking to Washington's portrait replacing George III's shows Revolutionary change turned into American story and humor. Document 5's Emerson declaring the long apprenticeship to other lands closed and demanding events that will sing themselves shows cultural independence proclaimed as a program."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of the change.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Webster standardizing American spellings shows national language built for schools; Document 3's Cooper following Natty Bumppo through New York forests in novels sold in Europe shows frontier subjects winning foreign readers; Document 4's Cole contrasting stormy wilderness with sunny Connecticut farmland shows settlement itself becoming landscape meaning; Document 5's Emerson ending apprenticeship to foreign harvests shows intellectual independence demanded; Document 6's Self-Reliance urging trust thyself shows that demand becoming personal doctrine; Document 7's Fuller extending self-development to women shows the doctrine widening toward Seneca Falls."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the spoils system, the nominating convention, or the election of 1840.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Hudson River School, Thoreau's Walden, Hawthorne and Melville, or the Lowell Offering.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "Henry David Thoreau built a cabin on Walden Pond in July 1845 and lived there for two years in deliberate simplicity, testing Emerson's self-reliance as daily practice rather than lecture doctrine. The experiment proves American culture moved from proclamation to lived philosophy before 1848: a Concord writer could make New England woods, labor, and solitude into a national argument about independence, even though Walden reached print only in 1854."
   },
   {
    "points": 1,
    "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Emerson delivered The American Scholar to Harvard's Phi Beta Kappa Society in 1837, Document 5's call to end dependence on foreign harvests is useful for showing cultural nationalism argued before an educated elite, though it cannot prove a mass culture already achieved. Because Webster stated his purpose of giving American words American spellings, Document 1's dictionary is useful for showing distinctness standardized deliberately for schools and readers, proving national culture was manufactured in print as well as inspired by landscape."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where politics became more democratic and where older limits held.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where American culture became distinct and where it still borrowed from Europe, or who the new culture included and left out.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "American culture became distinct in subject before it became independent in form or audience, because Cooper's wilderness adventure and Cole's sublime landscape used European romantic conventions to celebrate American ground, while Emerson's self-trust addressed readers privileged enough to hear lectures and buy essays. Fuller carrying that self-trust to women toward Seneca Falls shows the culture's promise escaping its original circle, making 1800 to 1848 a beginning of distinctness rather than its completion."
   }
  ],
- "modelOutline": "Thesis: American politics became much more democratic between 1800 and 1848, as voting spread to most free white men and mass parties turned elections into popular contests, but the change stopped at the color line and the ballot box stayed closed to women and enslaved people.\nContext: In 1800 only five states let voters choose presidential electors directly, and property rules kept most men from voting. In the 1820s most states dropped those rules, and the Era of Good Feelings gave way to open party competition.\nGrouping: Documents 2, 4, and 6 show the expansion: Jackson's campaign, Tocqueville's equality, and turnout rising to 80.2 percent. Documents 1 and 7 show resistance: Webster's defense of property and the crushing of the Dorr Rebellion. Documents 3 and 5 show the new presidency that mass democracy produced, feared as a king by its enemies and cheered as a hero by its friends.\nBeyond the documents: The spoils system put party loyalists in office, and nominating conventions replaced the congressional caucus, so ordinary party men, not congressmen, chose nominees.\nComplexity: The expansion was real but bounded: the same decades that opened voting to white men kept the vote from women and Black Americans, and a popular president could still look like a king to his critics.",
+ "modelOutline": "Thesis: A distinct American culture developed to a great extent between 1800 and 1848, as writers, painters, and thinkers gave American subjects an American voice, yet it stayed rooted in European forms and spoke mostly for white, educated men.\nContext: The War of 1812 stirred national pride, the market revolution remade daily life, and white male democracy expanded, all pushing Americans to ask what was American about them.\nGrouping: Documents 1, 2, and 3 show the new culture in language and story: Webster's American spellings, Irving's American village tale, and Cooper's frontier novels selling abroad. Documents 4, 5, and 6 show it in paint and philosophy: Cole's wilderness landscape, Emerson's call for intellectual independence, and his doctrine of self-trust. Document 7 extends it: Fuller carries self-trust to women.\nSourcing: Document 5 is Ralph Waldo Emerson's 'The American Scholar,' delivered in August 1837 to Harvard's Phi Beta Kappa Society, so its call for intellectual independence proves cultural nationalism argued before an elite, educated audience, not a mass culture already achieved. Document 1 is Noah Webster's American Dictionary of 1828, stating his purpose of giving American words American spellings, so it proves a distinct language built deliberately for American readers and schools. Together they show a new culture proclaimed to elites and standardized in print.\nBeyond the documents: The Hudson River School painted wilderness where Europe had ruins, Thoreau lived the philosophy at Walden Pond, and Hawthorne and Melville made the Puritan past into American novels.\nComplexity: The culture was distinct in subject and voice but European in form — romanticism itself was imported — and its audience was narrow: enslaved people, immigrants, and most women stood outside the circle it celebrated.",
  "totalPoints": 7
 }

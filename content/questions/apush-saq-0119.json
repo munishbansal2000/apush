@@ -3,21 +3,20 @@
  "type": "saq",
  "unit": 4,
  "topics": [
-  "4.8"
+  "4.14"
  ],
- "lesson": "apush-u4-l4",
+ "lesson": "apush-u4-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 3,
- "totalPoints": 3,
  "skills": [
-  "3.A",
-  "2.C"
+  "1.B",
+  "2.B"
  ],
  "themes": [
-  "MIG",
-  "GEO"
+  "WXT",
+  "SOC",
+  "NAT"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -25,72 +24,69 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, B. Contention Between Whites and American Indians over Western Lands"
+    "section": "Topic 4.1 Contextualizing Period 4"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.14 Subject to Debate"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "Native American Removal"
+    "section": "The Rise of Manufacturing"
    }
   ],
   "primary_sources": []
  },
+ "saq_slot": 1,
+ "totalPoints": 3,
  "stimulus": {
-  "kind": "map",
-  "text": "The National Park Service map shows the Trail of Tears National Historic Trail. Routes run from the Cherokee homelands in Georgia, Tennessee, and North Carolina west to Tahlequah in present-day Oklahoma. A dotted line marks the land route through Nashville and Cape Girardeau; a blue line marks the water route along the Tennessee and Mississippi Rivers.",
-  "source_note": "Map: 'Trail of Tears National Historic Trail,' U.S. National Park Service (work of the U.S. federal government, public domain). Public domain; image viewed before writing."
+  "kind": "text",
+  "text": "The first half of the nineteenth century witnessed a series of economic, territorial, and demographic changes that led to struggles over the definition and limits of democratic control. The economy was rapidly changing and growing, as an older semi-subsistence economy gave way to a market economy with national, and even international, reach. The “market revolution” affected various parts of the country differently. In some ways, the regions became more interlinked as local economies were drawn into national markets, but at the same time, the issue of free labor versus slave labor pushed the country further apart.",
+  "source_note": "The market revolution and the free-labor/slave-labor divide"
  },
  "stimulus_set": null,
- "source": "original; stimulus as described in the stimulus source note",
+ "source": "original; stimulus paraphrased from Barron's Premium 2027, Chapter 6, Topic 4.1",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly identify ONE route shown on the map.",
-   "modelAnswer": "The map shows a dotted land route running west from Tennessee through Nashville, Hopkinsville, and Cape Girardeau to Oklahoma. It also shows a blue water route along the Tennessee and Mississippi Rivers.",
+   "prompt": "Briefly identify ONE change described in the passage that reshaped the United States in the first half of the nineteenth century.",
+   "modelAnswer": "The passage describes an older semi-subsistence economy giving way to a market economy with national and international reach. It also describes rapid territorial and population growth.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one route shown on the map, such as the dotted land route, the blue water route, or a named town along a route.",
-     "notEarned": "Naming the Trail of Tears without identifying a route does not earn the point."
+     "criterion": "Earns the point for naming one change the passage describes, such as the rise of a market economy, territorial growth, or population growth.",
+     "notEarned": "Naming a change the passage does not describe does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason the Cherokee were forced to travel these routes.",
-   "modelAnswer": "The Indian Removal Act of 1830 authorized moving eastern tribes west, and Georgia pressed for Cherokee land after gold was found there. In 1838 federal troops rounded up the Cherokee and escorted them west.",
+   "prompt": "Briefly explain ONE way the market revolution pushed the regions further apart, as the passage describes.",
+   "modelAnswer": "The market revolution gave the North wage labor and factories while the South grew cotton with enslaved labor. The two regions therefore came to depend on opposite labor systems, free labor and slave labor, which pulled them apart.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason for the removal, such as the Removal Act, Georgia's demand for Cherokee land, the gold discovery, or Jackson's refusal to enforce Worcester.",
-     "notEarned": "Saying the Cherokee moved west without giving a reason does not earn the point."
+     "criterion": "Earns the point for explaining one way the market revolution divided the regions, such as opposite labor systems or different regional economies.",
+     "notEarned": "Restating that the regions grew apart without explaining how does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE limitation of the map as evidence about the Cherokee removal.",
-   "modelAnswer": "The map shows lines on a landscape, but it cannot show what the journey felt like or how many died along the way. A reader learns the routes but not the suffering, coercion, or deaths of the march.",
+   "prompt": "Briefly explain ONE limitation of the passage as evidence about how ordinary Americans experienced the market revolution.",
+   "modelAnswer": "The passage is a broad summary that describes the whole period in general terms. It gives no voice to the farmers, mill workers, or enslaved people who lived through the change, so it cannot show how they experienced it.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limit of the map, such as its silence on deaths, suffering, coercion, or the Cherokee point of view.",
-     "notEarned": "Saying the map is incomplete without naming what it leaves out does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as the passage being a broad summary with no voices of ordinary people.",
+     "notEarned": "Saying the passage is short without naming whose experience it leaves out does not earn the point."
     }
    ]
-  }
- ],
- "figures": [
-  {
-   "id": "fig-apush-saq-0119",
-   "file": "u4/pr25e-test3-q19.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Trail_of_tears_map_NPS.jpg",
-   "license": "Public domain",
-   "caption": "Trail of Tears National Historic Trail map. Land, water, and other routes run west to Tahlequah, Oklahoma.",
-   "alt": "A National Park Service map of the Trail of Tears: dotted land routes, a blue water route along the Tennessee and Mississippi Rivers, and green other major routes running west to Tahlequah"
   }
  ]
 }

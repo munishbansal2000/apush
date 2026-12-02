@@ -2,95 +2,100 @@
  "id": "apush-saq-0067",
  "type": "saq",
  "unit": 3,
- "topics": [
-  "3.1"
- ],
- "lesson": "apush-u3-l1",
+ "lesson": "apush-u3-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 1,
- "totalPoints": 3,
+ "topics": [
+  "3.3"
+ ],
  "skills": [
-  "1.B",
-  "5.A"
+  "3.A",
+  "2.A"
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "ARC"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
+ "stimulus_set": null,
+ "source": "original; stimulus is a public-domain image from the shared pool, viewed before writing",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.1 Contextualizing Period 3"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 7",
-    "section": "Causes of the Revolution"
+    "section": "A. Colonial Resistance to British Policies in the Aftermath of the French and Indian War"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 9",
-    "section": "Resistance, Rebellion, and Revolution (1750\u20131775)"
+    "section": "Stamp Act Crisis"
    },
    {
-    "book": "5steps-2024",
-    "chapter": "Chapter 11",
-    "section": "Establishment of New Political Systems (1787\u20131800)"
+    "book": "princeton-25e",
+    "chapter": "Chapter 7",
+    "section": "The Sugar Act, the Currency Act, and the Stamp Act"
    }
   ],
   "primary_sources": []
  },
+ "saq_slot": 3,
  "stimulus": {
-  "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
-  "text": "Between 1754 and 1800, the British colonies in North America passed through three great changes. First came an imperial crisis: after the Seven Years' War, Britain tried to rule its colonies more tightly, taxing them for revenue and restricting their movement west. The colonies resisted, and resistance became revolution.\n\nSecond came independence and the building of a republic: the new United States wrote a Constitution that created a stronger national government than the Articles of Confederation had allowed. Third came the shaping of that republic: political parties formed, and the election of 1800 passed power peacefully from one party to another. Through all three changes, some things held steady. Enslaved people remained in bondage, and settlers kept pushing west onto Native peoples' lands."
+  "type": "image",
+  "text": "An engraving by Paul Revere, printed in Boston in March 1770. A row of uniformed figures discharges firearms toward a crowd in a street, with several figures fallen in the foreground, an officer figure behind the row with a raised sword, and a small dog nearby. Lettering below the scene lists names.",
+  "source_note": "Paul Revere, engraving printed in Boston, March 1770."
  },
- "stimulus_set": null,
- "source": "original; stimulus is an original secondary passage written for this question",
+ "figures": [
+  {
+   "id": "fig-apush-saq-0074",
+   "file": "u3/pr25e-ch07-q03.jpg",
+   "caption": "Paul Revere, engraving, Boston, March 1770",
+   "alt": "Engraving of a row of uniformed figures firing toward a crowd in a street, with fallen figures in the foreground and an officer behind with a raised sword",
+   "license": "Public domain",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/The_bloody_massacre_perpetrated_in_King_Street_Boston_on_March_5th_1770_by_a_party_of_the_29th_Regt._-_engrav%27d%2C_printed_%26_sold_by_Paul_Revere%2C_Boston._LCCN2008680173.jpg"
+  }
+ ],
  "parts": [
   {
    "part": "a",
-   "points": 1,
-   "prompt": "Identify one way Britain tried to tighten its control over the colonies after the Seven Years' War.",
-   "modelAnswer": "After the war, Britain taxed the colonies for revenue with measures such as the Stamp Act. It also restricted western settlement with the Proclamation of 1763.",
+   "prompt": "Identify ONE feature of the engraving that presents the Boston Massacre as a deliberate killing.",
+   "modelAnswer": "Revere arranges the soldiers in a neat line, firing together through a single cloud of smoke, as if on an officer's order. The officer behind them raises a sword, which reads as the signal to fire, and the victims fall in a row before them. Nothing in the scene suggests confusion or a scuffle — the image shows a planned volley, not a street fight.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one tightening measure from the passage, such as taxing for revenue or restricting western settlement.",
-     "notEarned": "Naming a British policy that is not in the passage, or a vague answer with no measure identified, does not earn the point."
+     "criterion": "Names a feature presenting the event as deliberate, such as the soldiers in a firing line, the officer raising his sword, or the orderly volley.",
+     "notEarned": "Describing only that men died, with no feature such as the officer's raised sword presenting the shooting as ordered, does not earn the point."
     }
-   ]
+   ],
+   "points": 1
   },
   {
    "part": "b",
-   "points": 1,
-   "prompt": "Explain one way the new republic's government under the Constitution differed from the government under the Articles of Confederation.",
-   "modelAnswer": "Under the Articles, the national government could not tax or enforce its laws, and the states kept most power. The Constitution created a stronger federal government with the power to tax, raise an army, and regulate trade.",
+   "prompt": "Explain ONE reason Patriots circulated images like this one.",
+   "modelAnswer": "Patriots circulated the engraving to turn a confusing street confrontation into a clear story of British cruelty, one that could travel faster than any report. Copies reached other colonies and London within weeks, where readers who had not been in Boston could see the \"massacre\" for themselves. The image recruited sympathy and support for the colonial cause far beyond the town where the shooting happened.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one difference, such as the power to tax, to enforce laws, or to regulate trade under the Constitution.",
-     "notEarned": "Restating that the Constitution was stronger, with no specific difference explained, does not earn the point."
+     "criterion": "Explains a reason for circulating the image, such as shaping opinion, spreading the Patriot account quickly, or winning sympathy in other colonies and in Britain.",
+     "notEarned": "Stating only that Patriots liked the picture, with no reason such as spreading their account to other colonies, does not earn the point."
     }
-   ]
+   ],
+   "points": 1
   },
   {
    "part": "c",
-   "points": 1,
-   "prompt": "Explain one continuity in American life across the period 1754\u20131800.",
-   "modelAnswer": "Slavery continued through the Revolution and the founding of the republic, even though the Declaration proclaimed that all men are created equal. Settlers also kept pushing west onto Native peoples' lands throughout the period, before and after independence.",
+   "prompt": "Explain ONE limitation of the engraving as evidence of what happened on March 5, 1770.",
+   "modelAnswer": "The engraving is propaganda, not a record: the soldiers fired in confusion after being pelted with snow and ice, and Captain Preston denied giving any order to fire. Revere, who was a Son of Liberty, drew the scene to make the soldiers look like murderers, and he printed it within weeks to shape opinion. A historian can use it to show how Patriots framed the event, but not to reconstruct what the soldiers actually did.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one continuity, such as slavery continuing or westward expansion onto Native lands.",
-     "notEarned": "Naming a change instead of a continuity, or giving a continuity with no explanation, does not earn the point."
+     "criterion": "Explains a limitation of the engraving, such as its ordered volley versus the confused confrontation, Revere's Patriot purpose, or its value as evidence of framing rather than of the event itself.",
+     "notEarned": "Treating the engraving as a photograph of the event, with no limitation such as its ordered volley versus the confused confrontation, does not earn the point."
     }
-   ]
+   ],
+   "points": 1
   }
- ]
+ ],
+ "totalPoints": 3
 }

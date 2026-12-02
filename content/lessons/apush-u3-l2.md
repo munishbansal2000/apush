@@ -64,7 +64,7 @@ grounding:
 questions:
   - apush-dbq-0003
   - apush-dbq-0004
-  - apush-leq-0024
+  - apush-leq-0022
   - apush-mcq-0411
   - apush-mcq-0412
   - apush-mcq-0413
@@ -101,11 +101,11 @@ questions:
   - apush-mcq-0444
   - apush-mcq-0445
   - apush-mcq-0446
-  - apush-saq-0072
-  - apush-saq-0073
-  - apush-saq-0074
+  - apush-saq-0277
+  - apush-saq-0066
+  - apush-saq-0067
   - apush-dbq-0005
-  - apush-leq-0025
+  - apush-leq-0023
   - apush-mcq-0447
   - apush-mcq-0448
   - apush-mcq-0449
@@ -144,8 +144,8 @@ questions:
   - apush-mcq-0769
   - apush-mcq-0770
   - apush-mcq-0771
-  - apush-saq-0075
-  - apush-saq-0076
+  - apush-saq-0068
+  - apush-saq-0069
 status: final
 ---
 
@@ -168,7 +168,7 @@ Resistance reached beyond political leaders. In 1774, fifty-one women in Edenton
 Look at the cartoon "The Colonies Reduced," published in London in 1768. In the top panel, Britannia sits slumped against a globe, her limbs cut off and lying on the ground around her, each labeled with a colony name. Below, America runs into the arms of the French king. The cartoonist is warning British readers that taxing the colonies without their consent would weaken Britain itself — and that Britain's rivals would profit from the breakup.
 
 ![The Colonies Reduced, 1768](u3/barrons-2027-ch05-04.jpg)
-Figure 1: "The Colonies Reduced," Political Register, London, 1768. Britannia dismembered, her limbs labeled with colony names. Public domain.
+Figure 1: "The Colonies Reduced," Political Register, London, 1768. Britannia dismembered, her limbs labeled with colony names.
 
 Parliament repealed the Stamp Act early in 1766, but it passed the **Declaratory Act** at the same time, asserting its right to legislate for the colonies "in all cases whatsoever." The colonists had won the battle over the stamp tax, but not the war of principles over Parliament's powers. The next round would test whether the distinction between regulating trade and raising revenue could hold.
 
@@ -181,7 +181,7 @@ Townshend also used some of the revenue to pay the salaries of royal governors a
 On March 5, 1770, British soldiers fired into a crowd in King Street, killing five Bostonians, including Crispus Attucks. Paul Revere's engraving, "The Bloody Massacre," showed a neat line of soldiers firing a single ordered volley — propaganda, not a record, since the soldiers fired in confusion after being pelted with snow and ice. Copies reached other colonies and London within weeks. At the trial, John Adams defended the soldiers, and the accused got a fair trial.
 
 ![The Bloody Massacre, Paul Revere, 1770](u3/pr25e-ch07-q03.jpg)
-Figure 2: Paul Revere, "The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770." Five men lie fallen in the foreground. Public domain.
+Figure 2: Paul Revere, "The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770." Five men lie fallen in the foreground.
 
 ## The Coercive Acts and the First Congress
 
@@ -212,15 +212,15 @@ Congress voted for independence on July 2, 1776, and announced the Declaration o
 John Trumbull's painting of the Declaration was commissioned in 1817 and completed in 1818. It shows the Committee of Five presenting its draft to Congress. The painting is a staged commemoration, not a record of June 28, 1776, but it shows how Americans built a shared heroic story about their founding.
 
 ![John Trumbull, Declaration of Independence, 1818](u3/pr25e-test2-q14.jpg)
-Figure 3: John Trumbull, "Declaration of Independence," 1818. The Committee of Five presents its draft to Congress. Public domain.
+Figure 3: John Trumbull, "Declaration of Independence," 1818. The Committee of Five presents its draft to Congress.
 
 The Declaration's ideals reached beyond its authors' intentions. Its natural-rights language seemed to challenge slavery, and some enslaved people fled to the British or won freedom by serving. Most Native Americans supported the British, fearing the land hunger of the new nation. And revolutionary ideals inspired **republican motherhood**: mothers should be educated to raise sons as citizens of the republic — a civic role for women that still kept them out of politics.
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0072 (Topic 3.3)
+### Worked item 1 — apush-saq-0277 (Topic 3.3)
 
-The stimulus is a short secondary passage: the Stamp Act of 1765 was the first tax Parliament imposed directly on the colonies, nine colonies sent delegates to New York that October, and crowds, boycotts, and committees carried the argument into the streets.
+Read this passage: The Stamp Act of 1765 was the first tax Parliament imposed directly on the colonies, nine colonies sent delegates to New York that October, and crowds, boycotts, and committees carried the argument into the streets.
 
 a. Identify ONE action the Stamp Act Congress took in response to the Stamp Act.
 
@@ -236,7 +236,7 @@ Model answer: The crisis taught the colonies to act together: the Stamp Act Cong
 
 How to think about it: Part a asks for one action of the Stamp Act Congress, so name what the delegates agreed or sent. Part b asks for one reason colonists objected, so start with what made this tax different from earlier duties. Part c asks for one change in colonial politics, so name who joined the resistance and what pattern the Congress set.
 
-### Worked item 2 — apush-saq-0074 (Topic 3.3)
+### Worked item 2 — apush-saq-0067 (Topic 3.3)
 
 The stimulus is Paul Revere's engraving The Bloody Massacre, printed in Boston in March 1770: a line of British soldiers firing a volley into a crowd in King Street, five men fallen in the foreground, the caption naming the dead and calling the event a massacre.
 
@@ -254,9 +254,9 @@ Model answer: The engraving is propaganda, not a record: the soldiers fired in c
 
 How to think about it: Part a asks for one feature of the engraving, so describe what you can see: the line, the officer, the fallen men. Part b asks why Patriots circulated it, so think about what an image can do that a report cannot. Part c asks for a limit, so ask who made it, when, and what the trial showed instead.
 
-### Worked item 3 — apush-saq-0075 (Topic 3.4)
+### Worked item 3 — apush-saq-0068 (Topic 3.4)
 
-The stimulus is a short secondary passage: Enlightenment thinkers argued government gains legitimacy from consent and exists to protect natural rights, Jefferson drew on Locke in the Declaration, yet slavery continued, women could not vote, and Native peoples lost land.
+Read this passage: Enlightenment thinkers argued government gains legitimacy from consent and exists to protect natural rights, Jefferson drew on Locke in the Declaration, yet slavery continued, women could not vote, and Native peoples lost land.
 
 a. Identify ONE Enlightenment idea in the passage.
 

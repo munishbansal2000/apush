@@ -39,8 +39,8 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Table of 1912 election results; figures from 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9 (rounded).",
-  "text": "| Candidate | Party | Popular vote | Electoral votes |\n| Woodrow Wilson | Democratic | 42% | 435 |\n| Theodore Roosevelt | Progressive ('Bull Moose') | 27% | 88 |\n| William Howard Taft | Republican | 23% | 8 |\n| Eugene V. Debs | Socialist | 6% | 0 |\n\nPercentages rounded. Source: 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9."
+  "source_note": "The presidential election of 1912 (results rounded)",
+  "text": "| Candidate | Party | Popular vote | Electoral votes |\n| Woodrow Wilson | Democratic | 42% | 435 |\n| Theodore Roosevelt | Progressive ('Bull Moose') | 27% | 88 |\n| William Howard Taft | Republican | 23% | 8 |\n| Eugene V. Debs | Socialist | 6% | 0 |\n\nPercentages rounded."
  },
  "stimulus_set": "election-1912",
  "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9",
@@ -49,7 +49,7 @@
   {
    "key": "A",
    "text": "helped Taft win reelection to the presidency",
-   "misconception": "Taft finished third with 23 percent and 8 electoral votes; the split destroyed his campaign, it did not help it."
+   "misconception": "Credits the split with saving the campaign it destroyed."
   },
   {
    "key": "B",
@@ -58,12 +58,12 @@
   {
    "key": "C",
    "text": "had no effect on the outcome of the election",
-   "misconception": "Roosevelt and Taft together won 50 percent of the vote; united, they would have beaten Wilson's 42 percent."
+   "misconception": "Denies any effect to a split that decided the outcome."
   },
   {
    "key": "D",
-   "text": "elected Eugene Debs of the Socialist Party",
-   "misconception": "Debs won 6 percent and no electoral votes; the Socialist candidate did not win."
+   "text": "elected Eugene Debs of the Socialist Party president",
+   "misconception": "Credits a Republican split with electing the Socialist."
   }
  ],
  "rationales": {

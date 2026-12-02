@@ -1,89 +1,99 @@
 {
  "difficulty": 3,
+ "figures": [
+  {
+   "alt": "Painting of armed figures with torches and muskets moving through a burning town at night",
+   "caption": "Howard Pyle, painting, 1905",
+   "file": "u2/pr25e-test3-q01.jpg",
+   "id": "fig-apush-saq-0044",
+   "license": "Public domain",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Howard_Pyle_-_The_Burning_of_Jamestown.jpg"
+  }
+ ],
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "Topic 2.2 European Colonization"
+    "section": "A. The Chesapeake and the Upper South"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 7",
-    "section": "Colonial America (1607\u20131650)"
+    "section": "Jamestown and the Chesapeake Colonies"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "The English Arrive"
+    "section": "Bacon's Rebellion"
    }
   ],
   "primary_sources": []
  },
  "id": "apush-saq-0040",
- "lesson": "apush-u2-l1",
+ "lesson": "apush-u2-l2",
  "parts": [
   {
-   "modelAnswer": "One difference is who came. France sent mostly single men who traded furs, while England sent whole families who farmed the land.",
+   "modelAnswer": "The painting shows Bacon's Rebellion of 1676, when Nathaniel Bacon's followers burned Jamestown. The rebels torched the Virginia capital after Governor Berkeley refused to let them fight Native peoples on the frontier.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one difference between French and English colonization described in the passage.",
+   "prompt": "Identify the event shown in the painting.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one accurate difference from the passage, such as single fur traders versus farming families, or alliance versus displacement.",
-     "notEarned": "Naming a difference that does not appear in the passage, or restating the question with no difference identified, does not earn the point.",
+     "criterion": "Earns the point for identifying Bacon's Rebellion or the burning of Jamestown in 1676.",
+     "notEarned": "Naming an event that did not happen in Jamestown, or a date outside the rebellion, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Both empires depended on Native peoples at first. France needed Native partners for the fur trade, and England needed their land to farm.",
+   "modelAnswer": "Frontier farmers wanted protection from Native raids, but Governor Berkeley refused to let them raise a militia. Berkeley's refusal pushed the farmers to follow Bacon and take the fight themselves.",
    "part": "b",
    "points": 1,
-   "prompt": "Describe one similarity between French and English colonization described in the passage.",
+   "prompt": "Describe one cause of the rebellion.",
    "scoring": [
     {
-     "criterion": "Earns the point for describing one accurate similarity from the passage, such as dependence on Native peoples in the early years.",
-     "notEarned": "Stating only that both were European, with no similarity from the passage described, does not earn the point.",
+     "criterion": "Earns the point for describing one accurate cause, such as Berkeley's refusal of a militia or frontier anger at Native raids.",
+     "notEarned": "Stating only that the rebels were angry, with no cause, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "One reason is what each empire wanted. France wanted furs, which needed Native hunters and trading partners, while England wanted farmland, which needed families to work it and pushed Native peoples off it.",
+   "modelAnswer": "The rebellion frightened Virginia's leaders because former servants and free Black people had fought alongside Bacon. Afterward the colony moved toward laws that divided poor whites from enslaved Black people and tied slavery to race.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one reason for the difference between French and English patterns.",
+   "prompt": "Explain one consequence of the rebellion for Virginia.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one accurate reason for the difference, such as the fur trade needing partners versus farming needing land.",
-     "notEarned": "Restating the difference with no reason for it, or a reason that does not follow from the passage, does not earn the point.",
+     "criterion": "Earns the point for explaining one accurate consequence, such as the turn toward race-based slavery laws or the fear of servant and enslaved alliances.",
+     "notEarned": "Naming a consequence with no explanation, or a consequence that did not follow the rebellion, does not earn the point.",
      "points": 1
     }
    ]
   }
  ],
  "pool": "practice",
- "reasoning": "comparison",
- "saq_slot": 1,
+ "reasoning": "causation",
+ "saq_slot": 3,
  "skills": [
-  "3.B",
-  "2.C"
+  "2.A",
+  "3.B"
  ],
- "source": "original; stimulus is an original secondary passage written for this question",
+ "source": "original; stimulus image from the shared pool, Howard Pyle, The Burning of Jamestown (1905), public domain",
  "status": "final",
  "stimulus": {
-  "kind": "text",
-  "source_note": "Original secondary passage written for this question, comparing French and English colonization patterns.",
-  "text": "France and England colonized North America in different ways. France sent few settlers \u2014 mostly single men who traded furs, married into Native families, and built alliances with the Wendat against the Iroquois. England sent whole families who farmed the land, pushed Native peoples off it, and built towns of their own. Both empires depended on Native peoples at first, but France needed them as partners and England needed their land."
+  "kind": "image",
+  "source_note": "Howard Pyle, painting of armed men with torches burning a town at night, 1905.",
+  "text": "A painting by Howard Pyle, 1905. Armed figures carrying torches and muskets move through a town at night while buildings burn and smoke rises over rooftops."
  },
- "stimulus_set": null,
+ "stimulus_set": "saq-burning-jamestown",
  "themes": [
-  "GEO",
-  "MIG"
+  "SOC",
+  "PCE"
  ],
  "topics": [
-  "2.2"
+  "2.3"
  ],
  "totalPoints": 3,
  "type": "saq",

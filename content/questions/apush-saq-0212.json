@@ -1,89 +1,95 @@
 {
  "id": "apush-saq-0212",
  "type": "saq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.6"
+  "8.1"
  ],
- "lesson": "apush-u7-l2",
+ "lesson": "apush-u8-l1",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
+ "saq_slot": 2,
+ "totalPoints": 3,
  "skills": [
-  "1.B",
-  "4.A"
+  "2.B",
+  "4.B"
  ],
  "themes": [
-  "PCE",
-  "SOC"
+  "WOR",
+  "PCE"
  ],
  "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.6 World War I: Home Front"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.2 The Cold War from 1945 to 1980"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 21",
-    "section": "United States and World War I (1914-1921)"
+    "chapter": "Chapter 25",
+    "section": "Origins of the Cold War (1945-1960)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "The Progressive Era and World War I (1900-1920)"
+    "chapter": "Chapter 12",
+    "section": "Truman and the Beginning of the Cold War (1945-1953)"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Harry S. Truman, address to a joint session of Congress, March 12, 1947 (House Document No. 171)"
+  ]
  },
- "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 21, and Barron's Premium 2027, Chapter 9",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of 5 Steps to a 5 2024, Chapter 21, and Barron's Premium 2027, Chapter 9.",
-  "text": "Paraphrase of 5 Steps to a 5 2024, Chapter 21, and Barron's Premium 2027, Chapter 9: World War I required the first great mobilization of American society. The federal government reached into factories, farms, and kitchens to sustain the war effort, selling bonds, directing production, and asking families to conserve food. The war also moved people: hundreds of thousands of African Americans left the rural South for jobs in northern cities, and women stepped into jobs that had been closed to them before the war."
+  "source_note": "After President Harry S. Truman's address to Congress, March 12, 1947.",
+  "text": "The president told Congress that the world faced a grave moment and that American foreign policy and national security were at stake. Greece had asked urgently for financial and economic help, and American reports agreed that help was imperative if Greece was to survive as a free nation. Truman said the United States must support free peoples who were resisting subjugation, and he asked Congress to approve aid to Greece and Turkey."
  },
  "stimulus_set": null,
- "saq_slot": 1,
- "totalPoints": 3,
+ "source": "original; stimulus paraphrased from President Truman's address to Congress, March 12, 1947, public domain (U.S. government document)",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one step the American government took to mobilize the people for World War I.",
-   "modelAnswer": "One step was selling Liberty Bonds to ordinary Americans. The government raised about two-thirds of the war's cost from war bonds, and posters and celebrity rallies urged families to lend their savings to the war effort.",
+   "prompt": "Identify the policy Truman announced in this address.",
+   "modelAnswer": "Truman announced that the United States would support free peoples resisting subjugation, a policy that became known as containment. He asked Congress to approve aid to Greece and Turkey as the first step in carrying it out.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific mobilization step, such as selling Liberty Bonds, the draft under the Selective Service Act, or the Food Administration's conservation campaign.",
-     "notEarned": "A vague statement that the government 'prepared for war' without naming a specific step."
+     "criterion": "Earns the point for identifying the policy as support for free peoples resisting subjugation, or as containment, with the aid to Greece and Turkey.",
+     "notEarned": "Naming only the aid to Greece and Turkey, with no wider policy identified, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain a second step the American government took to mobilize the people for World War I.",
-   "modelAnswer": "A second step was directing the wartime economy through new agencies. The War Industries Board, led by Bernard Baruch, allocated raw materials and set production goals, while Herbert Hoover's Food Administration raised food output and asked families to save food with Wheatless Mondays and Meatless Tuesdays.",
+   "prompt": "Explain why Truman said Greece needed American help in 1947.",
+   "modelAnswer": "Greece had suffered invasion, occupation, and internal strife, and it asked urgently for financial and economic help to survive as a free nation. Britain, which had propped up Greece before, could no longer afford to do so, leaving the United States as the only power that could help.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a second, distinct mobilization step, such as the War Industries Board, the Food Administration, the draft, or the Committee on Public Information, and says what it did.",
-     "notEarned": "Repeats the part (a) step, or names an agency without saying what it did."
+     "criterion": "Earns the point for explaining why Greece needed help, such as its wartime suffering and urgent appeal, or Britain's withdrawal leaving the United States as the only power able to help.",
+     "notEarned": "Restating that Truman asked for aid, with no reason explained, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the wartime mobilization changed life for African Americans or for women.",
-   "modelAnswer": "One change was the Great Migration, as wartime factory jobs drew hundreds of thousands of African Americans from the rural South to northern cities. Northern cities gained large Black communities, but the newcomers faced crowded housing and white hostility, which boiled over in the Chicago riot of 1919.",
+   "prompt": "Explain one way Truman's address marked a change from the foreign policy the United States followed in the 1920s.",
+   "modelAnswer": "In the 1920s the United States kept its distance from Europe's quarrels and stayed out of lasting commitments abroad. Truman's address accepted a permanent American role in defending other nations, turning the country into the leader of the non-communist world.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific change for African Americans or women, such as the Great Migration, new factory jobs for women, or the boost the war gave the case for women's suffrage, and says how life changed.",
-     "notEarned": "A vague statement that life 'changed' without naming a specific change and how it worked."
+     "criterion": "Earns the point for explaining one change, such as accepting lasting commitments abroad or taking a leading role, against the distance kept in the 1920s.",
+     "notEarned": "Naming the Truman Doctrine without explaining how it differed from the 1920s does not earn the point."
     }
    ]
   }

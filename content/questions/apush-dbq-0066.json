@@ -1,163 +1,196 @@
 {
  "id": "apush-dbq-0066",
- "lesson": "apush-u6-l5",
  "type": "dbq",
- "pool": "practice",
- "unit": 6,
+ "unit": 7,
  "topics": [
-  "6.11"
+  "7.7"
  ],
+ "lesson": "apush-u7-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "SOC",
-  "PCE"
+  "WXT",
+  "SOC"
  ],
  "reasoning": "continuity-change",
- "difficulty": 4,
- "source": "original; documents are public-domain primary sources or data from cited histories (see each document’s sourcing note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.11 Reform in the Gilded Age"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.7 1920s: Innovations in Communication and Technology"
    },
    {
-    "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Challenges to the Dominant Corporate Ethic"
+    "book": "5steps-2024",
+    "chapter": "Chapter 22",
+    "section": "Beginning of Modern America: The 1920s"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "The Silver Issue and the Populist Movement"
+    "chapter": "Chapter 11",
+    "section": "Jazz Age and Great Depression (1920-1933)"
    }
   ],
   "primary_sources": [
-   "Thomas Nast, “The Brains,” Harper’s Weekly, October 21, 1871",
-   "Henry George, Progress and Poverty (1879)",
-   "Joseph Keppler, “The Bosses of the Senate,” Puck, January 23, 1889",
-   "“The Hayseed,” Farmers’ Alliance song, 1890",
-   "Sherman Antitrust Act, Section 1, July 2, 1890",
-   "People’s Party, Omaha Platform, July 4, 1892",
-   "Stereograph, “More Money! Less Misery! Good Roads!” Coxey’s Army approaching Washington, 1894, Library of Congress"
+   "Henry Ford, with Samuel Crowther, My Life and Work (1922), Chapter X",
+   "Calvin Coolidge, Address to the American Society of Newspaper Editors, January 17, 1925",
+   "Photograph, Assembly line at the Ford Motor Company's Highland Park plant, 1913",
+   "Photograph, “The Spirit of St. Louis, Col. Lindbergh's famous plane,” June 12, 1927",
+   "Ford Model T advertisement, LIFE magazine, October 1908",
+   "U.S. Census Bureau, Statistical Abstract, Table HS-41",
+   "Proceedings of the IEEE, 2012"
   ]
  },
- "status": "final",
+ "source": "original; documents drawn from public-domain sources and book-grounded data",
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which farmers and workers challenged the power of corporations and political machines in the period 1865–1898.",
+ "prompt": "Evaluate the extent to which innovations in communication and technology changed American life in the 1920s.",
  "documents": [
   {
    "n": 1,
-   "kind": "image",
-   "date": "1871",
-   "title": "Nast on Boss Tweed",
-   "source": "Thomas Nast, “The Brains,” Harper’s Weekly, October 21, 1871. Public domain; image from the shared image pool.",
-   "sourcing": "A magazine cartoonist mocking the boss of New York’s Tammany Hall for readers across the country.",
-   "figure": "u6/5s24-ch03-mcq-20.jpg"
+   "kind": "text",
+   "date": "1922",
+   "title": "Ford on high wages",
+   "source": "Henry Ford, with Samuel Crowther, My Life and Work (1922), Chapter X.",
+   "text": "“The payment of high wages fortunately contributes to the low costs because the men become steadily more efficient on account of being relieved of outside worries. The payment of five dollars a day for an eight-hour day was one of the finest cost-cutting moves we ever made, and the six-dollar day wage is cheaper than the five.”",
+   "sourcing": "Ford, the automaker, writing in his own book about his wage policy. A businessman defending high pay as a way to cut costs, not as charity."
   },
   {
    "n": 2,
-   "kind": "text",
-   "date": "1879",
-   "title": "George on Land and Labor",
-   "source": "Henry George, Progress and Poverty (1879), Book VII, Chapter 5. Public domain.",
-   "sourcing": "A journalist and economist arguing that private property in land, not machines or population, caused poverty amid progress.",
-   "text": "“It is not that laborers have increased faster than capital; it is not that population is pressing against subsistence; it is not that machinery has made “work scarce;” it is not that there is any real antagonism between labor and capital—it is simply that land is becoming more valuable; that the terms on which labor can obtain access to the natural opportunities which alone enable it to produce, are becoming harder and harder.”"
+   "kind": "image",
+   "date": "1913",
+   "title": "The assembly line",
+   "source": "Photograph, Assembly line at the Ford Motor Company's Highland Park plant, 1913. Library of Congress LCCN2011661021.",
+   "figure": "u7/ford-assembly-line-1913.jpg",
+   "sourcing": "A Library of Congress photograph of Model T chassis on a moving conveyor line. A picture of the method itself, with no workers visible in this view."
   },
   {
    "n": 3,
-   "kind": "image",
-   "date": "1889",
-   "title": "The Bosses of the Senate",
-   "source": "Joseph Keppler, “The Bosses of the Senate,” Puck, January 23, 1889. Public domain; image from the shared image pool.",
-   "sourcing": "A satirical magazine cartoon drawn to show readers that trusts, not voters, ruled the Senate.",
-   "figure": "u6/u6-bosses-of-senate.jpg"
+   "kind": "table",
+   "date": "1930",
+   "title": "Radio spreads",
+   "source": "Licensed radio stations and homes with a radio in the United States, 1922–1930; station figures from Proceedings of the IEEE, 2012.",
+   "text": "| Year | Licensed radio stations | Homes with a radio |\n| 1922 | about 30 | fewer than 1 in 100 |\n| 1923 | about 570 | 1 in 100 |\n| 1930 | 618 | 40 in 100 |",
+   "sourcing": "A table counting stations and homes. Numbers that show a medium growing from almost nothing to a mass habit."
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1890",
-   "title": "The Hayseed Song",
-   "source": "“The Hayseed,” Farmers’ Alliance song, sung in Kansas in 1890. Public domain.",
-   "sourcing": "A campaign song sung by Alliance farmers, turning their grievances into a call to vote.",
-   "text": "“I was once a tool of oppression,\nAnd as green as a sucker could be,\nAnd monopolies banded together\nTo beat a poor hayseed like me.\nThe railroads and old party bosses\nTogether did sweetly agree;\nAnd they thought there would be little trouble\nIn working a hayseed like me.\nBut now I’ve roused up a little\nAnd their greed and corruption I see,\nAnd the ticket we vote next November\nWill be made of hayseeds like me.”"
+   "date": "1925",
+   "title": "Coolidge on business",
+   "source": "President Calvin Coolidge, Address to the American Society of Newspaper Editors, January 17, 1925.",
+   "text": "“After all, the chief business of the American people is business. They are profoundly concerned with producing, buying, selling, investing and prospering in the world. I am strongly of opinion that the great majority of people will always find these are moving impulses of our life.”",
+   "sourcing": "Coolidge, the president, speaking to newspaper editors in 1925. A president praising business in the boom years, not a critic of it."
   },
   {
    "n": 5,
-   "kind": "text",
-   "date": "1890",
-   "title": "The Sherman Act Outlaws Trusts",
-   "source": "Sherman Antitrust Act, Section 1, July 2, 1890. Public domain.",
-   "sourcing": "A federal law written as the first national answer to combinations in restraint of trade.",
-   "text": "“Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.”"
+   "kind": "image",
+   "date": "1927",
+   "title": "The Spirit of St. Louis",
+   "source": "Photograph, “The Spirit of St. Louis, Col. Lindbergh's famous plane,” June 12, 1927. Library of Congress LCCN92520351.",
+   "figure": "u7/spirit-of-st-louis-1927.jpg",
+   "sourcing": "A National Photo Company photograph of Lindbergh's plane in a hangar, with workmen beside it and a crowd behind. A picture of the machine, not of Lindbergh himself."
   },
   {
    "n": 6,
-   "kind": "text",
-   "date": "1892",
-   "title": "The Omaha Platform on Government Power",
-   "source": "People’s Party, Omaha Platform, July 4, 1892, Preamble. Public domain.",
-   "sourcing": "A new third party’s founding statement, written to rally farmers and workers behind a stronger government.",
-   "text": "“We believe that the power of government—in other words, of the people—should be expanded (as in the case of the postal service) as rapidly and as far as the good sense of an intelligent people and the teachings of experience shall justify, to the end that oppression, injustice, and poverty shall eventually cease in the land.”"
+   "kind": "image",
+   "date": "1908",
+   "title": "Selling the Model T",
+   "source": "Ford Model T advertisement, LIFE magazine, October 1908. CC BY-SA 2.0; via The Henry Ford.",
+   "figure": "u7/ford-model-t-ad-1908.jpg",
+   "sourcing": "A magazine advertisement from 1908, before the assembly line cut prices. An ad selling quality at a low price, which became the decade's normal pitch."
   },
   {
    "n": 7,
-   "kind": "image",
-   "date": "1894",
-   "title": "Coxey’s Army Approaching Washington",
-   "source": "Stereograph, “More Money! Less Misery! Good Roads!” Coxey’s Army approaching Washington, 1894, Library of Congress. Public domain; image from the shared image pool.",
-   "sourcing": "A commercial stereograph sold to the public, showing unemployed men marching toward Washington with banners demanding public-works jobs and an end to interest on bonds.",
-   "figure": "u6/original-u6-coxeys-army-approaching-washington.jpg"
+   "kind": "table",
+   "date": "1930",
+   "title": "Cars multiply",
+   "source": "U.S. Census Bureau, Statistical Abstract of the United States, Table HS-41.",
+   "text": "| Year | Motor vehicles registered |\n| 1910 | 469,000 |\n| 1920 | 9,239,000 |\n| 1925 | 20,069,000 |\n| 1930 | 26,750,000 |",
+   "sourcing": "The Census Bureau, counting registered vehicles rather than arguing a case. Numbers that show car ownership growing more than fiftyfold in twenty years."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of change or challenge, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which innovations in communication and technology changed American life in the 1920s, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "In the 1920s, innovations in communication and technology changed American life deeply but unevenly: the automobile, radio, and film built a national consumer culture and a shared mass media, while the workers who built the goods and the farmers who fed the cities shared little of the gain."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as industrialization, urbanization, and the growth of corporations and cities in the Gilded Age.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Progressive era's faith in regulation giving way to the 1920s celebration of business, or the wartime growth of radio and aviation before the decade.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The United States left World War I with technologies tested in wartime, including radio and aviation, and the 1920s turned from Progressive regulation toward a celebration of business. President Coolidge praised enterprise and the government trusted private companies to spread the new machines through American homes."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in the 1920s.",
+   "notEarned": "Naming documents without describing their content does not earn the point.",
+   "workedExample": "Document 7 supports the claim that the automobile remade daily life, because registered motor vehicles rose from 469,000 in 1910 to 26,750,000 in 1930, putting car ownership within reach of ordinary families. Document 3 shows communication changing just as fast, with licensed radio stations growing from about 30 in 1922 to 618 in 1930 and 40 in 100 homes owning a radio. Document 1 shows production changing to feed that demand, as Henry Ford called his five-dollar day 'one of the finest cost-cutting moves we ever made.'"
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about change in the 1920s.",
+   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point.",
+   "workedExample": "Making, selling, and hearing changed together. Document 2 shows Model T chassis moving past workers on Ford's 1913 assembly line, Document 1 shows Ford defending high wages as a way to cut costs, and Document 6 shows a 1908 advertisement already selling the Model T on quality at a low price. Document 7 counts 26,750,000 registered vehicles by 1930, Document 3 counts 618 radio stations reaching 40 in 100 homes, and Document 5 shows Lindbergh's Spirit of St. Louis in 1927 making aviation look practical."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Grange, the Knights of Labor, the Interstate Commerce Act of 1887, or the Sherman Antitrust Act of 1890.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Jazz Singer as the first talking picture in 1927, the Bristol sessions spreading country music, the spread of suburbs, or the growth of advertising and installment credit.",
+   "notEarned": "A vague reference to the 1920s with no specific example does not earn the point.",
+   "workedExample": "The Jazz Singer, released in 1927, was the first feature film with synchronized dialogue, and its success pushed Hollywood to convert to sound within a few years. Talking pictures support the argument that 1920s media built a single national culture, as the same voices and songs reached small towns and big cities at the same time."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as Ford defending his own wage policy, Coolidge praising business to editors, or the census counting vehicles rather than arguing.",
+   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point.",
+   "workedExample": "Document 1 is Henry Ford's own book defending his five-dollar day as a cost-cutting move that made men 'steadily more efficient.' Because Ford was justifying his wage policy to the public, his account proves manufacturers now argued that high wages served profits, not that workers shared equally in the boom. Document 7 is the Census Bureau's count of registered motor vehicles, rising from 469,000 in 1910 to 26,750,000 in 1930. Because the census counted registrations rather than arguing a case, its numbers check the claims of advertisers and presidents against how far car ownership actually spread."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, showing that the same reform both challenged and left the old order standing, or explaining why one reform succeeded while another stalled.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change by group, explaining that the new media built one national culture while also carrying local music outward, or weighing the gains of consumers against the workers and farmers left out.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was real and limited at once. The same radio networks that built one national culture also carried local and regional music to national audiences, and the same boom that filled homes with cars and radios left farmers facing falling prices and many workers with wages that bought little of what they made."
   }
  ],
- "modelOutline": "Thesis: Between 1865 and 1898 farmers and workers challenged corporate and machine power loudly and in new forms, building a press, a literature, a party, and a march on Washington, yet the challenge changed the argument more than the balance of power, since the trusts, the machines, and the courts largely held their ground.\nContext: Railroads and corporations grew into national powers after the Civil War, while farmers faced falling prices and mortgages and workers faced long hours and low pay, and the two old parties offered neither group much help.\nEvidence: Documents 1 and 3 show the press attacking machine and trust power, Nast’s money-headed Tweed and Keppler’s trusts towering over the Senate. Documents 2 and 4 show the ideas behind the challenge, George blaming land values and the Hayseed blaming monopolies and bosses.\nEvidence continued: Documents 5 and 6 show the challenge reaching law and politics, the Sherman Act outlawing combinations and the Omaha Platform demanding a stronger government. Document 7 shows the challenge in the streets, Coxey’s unemployed marching on Washington.\nBeyond the documents: The Grange organized farmers from 1867 and won Granger laws in the 1870s, the Interstate Commerce Act of 1887 created a commission to regulate railroads, and William Jennings Bryan carried the free-silver cause in 1896.\nSourcing: Nast and Keppler drew for magazines that sold mockery, so their cartoons are arguments, not neutral reports; the Hayseed song is farmers speaking for themselves, while the Sherman Act is the law’s own words, showing how far Congress would go.\nComplexity: The challenge was real and broad, yet it stalled where it mattered most, since the Sherman Act was soon read narrowly against unions, Bryan lost in 1896, and the Populist Party faded after its one strong election.",
- "totalPoints": 7
+ "modelOutline": "Thesis: Innovations in communication and technology changed American life deeply but unevenly in the 1920s: they built a national consumer culture and a shared mass media, while the workers and farmers who made the goods shared little of the gain.\nContext: The United States left World War I with new technologies tested in wartime, and the 1920s turned from Progressive regulation toward a celebration of business, with Coolidge praising enterprise and the government trusting private companies.\nEvidence: Documents 1-2 and 6-7 show the car remaking work and life: Ford's high wages cut costs, the assembly line moved chassis past workers, the 1908 ad sold quality at a low price, and registrations rose from under half a million to nearly 27 million.\nEvidence: Documents 3-5 show the new media: radio grew from about 30 stations to 618, Coolidge called business the chief business of Americans, and Lindbergh's plane made aviation seem practical.\nBeyond the documents: The Jazz Singer brought talking pictures in 1927, the Bristol sessions carried country music across the country, suburbs grew around the car, and most cars were bought on the installment plan.\nSourcing: Document 1, Henry Ford's own 1922 book defending his five-dollar day as a cost-cutting move that made men 'steadily more efficient,' justifies his wage policy publicly, proving high wages were argued as serving profits, not that workers shared equally in the boom. Document 7, the Census Bureau's count of registered motor vehicles, rising from 469,000 in 1910 to 26,750,000 in 1930, counted registrations rather than arguing, checking business claims against how far car ownership actually spread. Together they show deep consumer change whose gains stayed uneven.\nComplexity: The change was real and limited at once: the same media that built one national culture also carried local music outward, and the same boom that filled homes with cars and radios left farmers and many workers behind.",
+ "totalPoints": 7,
+ "figures": [
+  {
+   "id": "fig-apush-dbq-0074-a",
+   "file": "u7/ford-assembly-line-1913.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Assembly_line_at_the_Ford_Motor_Company%27s_Highland_Park_plant_LCCN2011661021.jpg",
+   "license": "Public domain (1913 photograph; Library of Congress LCCN2011661021)",
+   "caption": "Model T chassis move along the conveyor line at Ford's Highland Park plant, 1913.",
+   "alt": "A row of Model T car chassis with wheels and engines moving along a conveyor line inside a large factory hall."
+  },
+  {
+   "id": "fig-apush-dbq-0074-b",
+   "file": "u7/spirit-of-st-louis-1927.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_%22Spirit_of_St._Louis%22,_Col._Lindbergh%27s_famous_plane_LCCN92520351.jpg",
+   "license": "Public domain (1927 photograph; National Photo Company Collection, LOC LCCN92520351)",
+   "caption": "The Spirit of St. Louis in a hangar with workmen beside it, June 12, 1927.",
+   "alt": "The airplane Spirit of St. Louis in a hangar with its name painted on the nose and four men in work clothes standing beside it."
+  },
+  {
+   "id": "fig-apush-dbq-0074-c",
+   "file": "u7/ford-model-t-ad-1908.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ford_model_T_advertisement.jpg",
+   "license": "CC BY-SA 2.0 (Ford Model T advertisement, LIFE magazine, October 1908; via The Henry Ford)",
+   "caption": "A 1908 magazine advertisement offers the five-passenger Model T touring car for $850.",
+   "alt": "A 1908 magazine advertisement showing an open five-passenger touring car above a headline giving the price as 850 dollars."
+  }
+ ]
 }

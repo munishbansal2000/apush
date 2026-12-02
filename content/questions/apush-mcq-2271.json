@@ -39,8 +39,8 @@
  },
  "stimulus": {
   "kind": "text",
-  "text": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.10: When Roosevelt took office in March 1933, banks were failing as frightened depositors withdrew their money. He closed all banks for four days so the government could inspect them, and most reopened by March 15. The Banking Act of 1933 then created the Federal Deposit Insurance Corporation, which insured individual deposits. In the same first Hundred Days, Congress created the Civilian Conservation Corps, which gave young men work on forest and conservation projects; the Agricultural Adjustment Administration, which paid farmers to grow less so prices would rise; and the National Industrial Recovery Act, which set industry codes for wages, hours, and prices and displayed a Blue Eagle poster in shops that complied.",
-  "source_note": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.10."
+  "text": "When Roosevelt took office in March 1933, banks were failing as frightened depositors withdrew their money. He closed all banks for four days so the government could inspect them, and most reopened by March 15. The Banking Act of 1933 then created the Federal Deposit Insurance Corporation, which insured individual deposits. In the same first Hundred Days, Congress created the Civilian Conservation Corps, which gave young men work on forest and conservation projects; the Agricultural Adjustment Administration, which paid farmers to grow less so prices would rise; and the National Industrial Recovery Act, which set industry codes for wages, hours, and prices and displayed a Blue Eagle poster in shops that complied.",
+  "source_note": "Roosevelt's Hundred Days, 1933"
  },
  "stimulus_set": "hundred-days-1933",
  "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.10",
@@ -48,18 +48,18 @@
  "options": [
   {
    "key": "A",
-   "text": "To feed hungry Americans with surplus crops",
-   "misconception": "Paying farmers to grow less cut the food supply; the AAA raised prices by limiting output, not by feeding the hungry."
+   "text": "To feed hungry Americans with surplus crops from farms",
+   "misconception": "Reverses output-cutting price support into hunger relief."
   },
   {
    "key": "B",
    "text": "To punish farmers for overproduction",
-   "misconception": "The AAA paid farmers rather than punishing them; the payments were meant to lift prices, not to penalize growers."
+   "misconception": "Recasts price-lifting payments as punishment for overproduction."
   },
   {
    "key": "C",
    "text": "To move farmers into factory work",
-   "misconception": "The AAA aimed to help farmers stay on the land by raising prices, not to move them into factories."
+   "misconception": "Moves farmers into factories by raising farm income."
   },
   {
    "key": "D",
@@ -68,10 +68,10 @@
  ],
  "answerKey": "D",
  "rationales": {
-  "A": "Background from the books: the AAA cut output while many went hungry, which is why the slaughter of pigs shocked people; feeding the hungry was not its method.",
-  "B": "Background from the books: the AAA offered farmers payments, not punishment, in exchange for growing less so that prices would rise.",
-  "C": "Background from the books: the AAA tried to make farming pay again, not to push farmers off the land into factory jobs.",
-  "D": "Background from the books: farmers had overproduced while prices fell, so the AAA paid them to grow less and let scarcity lift prices.",
+  "A": "The AAA cut farm output while many went hungry, which is why the slaughter of pigs shocked people; feeding the hungry was not its method.",
+  "B": "The AAA offered farmers payments, not punishment, in exchange for growing less so that prices would rise.",
+  "C": "The AAA tried to make farming pay again, not to push farmers off the land into factory jobs.",
+  "D": "Farmers had overproduced while prices fell, so the AAA paid them to grow less and let scarcity lift prices.",
   "general": "1. The passage says farmers were overproducing while prices fell.\n2. The AAA answered by paying farmers to grow less.\n3. Less supply meant higher prices for what farmers sold.\n4. The goal was farm income, even though cutting output while people were hungry looked harsh.\nRemember: when a policy pays people to produce less, ask which price it is trying to raise."
  }
 }

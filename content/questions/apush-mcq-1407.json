@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Senator John J. Crittenden, proposed amendments to the Constitution (S. No. 50), Article 1, introduced December 18, 1860. Public domain. Wording verified against the Teaching American History text (teachingamericanhistory.org/document/crittenden-compromise/) and the Congressional Globe text (vlib.us/amdocs/texts/critte~1.html). '. . .' marks the omitted resolution preamble.",
+  "source_note": "Senator John J. Crittenden, proposed amendments to the Constitution (S. No. 50), Article 1, introduced December 18, 1860.",
   "text": ". . . In all the territory of the United States now held, or hereafter acquired, situate north of 36 degrees 30 minutes, slavery or involuntary servitude, except as a punishment for crime, is prohibited while such territory shall remain under territorial government. In all the territory south of said line of latitude, slavery of the African race is hereby recognized as existing, and shall not be interfered with by Congress, but shall be protected as property by all the departments of the territorial government during its continuance."
  },
  "stimulus_set": "crittenden-compromise",
@@ -56,24 +56,24 @@
   {
    "key": "B",
    "text": "The Kansas-Nebraska Act of 1854",
-   "misconception": "Background: the Kansas-Nebraska Act repealed the Missouri line; Crittenden would have restored it."
+   "misconception": "Revives repealing act instead of repealed line."
   },
   {
    "key": "C",
    "text": "The Compromise of 1850",
-   "misconception": "Background: the Compromise of 1850 admitted California as a free state and left the territories to popular sovereignty, not to a line."
+   "misconception": "Substitutes popular-sovereignty compromise for latitude line."
   },
   {
    "key": "D",
    "text": "The Northwest Ordinance of 1787",
-   "misconception": "Background: the Northwest Ordinance banned slavery north of the Ohio River, a different line in a different place."
+   "misconception": "Confuses Ohio River ban with 36°30′ line."
   }
  ],
  "rationales": {
-  "A": "Article 1 restores a line at 36 degrees 30 minutes, the Missouri Compromise line, and extends it to the Pacific. Background: the line had been repealed in 1854 and struck down in 1857, and Crittenden would have written it into the Constitution.",
-  "B": "Background: the Kansas-Nebraska Act repealed the Missouri line; Crittenden would have restored it.",
-  "C": "Background: the Compromise of 1850 admitted California as a free state and left the territories to popular sovereignty, not to a line.",
-  "D": "Background: the Northwest Ordinance banned slavery north of the Ohio River, a different line in a different place.",
-  "general": "1. The number gives it away: 36 degrees 30 minutes is the old Missouri line.\n2. Crittenden would have made it permanent, in the Constitution itself.\n3. Background: the line had already failed once, repealed by Kansas-Nebraska and voided by Dred Scott.\n4. Reviving a dead line was the compromise's whole gamble.\nRemember: when a proposal names a latitude, check which old settlement drew it first."
+  "A": "Article 1 restores a line at 36 degrees 30 minutes, the Missouri Compromise line, and extends it to the Pacific. The line had been repealed in 1854 and struck down in 1857, and Crittenden would have written it into the Constitution.",
+  "B": "The Kansas-Nebraska Act and popular sovereignty repealed the Missouri line; Crittenden would have restored it.",
+  "C": "The Compromise of 1850 admitted California as a free state and left the territories to popular sovereignty, not to a line.",
+  "D": "The Northwest Ordinance banned slavery north of the Ohio River, a different line in a different place.",
+  "general": "1. The number gives it away: 36 degrees 30 minutes is the old Missouri line.\n2. Crittenden would have made it permanent, in the Constitution itself.\n3. The line had already failed once, repealed by Kansas-Nebraska and voided by Dred Scott.\n4. Reviving a dead line was the compromise's whole gamble.\nRemember: when a proposal names a latitude, check which old settlement drew it first."
  }
 }

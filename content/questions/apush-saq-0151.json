@@ -1,103 +1,85 @@
 {
- "id": "apush-saq-0151",
- "type": "saq",
- "unit": 5,
- "topics": [
-  "5.6"
- ],
- "lesson": "apush-u5-l3",
- "status": "final",
- "pool": "practice",
  "difficulty": 3,
- "skills": [
-  "1.A",
-  "2.B"
- ],
- "themes": [
-  "PCE",
-  "GEO"
- ],
- "reasoning": "causation",
  "grounding": {
   "books": [
    {
-    "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.6 Failure to compromise"
-   },
-   {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 16"
    },
    {
-    "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.1 Contextualizing Period 6"
    }
   ],
-  "primary_sources": [
-   "Reynolds’s Political Map of the United States (William C. Reynolds, 1856)"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus as noted in stimulus.source_note",
- "saq_slot": 3,
- "stimulus": {
-  "kind": "map",
-  "source_note": "Reynolds’s Political Map of the United States, designed to exhibit the comparative area of the free and slave states and the territory open to slavery or freedom by the repeal of the Missouri Compromise (William C. Reynolds, New York, 1856). Library of Congress, g3701e.ct000604. Public domain.",
-  "text": "A campaign map published in New York in 1856, titled “Reynolds’s Political Map of the United States,” showing “the comparative area of the free and slave states, and the territory open to slavery or freedom by the repeal of the Missouri Compromise.” Portraits of John C. Frémont and William L. Dayton stand at the top corners. The free states are colored pink, the slave states dark gray, and the open territories green, with Kansas left pale in the middle. Tables at the foot compare the free and slave states from the census of 1850."
- },
- "stimulus_set": null,
- "totalPoints": 3,
- "figures": [
-  {
-   "id": "fig-apush-saq-0151",
-   "file": "u5/pr25e-ch09-q02.jpg",
-   "caption": "Reynolds’s Political Map of the United States, 1856",
-   "alt": "An 1856 Republican campaign map of the United States with portraits of Frémont and Dayton at the top, free states in pink, slave states in dark gray, open territories in green, and Kansas left pale in the middle",
-   "source_url": "https://www.loc.gov/resource/g3701e.ct000604/",
-   "license": "Public domain"
-  }
- ],
+ "id": "apush-saq-0151",
+ "lesson": "apush-u6-l1",
  "parts": [
   {
+   "modelAnswer": "With federal troops gone, Southern white leaders moved quickly to restore white rule: states rewrote constitutions with poll taxes and literacy tests that stripped Black men of the vote, and Jim Crow laws soon divided daily life by race. The federal government, which had once protected Black rights, no longer stood in the way.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one feature of the map that shows the division between free and slave states.",
-   "modelAnswer": "One feature is the coloring: the free states are pink, the slave states dark gray, and the open territories green, so the division is visible at a glance. The map also draws the Missouri Compromise line across the middle of the country.",
+   "prompt": "Identify ONE way the end of Reconstruction changed the South after 1877.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one feature showing the division, such as the coloring or the Missouri Compromise line.",
-     "notEarned": "Naming the map with no feature identified does not earn the point."
+     "criterion": "Names a Southern change after 1877, such as disfranchisement constitutions, Jim Crow laws, or the withdrawal of federal protection of Black rights.",
+     "notEarned": "Naming a change from before 1877, such as the Emancipation Proclamation, rather than a post-Reconstruction change such as disfranchisement constitutions, does not earn the point."
     }
    ]
   },
   {
+   "modelAnswer": "Railroads and factories pulled millions of people into cities, where immigrants and rural migrants crowded into tenements and worked long shifts in mills and plants. The nation shifted from a rural, farming society to an urban, industrial one, with new wealth for owners and new hardships for workers.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain what the map’s tables suggest about the free states and the slave states.",
-   "modelAnswer": "The tables compare the two sections by population, wealth, manufactures, and railroads, using the census of 1850. In nearly every column the free states lead, which suggests that free labor produced a stronger society than slavery.",
+   "prompt": "Explain ONE way industrialization changed American life in the decades after the Civil War.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining what the tables suggest, such as the free states leading in population, wealth, or railroads.",
-     "notEarned": "Restating that the map has tables with no explanation does not earn the point."
+     "criterion": "Explains an industrial change, such as urban growth, tenement life, factory work, or the shift from a rural to an urban society.",
+     "notEarned": "Stating only that factories existed, with no change in life such as crowded tenement living or long factory shifts, does not earn the point."
     }
    ]
   },
   {
+   "modelAnswer": "Racial inequality continued: slavery was gone, but Black Southerners still faced violence, disfranchisement, and segregation, a second-class status enforced by law and custom. The promise of the Reconstruction amendments survived on paper while daily life preserved much of the old racial order.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain how the map served the Republican campaign of 1856.",
-   "modelAnswer": "The map put Frémont’s and Dayton’s portraits above a picture of a nation divided over slavery, tying the candidates to the free-soil cause. It gave Republican speakers a visual argument that the territories’ future, and the nation’s wealth, lay with freedom.",
+   "prompt": "Explain ONE continuity from the years before the Civil War that carried into the Gilded Age.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how the map served the campaign, such as tying Frémont to free soil or picturing the territories’ future.",
-     "notEarned": "Naming the candidates with no explanation of how the map served them does not earn the point."
+     "criterion": "Explains a continuity, such as racial inequality, disfranchisement, or segregation surviving the end of slavery.",
+     "notEarned": "Naming a change, such as the end of slavery, rather than a continuity such as racial inequality surviving into the Gilded Age, does not earn the point."
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "continuity-change",
+ "saq_slot": 1,
+ "skills": [
+  "4.A",
+  "1.B"
+ ],
+ "source": "original; stimulus is an original secondary passage written for this question.",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "The Compromise of 1877 and the end of Reconstruction",
+  "text": "Historians often describe the Compromise of 1877 as the hinge between Reconstruction and the Gilded Age. In that bargain, Republican Rutherford B. Hayes took the presidency and the last federal troops left the South. With Washington's attention turned elsewhere, Southern states rewrote their laws and constitutions to strip Black citizens of political power, while the nation's energy poured into railroads, factories, and cities."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "topics": [
+  "6.1"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 6
 }

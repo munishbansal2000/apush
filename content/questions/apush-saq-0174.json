@@ -1,91 +1,103 @@
 {
  "id": "apush-saq-0174",
+ "lesson": "apush-u6-l5",
  "type": "saq",
+ "pool": "practice",
  "unit": 6,
  "topics": [
-  "6.3"
+  "6.11"
  ],
- "lesson": "apush-u6-l1",
- "status": "final",
- "pool": "practice",
- "difficulty": 3,
- "saq_slot": 2,
- "totalPoints": 3,
  "skills": [
-  "1.B",
-  "3.A"
+  "2.A",
+  "1.B"
  ],
  "themes": [
-  "PCE",
-  "SOC"
+  "SOC",
+  "MIG"
  ],
- "reasoning": "causation",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Helen Hunt Jackson, A Century of Dishonor (1881). Public domain. Text verified against the Tennessee State University and Read Closely transcriptions of the 1881 edition.",
-  "text": "Helen Hunt Jackson, A Century of Dishonor (1881) (ellipses mark omissions):\n\n\"There is not among these three hundred bands of Indians [in the United States] one which has not suffered cruelly at the hands either of the Government or of white settlers. ... It makes little difference, however, where one opens the record of the history of the Indians; every page and every year has its dark stain. ... The history of the Government connections with the Indians is a shameful record of broken treaties and unfulfilled promises.\""
+ "reasoning": "continuity-change",
+ "difficulty": 3,
+ "source": "original; stimulus written from the grounding books or verified against its source (see source_note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "The Settlement House Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.11 Reform in the Gilded Age"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
+   }
+  ],
+  "primary_sources": [
+   "The Hull House, Chicago postcard, V.O. Hammon, early 1900s"
+  ]
  },
+ "status": "final",
  "stimulus_set": null,
+ "stimulus": {
+  "kind": "image",
+  "text": "A color postcard titled “The Hull House, Chicago,” dating from the early 1900s. Red-brick buildings of three and four stories, with many windows, chimneys, and gabled roofs, stand along a paved street with sidewalks, young trees, and a street lamp. No people are visible in the street.",
+  "source_note": "Vintage V.O. Hammon (Chicago) postcard, early 1900s; a surviving dated example is June 1, 1915 (Eastern Illinois University Booth Library). Hull House opened in 1889."
+ },
+ "saq_slot": 3,
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify Jackson's central claim about the federal government's treatment of Native peoples.",
-   "modelAnswer": "Jackson claims the federal government has a shameful record of broken treaties and unfulfilled promises toward Native peoples. She says every tribe has suffered cruelly at the hands of the government or of white settlers.",
+   "prompt": "Identify what the postcard shows about the scale of Hull-House.",
+   "modelAnswer": "The postcard shows that Hull-House had grown into a large multi-building complex filling a whole city block, with three- and four-story brick buildings. A single house had become a small campus in the neighborhood.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying Jackson's claim, such as the broken treaties and unfulfilled promises, or the cruel suffering of every tribe.",
-     "notEarned": "Restating the passage without naming Jackson's claim, or naming a claim she does not make, does not earn the point."
+     "criterion": "Earns the point for identifying the scale shown, such as a large complex of several buildings filling a city block.",
+     "notEarned": "Calling Hull-House a single small house does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one way federal policy toward Native peoples changed in the 1880s in response to reformers like Jackson.",
-   "modelAnswer": "Reformers like Jackson pushed the government from warfare toward assimilation, and Congress answered with the Dawes Act of 1887. The act broke reservations into individual allotments, aiming to turn Native peoples into self-sufficient farmers and citizens.",
+   "prompt": "Explain one way the postcard shows that Hull-House had become an established institution by the early 1900s.",
+   "modelAnswer": "The postcard shows a large permanent complex of brick buildings filling a whole city block, with paved streets, sidewalks, and a street lamp. That scale and permanence show a settlement that had put down roots and grown from a single house into a fixture of its neighborhood.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one policy change, such as the Dawes Act, allotment, or the shift from warfare to assimilation.",
-     "notEarned": "Naming a policy with no explanation of the change, or describing a change from another period, does not earn the point."
+     "criterion": "Earns the point for explaining permanence or scale as evidence of an established institution, such as several brick buildings filling a city block, or a paved street with sidewalks and a lamp.",
+     "notEarned": "Describing the buildings without explaining what their scale shows about the settlement does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one reason the Dawes Act failed to help Native peoples as its reformers intended.",
-   "modelAnswer": "The allotments were too small and dry for Plains farming, and much of the best land was declared surplus and sold to white settlers. Native peoples lost about two-thirds of their remaining land, falling from about 138 million acres in 1887 to about 48 million by 1934.",
+   "prompt": "Evaluate the extent to which this postcard is useful evidence about how settlement houses served immigrants.",
+   "modelAnswer": "The postcard is useful only in a limited way: it shows how large and permanent Hull-House had become, but it shows no people, no classes or services, and no immigrant residents. A student can learn how big the settlement grew, but not what it did for its neighbors.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason for failure, such as allotments too small or dry, the sale of surplus land, or the loss of two-thirds of tribal land.",
-     "notEarned": "Naming a failure with no reason explained, or blaming Native peoples for the outcome, does not earn the point."
+     "criterion": "Earns the point for a judgment weighing what the postcard shows, its size and permanence, against what it cannot show, the people served and the services offered.",
+     "notEarned": "Describing the postcard without judging how far it serves as evidence about settlement work does not earn the point."
     }
    ]
   }
  ],
- "grounding": {
-  "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Helen Hunt Jackson and the Call for Reform"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 17",
-    "section": "The End of Native American Independence"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "The Railroads and Developments in the West"
-   }
-  ],
-  "primary_sources": []
- },
- "source": "original; stimulus verified against its source (see source_note)"
+ "figures": [
+  {
+   "id": "fig-apush-saq-0193",
+   "file": "u6/5s24-exam1-mcq-01.jpg",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/The_Hull_House%2C_Chicago_%28front%29.tif",
+   "license": "Public domain",
+   "caption": "The Hull House, Chicago, V.O. Hammon postcard, early 1900s",
+   "alt": "Color postcard of red-brick buildings three and four stories high along a paved street, titled The Hull House, Chicago"
+  }
+ ]
 }

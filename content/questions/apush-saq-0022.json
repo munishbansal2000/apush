@@ -1,1 +1,91 @@
-{"difficulty":3,"figures":[{"alt":"An engraving of Bartolome de las Casas, a Dominican friar in a dark robe, writing at a desk with books behind him; the caption names him Bishop of Chiapa.","caption":"Engraving of Bartolome de las Casas writing at his desk, 1791.","file":"u1/original-u1-lascasas-portrait-01.jpg","id":"fig-apush-saq-0022","license":"public domain","source_url":"https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_de_las_Casas.jpg"}],"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 3","section":"Topic 1.5 Labor, Slavery, and Caste in the Spanish Colonial System"},{"book":"barrons-2027","chapter":"Chapter 3","section":"Silver and the Encomienda System"},{"book":"5steps-2024","chapter":"Chapter 6","section":"Columbus"},{"book":"princeton-25e","chapter":"Chapter 6","section":"The Early Colonial Era: Spain Colonizes the New World"}],"primary_sources":[{"note":"Verbatim excerpt from the 1689 English translation, Project Gutenberg EBook #20321, public domain","work":"Bartolome de las Casas, A Brief Account of the Destruction of the Indies (written 1542, published 1552)"}]},"id":"apush-saq-0022","lesson":"apush-u1-l4","parts":[{"modelAnswer":"The man is Bartolome de las Casas, the Dominican friar whose writings denounced Spanish cruelty toward Native peoples. The caption names him Bishop of Chiapa and defender of the Indians.","part":"a","points":1,"prompt":"Identify the man pictured in the engraving.","scoring":[{"criterion":"Earns the point for identifying Las Casas, using the caption or his role.","notEarned":"Naming Sepulveda or another Spaniard does not earn the point.","points":1}]},{"modelAnswer":"Las Casas campaigned against the abuses of the encomienda. His writings helped push the Crown to pass the New Laws of 1542, which limited the encomienda and forbade new grants of Native labor.","part":"b","points":1,"prompt":"Explain one reform Las Casas campaigned for.","scoring":[{"criterion":"Earns the point for explaining one accurate reform, such as the New Laws, limits on the encomienda, or Crown protection for Native peoples.","notEarned":"Naming the encomienda without a reform explained does not earn the point.","points":1}]},{"modelAnswer":"The engraving was made in 1791, about 225 years after Las Casas died, so it is an idealized imagining, not a portrait drawn from life. It shows how later generations remembered him, not what he looked like.","part":"c","points":1,"prompt":"Explain one limitation of this portrait as evidence about Las Casas.","scoring":[{"criterion":"Earns the point for explaining one accurate limitation, such as the portrait's late date, its idealized style, or that it was not drawn from life.","notEarned":"Saying only that the portrait is old, with no limitation explained, does not earn the point.","points":1}]}],"pool":"test","reasoning":"causation","saq_slot":3,"skills":["1.B","2.A"],"source":"original; stimulus is a public-domain engraving from the shared image pool, viewed before writing","status":"final","stimulus":{"kind":"image","source_note":"Engraving of Bartolome de las Casas, 1791, public domain; Wikimedia Commons.","text":"This 18th-century engraving shows a Dominican friar writing at a desk, with books behind him and a quill in his hand. The caption below reads 'D. FR. BARTHOLOME DE LAS CASAS,' and calls him Bishop of Chiapa and 'defender of the Indians.'"},"themes":["PCE","ARC"],"topics":["1.5"],"totalPoints":3,"type":"saq","unit":1}
+{
+ "difficulty": 3,
+ "figures": [],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "Topic 1.6 Cultural Interactions Between Europeans, Native Americans, and Africans"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "Native American Resistance in Spain's New World Colonies"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 6",
+    "section": "Cortes in Mexico"
+   }
+  ],
+  "primary_sources": []
+ },
+ "id": "apush-saq-0022",
+ "lesson": "apush-u1-l5",
+ "parts": [
+  {
+   "modelAnswer": "Spain built missions to bring Native peoples into the mission system, teaching Christianity and Spanish ways. Missions let the Crown hold Florida with few soldiers, since priests and converts did the work of control.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one reason Spain built missions in Florida.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for naming one accurate reason Spain built missions, such as conversion, control, or holding Florida with few soldiers.",
+     "notEarned": "Naming a mission without a reason does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "The mission system pressed the Guale to live under Spanish priests and follow Christian teaching. It replaced their own religious practices and put their daily life under Spanish control.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one way the mission system changed life for the Guale people.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate change the mission system brought to Guale life, such as imposed Christianity, Spanish control, or new daily routines.",
+     "notEarned": "Naming a change with no explanation of how it worked does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "The Guale answered mission pressure with Juanillo's Revolt in 1597, killing several missionaries. The revolt shows that Native peoples resisted Spanish control violently when it threatened their autonomy.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one Native response to the mission system in Florida.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate Native response to the missions, such as violent revolt, flight, or cultural resistance.",
+     "notEarned": "Naming a revolt without explaining what it answered does not earn the point.",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 1,
+ "skills": [
+  "1.A",
+  "4.A"
+ ],
+ "source": "original",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Spanish missions in Florida and Juanillo's Revolt, 1597",
+  "text": "In the 1500s, Spain built four missions in Florida near St. Augustine, and Franciscan missionaries worked to bring nearby Native peoples into the mission system, teaching Christianity and Spanish ways. The Guale people lived near one of these missions. In 1597, as missionaries pressed the Guale into the mission system, a revolt known as Juanillo's Revolt broke out, and several missionaries were killed."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "SOC"
+ ],
+ "topics": [
+  "1.6"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 1
+}

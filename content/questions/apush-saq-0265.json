@@ -1,102 +1,92 @@
 {
-  "id": "apush-saq-0265",
-  "type": "saq",
-  "unit": 8,
-  "topics": [
-    "8.14"
+ "difficulty": 3,
+ "figures": [],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 11",
+    "section": "The Housing Crisis and the Great Recession"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 30",
+    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001-2016)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 13",
+    "section": "Recent Trends"
+   }
   ],
-  "lesson": "apush-u8-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "2.A",
-    "3.B"
-  ],
-  "themes": [
-    "SOC",
-    "PCE"
-  ],
-  "reasoning": "causation",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Topic 8.14 Society in Transition"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Christian Fundamentalism and the Religious Right"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The 'Moral Majority' and Focus on the Family"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 28",
-        "section": "The Election of 1980"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 12"
-      }
-    ],
-    "primary_sources": [
-      "Reverend Jerry Falwell, 'I Love America' rallies and Moral Majority founding, 1979 (paraphrased)"
-    ]
-  },
-  "source": "original; stimulus paraphrased from Falwell's late-1970s rallies and the Moral Majority founding",
-  "saq_slot": 2,
-  "totalPoints": 3,
-  "stimulus": {
-    "kind": "text",
-    "source_note": "Paraphrase of the Reverend Jerry Falwell, speaking at 'I Love America' rallies in the late 1970s and in founding the Moral Majority in 1979.",
-    "text": "Paraphrase of the Reverend Jerry Falwell, speaking at 'I Love America' rallies in the late 1970s and in founding the Moral Majority in 1979. Falwell said America faced moral decay, naming abortion, pornography, and the decline of the family, and he said Christians could no longer stay out of politics but must register, vote, and defend traditional values."
-  },
-  "stimulus_set": null,
-  "parts": [
+  "primary_sources": []
+ },
+ "id": "apush-saq-0265",
+ "lesson": "apush-u9-l5",
+ "parts": [
+  {
+   "modelAnswer": "Banks made risky subprime mortgages to borrowers with low credit ratings and bundled them into securities sold across the financial system. When the housing bubble burst, those loans went bad and the losses spread.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one cause of the Great Recession.",
+   "scoring": [
     {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify one problem Falwell said America faced.",
-      "modelAnswer": "Falwell said America faced moral decay, and he named abortion as one sign of it. He also named pornography and the decline of the family.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for identifying one problem from the passage, such as moral decay, abortion, pornography, or the decline of the family.",
-          "notEarned": "Naming a problem the passage does not state, such as unemployment, does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain one reason evangelical Christians entered politics in the late 1970s.",
-      "modelAnswer": "Background: Evangelicals entered politics because the Supreme Court's Roe v. Wade decision in 1973 made abortion legal across the country. Background: That decision convinced pastors such as Falwell that staying out of politics had failed to protect their values.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Background: Earns the point for explaining one reason, such as the Roe v. Wade decision of 1973, the fight over the Equal Rights Amendment, or the sense that liberal social change threatened traditional values.",
-          "notEarned": "Restating that evangelicals entered politics, without a reason, does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain one effect of the Religious Right on American politics by 1980.",
-      "modelAnswer": "Background: The Religious Right helped Ronald Reagan win the presidency in 1980 by turning evangelical voters out for his message of traditional values. Background: It also helped pull the Republican Party toward opposition to abortion and the Equal Rights Amendment.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Background: Earns the point for explaining one effect, such as helping elect Reagan in 1980, registering evangelical voters, or moving the Republican Party toward opposition to abortion and the Equal Rights Amendment.",
-          "notEarned": "Restating that the Religious Right grew, without a political effect, does not earn the point."
-        }
-      ]
+     "criterion": "Earns the point for identifying one cause, such as subprime mortgages, the bundling of risky loans into securities, or the bursting of the housing bubble.",
+     "points": 1,
+     "notEarned": "Naming something that did not cause the recession, or a vague answer with nothing identified, does not earn the point."
     }
-  ]
+   ]
+  },
+  {
+   "modelAnswer": "Banks had bundled risky mortgages into securities sold across the financial system, so the losses traveled far beyond housing. Banks holding those loans cut back on lending, businesses laid off workers, and unemployment more than doubled.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly explain ONE way the housing crisis spread to the wider economy.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one way the crisis spread, such as bundled securities carrying the risk to banks and funds or the lending cutback leading to layoffs.",
+     "points": 1,
+     "notEarned": "Naming a spread with no explanation, or describing a government response instead, does not earn the point."
+    }
+   ]
+  },
+  {
+   "modelAnswer": "Congress passed the Troubled Asset Relief Program in 2008, giving the government up to 700 billion dollars to buy troubled mortgage assets from financial firms. The program aimed to strengthen the banks and restore confidence in the financial system.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE government response to the crisis.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one government response, such as the Troubled Asset Relief Program, the 2009 stimulus, or the Dodd-Frank Act.",
+     "points": 1,
+     "notEarned": "Naming a response with no explanation, or describing a cause instead, does not earn the point."
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 1,
+ "skills": [
+  "2.A",
+  "3.B"
+ ],
+ "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
+ "source_notes": "Barron's Premium 2027 Ch. 11, The Housing Crisis and the Great Recession; 5 Steps 2024 Ch. 30; Princeton Review Ch. 13. Unemployment data: BLS Current Population Survey annual averages.",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "The financial crisis of 2007–2010. Unemployment figures: Bureau of Labor Statistics, Current Population Survey annual averages.",
+  "text": "In the 2000s, banks made risky subprime mortgages to borrowers with low credit ratings, then bundled those mortgages into securities sold across the financial system. When the housing bubble burst in 2007, borrowers defaulted and foreclosures spread. Banks holding the bundled loans cut back on lending, businesses laid off workers, and unemployment rose from 4.6 percent in 2007 to 9.6 percent in 2010.\n\nIn 2008, Congress passed the Troubled Asset Relief Program, giving the government up to 700 billion dollars to buy troubled mortgage assets from financial firms."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "WXT"
+ ],
+ "topics": [
+  "9.6"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 9
 }

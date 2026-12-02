@@ -22,7 +22,7 @@
  "stimulus": {
   "kind": "mixed",
   "text": "The map shows the four voyages of Christopher Columbus, 1492 to 1504. | Voyage | Years | Main landfalls | | First | 1492 to 1493 | Bahamas, Cuba, Hispaniola | | Second | 1493 to 1496 | Lesser Antilles, Puerto Rico, Jamaica, Hispaniola | | Third | 1498 to 1500 | Trinidad and the South American mainland near Venezuela | | Fourth | 1502 to 1504 | Coast of Central America, from Honduras to Panama |",
-  "source_note": "Map by Albert Bushnell Hart, 1906, public domain; voyage dates verified against standard accounts."
+  "source_note": "Albert Bushnell Hart, map of the four voyages of Christopher Columbus, 1492–1504, 1906."
  },
  "source": "original; stimulus map from the shared pool, Hart 1906, public domain; voyage dates verified against standard accounts",
  "grounding": {
@@ -43,18 +43,18 @@
  "options": [
   {
    "key": "A",
-   "text": "The line marks the equator across the middle of the Atlantic.",
-   "misconception": "Confuses a north-south boundary line with the equator, which runs east to west."
+   "text": "The line marks the equator running east to west across the middle of the Atlantic Ocean.",
+   "misconception": "Mistakes an imperial boundary line for a line of latitude."
   },
   {
    "key": "B",
    "text": "The line traces the route of the first voyage westward.",
-   "misconception": "Treats a boundary line as a voyage route; the routes are the numbered red lines."
+   "misconception": "Treats a boundary line as one of the voyage routes."
   },
   {
    "key": "C",
-   "text": "The line marks the border between Spanish and French colonies.",
-   "misconception": "Names the wrong rival; the line divided Spanish and Portuguese claims."
+   "text": "The line marks the border between Spanish and French colonies in the Caribbean and North America.",
+   "misconception": "Substitutes France for Portugal as Spain's rival across the line."
   },
   {
    "key": "D",

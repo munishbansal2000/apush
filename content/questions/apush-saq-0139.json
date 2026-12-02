@@ -3,29 +3,27 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.3"
+  "5.7"
  ],
- "lesson": "apush-u5-l2",
+ "lesson": "apush-u5-l4",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 3,
- "saq_slot": 1,
- "totalPoints": 3,
  "skills": [
-  "1.B",
+  "2.B",
   "3.A"
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "GEO"
  ],
- "reasoning": "causation",
+ "reasoning": "comparison",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.3 The Mexican-American War"
+    "section": "Topic 5.7 Election of 1860 and Secession"
    },
    {
     "book": "5steps-2024",
@@ -38,54 +36,54 @@
     "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": [
-   "David Wilmot, speech defending the Wilmot Proviso, February 8, 1847"
-  ]
+  "primary_sources": []
  },
+ "source": "original; stimulus as noted in stimulus.source_note",
+ "saq_slot": 3,
  "stimulus": {
-  "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
-  "text": "The war with Mexico ended in 1848 with the Treaty of Guadalupe Hidalgo. For $15 million the United States took California and the Southwest, land that had been Mexico's northern provinces. The victory completed the dream of a nation stretching to the Pacific Ocean.\n\nBut every new acre raised the same question: would slavery be allowed there? In 1846 David Wilmot had proposed banning slavery in any land taken from Mexico. The Proviso failed, yet it made the future of slavery in the West the central question of American politics, and new parties soon formed around it."
+  "kind": "table",
+  "source_note": "Election returns as published by the Library of Congress, Presidential Election of 1860: A Resource Guide (guides.loc.gov/presidential-election-1860), and the American Presidency Project (presidency.ucsb.edu/statistics/elections/1860). Popular-vote totals differ slightly between sources because of fusion tickets in New York and New Jersey.",
+  "text": "Results of the presidential election of November 6, 1860. The Electoral College had 303 votes; 152 were needed to win.\n\n| Candidate | Party | States carried | Popular votes | Electoral votes |\n| Abraham Lincoln | Republican | 18 | 1,865,908 | 180 |\n| Stephen A. Douglas | Democratic | 1 | 1,380,202 | 12 |\n| John C. Breckinridge | Southern Democratic | 11 | 848,019 | 72 |\n| John Bell | Constitutional Union | 3 | 590,901 | 39 |"
  },
  "stimulus_set": null,
- "source": "original; stimulus as noted in stimulus.source_note",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one territorial gain the United States made in the Mexican-American War, as described in the passage.",
-   "modelAnswer": "The United States took California from Mexico in the war, along with the Southwest, the region that became New Mexico, Nevada, Utah, and parts of other present-day states. Any one of these gains answers the question.",
+   "prompt": "Identify one pattern in the election results shown in the table.",
+   "modelAnswer": "One pattern is that Lincoln won the most electoral votes by far, 180, while winning under 40 percent of the popular vote. No other candidate won more than 72 electoral votes. The winner of the Electoral College was not the choice of most voters.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one territorial gain from the passage, such as California or the Southwest.",
-     "notEarned": "Naming a gain from outside the war, or a vague answer with no gain identified, does not earn the point."
+     "criterion": "Earns the point for identifying one pattern in the table, such as Lincoln's 180 electoral votes with under 40 percent of the popular vote, or Douglas's second-place popular vote with only 12 electoral votes.",
+     "notEarned": "Naming a candidate with no pattern identified does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how the Wilmot Proviso showed that the war had made slavery a national political question.",
-   "modelAnswer": "The Proviso tried to ban slavery in all land taken from Mexico, and it split Congress by section rather than by party. Northerners in both parties voted for it and Southerners in both parties voted against it, so a war over land had become a national fight over slavery.",
+   "prompt": "Explain how the results in the table show the sectional division of the country.",
+   "modelAnswer": "The table shows a sectional split because Lincoln's 180 electoral votes came from the free states, while Breckinridge's 72 came from the Deep South and Bell's 39 from the Upper South. Each candidate's strength lay in one region, and no candidate won support across the whole country. The vote totals map onto the sections, not onto a national contest.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how the Proviso divided Congress by section over slavery in the new lands, with at least one specific detail from the passage or the vote.",
-     "notEarned": "Restating that the Proviso was about slavery, with no explanation of the sectional split, does not earn the point."
+     "criterion": "Earns the point for explaining how the results show sectional division, such as Lincoln's strength in the free states against Breckinridge's in the Deep South and Bell's in the Upper South.",
+     "notEarned": "Restating the vote totals with no explanation of the sectional pattern does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one political development that resulted from the argument over slavery in the territories taken from Mexico.",
-   "modelAnswer": "The Free-Soil Party formed in 1848 around opposition to slavery's expansion, with Martin Van Buren as its candidate for president. It won about 10 percent of the popular vote, showing that the argument over the new lands had created a new political force.",
+   "prompt": "Explain how the election results help explain why South Carolina seceded within weeks of the election.",
+   "modelAnswer": "Lincoln won the presidency with 180 electoral votes and no support in the South, so Southerners read the result as a sectional verdict against them. Background: South Carolina's leaders believed a Republican president would in time destroy slavery, even though Lincoln promised not to touch it where it existed. The state adopted its ordinance of secession on December 20, 1860, six weeks after the election.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one political development from the argument, such as the Free-Soil Party's formation in 1848 or its vote in that election.",
-     "notEarned": "Naming a development with no explanation of how the argument over the new lands caused it does not earn the point."
+     "criterion": "Earns the point for explaining how the results help explain South Carolina's secession, such as Lincoln winning with no Southern support, or the South reading the result as a threat to slavery.",
+     "notEarned": "Naming the secession date with no link to the election results does not earn the point."
     }
    ]
   }

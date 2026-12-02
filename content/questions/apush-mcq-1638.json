@@ -20,7 +20,7 @@
  "stem": "According to the chart, in which year was United States wheat production about double its 1870 level?",
  "stimulus": {
   "kind": "chart",
-  "source_note": "Chart rendered in code from USDA National Agricultural Statistics Service production figures (1870: 254,429 thousand bushels; 1880: 502,257; 1890: 449,042; 1900: 599,315), corroborated by the FRED/NBER series A0109AUSA391NNBR (1870: 254; 1880: 502; 1890: 449; 1900: 599 million bushels).",
+  "source_note": "United States wheat production, 1870–1900. Figures: United States Department of Agriculture, National Agricultural Statistics Service.",
   "text": "The chart shows United States wheat production in millions of bushels: 1870, 254; 1880, 502; 1890, 449; 1900, 599. Production roughly doubled between 1870 and 1880, dipped in 1890, and reached its highest level of the four years in 1900. The figures come from the United States Department of Agriculture's crop records, which count the harvested wheat crop for each calendar year."
  },
  "stimulus_set": "plains-farming-chart",
@@ -32,24 +32,24 @@
   {
    "key": "B",
    "text": "1890",
-   "misconception": "Background: the 1890 bar, 449 million bushels, sits below double the 1870 figure of 254 million."
+   "misconception": "Picks the bar just under double instead of the bar nearest double."
   },
   {
    "key": "C",
    "text": "1900",
-   "misconception": "Background: 1900 production, 599 million bushels, is more than double the 1870 figure, not about double."
+   "misconception": "Picks the tallest bar, overshooting 'about double' for maximum height."
   },
   {
    "key": "D",
    "text": "1870",
-   "misconception": "Background: 1870 is the starting year itself, 254 million bushels; doubling it gives about 508 million."
+   "misconception": "Picks the base year itself, skipping the doubling step entirely."
   }
  ],
  "rationales": {
   "A": "Read the bars: 1870 shows 254 million bushels and 1880 shows 502 million, almost exactly twice as much.",
-  "B": "Background: the 1890 bar reads 449 million bushels, which is less than twice the 1870 figure of 254 million.",
-  "C": "Background: the 1900 bar reads 599 million bushels, well above double the 1870 level.",
-  "D": "Background: 1870 is the base year at 254 million bushels. The question asks when production reached about double that.",
+  "B": "The 1890 bar reads 449 million bushels, which is less than twice the 1870 figure of 254 million.",
+  "C": "The 1900 bar reads 599 million bushels, well above double the 1870 level.",
+  "D": "1870 is the base year at 254 million bushels. The question asks when production reached about double that.",
   "general": "A chart question starts with the numbers, not with a guess.\n1. Find the base year first: 1870, at 254 million bushels.\n2. Double it in your head: about 508 million bushels.\n3. Find the bar nearest that number. 1880 reads 502 million, the closest bar to double.\n4. Check the others: 1890 falls short at 449, and 1900 overshoots at 599.\nRemember: double the first number first, then find the bar."
  },
  "grounding": {

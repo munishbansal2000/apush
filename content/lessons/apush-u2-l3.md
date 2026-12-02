@@ -91,11 +91,11 @@ questions:
   - apush-mcq-0252
   - apush-mcq-0253
   - apush-mcq-0254
-  - apush-saq-0046
-  - apush-saq-0047
-  - apush-saq-0048
-  - apush-saq-0049
-  - apush-leq-0016
+  - apush-saq-0275
+  - apush-saq-0042
+  - apush-saq-0043
+  - apush-saq-0044
+  - apush-leq-0014
   - apush-mcq-0255
   - apush-mcq-0256
   - apush-mcq-0257
@@ -124,11 +124,11 @@ questions:
   - apush-mcq-0280
   - apush-mcq-0281
   - apush-mcq-0282
-  - apush-saq-0050
-  - apush-saq-0051
-  - apush-saq-0052
-  - apush-saq-0053
-  - apush-leq-0017
+  - apush-saq-0045
+  - apush-saq-0046
+  - apush-saq-0047
+  - apush-saq-0048
+  - apush-leq-0015
 status: final
 ---
 
@@ -151,7 +151,7 @@ Adam Smith attacked the whole system in 1776, arguing that wealth grows when peo
 Look at Emanuel Bowen's chart of the Atlantic Ocean, drawn in 1740. Its title calls the ocean "the seat of war, both in Europe and America," and it shows the trade winds and the courses of sailing from one continent to the other. The winds are the reason the triangle worked: ships rode the trade winds west to the Americas and the westerlies home.
 
 ![Emanuel Bowen, chart of the Atlantic Ocean, 1740](u2/original-u1-trade-02.jpg)
-Figure 1: Emanuel Bowen's chart of the Atlantic Ocean, 1740. The trade winds and sailing courses cross an ocean titled "the seat of war." Public domain.
+Figure 1: Emanuel Bowen's chart of the Atlantic Ocean, 1740. The trade winds and sailing courses cross an ocean titled "the seat of war."
 
 The **triangular trade** had three legs. Manufactured goods sailed from England to Africa, where traders exchanged them for captive Africans. The captives crossed the Atlantic on the **Middle Passage** to the Americas, where they were sold to plantation owners. Plantation crops — sugar, tobacco, and rice — sailed back to Europe, and the profits paid for the next voyage.
 
@@ -164,7 +164,7 @@ Spain's silver ran on a different route. From Havana harbor, treasure fleets car
 The Brookes diagram shows what the Middle Passage meant in practice. Published by abolitionists in 1788, it draws the lower deck of a slave ship with enslaved people packed in rows — 454 allowed under the Regulated Slave Trade Act of 1788 — with only 2 feet 7 inches of height between the beams. The drawing was made to shock, and it worked: it is the most famous image of the trade ever printed.
 
 ![Stowage of the British slave ship Brookes under the Regulated Slave Trade Act of 1788](u2/original-u1-trade-03.jpg)
-Figure 2: Stowage of the British slave ship Brookes, 1788. Enslaved people packed in rows below deck, with 2 feet 7 inches between the beams. Public domain.
+Figure 2: Stowage of the British slave ship Brookes, 1788. Enslaved people packed in rows below deck, with 2 feet 7 inches between the beams.
 
 Olaudah Equiano lived the crossing and wrote about it in 1789. Brought to the coast as a boy, he saw the sea and a slave ship waiting for its cargo, and was handled and tossed up by the crew to see if he was sound — inspected the way a buyer inspects goods. He was persuaded he had gotten into a world of bad spirits, and that they were going to kill him.
 
@@ -179,7 +179,7 @@ Look at the sugar plantation engraving. It shows a Caribbean estate in the 1700s
 That observation — that the labor is deliberately left out — comes from the file's modern published description, not from any note on the engraving itself. The engraving says nothing about its own omissions. The lesson is about reading images: what a picture leaves out can be evidence too, but you must say where the observation comes from.
 
 ![A Caribbean sugar plantation, engraved by Paolo Fumagalli in 1830](u2/original-u1-trade-11.png)
-Figure 3: A Caribbean sugar plantation, engraved by Paolo Fumagalli in 1830. An idealised view: no one is shown working the cane. Public domain.
+Figure 3: A Caribbean sugar plantation, engraved by Paolo Fumagalli in 1830. An idealised view: no one is shown working the cane.
 
 Spain's mines and estates ran on forced labor too. Under the **repartimiento**, towns in New Spain supplied four percent of their tributaries each week to work for Spaniards. In the Andes, the **mita** took one man in seven for the silver mines of Potosí. On Spanish estates, the **encomienda** gave a Spaniard the right to demand labor from a Native community. The systems differed by place, but all took Native labor by law.
 
@@ -202,7 +202,7 @@ King Philip's War began with land. English settlers kept pushing onto Wampanoag 
 Look at the engraving. F. O. C. Darley's The King Philip War — A Raid on the Settlers was published in 1886, more than two centuries after the war. It shows warriors with tomahawks attacking settlers in a field, one settler firing a musket, a frightened child in the center. It is an imagining of the war, not evidence of it.
 
 ![The King Philip War — A Raid on the Settlers, engraving by F. O. C. Darley, 1886](u2/king-philip-war-darley.jpg)
-Figure 4: Darley's The King Philip War — A Raid on the Settlers, 1886. An imagining of the war, not evidence of it. Public domain.
+Figure 4: Darley's The King Philip War — A Raid on the Settlers, 1886. An imagining of the war, not evidence of it.
 
 In the Southwest, the Pueblo Revolt of 1680 drove the Spanish out for twelve years. Popé, a Tewa leader from San Juan, coordinated the rising. One witness, Josephe, told interrogators in 1681 of beatings, seized property, and forced labor without pay — and of churches burned, because "the Spaniards' God was dead." When the Spanish returned in 1692, they ruled with more accommodation than before.
 
@@ -212,7 +212,7 @@ The Catawba adapted instead of fighting: they traded deerskins and welcomed pedd
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0046 (Topic 2.4)
+### Worked item 1 — apush-saq-0275 (Topic 2.4)
 
 The stimulus is Olaudah Equiano's own words, from The Interesting Narrative (1789):
 
@@ -232,9 +232,9 @@ Model answer: The ship waited at the African coast for its cargo of enslaved peo
 
 How to think about it: part a asks for one thing from the passage, so name what Equiano saw or felt. Part b asks how the account shows inspection, so follow the crew's hands. Part c asks for a link, so name the ship's two ends — the African coast and the Americas.
 
-### Worked item 2 — apush-saq-0050 (Topic 2.5)
+### Worked item 2 — apush-saq-0045 (Topic 2.5)
 
-The stimulus is a short secondary passage: the fur trade remade Native societies in the North. Beaver pelts bought European kettles, guns, and cloth, and villages that trapped furs grew rich while villages that did not fell behind. But the trade also carried disease along its routes: after 1634, measles and smallpox killed between half and two-thirds of the Huron people. And as beaver grew scarce, the Iroquois — armed with Dutch guns — pushed into Huron territory, burning their villages in 1649.
+Read this passage: The fur trade remade Native societies in the North. Beaver pelts bought European kettles, guns, and cloth, and villages that trapped furs grew rich while villages that did not fell behind. But the trade also carried disease along its routes: after 1634, measles and smallpox killed between half and two-thirds of the Huron people. And as beaver grew scarce, the Iroquois — armed with Dutch guns — pushed into Huron territory, burning their villages in 1649.
 
 a. Identify one way contact with Europeans changed Native societies in the fur-trading regions.
 
@@ -250,7 +250,7 @@ Model answer: One effect of epidemic disease was the collapse of the Huron: meas
 
 How to think about it: part a asks for a change, so name the new inequality the trade created. Part b asks for a cause, so run the chain from scarce beaver to war. Part c asks for an effect, so name the collapse and what it left the Huron unable to do.
 
-### Worked item 3 — apush-saq-0051 (Topic 2.5)
+### Worked item 3 — apush-saq-0046 (Topic 2.5)
 
 The stimulus is Mary Rowlandson's own words, from her Narrative of the Captivity and Restoration (1682):
 

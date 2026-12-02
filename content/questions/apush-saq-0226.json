@@ -1,91 +1,108 @@
 {
-  "id": "apush-saq-0226",
-  "type": "saq",
-  "unit": 7,
-  "topics": [
-    "7.12"
+ "id": "apush-saq-0226",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.8"
+ ],
+ "lesson": "apush-u8-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "1.B",
+  "2.B"
+ ],
+ "themes": [
+  "WOR",
+  "SOC"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.8 The Vietnam War"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Tet Offensive"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Vietnam War"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "American Involvement in Vietnam, World War II–1963"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "2.B",
-    "3.A"
-  ],
-  "themes": [
-    "WXT",
-    "SOC"
-  ],
-  "reasoning": "causation",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.12 World War II: Mobilization"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": []
-  },
-  "stimulus": {
-    "kind": "text",
-    "text": "Historians note that mobilization for World War II changed the American economy more in four years than the New Deal had in eight. Factories that had made cars and refrigerators turned to tanks and planes, and the federal government decided what they would build, in what order, and at what price. Unemployment, still near 15 percent in 1940, nearly vanished. At the same time, the war opened factory doors to women and Black workers who had been shut out before, even as the government forced Japanese Americans from their homes.",
-    "source_note": "Original secondary passage written for this question, summarizing the account in Barron's Premium 2027, Chapter 9, Topic 7.12, and 5 Steps to a 5 2024, Chapter 24."
-  },
-  "stimulus_set": null,
-  "source": "original; stimulus written for this question from the books listed in grounding",
-  "saq_slot": 1,
-  "totalPoints": 3,
-  "parts": [
-    {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify ONE way mobilization changed the American economy.",
-      "modelAnswer": "Mobilization turned civilian factories to war production, so plants that had made cars and refrigerators began building tanks and planes. The federal government decided what the factories built and in what order, taking a direct hand in production.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Names a specific economic change, such as conversion of factories to war goods or federal direction of production.",
-          "notEarned": "A vague statement that the economy grew, with no specific change named."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain ONE way mobilization created a new opportunity for a group of Americans.",
-      "modelAnswer": "The war opened factory jobs to women and Black workers who had been shut out of industrial work before. About six million women entered the workforce, and Black workers moved north and west to war plants that finally hired them.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a specific new opportunity, such as women entering factory work or Black workers gaining war-plant jobs.",
-          "notEarned": "Naming a group with no opportunity explained, or restating the passage."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain ONE way mobilization limited the rights of a group of Americans.",
-      "modelAnswer": "The government forced about 120,000 Japanese Americans from their West Coast homes into relocation centers. Most lost their homes and property, and the Supreme Court upheld the removal in Korematsu v. United States in 1944.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a specific limit on rights, such as the forced removal of Japanese Americans or the loss of their property.",
-          "notEarned": "Naming internment with no effect on rights explained."
-        }
-      ]
-    }
+  "primary_sources": [
+   "U.S. Army Center of Military History photograph, Cholon after Tet, 1968"
   ]
+ },
+ "source": "original; stimulus photograph is a public-domain U.S. Army photograph, viewed before writing",
+ "saq_slot": 3,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "image",
+  "source_note": "Photograph, Saigon, 1968. U.S. Army Center of Military History photograph, via Wikimedia Commons.",
+  "text": "A photograph taken in Saigon in 1968. Roofless buildings with blackened walls stand above piles of broken material, and adults and children move among the piles in the street."
+ },
+ "stimulus_set": null,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one thing the photograph shows about the Tet Offensive.",
+   "modelAnswer": "The photograph shows that the Tet Offensive brought heavy fighting into a city district of Saigon. Burned-out buildings stand in ruins, and civilians pick through the rubble of their homes.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for identifying one thing the photograph shows, such as ruined buildings in a city, civilians picking through rubble, or fighting that reached Saigon's streets.",
+     "notEarned": "Naming a fact about Tet that the photograph does not show, such as casualty numbers, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one way the Tet Offensive changed American public opinion about the war.",
+   "modelAnswer": "Tet shocked Americans because the enemy attacked cities across South Vietnam even though officials had said victory was near. The gap between those claims and the images from Tet deepened distrust of the government and weakened support for the war.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one way Tet changed public opinion, such as shaking trust in official claims of progress, showing the enemy could still strike everywhere, or turning more Americans against the war.",
+     "notEarned": "Restating that Tet was a big battle without explaining how it changed opinion does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one effect of the Tet Offensive on President Johnson's decisions in 1968.",
+   "modelAnswer": "Tet and the shock it caused helped drive Johnson to announce on March 31, 1968, that he would not seek reelection. The offensive also pushed his administration to open peace talks and to question whether the war could be won.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one effect of Tet on Johnson's decisions, such as his announcement that he would not seek reelection, the opening of peace talks, or the review of whether the war could be won.",
+     "notEarned": "Naming a 1968 event without linking it to the Tet Offensive does not earn the point."
+    }
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-saq-0252",
+   "file": "u8/5s24-ch27-mcq-02.jpg",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cholon_after_Tet_Offensive_operations_1968.jpg",
+   "license": "Public domain (U.S. Army Center of Military History photograph)",
+   "caption": "Photograph, Saigon, 1968",
+   "alt": "Color photograph of roofless, blackened buildings above piles of broken material, with adults and children moving among the piles"
+  }
+ ]
 }

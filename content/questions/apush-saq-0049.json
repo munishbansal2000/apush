@@ -1,11 +1,11 @@
 {
  "id": "apush-saq-0049",
- "lesson": "apush-u2-l3",
+ "lesson": "apush-u2-l4",
  "type": "saq",
  "pool": "practice",
  "unit": 2,
  "topics": [
-  "2.4"
+  "2.6"
  ],
  "skills": [
   "1.B",
@@ -17,85 +17,75 @@
  ],
  "reasoning": "causation",
  "difficulty": 3,
- "saq_slot": 1,
- "stimulus_set": "triangular-trade-saq",
+ "stimulus_set": null,
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage, written from Barron's 2027 Chapter 4 and 5 Steps 2024 Chapter 8.",
-  "text": "The triangular trade ran on plantation demand. Sugar in the Caribbean, tobacco in the Chesapeake, and rice in South Carolina all needed large workforces, and enslaved Africans supplied them. European ships carried manufactured goods to the African coast, traded them for captives, and carried enslaved people across the Middle Passage to the Americas. The plantation crops then sailed to Europe, and the profits paid for the next voyage — while the trade destabilized African societies, as warfare and kidnapping spread along the coast."
+  "text": "After Bacon's Rebellion in 1676, Virginia's planters turned increasingly to enslaved Africans as their primary labor force. The rebellion had united poor Virginians across race, and planters wanted a workforce that could never unite that way again. At the same time, the supply of English servants was shrinking, and the price of enslaved Africans fell after the Dutch monopoly on the slave trade ended in 1682. Virginia's laws then hardened step by step: in 1662 a child's status followed the mother, and in 1705 the colony gathered its slave laws into one code.",
+  "source_note": "Virginia's shift to enslaved African labor after 1676"
  },
- "source": "original; stimulus is an original secondary passage, written from the books",
+ "source": "original; stimulus is an original secondary passage written for this question",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "A. The Atlantic Economy and the Evolution of Colonial Economies"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "The African Slave Trade"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Tobacco, Indigo, Rice, Sugar, and Slavery in the South and the West Indies"
+    "section": "Bacon's Rebellion and the Development of Slavery in Virginia"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 8",
-    "section": "British Empire in America: Growth and Conflict (1650-1750)"
+    "section": "Growth of Slavery"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "THE AGE OF SALUTARY NEGLECT (1650-1750)"
+    "section": "Slavery in the Early Colonies"
    }
   ],
   "primary_sources": []
  },
  "status": "final",
+ "saq_slot": 1,
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
-   "prompt": "Identify one leg of the triangular trade.",
-   "modelAnswer": "One leg carried manufactured goods from Europe to the African coast, where merchants traded them for captives. Another leg carried enslaved people across the Middle Passage to the Americas.",
    "points": 1,
+   "prompt": "Identify one reason Virginia planters shifted from indentured servants to enslaved Africans after 1676.",
+   "modelAnswer": "One reason was fear: Bacon's Rebellion had united servants, freedmen, and enslaved Black people against the governor, and planters wanted a workforce that could never unite across race again. A workforce held for life, divided from poor whites by race, promised planters that security.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one leg, such as goods from Europe to Africa, enslaved people from Africa to the Americas, or crops from the Americas to Europe.",
-     "notEarned": "Naming a leg that is not part of the triangular trade, or restating the passage with no leg, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for naming one accurate reason for the shift, such as fear of a united poor, servants growing fractious or scarce, cheaper enslaved labor after 1682, or lifetime hereditary labor.",
+     "notEarned": "Naming only that planters wanted workers, with no reason, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
-   "prompt": "Explain how plantation demand drove the transatlantic slave trade.",
-   "modelAnswer": "Sugar, tobacco, and rice plantations needed large workforces, and enslaved Africans supplied them. That demand pulled captives across the Atlantic, so the Middle Passage grew with the plantations.",
    "points": 1,
+   "prompt": "Explain how Bacon's Rebellion contributed to that shift.",
+   "modelAnswer": "The rebellion showed planters that a mixed workforce of poor whites and Black laborers could unite against them, since servants, freedmen, and enslaved people fought together against Governor Berkeley. Planters answered by building a system of lifetime, hereditary slavery that divided workers by race, so the poor could never unite that way again.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining how plantation demand drove the trade, such as plantations needing workers or the Middle Passage growing with plantation labor needs.",
-     "notEarned": "Stating only that plantations used enslaved labor, with no link to the trade's growth, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for explaining how the rebellion's cross-racial alliance frightened planters and led them toward enslaved labor.",
+     "notEarned": "Stating only that a rebellion happened, with no link to the labor shift, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
-   "prompt": "Explain one effect of the slave trade on African societies.",
-   "modelAnswer": "The trade spread warfare and kidnapping along the African coast, as traders and rulers captured people to sell to Europeans. Whole societies were destabilized by the demand for captives.",
    "points": 1,
+   "prompt": "Explain one way Virginia's laws changed to support the new labor system.",
+   "modelAnswer": "Virginia's laws made slavery hereditary and permanent: the 1662 law said a child's status followed the mother, so children of enslaved women were born enslaved. The 1705 code then gathered those laws together, defining enslaved people as property held like real estate.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one effect on African societies, such as warfare, kidnapping, or destabilization along the coast.",
-     "notEarned": "Stating only that Africans were enslaved, with no effect on their societies, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for explaining one legal change, such as the 1662 partus rule, the 1667 baptism law, or the 1705 code defining enslaved people as property.",
+     "notEarned": "Naming a law with no explanation of what it changed does not earn the point."
     }
    ]
   }
- ],
- "totalPoints": 3
+ ]
 }

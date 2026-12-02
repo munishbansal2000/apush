@@ -1,1 +1,81 @@
-{"difficulty":3,"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 4","section":"Topic 2.5 Interactions Between American Indians and Europeans"},{"book":"5steps-2024","chapter":"Chapter 8","section":"Part of an Empire"},{"book":"princeton-25e","chapter":"Chapter 6","section":"The English Arrive"}],"primary_sources":["Mary Rowlandson, Narrative of the Captivity and Restoration (1682)"]},"id":"apush-saq-0051","lesson":"apush-u2-l3","parts":[{"modelAnswer":"Rowlandson describes the attackers as \u201chell-hounds\u201d and as wolves tearing sheep \u2014 as cruel, godless enemies rather than as human beings. Her language turns the attackers into agents of evil, not people with their own reasons for fighting.","part":"a","points":1,"prompt":"Identify one way Rowlandson describes the Native peoples who attacked Lancaster.","scoring":[{"criterion":"Earns the point for naming one accurate feature of Rowlandson's description, such as calling the attackers hell-hounds or wolves, or describing them as cruel and godless.","notEarned":"Naming only that Rowlandson was attacked, with no feature of her description, does not earn the point.","points":1}]},{"modelAnswer":"Rowlandson wrote as a grieving captive who had just watched her neighbors killed and her daughter wounded, so her account is shaped by trauma and fear. She also wrote for a Puritan audience that expected her suffering to prove God's providence, so she cast the war as a struggle between Christians and heathens.","part":"b","points":1,"prompt":"Explain one way Rowlandson's situation as a captive shaped the way she wrote about Native peoples.","scoring":[{"criterion":"Earns the point for explaining one accurate way her situation shaped her writing, such as trauma and grief from the attack, her position as a captive, or her Puritan audience's expectation of a providential story.","notEarned":"Stating only that Rowlandson disliked Native peoples, with no link to her situation as a captive, does not earn the point.","points":1}]},{"modelAnswer":"One consequence was the destruction of Native power in New England: Metacom was killed in August 1676, and many survivors were sold into slavery in the West Indies. The war ended organized Native resistance in southern New England and cleared the way for English expansion.","part":"c","points":1,"prompt":"Explain one consequence of King Philip's War for Native peoples in New England.","scoring":[{"criterion":"Earns the point for explaining one accurate consequence, such as the death of Metacom, the enslavement of survivors, the end of organized Native resistance, or the opening of New England to English expansion.","notEarned":"Stating only that many people died in the war, with no consequence for Native peoples explained, does not earn the point.","points":1}]}],"pool":"practice","reasoning":"continuity-change","saq_slot":2,"skills":["2.A","1.B"],"source":"original; stimulus is a verbatim quotation from Mary Rowlandson, Narrative of the Captivity and Restoration (1682), public domain","status": "final","stimulus":{"kind":"text","source_note":"Mary Rowlandson, Narrative of the Captivity and Restoration (1682), describing the attack on Lancaster, Massachusetts, in February 1676. Public domain.","text":"It is a solemn sight to see so many Christians lying in their blood, some here, and some there, like a company of sheep torn by wolves, all of them stripped naked by a company of hell-hounds, roaring, singing, ranting, and insulting, as if they would have torn our very hearts out; yet the Lord by His almighty power preserved a number of us from death, for there were twenty-four of us taken alive and carried captive."},"stimulus_set":null,"themes":["SOC","PCE"],"topics":["2.5"],"totalPoints":3,"type":"saq","unit":2}
+{
+ "id": "apush-saq-0051",
+ "lesson": "apush-u2-l4",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 2,
+ "topics": [
+  "2.6"
+ ],
+ "skills": [
+  "1.A",
+  "5.A"
+ ],
+ "themes": [
+  "GEO",
+  "SOC"
+ ],
+ "reasoning": "comparison",
+ "difficulty": 3,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "Slavery was legal in all thirteen colonies at one time or another, but it looked different in the North and the South. In the 1740s, about 20 percent of New York's inhabitants were enslaved, and about 40 percent of households held at least one enslaved person; in Virginia about 40 percent of the population was enslaved, and in South Carolina about 70 percent. Northern enslaved people worked as sailors, domestic servants, longshoremen, and artisans' assistants. The northern colonies had no extensive export agriculture, so slavery there never grew as strong as in the South.",
+  "source_note": "Slavery in the North and the South, 1740s"
+ },
+ "source": "original; stimulus is an original secondary passage written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Slavery in the North and South"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one difference between slavery in the northern and southern colonies.",
+   "modelAnswer": "One difference is scale: in the 1740s about 70 percent of South Carolina's people were enslaved, while only about 20 percent of New York's inhabitants were. The South held far larger enslaved populations than the North.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming one accurate difference, such as scale, the kind of work, or the share of the population enslaved.",
+     "notEarned": "Stating only that slavery existed in both regions, with no difference named, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain why slavery never grew as strong in the North as in the South.",
+   "modelAnswer": "The northern colonies had no extensive export agriculture, so they had no plantation economy demanding large numbers of enslaved workers. Without labor-intensive cash crops like tobacco and rice, northern slavery stayed small and urban.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining the absence of export agriculture or plantation labor demand in the North.",
+     "notEarned": "Stating only that the North was colder, with no economic explanation, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one similarity between slavery in the North and the South.",
+   "modelAnswer": "Slavery was legal in both regions: all thirteen colonies held enslaved people at one time or another. In both regions enslaved people were unfree workers held as property, whether they worked in southern fields or northern towns.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one similarity, such as legality in both regions or enslaved people held as property in both.",
+     "notEarned": "Stating only that both regions had slaves, with no similarity explained, does not earn the point."
+    }
+   ]
+  }
+ ]
+}

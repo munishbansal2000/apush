@@ -1,163 +1,188 @@
 {
  "id": "apush-dbq-0061",
- "lesson": "apush-u6-l4",
  "type": "dbq",
- "pool": "test",
- "unit": 6,
+ "unit": 7,
  "topics": [
-  "6.8"
+  "7.2"
  ],
+ "lesson": "apush-u7-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "MIG",
-  "SOC"
+  "WXT",
+  "NAT"
  ],
- "reasoning": "causation",
- "difficulty": 4,
- "stimulus_set": null,
- "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.8 Immigration and Migration in the Gilded Age"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.2 Imperialism: Debates"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "The Motives of American Imperialism"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "The American Anti-Imperialist League"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "War in the Philippines"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "The United States as an Imperialist Power"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 18",
-    "section": "The Rise of the Modern American City"
+    "chapter": "Chapter 19",
+    "section": "Rise of American Imperialism (1890-1913)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "Factories and City Life"
+    "chapter": "Chapter 11",
+    "section": "Unit 7: The Early 20th Century (1890-1945)"
    }
   ],
   "primary_sources": [
-   "Chinese Exclusion Act, May 6, 1882 (22 Stat. 58)",
-   "Emma Lazarus, “The New Colossus” (1883)",
-   "Jacob A. Riis, How the Other Half Lives (1890)",
-   "Jacob A. Riis, “Bandits’ Roost, 59 1-2 Mulberry Street” (1888)",
-   "U.S. Bureau of the Census, Population of the 100 Largest Urban Places, 1870 and 1890",
-   "Jane Addams, Twenty Years at Hull-House (1910)",
-   "Denis Kearney, speeches to the Workingmen’s Party of California (1877–1878)"
+   "Alfred Thayer Mahan, The Influence of Sea Power upon History (1890)",
+   "Rudyard Kipling, \"The White Man's Burden,\" McClure's Magazine, February 1899",
+   "Albert Beveridge, \"The March of the Flag,\" September 16, 1898",
+   "Mark Twain, quoted in the New York World, October 15, 1900",
+   "President William McKinley, proclamation on the Philippines, December 21, 1898"
   ]
  },
- "status": "final",
- "prompt": "Evaluate the extent to which immigration changed American cities between 1865 and 1898.",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which debates over imperialism changed American ideas about the nation's role in the world between 1890 and 1902.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1882",
-   "title": "The Chinese Exclusion Act",
-   "source": "Chinese Exclusion Act, May 6, 1882 (22 Stat. 58), Section 1. Public domain.",
-   "sourcing": "The law itself; shows Congress singling out one nationality for exclusion.",
-   "text": "“Whereas in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof. . . . That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended.”"
+   "date": "1890",
+   "title": "Mahan on sea power",
+   "source": "Alfred Thayer Mahan, The Influence of Sea Power upon History, 1890. Paraphrased.",
+   "sourcing": "Mahan, a serving naval captain writing for naval officers and policymakers, arguing that sea power decides which nations matter. Paraphrased from Mahan's book.",
+   "text": "Mahan argued that a nation's greatness rests on sea power, which needs a strong navy, coaling stations, and overseas bases to protect trade. A nation that neglects its navy, he warned, will lose its markets and its standing among the great powers."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1883",
-   "title": "Lazarus welcomes the poor",
-   "source": "Emma Lazarus, “The New Colossus” (1883). Public domain.",
-   "sourcing": "A poem for the Statue of Liberty; shows America pictured as a refuge for the poor.",
-   "text": "“Give me your tired, your poor,\nYour huddled masses yearning to breathe free,\nThe wretched refuse of your teeming shore.\nSend these, the homeless, tempest-tost to me,\nI lift my lamp beside the golden door!”"
+   "date": "February 1899",
+   "title": "\"The White Man's Burden\"",
+   "source": "Rudyard Kipling, \"The White Man's Burden,\" McClure's Magazine, February 1899.",
+   "sourcing": "Kipling, a British poet, writing for an American magazine in the month the Senate ratified the Treaty of Paris. The poem urges Americans to accept empire as a duty.",
+   "text": "Take up the White Man's burden — Send forth the best ye breed — Go bind your sons to exile To serve your captives' need; To wait in heavy harness, On fluttered folk and wild — Your new-caught, sullen peoples, Half-devil and half-child."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1890",
-   "title": "Riis on the tenements",
-   "source": "Jacob A. Riis, How the Other Half Lives (1890), Introduction. Public domain.",
-   "sourcing": "A reformer’s own account; shows how far tenement crowding had gone by 1890.",
-   "text": "“To-day three-fourths of its people live in the tenements, and the nineteenth century drift of the population to the cities is sending ever-increasing multitudes to crowd them. The fifteen thousand tenant houses that were the despair of the sanitarian in the past generation have swelled into thirty-seven thousand, and more than twelve hundred thousand persons call them home.”"
+   "date": "September 16, 1898",
+   "title": "\"The March of the Flag\"",
+   "source": "Albert Beveridge, \"The March of the Flag,\" September 16, 1898 (abridged).",
+   "sourcing": "Beveridge, an Indiana Republican campaigning in 1898 — he was elected to the Senate in 1899 — speaking months before the Senate debated annexing the Philippines in January and February 1899. The speech argues empire is continuity with the founders.",
+   "text": "If England can govern foreign lands, so can America. If Germany can govern foreign lands, so can America. … Will you remember that we do but what our fathers did — we but pitch the tents of liberty farther westward, farther southward — we only continue the march of the flag?"
   },
   {
    "n": 4,
-   "kind": "image",
-   "date": "1888",
-   "title": "An alley in the slums",
-   "source": "Jacob A. Riis, “Bandits’ Roost, 59 1-2 Mulberry Street,” 1888. Public domain.",
-   "sourcing": "A photograph from the slums; shows a crowded tenement alley as Riis’s readers saw it.",
-   "figure": "u7/5s24-exam2-mcq-12.jpg"
+   "kind": "text",
+   "date": "December 21, 1898",
+   "title": "McKinley's \"benevolent assimilation\"",
+   "source": "President William McKinley, proclamation on the Philippines, December 21, 1898. Paraphrased, with two short verbatim phrases.",
+   "sourcing": "McKinley, the president who decided to keep the Philippines, instructing American forces in the islands. A public statement of policy, not a private doubt.",
+   "text": "McKinley ordered American forces to extend American rule over the Philippines, calling the mission \"benevolent assimilation\" and saying the United States came \"not as invaders or conquerors, but as friends, to protect the natives in their homes, in their employments, and in their personal and religious rights.\""
   },
   {
    "n": 5,
-   "kind": "table",
-   "date": "1890",
-   "title": "Cities grow",
-   "source": "U.S. Bureau of the Census, Population of the 100 Largest Urban Places, 1870 and 1890. Public data.",
-   "sourcing": "Census counts; shows how fast the great cities grew in twenty years.",
-   "text": "| City | 1870 | 1890 |\n| New York | 942,292 | 1,515,301 |\n| Chicago | 298,977 | 1,099,850 |\n| Philadelphia | 674,022 | 1,046,964 |\n| St. Louis | 310,864 | 451,770 |\n| Boston | 250,526 | 448,477 |"
+   "kind": "text",
+   "date": "October 15, 1900",
+   "title": "Twain turns anti-imperialist",
+   "source": "Mark Twain, quoted in the New York World, October 15, 1900.",
+   "sourcing": "Twain, a vice president of the Anti-Imperialist League, speaking to a newspaper in the middle of the 1900 election campaign. The passage shows a public change of mind.",
+   "text": "I left these shores a red-hot imperialist. I wanted the American eagle to go screaming into the Pacific. … But I have thought some more, since then, and I have seen that we do not intend to free, but to subjugate the people of the Philippines. … And so I am an anti-imperialist. I am opposed to having the eagle put its talons on any other land."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1889",
-   "title": "Hull House opens",
-   "source": "Paraphrased from Jane Addams, Twenty Years at Hull-House (1910).",
-   "sourcing": "A settlement founder’s account; shows reformers moving into immigrant neighborhoods to help.",
-   "text": "Paraphrased from Jane Addams: in September 1889, Addams and Ellen Starr opened Hull House in a poor immigrant neighborhood on Chicago’s West Side, offering classes, a kindergarten, and a meeting place for the area’s Italian, Irish, Jewish, and German neighbors."
+   "date": "1899",
+   "title": "The Anti-Imperialist League platform",
+   "source": "American Anti-Imperialist League, platform, 1899. Paraphrased.",
+   "sourcing": "The League, founded in 1898 to oppose annexing the Philippines, stating its platform for the public. Paraphrased from the platform.",
+   "text": "The League declared that ruling the Philippines without the consent of its people betrayed the principles of the Declaration of Independence. A republic, it said, cannot govern a subject people abroad without giving up the ideals that justify its own existence."
   },
   {
    "n": 7,
-   "kind": "text",
-   "date": "1878",
-   "title": "Kearney demands exclusion",
-   "source": "Paraphrased from Denis Kearney’s speeches to the Workingmen’s Party of California, 1877–1878.",
-   "sourcing": "A nativist leader’s own slogan; shows the demand for restriction that Congress answered in 1882.",
-   "text": "Paraphrased from Kearney’s speeches: Chinese laborers undercut white wages, and “the Chinese must go.” The Workingmen’s Party demanded that Congress exclude Chinese immigrants."
+   "kind": "table",
+   "date": "1898-1902",
+   "title": "Two wars: what annexation cost",
+   "source": "American and Filipino deaths in the Spanish-American War (1898) and the Philippine-American War (1899–1902); total American deaths in the Spanish-American War, 2,446, per the U.S. Department of Veterans Affairs. Filipino deaths are estimates.",
+   "sourcing": "A table comparing the Spanish-American War with the war to hold the Philippines. The Spanish-American War cell counts battle deaths (385); total American deaths were 2,446, mostly from disease. The Filipino death toll is an estimate, not an exact count.",
+   "text": "| War | Length | American deaths | Filipino deaths |\n| Spanish-American War (1898) | 4 months | 385 in battle; 2,446 total | Not recorded |\n| Philippine-American War (1899-1902) | 3 years | More than 4,000 | 200,000 or more (estimate) |"
   }
  ],
  "rubric": [
   {
-   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which immigration changed American cities between 1865 and 1898, with a line of reasoning.",
-   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
    "points": 1,
-   "skill": "6.A"
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which debates over imperialism changed American ideas about the nation's role in the world between 1890 and 1902, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1890 and 1902, the debates over imperialism changed American ideas about the nation's role decisively but not completely: by 1902 most Americans accepted that the United States was an overseas power with colonies to govern, yet the anti-imperialist claim that empire betrayed republican ideals never disappeared and shaped how the new empire had to be defended."
   },
   {
-   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of cities, or the rise of mass immigration.",
-   "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
    "points": 1,
-   "skill": "4.B"
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the closing of the western frontier, the European scramble for empire, or the Panic of 1893 and the search for markets.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "After 1890 the western frontier was closing, European powers were carving up Africa and Asia, and the Panic of 1893 left American factories searching for overseas markets. A nation that had spent a century expanding across its own continent suddenly had to decide whether its future lay in governing other peoples abroad."
   },
   {
-   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
-   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
    "points": 1,
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about how the debates changed American ideas.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1 supports the claim that expansionists redefined greatness, because Alfred Thayer Mahan argued in 1890 that national power rests on sea power, requiring a strong navy, coaling stations, and overseas bases. Document 3 shows the idea dressed as tradition, with Albert Beveridge insisting in 1898 that governing foreign lands only continued 'the march of the flag' the founders began. Document 5 shows the opposing idea hardening, as Mark Twain declared in 1900 that America meant not to free the Philippines but 'to subjugate' them."
   },
   {
-   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
-   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
    "points": 1,
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "The new idea and its rejection grew together. Document 1 tied greatness to sea power and overseas bases, Document 2 shows Kipling urging Americans to take up 'the White Man's burden' of ruling 'new-caught, sullen peoples,' and Document 4 shows President McKinley calling the mission 'benevolent assimilation.' Document 6 answers that ruling Filipinos without consent betrayed the Declaration of Independence, Document 5 shows Twain turning anti-imperialist, and Document 7 prices the debate: three years of war and more than 4,000 American deaths."
   },
   {
-   "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the opening of Ellis Island in 1892, the Exoduster movement, or the settlement house movement, to support the argument.",
-   "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
    "points": 1,
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Treaty of Paris ratification vote of 57 to 27, the Insular Cases of 1901, or the election of 1900.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Senate ratified the Treaty of Paris in February 1899 by 57 votes to 27, a single vote more than the two-thirds required. That margin supports the argument that the turn toward empire was real but contested to the last vote, leaving the anti-imperialist objection alive inside American politics even as the colonies were kept."
   },
   {
-   "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
-   "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
    "points": 1,
-   "skill": "3.B"
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Document 2 is Rudyard Kipling's 'The White Man's Burden,' published in an American magazine the month the Senate ratified the Treaty of Paris. Because Kipling was a British poet urging Americans to join the imperial club, his poem proves expansionists borrowed Europe's language of duty, not that Americans had reached that view on their own. Document 5 is Mark Twain announcing in 1900 that he had left America 'a red-hot imperialist' and returned an anti-imperialist. Because Twain changed his mind in public during an election campaign, his reversal proves the Philippine war itself was converting former supporters, which is evidence the debate was still moving opinion in 1900."
   },
   {
-   "criterion": "Earns the point for a complex argument, such as showing that immigration changed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
-   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
    "points": 1,
-   "skill": "6.D"
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why the debate split Americans who shared the same ideals, or connecting the annexation debate to later American foreign policy.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was real, since America kept the colonies, but the debate's losers set the terms of the victory. Even McKinley's defense of empire had to promise 'benevolent assimilation' rather than conquest, so after 1902 every defense of American power abroad had to answer the charge that ruling subjects betrayed the republic."
   }
  ],
- "modelOutline": "Thesis: Between 1865 and 1898 immigration changed American cities profoundly, remaking who lived in them, where they lived, and how the cities were governed and reformed, although the change was uneven, since the cities’ business districts and wealthy quarters carried on much as before.\nContext: After the Civil War, factories drew workers from abroad and from American farms into the cities, and the 1880s brought the largest immigration wave yet, mostly from southern and eastern Europe.\nEvidence: Document 5 shows the scale: New York grew from 942,292 to 1,515,301 between 1870 and 1890, and Chicago nearly quadrupled. Document 3 shows where the newcomers lived: three-fourths of New Yorkers in tenements, with tenant houses rising from fifteen thousand to thirty-seven thousand. Document 4 shows the same crowding in one alley.\nEvidence continued: Document 2 shows the welcome America promised the poor, while Document 1 shows the opposite answer: Congress suspending Chinese laborers for ten years. Document 7 shows the nativist demand behind that law. Document 6 shows the reform answer: Hull House opening in an immigrant neighborhood in 1889.\nOutside evidence: Ellis Island opened in New York harbor in 1892 to receive the new immigrants, and the Lower East Side became the most densely populated place in the world by the end of the century.\nComplexity: the same immigration that crowded the tenements also built the cities’ workforce and their ethnic neighborhoods, so the change was both a burden the cities struggled with and the labor that made their growth possible.",
+ "modelOutline": "Thesis: The debates over imperialism changed American ideas about the nation's role decisively but not completely: by 1902 Americans accepted that the United States was an overseas power, yet the anti-imperialist claim that empire betrayed republican ideals never went away and shaped how the new empire was defended.\nContext: After 1890 the frontier was closing, European powers were carving up Africa and Asia, and the Panic of 1893 left factories searching for markets, so the question of what America should do abroad was suddenly urgent.\nEvidence: Documents 1-4 show the expansionist case — Mahan's strategy, Kipling's duty, Beveridge's continuity, McKinley's benevolence. Documents 5-6 show the anti-imperialist answer — Twain's subjugation charge and the League's consent argument. Document 7 shows the price: a three-year war far deadlier than the war against Spain.\nBeyond the documents: The Senate ratified the Treaty of Paris 57 to 27, one vote over two-thirds, and the Insular Cases of 1901 let the United States rule colonies without full constitutional rights.\nSourcing: Document 2, Rudyard Kipling's 'The White Man's Burden' in an American magazine (February 1899, the month the Senate ratified the Treaty of Paris), British poet urging empire as duty, proves expansionists borrowed Europe's language, not reached it alone. Document 5, Mark Twain speaking to a newspaper in 1900 as Anti-Imperialist League vice president, announced he had left 'a red-hot imperialist,' and returned an anti-imperialist, proving the Philippine war still converted supporters. Together they show overseas power accepted by 1902, defended against a republican charge never disappearing.\nComplexity: The change was real — America kept the colonies — but the debate's losers set the terms: every defense of empire after 1902 had to answer the charge that it betrayed the republic.",
  "totalPoints": 7
 }

@@ -96,11 +96,11 @@ questions:
   - apush-mcq-1184
   - apush-mcq-1185
   - apush-mcq-1186
-  - apush-saq-0110
-  - apush-saq-0111
-  - apush-dbq-0022
-  - apush-dbq-0023
-  - apush-leq-0037
+  - apush-saq-0100
+  - apush-saq-0101
+  - apush-dbq-0093
+  - apush-dbq-0020
+  - apush-leq-0034
   - apush-mcq-0920
   - apush-mcq-0921
   - apush-mcq-0922
@@ -133,11 +133,11 @@ questions:
   - apush-mcq-0949
   - apush-mcq-0950
   - apush-mcq-0951
-  - apush-saq-0112
-  - apush-saq-0113
-  - apush-saq-0133
-  - apush-dbq-0024
-  - apush-leq-0038
+  - apush-saq-0102
+  - apush-saq-0103
+  - apush-saq-0283
+  - apush-dbq-0021
+  - apush-leq-0035
 status: final
 ---
 
@@ -156,7 +156,7 @@ Two inventions by one man show how fast the change ran. Eli Whitney's cotton gin
 Look at the print below: Lowell, Massachusetts, a factory town whose brick mills stand along the Merrimack River, whose falling water powered them.
 
 ![View of Lowell, Massachusetts, 1840-1860](u4/barrons-2027-ch06-02.jpg)
-Figure 1: View of Lowell, Massachusetts, 1840-1860. Brick mills line the Merrimack River. Public domain.
+Figure 1: View of Lowell, Massachusetts, 1840-1860. Brick mills line the Merrimack River.
 
 Lowell's mills ran on the **Waltham-Lowell system**, which put every step of making cloth under one roof, with workers housed in company boardinghouses. The workers were mostly young farm women, paid cash wages for a few years before returning home. By the early 1830s, more than 40,000 women worked in New England textile mills. The mill girls even published their own magazine, the Lowell Offering.
 
@@ -167,7 +167,7 @@ Machines were only half the revolution: goods had to move, and **internal improv
 Look at the canal boat below, traveling at night, lanterns lit.
 
 ![View on the Erie Canal, 1832](u4/pr25e-ch08-q10.jpg)
-Figure 2: View on the Erie Canal, 1832. Public domain.
+Figure 2: View on the Erie Canal, 1832.
 
 Steam did the same work on the rivers: Fulton's Clermont ran up the Hudson in 1807, and within twenty years steamboats dominated river and canal shipping. Railroads came next; by 1853 New York and Chicago were linked by rail — though different track widths kept cars from running line to line. The telegraph, first used by Samuel Morse in 1844, moved news in minutes along lines usually built beside railroad tracks.
 
@@ -194,7 +194,7 @@ Native-born Americans moved west too. More than four million crossed the Appalac
 Look at the engraving below: the Boott Cotton Mills at Lowell stretch along the river in long brick rows, far bigger than any workshop of the old craft world.
 
 ![Engraving of the Boott Cotton Mills at Lowell, Massachusetts](u4/original-misc-us-culture-03.jpg)
-Figure 3: The Boott Cotton Mills at Lowell, Massachusetts. Long brick mill buildings along the river. Public domain.
+Figure 3: The Boott Cotton Mills at Lowell, Massachusetts. Long brick mill buildings along the river.
 
 The market revolution made some rich and left many poor. Merchants, bank owners, and mill owners gathered fortunes, while factory hands and laborers lived just above poverty. On the eve of the Civil War, about 5 percent of Americans controlled half of the country's wealth, sharper than after the Revolution.
 
@@ -209,7 +209,7 @@ When pay was cut, workers organized. The Lowell mill women formed the **Factory 
 Look at the cover below: the August 1845 Lowell Offering shows a well-dressed young woman holding a book, calling itself a repository of articles by 'factory girls.'
 
 ![Cover of the Lowell Offering, August 1845](u4/5s24-ch13-mcq-04.png)
-Figure 4: Cover of the Lowell Offering, August 1845. Public domain.
+Figure 4: Cover of the Lowell Offering, August 1845.
 
 The market revolution redrew women's lives. In Lowell, farm daughters earned cash wages and published their own magazine, defending the dignity of their labor. Charles Dickens, visiting in 1842, found that in July 1841 no fewer than 978 of these girls were depositors in the Lowell Savings Bank, with $100,000 saved between them.
 
@@ -249,9 +249,9 @@ Southern women's lives ran on a different track: enslaved women worked field and
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0110
+### Worked item 1 — apush-saq-0100
 
-Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.5 D: The market revolution affected the North and the South in different ways. The North developed banking, manufacturing, and shipping industries, while the South focused on increasing its cotton production. Both regions were growing economically in the first decades of the nineteenth century, and the growth of each region reinforced the growth of the other.
+The market revolution affected the North and the South in different ways. The North developed banking, manufacturing, and shipping industries, while the South focused on increasing its cotton production. Both regions were growing economically in the first decades of the nineteenth century, and the growth of each region reinforced the growth of the other.
 
 Cotton was bought and sold in New York City and processed into cloth in New England. Northern banks lent money to plantation owners, and Northern insurance companies insured their slaves.
 
@@ -269,7 +269,7 @@ Model answer: Cotton made the South more committed to enslaved labor, since more
 
 The reasoning to practice: parts (a) and (b) must name two different Northern effects, and part (c) must tie a difference to cotton itself, not just list one.
 
-### Worked item 2 — apush-saq-0111
+### Worked item 2 — apush-saq-0101
 
 "Dignity of Labor," The Lowell Offering, 1842:
 
@@ -289,9 +289,9 @@ Model answer: The Offering was written by literate young women who chose to writ
 
 The reasoning to practice: part (a) names the authors, part (b) gives the essay's purpose from its own argument, and part (c) tests the source's limits by asking whose voices it leaves out.
 
-### Worked item 3 — apush-saq-0112
+### Worked item 3 — apush-saq-0102
 
-A secondary text paraphrases Barron's on Topic 4.6: between 1800 and 1860, most immigrants came from northern and western Europe, the largest groups from Ireland and the German states. Four-fifths of Irish immigrants settled in Northeast port cities, while Germans often moved on to Midwestern cities. The market revolution also widened the rich-poor gap: on the eve of the Civil War, about 5 percent of Americans controlled half of the country's wealth.
+Between 1800 and 1860, most immigrants came from northern and western Europe, the largest groups from Ireland and the German states. Four-fifths of Irish immigrants settled in Northeast port cities, while Germans often moved on to Midwestern cities. The market revolution also widened the rich-poor gap: on the eve of the Civil War, about 5 percent of Americans controlled half of the country's wealth.
 
 a) Briefly explain ONE way immigration changed the cities of the North in the period 1800-1848.
 

@@ -51,7 +51,7 @@
  "stimulus": {
   "kind": "mixed",
   "text": "Source 1: The painting shows President Lincoln reading the Emancipation Proclamation to his cabinet in 1862. It was painted by Francis Bicknell Carpenter in 1864.\n\nSource 2: The Emancipation Proclamation, January 1, 1863:\n“And by virtue of the power, and for the purpose aforesaid, I do order and declare that all persons held as slaves within said designated States, and parts of States, are, and henceforward shall be free; and that the Executive government of the United States, including the military and naval authorities thereof, will recognize and maintain the freedom of said persons.”\n\nSource 3: Thirteenth Amendment, Section 1 (ratified 1865):\n“Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.”",
-  "source_note": "Painting: Francis Bicknell Carpenter, First Reading of the Emancipation Proclamation of President Lincoln, 1864, U.S. Capitol collection (public domain). Proclamation: final Emancipation Proclamation, January 1, 1863, quoted verbatim (National Archives transcription). Amendment: U.S. Constitution, Amendment XIII, Section 1 (Constitution Annotated, Library of Congress)."
+  "source_note": "Painting: Francis Bicknell Carpenter, First Reading of the Emancipation Proclamation of President Lincoln, 1864, U.S. Capitol collection. Proclamation: final Emancipation Proclamation, January 1, 1863 (National Archives transcription). Amendment: U.S. Constitution, Amendment XIII, Section 1 (Constitution Annotated, Library of Congress)."
  },
  "stimulus_set": "emancipation-two-steps",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -63,25 +63,25 @@
   },
   {
    "key": "B",
-   "text": "Freed enslaved people only in the states still in rebellion.",
-   "misconception": "That limit belongs to the Proclamation, which named only designated states in rebellion."
+   "text": "Freed enslaved people only in the states still in rebellion in 1863.",
+   "misconception": "Assigns the Proclamation's rebel-only limit to the amendment."
   },
   {
    "key": "C",
-   "text": "Rested on the president's war powers as commander in chief.",
-   "misconception": "Background: the Proclamation rested on war powers; the amendment is part of the Constitution itself."
+   "text": "Rested on the president's wartime powers as commander in chief, as Lincoln used them in 1863.",
+   "misconception": "Rests a constitutional amendment on presidential war powers."
   },
   {
    "key": "D",
-   "text": "Could be undone by the next president with a single order.",
-   "misconception": "Background: an amendment can only be undone by another amendment, not by a presidential order."
+   "text": "Could be undone by the next president with a single executive order.",
+   "misconception": "Makes a ratified amendment revocable by executive order."
   }
  ],
  "rationales": {
   "A": "The Proclamation freed people in designated states in rebellion; the amendment bans slavery everywhere in the country, for good.",
   "B": "The Proclamation's limit was the states in rebellion; the amendment has no such limit.",
-  "C": "Background: war powers belong to the Proclamation; the amendment draws its force from the Constitution.",
-  "D": "Background: a constitutional amendment outlasts any president, which is why it was needed after the Proclamation.",
+  "C": "War powers belong to the Proclamation; the amendment draws its force from the Constitution.",
+  "D": "A constitutional amendment outlasts any president, which is why it was needed after the Proclamation.",
   "general": "1. Read the Proclamation: it frees people in said designated States, the ones in rebellion.\n2. Read the amendment: it says slavery shall not exist within the United States, anywhere.\n3. A proclamation is a president's order; an amendment is written into the Constitution.\n4. So the amendment took a wartime act and made it permanent and nationwide.\nRemember: compare a wartime order and an amendment by asking how far each reaches and how long each lasts."
  },
  "figures": [

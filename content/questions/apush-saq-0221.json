@@ -1,91 +1,88 @@
 {
  "id": "apush-saq-0221",
  "type": "saq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.10"
+  "8.6"
  ],
- "lesson": "apush-u7-l4",
+ "lesson": "apush-u8-l2",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.A",
-  "3.A"
+  "1.B",
+  "2.B"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "SOC",
+  "PCE"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.10 The New Deal"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 23",
-    "section": "Great Depression and the New Deal (1929-1939)"
+    "chapter": "Chapter 26",
+    "section": "Prosperity and Anxiety: The 1950s"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "New Deal and WWII (1934-1945)"
+    "chapter": "Chapter 12",
+    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
    }
-  ],
-  "primary_sources": [
-   "Barron's Premium 2027, Chapter 9, Topic 7.10; 5 Steps to a 5 2024, Chapter 23"
   ]
  },
- "stimulus": {
-  "kind": "text",
-  "text": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23: The First New Deal of 1933 tried to revive separate parts of the economy: the FDIC steadied banks, the AAA paid farmers to grow less, and the NIRA set industry codes. By early 1936 the Supreme Court had struck down the NIRA (1935) and the AAA (1936), unemployment still stood near 20 percent, and critics on the left were demanding more. The Second New Deal of 1935 shifted toward direct help for working people: the WPA gave jobs to the unemployed, the Wagner Act protected unions, and the Social Security Act created pensions and unemployment insurance.",
-  "source_note": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23."
- },
- "stimulus_set": null,
- "source": "original; stimulus paraphrased from Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23",
+ "source": "original; stimulus is an original secondary passage written for this question, facts from the grounding books",
  "saq_slot": 1,
  "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "The Montgomery Bus Boycott, 1955–1956",
+  "text": "The Montgomery Bus Boycott did not begin with a single act of defiance. For years before Rosa Parks was arrested, the Women's Political Council in Montgomery had planned a boycott of the city buses. When Parks was arrested on December 1, 1955, its leader, Jo Ann Robinson, wrote a leaflet that night, and she and her students ran off thousands of copies overnight, and Black residents of Montgomery stayed off the buses the next day. The boycott then lasted for more than a year, held together by carpools, church networks, and the Montgomery Improvement Association, led by the young minister Martin Luther King Jr."
+ },
+ "stimulus_set": null,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE program of the First New Deal described in the passage.",
-   "modelAnswer": "The Federal Deposit Insurance Corporation was a First New Deal program. Created by the Banking Act of 1933, it insured individual bank deposits so that a bank failure would not wipe out a family's savings.",
+   "prompt": "Identify one group the passage says helped plan or carry out the Montgomery Bus Boycott.",
+   "modelAnswer": "The passage says the Women's Political Council had planned a boycott. Its leader, Jo Ann Robinson, wrote a leaflet the night of the arrest and ran off thousands of copies overnight.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a First New Deal program from the passage, such as the FDIC, the AAA, or the NIRA, with what it did.",
-     "notEarned": "Naming a Second New Deal program, such as the WPA or the Social Security Act, does not earn the point."
+     "criterion": "Earns the point for identifying the Women's Political Council, the Montgomery Improvement Association, or church networks, as named in the passage.",
+     "notEarned": "Naming a group the passage does not mention, such as the NAACP Legal Defense Fund, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE reason Roosevelt launched a Second New Deal in 1935.",
-   "modelAnswer": "The Supreme Court had struck down the NIRA and the AAA, and unemployment still stood near 20 percent. Roosevelt needed new measures that could survive the Court and reach working people directly.",
+   "prompt": "Explain one reason the boycott was able to last for more than a year.",
+   "modelAnswer": "The boycott lasted because the community built its own way to travel, with carpools and church networks carrying people who refused to ride the buses. That support system let ordinary residents keep the boycott going day after day.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific reason, such as the Court striking down the NIRA and the AAA, unemployment near 20 percent, or pressure from critics on the left.",
-     "notEarned": "A vague statement that Roosevelt wanted to do more, with no specific reason named."
+     "criterion": "Earns the point for explaining one reason the boycott lasted, such as the carpool system, church networks, the Montgomery Improvement Association's organization, or the economic pressure on the bus company.",
+     "notEarned": "Restating that the boycott lasted a long time without explaining what sustained it does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE way the Second New Deal differed from the First New Deal.",
-   "modelAnswer": "The Second New Deal shifted from reviving separate sectors of the economy toward direct help for working people. The Wagner Act protected unions and the Social Security Act built a safety net, rather than setting industry codes or farm prices.",
+   "prompt": "Explain one effect of the Montgomery Bus Boycott on the civil rights movement.",
+   "modelAnswer": "The boycott made Martin Luther King Jr. a national figure, since he led the Montgomery Improvement Association through the long campaign. It also showed that disciplined nonviolent protest could win, which encouraged the movement's later campaigns.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific difference, such as the shift from sector revival to direct help for workers, from codes and price supports to unions and social insurance.",
-     "notEarned": "A vague statement that the Second New Deal was bigger, with no specific difference named."
+     "criterion": "Earns the point for explaining one effect, such as King's rise to national leadership, the founding of the Southern Christian Leadership Conference in 1957, or the spread of nonviolent protest as a tactic.",
+     "notEarned": "Naming a later event without explaining how the boycott helped cause it does not earn the point."
     }
    ]
   }

@@ -1,95 +1,90 @@
 {
+ "id": "apush-saq-0291",
+ "type": "saq",
+ "unit": 7,
+ "topics": [
+  "7.4"
+ ],
+ "lesson": "apush-u7-l2",
+ "status": "final",
+ "pool": "test",
  "difficulty": 3,
- "figures": [],
+ "skills": [
+  "1.B",
+  "4.A"
+ ],
+ "themes": [
+  "PCE",
+  "WXT"
+ ],
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "Topic 9.5 Migration and Immigration, 1980 to the Present"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.4 The Progressives — The Progressive Movement"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 30",
-    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001\u20132016)"
+    "chapter": "Chapter 20",
+    "section": "Roots of Progressivism"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Changing Demographics"
+    "chapter": "Chapter 11",
+    "section": "The Progressive Era and World War I (1900-1920)"
    }
-  ],
-  "primary_sources": [
-   "California Proposition 187 (1994), paraphrased"
   ]
  },
- "id": "apush-saq-0291",
- "lesson": "apush-u9-l4",
+ "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Progressive reform at every level of government",
+  "text": "Progressive reformers worked at every level of government. Reform mayors like Tom Johnson of Cleveland took over city utilities to serve citizens better, and governors like Robert La Follette of Wisconsin regulated railroads and pushed direct primaries. At the national level, Theodore Roosevelt broke up trusts and strengthened railroad regulation, while Congress passed the Pure Food and Drug Act and the Meat Inspection Act in 1906. Progressives also pushed the initiative, referendum, recall, and direct election of senators, and the women's suffrage movement finally won the Nineteenth Amendment in 1920."
+ },
+ "stimulus_set": null,
+ "saq_slot": 1,
+ "totalPoints": 3,
  "parts": [
   {
-   "modelAnswer": "Proposition 187 barred people without legal status from public schools and publicly funded health care in California. It also required public employees to check immigration status and report suspected violations.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one thing Proposition 187 did.",
+   "prompt": "Identify one example of Progressive action to reform the American economy.",
+   "modelAnswer": "One example was Theodore Roosevelt's use of the Sherman Antitrust Act against the Northern Securities Company, a railroad holding company that had eliminated competition in the Northwest. The Supreme Court upheld the breakup in 1904, showing that the federal government could restrain monopolies. A second example was the Hepburn Act of 1906, which gave the Interstate Commerce Commission greater power to set railroad rates.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one thing Proposition 187 did, such as barring public schooling or health care or requiring status checks by public employees.",
-     "notEarned": "Naming something the measure did not do, or a vague answer with nothing identified, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Names a specific Progressive economic reform, such as the Northern Securities suit, the Hepburn or Elkins Act, the Pure Food and Drug Act, or the Meat Inspection Act.",
+     "notEarned": "A vague statement that Progressives 'reformed the economy' without naming a specific action."
     }
    ]
   },
   {
-   "modelAnswer": "Supporters argued that unauthorized immigration strained California's schools and public services. They said denying services would discourage new arrivals and cut public costs.",
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason supporters backed Proposition 187.",
+   "prompt": "Explain a second example of Progressive action to reform the American economy.",
+   "modelAnswer": "A second example was the Pure Food and Drug Act and the Meat Inspection Act of 1906, which gave the federal government power to inspect meat and regulate food and drugs. These laws followed the public outcry over Upton Sinclair's The Jungle, which described filthy conditions in Chicago's packing plants. They showed the government protecting consumers from unsafe products rather than leaving the market alone.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one reason supporters backed the measure, such as strain on public services or discouraging new unauthorized immigration.",
-     "notEarned": "Naming a reason with no explanation, or describing an effect instead, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains a second, distinct economic reform, such as food and drug regulation, railroad regulation, or the Federal Reserve, and says what the reform did.",
+     "notEarned": "Repeats the part (a) example, or names a reform without explaining what it did."
     }
    ]
   },
   {
-   "modelAnswer": "A federal judge ruled most of the measure unconstitutional in 1997, so it was never fully put into effect. The fight over the measure also mobilized Latino voters in California, pushing many toward the Democratic Party.",
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE effect of Proposition 187.",
+   "prompt": "Explain one example of Progressive action to reform American politics.",
+   "modelAnswer": "One example was the Seventeenth Amendment, ratified in 1913, which took the election of senators from state legislatures and gave it directly to voters. Progressives had argued that legislatures were controlled by party bosses and corporations. Direct election was meant to make the Senate answer to the people instead.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one effect, such as the 1997 court ruling blocking the measure or the mobilization of Latino voters in California.",
-     "notEarned": "Naming an effect with no explanation, or describing a provision instead, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains a specific political reform, such as the Seventeenth Amendment, the initiative, referendum, recall, or direct primary, and says how it changed politics.",
+     "notEarned": "Names a political reform without explaining how it changed politics."
     }
    ]
   }
- ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 2,
- "skills": [
-  "2.A",
-  "3.B"
- ],
- "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
- "source_notes": "Barron's Premium 2027 Ch. 11, Topic 9.5; 5 Steps 2024 Ch. 29/30; Princeton Review Ch. 13. Paraphrase of a primary source: California Proposition 187, approved by voters November 8, 1994 (59 percent to 41 percent).",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of a primary source: California Proposition 187, approved by voters November 8, 1994 (59 percent to 41 percent).",
-  "text": "Paraphrase of California Proposition 187, a ballot measure approved by California voters in November 1994: The measure barred people without legal immigration status from public schools, publicly funded health care, and other public services in California. It required teachers, health workers, and other public employees to check the immigration status of the people they served and report suspected violations. Supporters said the measure would discourage unauthorized immigration and cut public costs."
- },
- "stimulus_set": null,
- "themes": [
-  "MIG",
-  "PCE"
- ],
- "topics": [
-  "9.5"
- ],
- "totalPoints": 3,
- "type": "saq",
- "unit": 9
+ ]
 }

@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 5,
  "topics": [
-  "5.6"
+  "5.10"
  ],
- "lesson": "apush-u5-l3",
+ "lesson": "apush-u5-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -15,7 +15,7 @@
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "SOC"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -23,12 +23,12 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.6 Failure to compromise"
+    "section": "Topic 5.10 Reconstruction"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 16",
+    "section": "Era of Reconstruction (1865–1877)"
    },
    {
     "book": "princeton-25e",
@@ -37,126 +37,146 @@
    }
   ],
   "primary_sources": [
-   "Kansas-Nebraska Act (May 30, 1854)",
-   "Charles Sumner, “The Crime Against Kansas” (May 19–20, 1856)",
-   "Southern Chivalry — Argument versus Club’s (John L. Magee, 1856)",
-   "Lecompton Constitution, Article VII, Section 1 (1857)",
-   "Stephen A. Douglas, Freeport debate answer (August 27, 1858)",
-   "John Brown, address to the Virginia court (November 2, 1859)"
+   "Thirteenth Amendment to the Constitution (ratified December 6, 1865)",
+   "Mississippi Black Code, Vagrant Law (1865)",
+   "Civil Rights Act of 1866 (April 9, 1866)",
+   "Fourteenth Amendment to the Constitution, Section 1 (ratified 1868)",
+   "First Military Reconstruction Act (March 2, 1867)",
+   "Senator Blanche K. Bruce, speech before the Senate (March 31, 1876)",
+   "Fifteenth Amendment to the Constitution (ratified 1870)"
   ]
  },
  "source": "original; documents are public-domain primary sources and real data (see each document’s sourcing note)",
+ "stimulus": null,
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which popular sovereignty failed to settle the question of slavery in the territories in the period 1854–1860.",
+ "prompt": "Evaluate the extent to which Reconstruction changed the political status of African Americans between 1865 and 1877.",
  "totalPoints": 7,
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "May 30, 1854",
-   "title": "The Kansas-Nebraska Act repeals the Missouri line",
-   "source": "Kansas-Nebraska Act, “An Act to Organize the Territories of Nebraska and Kansas,” approved May 30, 1854. Public domain.",
-   "sourcing": "Congress, repealing the Missouri Compromise’s ban on slavery north of 36°30′ and handing the question to the settlers.",
-   "text": ". . . except the eighth section of the act preparatory to the admission of Missouri into the Union, approved March sixth, eighteen hundred and twenty, which, being inconsistent with the principle of non-intervention by Congress with slavery in the States and Territories, as recognized by the legislation of eighteen hundred and fifty, commonly called the Compromise Measures, is hereby declared inoperative and void"
+   "date": "December 6, 1865",
+   "title": "Thirteenth Amendment bans slavery",
+   "source": "Thirteenth Amendment to the Constitution, ratified December 6, 1865.",
+   "sourcing": "The Constitution itself, as amended after the war, banning slavery everywhere in the country.",
+   "text": "“Section 1. Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction. Section 2. Congress shall have power to enforce this article by appropriate legislation.”"
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "May 19–20, 1856",
-   "title": "Sumner: the crime against Kansas",
-   "source": "Charles Sumner, “The Crime Against Kansas,” speech in the Senate, May 19–20, 1856. Public domain.",
-   "sourcing": "Sumner, the Massachusetts senator, denouncing the proslavery drive to make Kansas a slave state.",
-   "text": "It is the rape of a virgin Territory, compelling it to the hateful embrace of Slavery; and it may be clearly traced to a depraved longing for a new slave State, the hideous offspring of such a crime, in the hope of adding to the power of Slavery in the National Government."
+   "date": "1865",
+   "title": "Mississippi Black Code: the vagrant law",
+   "source": "Mississippi Vagrant Law, part of the Mississippi Black Code, 1865 (Laws of Mississippi, 1865).",
+   "sourcing": "The Mississippi legislature, writing the first Black Code weeks after the war ended, defining who counted as a vagrant.",
+   "text": "“...all freedmen, free negroes and mulattoes in this State, over the age of eighteen years, found on the second Monday in January, 1866, or thereafter, with no lawful employment or business, or found unlawfully assembling themselves together, either in the day or night time, and all white persons so assembling themselves with freedmen, free negroes or mulattoes, or usually associating with freedmen, free negroes or mulattoes, on terms of equality, or living in adultery or fornication with a freed woman, free negro or mulatto, shall be deemed vagrants. . . .”"
   },
   {
    "n": 3,
-   "kind": "image",
-   "date": "1856",
-   "title": "Southern Chivalry: argument versus clubs",
-   "source": "Southern Chivalry — Argument versus Club’s (John L. Magee, lithograph, 1856). Smithsonian, National Museum of American History. Public domain.",
-   "sourcing": "Magee, a Northern lithographer, mocking Brooks’s beating of Sumner as the South’s answer to debate.",
-   "figure": "u5/southern-chivalry-magee-1856.jpg"
+   "kind": "text",
+   "date": "April 9, 1866",
+   "title": "Civil Rights Act: freedpeople are citizens",
+   "source": "Civil Rights Act of 1866, Section 1, April 9, 1866.",
+   "sourcing": "Congress, answering the Black Codes by declaring freedpeople citizens, passed over President Johnson’s veto.",
+   "text": "“...That all persons born in the United States and not subject to any foreign power, excluding Indians not taxed, are hereby declared to be citizens of the United States; and such citizens, of every race and color, without regard to any previous condition of slavery or involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall have the same right, in every State and Territory in the United States, to make and enforce contracts, to sue, be parties, and give evidence, to inherit, purchase, lease, sell, hold, and convey real and personal property, and to full and equal benefit of all laws and proceedings for the security of person and property, as is enjoyed by white citizens...”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1857",
-   "title": "The Lecompton Constitution protects slave property",
-   "source": "Lecompton Constitution, Article VII, Section 1 (1857). Public domain.",
-   "sourcing": "The proslavery convention at Lecompton, writing a constitution for Kansas that puts slave property beyond the voters’ reach.",
-   "text": "The right of property is before and higher than any constitutional sanction, and the right of the owner of a slave to such slave and its increase is the same and as inviolable as the right of the owner of any property whatever."
+   "date": "1868",
+   "title": "Fourteenth Amendment: citizenship and equal protection",
+   "source": "Fourteenth Amendment, Section 1, ratified 1868.",
+   "sourcing": "The Constitution itself, as amended after Congress overrode Johnson’s opposition, writing citizenship into the nation’s basic law.",
+   "text": "“Section 1. All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.”"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "August 27, 1858",
-   "title": "Douglas: the Freeport Doctrine",
-   "source": "Stephen A. Douglas, answer at the Freeport debate, August 27, 1858. Public domain.",
-   "sourcing": "Douglas, pressed by Lincoln at Freeport, explaining how a territory could keep slavery out after Dred Scott.",
-   "text": "It matters not what way the Supreme Court may hereafter decide as to the abstract question whether slavery may or may not go into a Territory under the Constitution, the people have the lawful means to introduce it or exclude it as they please, for the reason that slavery cannot exist a day or an hour anywhere, unless it is supported by local police regulations."
+   "date": "March 2, 1867",
+   "title": "Military Reconstruction Act: five districts",
+   "source": "First Military Reconstruction Act, March 2, 1867.",
+   "sourcing": "Congress, imposing military rule on the South after declaring its governments illegal, and setting the terms for readmission.",
+   "text": "“Whereas no legal State governments or adequate protection for life or property now exists in the rebel States of Virginia, North Carolina, South Carolina, Georgia, Mississippi, Alabama, Louisiana, Florida, Texas, and Arkansas; and whereas it is necessary that peace and good order should be enforced in said States until loyal and republican State governments can be legally established: Therefore, Be it enacted . . . That said rebel States shall be divided into military districts and made subject to the military authority of the United States as hereinafter prescribed, and for that purpose Virginia shall constitute the first district; North Carolina and South Carolina the second district; Georgia, Alabama, and Florida the third district; Mississippi and Arkansas the fourth district; and Louisiana and Texas the fifth district.”"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "November 2, 1859",
-   "title": "John Brown answers the court",
-   "source": "John Brown, address to the Virginia court, November 2, 1859. Public domain.",
-   "sourcing": "Brown, sentenced to hang for the Harpers Ferry raid, telling the court what he meant to do and why it was right.",
-   "text": "I never did intend murder, or treason, or the destruction of property, or to excite or incite slaves to rebellion, or to make insurrection. . . . I believe that to have interfered as I have done . . . in behalf of His despised poor, was not wrong, but right."
+   "date": "March 31, 1876",
+   "title": "Bruce: confidence in his people’s future",
+   "source": "Senator Blanche K. Bruce, speech before the Senate, March 31, 1876.",
+   "sourcing": "Blanche K. Bruce, a Black Republican senator from Mississippi, speaking to the Senate about election violence against Black voters.",
+   "text": "“I have confidence, not only in this country and her institutions, but in the endurance, capacity, and destiny of my people. We will, as opportunity offers and ability serves, seek our places, sometimes in the field of letters, arts, sciences, and the professions. More frequently mechanical pursuits will attract and elicit our efforts; more still of my people will find employment and livelihood as the cultivators of the soil. The bulk of this people—by surroundings, habits, adaption, and choice—will continue to find their homes in the South, and constitute the masses of its yeomanry.”"
   },
   {
    "n": 7,
-   "kind": "table",
-   "date": "1855–1861",
-   "title": "Kansas votes, 1855–1861",
-   "source": "Kansas territorial votes: Barron’s Premium 2027, Chapter 7, Topic 5.6 (1855 election); English Bill referendum figures, August 2, 1858 (11,300 to 1,788); Kansas admission, January 29, 1861.",
-   "sourcing": "The record of Kansas votes, showing fraud, a rigged referendum, and a free state at last.",
-   "text": "| Vote | Result |\n| March 30, 1855, first territorial legislature election | 2,905 eligible voters (territorial census); 6,307 ballots cast |\n| August 2, 1858, referendum on the English Bill | 11,300 votes against the Lecompton Constitution, 1,788 for it |\n| January 29, 1861 | Kansas admitted to the Union as a free state |"
+   "kind": "image",
+   "date": "1870",
+   "title": "The Fifteenth Amendment, celebrated",
+   "source": "Thomas Kelly, publisher, “The Fifteenth Amendment. Celebrated May 19th, 1870,” lithograph after a design by James C. Beard, 1870 (Library of Congress, LCCN2003690776).",
+   "sourcing": "A commercial lithograph sold to celebrate the Fifteenth Amendment, picturing the vote as the doorway into full citizenship.",
+   "figure": "u5/5s24-ch16-mcq-05.jpg",
+   "text": "A color lithograph titled “The Fifteenth Amendment. Celebrated May 19th, 1870.” At the center, a parade fills a city street with marching soldiers, a band, and a carriage. Around the border are small scenes: a classroom full of Black children with their teacher, a wedding, a Black man casting a ballot, and Black men in formal dress. Portraits in oval frames include President Ulysses S. Grant, Vice President Schuyler Colfax, and Abraham Lincoln."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which popular sovereignty failed, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which Reconstruction changed the political status of African Americans between 1865 and 1877, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "Between 1865 and 1877 Reconstruction changed African Americans' political status to a great extent by transforming enslaved people into citizens, voters, and officeholders protected by constitutional amendments and federal law. That change rested on military enforcement and Republican majorities that faded by 1877, however, and it never delivered land or economic independence to match political rights."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Compromise of 1850, the collapse of the Whig Party, or the rise of the Republican Party.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as emancipation during the Civil War, the destruction of slavery, or the debate over who would control Reconstruction.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "Emancipation during the Civil War destroyed slavery's legal foundation without settling whether freedpeople would be citizens, voters, or laborers under white control, and President Andrew Johnson's lenient restoration let Southern legislatures answer with Black Codes. Congressional Republicans therefore seized control of Reconstruction to define freedom nationally, making political status a federal constitutional question rather than a state gift."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 3, the Civil Rights Act of 1866 declaring persons born in the United States citizens with rights to contract, sue, and hold property 'as is enjoyed by white citizens,' supports the claim that status was remade by statute against the Black Codes. Document 4, the Fourteenth Amendment barring denial of equal protection, constitutionalizes that citizenship. Document 6, Senator Blanche K. Bruce voicing confidence in his people's 'endurance, capacity, and destiny,' shows Black officeholding at the highest level."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "The full set shows law, resistance, enforcement, and lived result in sequence. Document 1 abolishes slavery everywhere, Document 3 declares freedpeople citizens over Johnson's veto, and Document 4 writes birthright citizenship and equal protection into the Constitution. Document 2, Mississippi deeming freedpeople without lawful employment 'vagrants,' shows white legislatures rebuilding labor control, Document 5 divides ten rebel states into five military districts until loyal governments formed, and Document 6 places a Black Mississippian in the Senate, so status changed through federal coercion against local resistance."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Dred Scott decision, the election of 1856, the Lincoln-Douglas debates, or the Panic of 1857.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Freedmen’s Bureau, the impeachment of Andrew Johnson, Black officeholding, the Enforcement Acts of 1870-1871, or the Compromise of 1877.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "Hiram Revels of Mississippi took his seat in the United States Senate in February 1870, becoming the first Black senator in American history after election by a Reconstruction legislature that included Black representatives. That milestone supports the political-transformation argument because emancipation had progressed within five years from legal freedom to representation in the federal legislature, a status unimaginable under slavery and dependent on Black voting in the South."
   },
   {
    "points": 1,
    "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Because Blanche K. Bruce spoke in Document 6 as a Black Republican senator addressing election violence against Black voters, his presence in the Senate proves officeholding was real while his subject proves his constituents still needed federal protection, capturing both change and fragility. Because Document 7 is a commercial lithograph celebrating the Fifteenth Amendment with ballot, classroom, and wedding scenes, it is useful for proving how the vote was imagined as full citizenship in 1870, not how safely that vote was cast by 1876."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of the claim, showing how the same development pulled in opposite directions, or weighing change against continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Political change outran economic change because the statute and amendment in Documents 3 and 4 secured citizenship while the Mississippi vagrant law in Document 2 policed freedpeople's labor and assembly, leaving most Black Southerners landless tenants of white owners. Bruce's Senate confidence in Document 6 therefore coexisted with dependence on federal troops and courts, so Reconstruction transformed status in law more completely than it transformed power over land and livelihood."
   }
  ],
- "modelOutline": "Thesis: Popular sovereignty failed to a great extent as a settlement for slavery in the territories, because it moved the fight from Congress to the frontier, where fraud and violence decided what ballots could not.\nGrouping 1 — the promise: the Kansas-Nebraska Act (Doc 1) repeals the Missouri line and promises the settlers a free choice.\nGrouping 2 — the promise breaks in Kansas: Sumner (Doc 2) denounces the fraud, the Magee cartoon (Doc 3) shows debate answered with a club, and the Kansas votes (Doc 7) record 6,307 ballots from 2,905 eligible voters.\nGrouping 3 — the promise breaks in law: the Lecompton Constitution (Doc 4) locks slavery beyond the voters’ reach, Douglas (Doc 5) can only offer unfriendly legislation as a way around the Court, and Brown (Doc 6) answers failure with a raid.\nOutside evidence: the Dred Scott decision, the election of 1856, and the Lincoln-Douglas debates.\nComplexity: popular sovereignty failed as a settlement, yet it succeeded as a political weapon, since Douglas used it to build a railroad bill and Lincoln used its failure to build a party."
+ "modelOutline": "Thesis: Reconstruction changed the political status of African Americans to a great extent, because it made them citizens and voters and sent them to office, though the change rested on federal power that faded by 1877 and never reached economic independence.\nGrouping 1 — freedom written into law: the Thirteenth Amendment (Doc 1) ends slavery everywhere, and the Civil Rights Act (Doc 3) and Fourteenth Amendment (Doc 4) make freedpeople citizens with equal protection.\nGrouping 2 — the pushback and the answer: the Mississippi Black Code (Doc 2) rebuilds slavery’s labor rules, and the Military Reconstruction Act (Doc 5) answers with military rule and Black suffrage as the price of readmission.\nGrouping 3 — the lived result: Bruce (Doc 6) speaks from the Senate as proof of Black officeholding, and the Fifteenth Amendment print (Doc 7) pictures the vote as the doorway to schooling, marriage, and full citizenship.\nSourcing: Document 6 is Blanche K. Bruce, a Black Republican senator from Mississippi, speaking to the Senate in 1876 about election violence against Black voters. His presence proves Black officeholding was real; his subject shows his voters still needed federal protection. Document 7 is a commercial lithograph sold celebrating the Fifteenth Amendment, picturing the vote as doorway to schooling, marriage, and full citizenship. Made to sell celebration, it proves how the vote was imagined at its high point, not how safely cast by 1877.\nOutside evidence: the Freedmen’s Bureau and its schools; the impeachment of Andrew Johnson; Hiram Revels and Blanche K. Bruce in the Senate; the Fifteenth Amendment of 1870; the Compromise of 1877 withdrawing federal troops.\nComplexity: the same era that wrote citizenship into the Constitution left freedpeople landless, so political change outran economic change, and the rights that depended on federal troops faded once the troops left.",
+ "figures": [
+  {
+   "id": "fig-apush-dbq-0048",
+   "file": "u5/5s24-ch16-mcq-05.jpg",
+   "caption": "The Fifteenth Amendment. Celebrated May 19th, 1870, lithograph after James C. Beard",
+   "alt": "Beard lithograph celebrating the Fifteenth Amendment in 1870: a parade fills the center, with scenes of a classroom, a wedding, and a ballot box around the border",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/The_Fifteenth_Amendment._Celebrated_May_19th%2C_1870_-_from_an_original_design_by_James_C._Beard._LCCN2003690776.jpg",
+   "license": "Public domain"
+  }
+ ]
 }

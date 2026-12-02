@@ -38,21 +38,21 @@
  "source": "original; stimulus image from the shared pool: Army-McCarthy hearings photograph, 1954, public domain",
  "stimulus": {
   "kind": "image",
-  "source_note": "Photograph: Army-McCarthy hearings, 1954, public domain (PD-USGov-Congress), via Wikimedia Commons.",
-  "text": "The photograph, taken during the Army-McCarthy hearings in 1954, shows Senator Joseph McCarthy standing and pointing at a large map of the United States headed 'COMMUNIST PARTY.' The Army's lawyer, Joseph Welch, sits at the left with his hand to his forehead, while other men watch from behind the table."
+  "source_note": "Photograph: Army-McCarthy hearings, 1954, via Wikimedia Commons.",
+  "text": "The photograph was taken during the Army-McCarthy hearings in 1954. Senator Joseph McCarthy stands at a table while the Army's lawyer, Joseph Welch, sits at the left with his hand to his forehead; other men watch from behind the table."
  },
  "stimulus_set": "welch-mccarthy-hearings-1954",
  "stem": "The photograph shows McCarthy",
  "options": [
   {
    "key": "A",
-   "text": "Signing a bill into law at the White House.",
-   "misconception": "McCarthy was a senator, not a president, and he could not sign bills. The photograph shows him at a hearing table with a map, not at a signing desk."
+   "text": "Signing a bill into law at the White House desk.",
+   "misconception": "Mistakes a committee room for the Oval Office."
   },
   {
    "key": "B",
-   "text": "Testifying before the Supreme Court.",
-   "misconception": "The hearings were held by a Senate committee, not the Supreme Court. The map and the microphones mark a congressional hearing room."
+   "text": "Testifying before the Supreme Court in Washington.",
+   "misconception": "Moves Senate proceedings into the judiciary."
   },
   {
    "key": "C",
@@ -60,8 +60,8 @@
   },
   {
    "key": "D",
-   "text": "Debating President Eisenhower on television.",
-   "misconception": "Eisenhower is not in the photograph. The man seated at left is Joseph Welch, the Army's lawyer, not the president."
+   "text": "Debating President Eisenhower on television that night in the year 1954.",
+   "misconception": "Puts Eisenhower where Welch actually sat."
   }
  ],
  "answerKey": "C",
@@ -77,8 +77,8 @@
    "file": "u8/5s24-ch25-mcq-01.jpg",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Welch-McCarthy-Hearings.jpg",
    "license": "Public domain (U.S. Congress work, PD-USGov-Congress)",
-   "caption": "Senator Joseph McCarthy points at a map headed COMMUNIST PARTY during the 1954 Army-McCarthy hearings.",
-   "alt": "A black-and-white photograph of Senator Joseph McCarthy standing and pointing at a large map of the United States headed COMMUNIST PARTY, while Joseph Welch sits at the left with his hand to his forehead and other men watch from behind a table with microphones.",
+   "caption": "Congressional hearing room, photograph, 1954",
+   "alt": "A black-and-white photograph of Senator Joseph McCarthy standing with his arm extended toward a large map of the United States headed COMMUNIST PARTY, while Joseph Welch sits at the left with his hand to his forehead and other men watch from behind a table with microphones.",
    "id": "fig-apush-mcq-2507"
   }
  ]

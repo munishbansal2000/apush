@@ -45,21 +45,21 @@
  "source": "original; stimulus is an original secondary passage written for this question",
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question, facts from the grounding books.",
-  "text": "Paraphrase of accounts of the Great Society's critics and its legacy. The programs cost a great deal, and some critics said they burdened taxpayers and fostered a culture of dependency among the people they were meant to help. Others on the left said the programs did too little and left poverty and racial injustice in place. The poverty rate fell by about 40 percent during the Johnson years, yet poverty did not end. Medicare and Medicaid remained in place, a legacy that endured into the twenty-first century."
+  "source_note": "The Great Society: critics and legacy",
+  "text": "The Great Society drew critics from opposite sides. The programs cost a great deal, and some critics said they burdened taxpayers and fostered a culture of dependency among the people they were meant to help. Others on the left said the programs did too little and left poverty and racial injustice in place. The poverty rate fell by about 40 percent during the Johnson years, yet poverty did not end. Medicare and Medicaid remained in place, a legacy that endured into the twenty-first century."
  },
  "stimulus_set": "critics-legacy",
  "stem": "Which judgment about the Great Society is best supported by the whole passage?",
  "options": [
   {
    "key": "A",
-   "text": "It failed completely, leaving nothing behind",
-   "misconception": "Medicare and Medicaid remained in place into the twenty-first century, so something was left behind."
+   "text": "It failed completely, leaving nothing behind at all",
+   "misconception": "Erases programs that survived into the next century."
   },
   {
    "key": "B",
    "text": "It ended poverty and racial injustice for good",
-   "misconception": "The passage says poverty did not end and critics on the left said racial injustice remained."
+   "misconception": "Claims victories the passage says never came."
   },
   {
    "key": "C",
@@ -67,8 +67,8 @@
   },
   {
    "key": "D",
-   "text": "It changed nothing about American life",
-   "misconception": "The poverty rate fell by about 40 percent and two major programs endured, so it changed a great deal."
+   "text": "It changed absolutely nothing about American life or programs",
+   "misconception": "Denies changes the passage measures and names."
   }
  ],
  "answerKey": "C",

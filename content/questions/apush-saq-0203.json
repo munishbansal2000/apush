@@ -3,96 +3,87 @@
  "type": "saq",
  "unit": 7,
  "topics": [
-  "7.2"
+  "7.12"
  ],
- "lesson": "apush-u7-l1",
+ "lesson": "apush-u7-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "3.A",
-  "4.A"
+  "2.B",
+  "3.A"
  ],
  "themes": [
   "WXT",
-  "PCE"
+  "SOC"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 9",
-    "section": "Topic 7.2 Imperialism: Debates"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "The Motives of American Imperialism"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "The American Anti-Imperialist League"
+    "section": "Topic 7.12 World War II: Mobilization"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 19",
-    "section": "Rise of American Imperialism (1890-1913)"
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 11",
-    "section": "Unit 7: The Early 20th Century (1890-1945)"
+    "section": "New Deal and WWII (1934-1945)"
    }
-  ]
+  ],
+  "primary_sources": []
  },
- "source": "original; stimulus paraphrased from Barron's Premium 2027, Chapter 9, Topic 7.2 Imperialism: Debates",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.2 Imperialism: Debates.",
-  "text": "Paraphrase of Barron's Premium 2027, Chapter 9, \"Topic 7.2 Imperialism: Debates\": Between 1890 and 1914, Americans debated whether the United States should become an overseas empire. Supporters pointed to new markets for American goods, naval bases, and a duty to uplift other peoples. Critics said colonies betrayed the republic's ideals, because the United States would rule peoples who had no voice in its government. The debate ended in expansion: the United States took the Philippines, Puerto Rico, and Guam in 1898 and fought a three-year war to hold the Philippines."
+  "text": "Historians note that mobilization for World War II changed the American economy more in four years than the New Deal had in eight. Factories that had made cars and refrigerators turned to tanks and planes, and the federal government decided what they would build, in what order, and at what price. Unemployment, still near 15 percent in 1940, nearly vanished. At the same time, the war opened factory doors to women and Black workers who had been shut out before, even as the government forced Japanese Americans from their homes.",
+  "source_note": "World War II mobilization and the American economy"
  },
  "stimulus_set": null,
+ "source": "original; stimulus written for this question from the books listed in grounding",
  "saq_slot": 1,
  "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one motive for American imperialism in the period 1890-1914.",
-   "modelAnswer": "One motive was economic: American factories were producing more goods than Americans could buy, especially after the Panic of 1893, so supporters of empire wanted new markets overseas for those goods. Another was strategic: naval thinkers like Mahan argued that a strong navy needed coaling stations and bases abroad to protect trade.",
+   "prompt": "Identify ONE way mobilization changed the American economy.",
+   "modelAnswer": "Mobilization turned civilian factories to war production, so plants that had made cars and refrigerators began building tanks and planes. The federal government decided what the factories built and in what order, taking a direct hand in production.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific motive for imperialism, such as new markets, raw materials, naval bases, or a duty to uplift other peoples.",
-     "notEarned": "A vague statement that America \"wanted more power\" without naming a specific motive."
+     "criterion": "Names a specific economic change, such as conversion of factories to war goods or federal direction of production.",
+     "notEarned": "A vague statement that the economy grew, with no specific change named."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how one argument against imperialism challenged the idea that the United States was spreading liberty.",
-   "modelAnswer": "Anti-imperialists argued that ruling the Philippines without the consent of Filipinos contradicted the liberty the United States claimed to spread. The republic was founded on the idea that government needs the consent of the governed, yet empire meant ruling a foreign people who had no vote in American government. Spreading liberty by denying it to Filipinos, they said, was hypocrisy.",
+   "prompt": "Explain ONE way mobilization created a new opportunity for a group of Americans.",
+   "modelAnswer": "The war opened factory jobs to women and Black workers who had been shut out of industrial work before. About six million women entered the workforce, and Black workers moved north and west to war plants that finally hired them.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific anti-imperialist argument and how it undercuts the claim that empire spread liberty, such as rule without consent.",
-     "notEarned": "Names an anti-imperialist argument without explaining how it challenges the liberty claim."
+     "criterion": "Explains a specific new opportunity, such as women entering factory work or Black workers gaining war-plant jobs.",
+     "notEarned": "Naming a group with no opportunity explained, or restating the passage."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain how the outcome of the debate changed the United States' role in the world.",
-   "modelAnswer": "The expansionists won: the United States took the Philippines, Puerto Rico, and Guam in 1898 and became an overseas empire. Before 1898 it had expanded mainly across its own continent, but after the debate it ruled peoples overseas and held bases in the Pacific and Caribbean. The country had become a global power rather than a continental one.",
+   "prompt": "Explain ONE way mobilization limited the rights of a group of Americans.",
+   "modelAnswer": "The government forced about 120,000 Japanese Americans from their West Coast homes into relocation centers. Most lost their homes and property, and the Supreme Court upheld the removal in Korematsu v. United States in 1944.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific outcome of the debate and how it changed the American role abroad, such as acquiring overseas territories.",
-     "notEarned": "Names an outcome without explaining how it changed the United States' role in the world."
+     "criterion": "Explains a specific limit on rights, such as the forced removal of Japanese Americans or the loss of their property.",
+     "notEarned": "Naming internment with no effect on rights explained."
     }
    ]
   }

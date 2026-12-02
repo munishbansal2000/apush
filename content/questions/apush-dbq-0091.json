@@ -1,14 +1,14 @@
 {
  "id": "apush-dbq-0091",
  "type": "dbq",
- "unit": 8,
- "topics": [
-  "8.7"
- ],
- "lesson": "apush-u8-l3",
+ "unit": 3,
+ "lesson": "apush-u3-l3",
  "status": "final",
- "pool": "practice",
+ "pool": "test",
  "difficulty": 4,
+ "topics": [
+  "3.5"
+ ],
  "skills": [
   "6.A",
   "6.B"
@@ -17,154 +17,156 @@
   "WOR",
   "PCE"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
+ "stimulus_set": null,
+ "source": "original; documents are public-domain primary sources (see each document's sourcing note).",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.7 America as a World Power"
+    "chapter": "Chapter 5",
+    "section": "Topic 3.5 The American Revolution, A. The War for Independence"
    },
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.2 The Cold War from 1945 to 1980"
+    "chapter": "Chapter 5",
+    "section": "Topic 3.5 The American Revolution, B. Funding the War Effort"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 25",
-    "section": "Cold War (1945-1960)"
+    "chapter": "Chapter 10"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+    "chapter": "Chapter 7",
+    "section": "Fighting the Revolution"
    }
   ],
   "primary_sources": [
-   "Harry S. Truman, address to Congress, March 12, 1947 (paraphrased)",
-   "John Foster Dulles, speech to the Council on Foreign Relations, January 12, 1954 (paraphrased)",
-   "Dwight D. Eisenhower, address, October 31, 1956 (paraphrased)",
-   "Dwight D. Eisenhower, Farewell Address, January 17, 1961 (paraphrased)"
+   "Patrick Henry (1775)",
+   "Declaration of Independence (1776)",
+   "Treaty of Alliance between the United States and France (1778)",
+   "George Washington to Henry Laurens (1777)",
+   "Treaty of Paris (1783)"
   ]
  },
- "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the photograph is a public-domain U.S. Marine Corps photograph viewed before writing",
- "stimulus": {
-  "kind": "none",
-  "source_note": "DBQ: documents below are the stimulus."
- },
- "stimulus_set": null,
- "prompt": "Evaluate the extent to which the United States acted as a world power through the policy of containment from 1947 to 1961.",
+ "prompt": "Evaluate the extent to which foreign assistance was decisive in the American victory in the Revolutionary War, 1775–1783.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "March 1947",
-   "title": "Aid to Greece and Turkey",
-   "source": "Paraphrase of President Harry S. Truman's address to Congress, March 12, 1947.",
-   "sourcing": "Truman is asking Congress for money and for a public commitment, so he frames aid as a defense of freedom, not only as help to two countries.",
-   "text": "Paraphrase of President Harry S. Truman's address to Congress, March 12, 1947. Truman asked Congress for 400 million dollars in aid to Greece and Turkey. He said the United States must support free peoples who were resisting subjugation by armed minorities or by outside pressures. He warned that if Greece fell, confusion and disorder might spread through the whole Middle East."
+   "date": "March 1775",
+   "title": "Patrick Henry calls for arms",
+   "source": "Patrick Henry, speech to the Second Virginia Convention, March 23, 1775, abridged.",
+   "sourcing": "Henry speaking to Virginia's convention months before independence, urging military preparation on the strength of American numbers and resolve.",
+   "text": "“They tell us, sir, that we are weak — unable to cope with so formidable an adversary. But when shall we be stronger? … Three millions of people, armed in the holy cause of liberty, and in such a country as that which we possess, are invincible by any force which our enemy can send against us. … Is life so dear, or peace so sweet, as to be purchased at the price of chains and slavery? Forbid it, Almighty God! I know not what course others may take; but as for me, give me liberty or give me death!”"
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "January 1954",
-   "title": "Massive retaliation",
-   "source": "Paraphrase of Secretary of State John Foster Dulles's speech to the Council on Foreign Relations, January 12, 1954.",
-   "sourcing": "Dulles is explaining a new administration's policy to a foreign-policy audience, so he stresses deterrence and low cost, not the risks of the threat.",
-   "text": "Paraphrase of Secretary of State John Foster Dulles's speech, January 12, 1954. Dulles said the United States would depend more on nuclear weapons and air power than on large ground armies. If a Communist power attacked the free world, the United States would retaliate instantly, with means and places of its own choosing. The threat of such massive retaliation would deter aggression at far lower cost."
+   "date": "July 1776",
+   "title": "The Declaration lists the king's abuses",
+   "source": "Declaration of Independence, July 4, 1776, abridged.",
+   "sourcing": "The Second Continental Congress announcing independence and listing the king's crimes, in a document printed for the world to read.",
+   "text": "“He has kept among us, in times of peace, Standing Armies without the Consent of our legislatures. … He has cut off our Trade with all parts of the world. … He has plundered our seas, ravaged our Coasts, burnt our towns, and destroyed the lives of our people.”"
   },
   {
    "n": 3,
-   "kind": "text",
-   "date": "June 1954",
-   "title": "A government falls in Guatemala",
-   "source": "Paraphrase of the Central Intelligence Agency's declassified account of the 1954 operation in Guatemala.",
-   "sourcing": "The account comes from the agency that ran the operation, so it describes the coup as a success and says little about the Guatemalans who lost their government.",
-   "text": "Paraphrase of the Central Intelligence Agency's account of the 1954 operation in Guatemala. President Jacobo Arbenz had taken unused land from the United Fruit Company for redistribution to peasants. The agency trained and armed an opposition force, which drove Arbenz from office in June 1954 and installed a military government in his place."
+   "kind": "image",
+   "date": "1821",
+   "title": "Trumbull's surrender at Saratoga",
+   "source": "John Trumbull, Surrender of General Burgoyne, December 1821.",
+   "sourcing": "Trumbull painting the surrender of Burgoyne's army forty-four years after the event, showing the victory that persuaded France to ally.",
+   "figure": "u3/surrender-burgoyne-saratoga-trumbull.jpg"
   },
   {
    "n": 4,
-   "kind": "image",
-   "date": "December 1950",
-   "title": "Winter war in Korea",
-   "source": "Photograph: U.S. Marine Corps, Korean War, winter 1950-1951. Public domain, via Wikimedia Commons.",
-   "sourcing": "A U.S. Marine Corps photograph of American troops in the winter fighting, showing the war as the soldiers themselves endured it.",
-   "figure": "u8/pr25e-ch12-q06.jpg",
-   "text": "The photograph shows United States Marines resting in deep snow beside a jeep during the Korean War. The men wear heavy winter clothing covered in snow, and several sit or lie exhausted along a snowy roadside."
+   "kind": "text",
+   "date": "February 1778",
+   "title": "The Treaty of Alliance with France",
+   "source": "Treaty of Alliance between the United States and France, Article 2, February 6, 1778.",
+   "sourcing": "The formal alliance France signed after Saratoga, promising to defend American independence.",
+   "text": "“The essential and direct End of the present defensive alliance is to maintain effectually the liberty, Sovereignty, and independance absolute and unlimited of the said united States, as well in Matters of Gouvernement as of commerce.”"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "October 1956",
-   "title": "Eisenhower on Suez",
-   "source": "Paraphrase of President Dwight D. Eisenhower's radio and television address, October 31, 1956.",
-   "sourcing": "Eisenhower is speaking to the American public during an election week, so he presents the United States as a peacemaker standing apart from its own allies.",
-   "text": "Paraphrase of President Dwight D. Eisenhower's address, October 31, 1956. Eisenhower said the United States would not join Britain, France, and Israel in their attack on Egypt. He said there could be no peace without law, and he called on the United Nations to arrange a cease-fire and a withdrawal of the invading forces."
+   "date": "December 1777",
+   "title": "Washington warns the army may starve",
+   "source": "George Washington to Henry Laurens, president of Congress, Valley Forge, December 23, 1777.",
+   "sourcing": "Washington writing to Congress from winter camp, warning that the army may starve or dissolve for lack of supplies — before any French aid had arrived.",
+   "text": "“I am now convinced beyond a doubt, that unless some great and capital change suddenly takes place in that line this Army must inevitably be reduced to one or other of these three things. Starve—dissolve—or disperse, in order to obtain subsistence in the best manner they can.”"
   },
   {
    "n": 6,
-   "kind": "text",
-   "date": "October 1957",
-   "title": "A satellite crosses the sky",
-   "source": "Paraphrase of the Soviet announcement of the Sputnik launch, October 4, 1957, as reported in the American press.",
-   "sourcing": "The announcement is Soviet, so it celebrates the achievement; the American press reports add the alarm the launch caused in the United States.",
-   "text": "Paraphrase of the Soviet announcement of the Sputnik launch, October 4, 1957. The Soviet Union announced that it had placed the first artificial satellite into orbit around the Earth. The satellite circled the planet, sending out a radio signal that listeners in many countries could hear. American newspapers reported the news with alarm, warning that the rockets that carried Sputnik could also carry weapons across oceans."
+   "kind": "image",
+   "date": "1820",
+   "title": "Trumbull's surrender at Yorktown",
+   "source": "John Trumbull, Surrender of Lord Cornwallis, 1820.",
+   "sourcing": "Trumbull painting the surrender at Yorktown thirty-nine years after the event, showing Cornwallis's deputy presenting his sword.",
+   "figure": "u3/surrender-cornwallis-yorktown.jpg"
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "January 1961",
-   "title": "A farewell warning",
-   "source": "Paraphrase of President Dwight D. Eisenhower's Farewell Address, January 17, 1961.",
-   "sourcing": "Eisenhower speaks as a departing president and a former general, so his warning about the military carries the weight of a man who built the forces he criticizes.",
-   "text": "Paraphrase of President Dwight D. Eisenhower's Farewell Address, January 17, 1961. Eisenhower warned Americans about the growth of a military-industrial complex, the close ties among the armed forces, the arms industry, and government. He said the United States needed a strong military, but he warned that this combination of interests could gain influence over public policy and endanger liberty."
+   "date": "September 1783",
+   "title": "The Treaty of Paris recognizes independence",
+   "source": "Treaty of Paris, Article 1, September 3, 1783, abridged.",
+   "sourcing": "The peace treaty in which Britain recognized the United States as free, sovereign, and independent states.",
+   "text": "“His Britannic Majesty acknowledges the said United States, viz., New Hampshire, Massachusetts Bay, Rhode Island and Providence Plantations, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina and Georgia, to be free sovereign and independent states, that he treats with them as such, and for himself, his heirs, and successors, relinquishes all claims to the government, propriety, and territorial rights of the same and every part thereof.”"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the United States acted as a world power through containment from 1947 to 1961, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of American action does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which foreign assistance was decisive in the American victory, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "Foreign assistance was decisive in the American victory, but not by itself, because French money, troops, and naval power made the final defeat of Cornwallis possible while American endurance kept the war alive long enough for France to join. Foreign aid therefore decided the war's end, whereas American refusal to quit decided that there would still be a war for France to enter."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the wartime alliance with the Soviet Union giving way to rivalry, or the United States emerging from World War II as the world's strongest economy.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the imperial crisis after 1763, the colonies' resistance and the outbreak of war in 1775, or the long war against a stronger empire.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "After 1763 the colonies resisted British taxes and controls for a decade, and fighting began in 1775 against the strongest empire on earth. Britain held the navy, money, and a professional army, while the Americans relied on militia, a new Continental Army, and a Congress that struggled to pay for war, so France waited for proof that the Americans could win before risking war itself."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant content from at least three documents, such as the Truman Doctrine, massive retaliation, and the Guatemala coup.",
-   "notEarned": "Quoting or naming documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument, such as Henry on American resolve, the Treaty of Alliance promising to maintain independence, or Washington on the army's supply crisis.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Henry urging Virginians to arm because three millions of people in the cause of liberty were invincible, shows American confidence before foreign help. Document 5, Washington warning from Valley Forge that his army must starve, dissolve, or disperse without supplies, shows the cost of fighting alone. Document 4, the Treaty of Alliance promising to maintain American liberty, sovereignty, and independence, shows France committing itself after Saratoga."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including the Korean War photograph and the farewell warning.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show American endurance without foreign help, such as Henry's speech and Washington's letter, against documents that show French aid, such as the alliance and the Yorktown surrender.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1, Henry's call to arms on American numbers, shows resolve before aid. Document 2, the Declaration charging the king with standing armies and burned towns, shows independence justified. Document 5, Washington's starvation warning, shows endurance near collapse. Document 3, Trumbull's surrender of Burgoyne, shows the victory persuading France. Document 4, the alliance to maintain independence, shows French commitment formalized. Document 6, Cornwallis's deputy surrendering at Yorktown, shows the combined result. Document 7, Britain acknowledging American independence, shows the victory secured."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example outside the documents, such as the Marshall Plan, NATO, the Berlin Airlift, or the U-2 incident of 1960.",
-   "notEarned": "Naming an outside example with no specific detail, or repeating a document's content, does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the French fleet at the Battle of the Virginia Capes, Spanish and Dutch pressure on Britain, or Steuben's training at Valley Forge.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The Battle of the Virginia Capes on September 5, 1781, marked foreign assistance at its most decisive. Admiral de Grasse's French fleet defeated a British relief force and kept control of the Chesapeake, preventing Cornwallis from escaping Yorktown by sea while Washington besieged him by land. The battle supports the argument because French sea power supplied the one condition American land forces alone could not create: a trapped British army."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation for at least two documents, such as Dulles speaking to a foreign-policy audience or the CIA describing its own operation.",
-   "notEarned": "Restating a document's sourcing note without explaining why it matters does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington writing a desperate appeal to Congress before French aid arrived, or Trumbull painting commemorations decades after the events.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Washington wrote Document 5 to Congress from Valley Forge to demand supplies before French aid arrived, his warning that the army must starve or dissolve is both a report and a plea, making it useful for American desperation while possibly sharpening the crisis to force action. Because Trumbull painted the Saratoga and Yorktown surrenders in 1821 and 1820, decades after the events, Documents 3 and 6 are useful for national memory of victory rather than as direct records of what witnesses saw in 1777 or 1781."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the thesis by showing that containment made the United States a world power and also limited it, or weighing open war against covert action and nuclear threats.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where foreign aid was decisive, as at Yorktown, and where American endurance carried the war, as in the long years before 1778, or weighing foreign aid against American persistence as causes of victory.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Foreign assistance was decisive at the end and unnecessary at the start, so the victory belongs to both causes in sequence. Document 5 shows Americans sustaining an army through the winter of 1777 without French help, while Document 6 shows Yorktown ending in surrender once French sea power joined Washington's siege. France could not have allied with a rebellion already crushed, and Americans could not easily have trapped Cornwallis alone, making endurance and aid jointly necessary."
   }
  ],
- "modelOutline": "Thesis: From 1947 to 1961 the United States acted as a world power to a great extent through containment, building alliances, sending aid, fighting a limited war, and threatening nuclear retaliation, but its power had limits, since it relied on secret action and threats rather than open control, and it could not stop every Communist advance.\nContext: The United States came out of World War II as the world's strongest economy, while its wartime alliance with the Soviet Union broke down into rivalry over Eastern Europe and the future of Germany.\nEvidence: Documents 1 and 2 show containment stated as policy, first as aid to free peoples and then as massive retaliation. Document 3 shows covert action in Guatemala, and Document 4 shows the open war in Korea, where American troops fought in bitter winter conditions. Document 5 shows the United States acting against its own allies at Suez, and Document 6 shows the Soviet challenge in space. Document 7 shows Eisenhower warning that the military power built for containment could itself endanger liberty.\nOutside evidence: The Marshall Plan sent about 13 billion dollars to Western Europe, NATO bound the United States to Europe's defense in 1949, and the U-2 incident of 1960 exposed American spying over the Soviet Union.\nComplexity: Containment made the United States a world power, but it also boxed the country in: open war in Korea ended in stalemate, covert coups bred resentment, and the nuclear threat that deterred war also left the country living under the fear of it.",
+ "modelOutline": "Thesis: Foreign assistance was decisive, but not by itself — it decided the war's end, while American endurance decided that there would still be a war for France to join. Without French money, troops, and navy the Americans could not have forced Cornwallis to surrender at Yorktown; without the Americans' refusal to quit in the years before 1778, France would never have allied.\nContext: Before 1775 the colonies had resisted British taxes and controls for a decade, and after Lexington they were at war with the strongest empire on earth. Britain had the navy, the money, and a professional army; the Americans had militia, a new Continental Army, and a Congress that struggled to pay for it. France watched for proof the Americans could win before risking war with Britain.\nEvidence: Documents 1-2 show the American case before any foreign help — Henry calling Virginians to arms on their own numbers, the Declaration listing the king's crimes for the world. Document 5 shows the cost of fighting alone: Washington warning from Valley Forge that his army might starve or dissolve.\nDocuments 3-4 show the turn: Saratoga proved the Americans could win, and France signed an alliance promising to maintain American independence. Document 6 shows the payoff: at Yorktown the French fleet blocked escape by sea while Washington besieged Cornwallis by land. Document 7 shows the result: Britain recognized independence in 1783.\nEvidence of limits: The war went on for nearly three years before the alliance, carried by American endurance alone, and the southern campaign under Greene wore the British down without a French army present. Foreign aid did not win the early battles; it finished a war the Americans had refused to lose.\nBeyond the documents: The French fleet under de Grasse won the Battle of the Virginia Capes on September 5, 1781, the single naval action that sealed Cornwallis in; Spain and the Dutch also pressured Britain, stretching its navy across the world; and Steuben's drill at Valley Forge made the Continental Army a force that could stand against British regulars.\nSourcing: Document 5, Washington writing to Congress from Valley Forge in December 1777, before French aid arrived, warned his army must 'Starve—dissolve—or disperse' without supplies, proving desperation as report and plea to force action. Document 4, the Treaty of Alliance France signed in February 1778 after Saratoga, promised to maintain American liberty and sovereignty, proving French commitment followed American endurance, while a promise alone cannot prove Yorktown. Together they show foreign aid decisive at the end because Americans kept the war alive for France to join.\nComplexity: Foreign assistance was decisive at the end and unnecessary at the start — the alliance decided Yorktown, while American endurance decided that the war would last long enough for the alliance to matter; the victory belongs to both, in sequence.",
  "totalPoints": 7
 }

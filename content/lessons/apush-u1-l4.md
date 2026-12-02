@@ -66,13 +66,13 @@ questions:
   - apush-mcq-0108
   - apush-mcq-0109
   - apush-mcq-0110
+  - apush-saq-0018
+  - apush-saq-0019
+  - apush-saq-0273
   - apush-saq-0020
   - apush-saq-0021
-  - apush-saq-0022
-  - apush-saq-0023
-  - apush-saq-0024
+  - apush-leq-0006
   - apush-leq-0007
-  - apush-leq-0008
 status: final
 ---
 
@@ -86,7 +86,7 @@ The system had a critic from inside. Bartolomé de Las Casas, a Dominican friar 
 
 > Finally, in one word, their Ambition and Avarice, than which the heart of Man never entertained greater, and the vast Wealth of those Regions; the Humility and Patience of the Inhabitants (which made their approach to these Lands more facil and easie) did much promote the business: Whom they so despicably contemned, that they treated them (I speak of things which I was an Eye Witness of, without the least fallacy) not as Beasts, which I cordially wished they would, but as the most abject dung and filth of the Earth.
 
-Figure 1: Las Casas on Spanish cruelty, A Short Account of the Destruction of the Indies (1542), English translation of 1689. Spelling as in the original. Public domain.
+Figure 1: Las Casas on Spanish cruelty, A Short Account of the Destruction of the Indies (1542), English translation of 1689. Spelling as in the original.
 
 ## Reform bent, it did not break
 
@@ -103,7 +103,7 @@ The debate reached the crown itself. In 1550 and 1551, at Valladolid in Spain, L
 Las Casas answered in the language of natural law: Native peoples were rational and capable of self-rule, owed the same protection as any subject. Neither man won outright, and the conquest went on. But the debate itself is the point: Spain argued about the justice of its empire in public, before its own king, and both sides argued in natural law and Christian theology. The portrait below was engraved in 1791, about 225 years after Las Casas died, so it shows how later generations remembered him, not his face.
 
 ![Bartolomé de Las Casas, engraved in 1791](u1/original-u1-lascasas-portrait-01.jpg)
-Figure 2: Las Casas, engraved in 1791, about 225 years after his death. Caption calls him Bishop of Chiapa and defender of the Indians. Wikimedia Commons, public domain.
+Figure 2: Las Casas, engraved in 1791, about 225 years after his death. Caption calls him Bishop of Chiapa and defender of the Indians. Wikimedia Commons.
 
 ## Why the labor force changed
 
@@ -124,7 +124,7 @@ The system was painted as well as lived. Spanish families in Mexico commissioned
 The grid below makes the system's logic visible. Sixteen panels, each a family, each labeled with the parents' mixture and the child's name: mestizo, castizo, mulato, morisco, chino, salta atrás, and lobo. The names multiplied as the mixtures multiplied, and the grid turned ancestry into a chart. Read it as the elite's view of the world, not a neutral record.
 
 ![Sixteen casta panels](u1/original-u1-encomienda-20.jpg)
-Figure 3: Sixteen casta panels, each a family labeled by mixture and child. Casta painting, 18th century. Public domain.
+Figure 3: Sixteen casta panels, each a family labeled by mixture and child. Casta painting, 18th century.
 
 ## Resistance and survival
 
@@ -136,9 +136,9 @@ Resistance took quieter forms too. Native peoples kept their languages and ritua
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0020 (Topic 1.5)
+### Worked item 1 — apush-saq-0018 (Topic 1.5)
 
-The stimulus is a short secondary passage: epidemic disease killed enormous numbers of Native people who had no immunity to European illnesses, and the encomienda depended on Native workers, so disease destroyed that workforce. With Native labor collapsing, Spain turned to enslaved Africans, brought in under the asiento, the crown's monopoly contract for supplying enslaved people to Spanish America.
+Read this passage: Epidemic disease killed enormous numbers of Native people who had no immunity to European illnesses, and the encomienda depended on Native workers, so disease destroyed that workforce. With Native labor collapsing, Spain turned to enslaved Africans, brought in under the asiento, the crown's monopoly contract for supplying enslaved people to Spanish America.
 
 a. Identify one cause of the collapse of the Native workforce in Spanish America.
 
@@ -154,7 +154,7 @@ Model answer: The shift made slavery a permanent, hereditary part of colonial li
 
 How to think about it: part a asks for one cause, so name epidemic disease and the lack of immunity. Part b asks for a reason, so link the destroyed Native workforce to the mines and plantations that still needed workers. Part c asks for a change, so name what the shift made permanent, hereditary slavery, and what it brought, large African populations.
 
-### Worked item 2 — apush-saq-0021 (Topic 1.5)
+### Worked item 2 — apush-saq-0019 (Topic 1.5)
 
 The stimulus is a paraphrase of Sepúlveda's argument: Native peoples were by nature inferior and incapable of governing themselves, and were therefore "natural slaves." The wars of conquest were "just wars," fought to bring Christianity and civilized rule to people who could not rule themselves.
 
@@ -172,7 +172,7 @@ Model answer: Sepulveda never visited the Americas, so his claims about Native p
 
 How to think about it: part a asks for the claim, so take it straight from the paraphrase: by nature inferior, natural slaves. Part b asks how the argument supported conquest, so show how it turned taking land and labor into a moral right. Part c asks for a limit, so name two: he never visited the Americas, and he was arguing a case before the Crown.
 
-### Worked item 3 — apush-saq-0022 (Topic 1.5)
+### Worked item 3 — apush-saq-0273 (Topic 1.5)
 
 The stimulus is the engraving you have already seen as Figure 2: an 18th-century engraving of a Dominican friar writing at a desk, with books behind him and a quill in his hand. The caption below reads "D. FR. BARTHOLOMÉ DE LAS CASAS," and calls him Bishop of Chiapa and "defender of the Indians."
 

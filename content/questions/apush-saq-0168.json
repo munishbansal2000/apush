@@ -1,82 +1,89 @@
 {
+ "id": "apush-saq-0168",
+ "lesson": "apush-u6-l4",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 6,
+ "topics": [
+  "6.9"
+ ],
+ "skills": [
+  "3.A"
+ ],
+ "themes": [
+  "MIG",
+  "SOC"
+ ],
+ "reasoning": "comparison",
  "difficulty": 3,
+ "source": "original; stimulus verified against its source (see source_note)",
  "grounding": {
   "books": [
    {
-    "book": "5steps-2024",
-    "chapter": "Chapter 16"
-   },
-   {
     "book": "barrons-2027",
     "chapter": "Chapter 8",
-    "section": "Topic 6.1 Contextualizing Period 6"
+    "section": "Topic 6.9 Responses to Immigration in the Gilded Age"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "The New Immigration"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
    }
-  ],
-  "primary_sources": []
+  ]
  },
- "id": "apush-saq-0168",
- "lesson": "apush-u6-l1",
+ "status": "final",
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Responses to the new immigration: nativists, Social Darwinists, and settlement houses",
+  "text": "The new immigration of the 1880s brought millions of people from southern and eastern Europe into American cities, and Americans answered in sharply different ways. Nativists such as Henry Cabot Lodge warned that the newcomers were alien in language and custom and unfit for citizenship, and the Immigration Restriction League, founded in 1894, demanded a literacy test for immigrants. At the same time, Social Darwinists such as William Graham Sumner argued that inequality was natural and that helping the poor would only weaken society, while settlement workers such as Jane Addams opened houses like Hull House in Chicago to teach English, run kindergartens, and aid immigrant families."
+ },
+ "saq_slot": 1,
  "parts": [
   {
-   "modelAnswer": "With federal troops gone, Southern white leaders moved quickly to restore white rule: states rewrote constitutions with poll taxes and literacy tests that stripped Black men of the vote, and Jim Crow laws soon divided daily life by race. The federal government, which had once protected Black rights, no longer stood in the way.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE way the end of Reconstruction changed the South after 1877.",
+   "prompt": "Identify one argument nativists made against the new immigrants.",
+   "modelAnswer": "Nativists argued that the new immigrants from southern and eastern Europe were alien in language and custom and unfit for American citizenship. They demanded a literacy test to keep such immigrants out.",
    "scoring": [
     {
-     "criterion": "Names a Southern change after 1877, such as disfranchisement constitutions, Jim Crow laws, or the withdrawal of federal protection of Black rights.",
+     "criterion": "Earns the point for identifying one nativist argument, such as alien language and custom, unfitness for citizenship, or the need for a literacy test.",
+     "notEarned": "Naming the Immigration Restriction League without stating its argument does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Railroads and factories pulled millions of people into cities, where immigrants and rural migrants crowded into tenements and worked long shifts in mills and plants. The nation shifted from a rural, farming society to an urban, industrial one, with new wealth for owners and new hardships for workers.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE way industrialization changed American life in the decades after the Civil War.",
+   "prompt": "Briefly explain one way Social Darwinism justified inequality in the Gilded Age.",
+   "modelAnswer": "Sumner argued that inequality came from a natural law of competition in which the fittest survived. Helping the poor would only interfere with nature, so the rich owed the poor nothing and government aid would weaken society.",
    "scoring": [
     {
-     "criterion": "Explains an industrial change, such as urban growth, tenement life, factory work, or the shift from a rural to an urban society.",
+     "criterion": "Earns the point for explaining one Social Darwinist justification, such as survival of the fittest as a law of nature or aid to the poor weakening society.",
+     "notEarned": "Naming Social Darwinism without explaining how it justified inequality does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Racial inequality continued: slavery was gone, but Black Southerners still faced violence, disfranchisement, and segregation, a second-class status enforced by law and custom. The promise of the Reconstruction amendments survived on paper while daily life preserved much of the old racial order.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE continuity from the years before the Civil War that carried into the Gilded Age.",
+   "prompt": "Briefly explain one way the settlement house movement responded to immigrants differently from the nativists.",
+   "modelAnswer": "Instead of shutting immigrants out, settlement workers such as Jane Addams at Hull House taught English, ran kindergartens, and offered childcare and employment help. They tried to bring immigrant families into American city life rather than keeping them out of the country.",
    "scoring": [
     {
-     "criterion": "Explains a continuity, such as racial inequality, disfranchisement, or segregation surviving the end of slavery.",
+     "criterion": "Earns the point for explaining one settlement house response that differs from nativism, such as teaching English, running kindergartens, or aiding immigrant families.",
+     "notEarned": "Naming Hull House without explaining how its work differed from nativism does not earn the point.",
      "points": 1
     }
    ]
   }
  ],
- "pool": "practice",
- "reasoning": "continuity-change",
- "saq_slot": 1,
- "skills": [
-  "4.A",
-  "1.B"
- ],
- "source": "original; stimulus is an original secondary passage written for this question.",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Original secondary passage written for this question, following 5 Steps to a 5, 2024, Chapter 16, and Barron's Premium 2027, Chapter 8, Topic 6.1.",
-  "text": "Historians often describe the Compromise of 1877 as the hinge between Reconstruction and the Gilded Age. In that bargain, Republican Rutherford B. Hayes took the presidency and the last federal troops left the South. With Washington's attention turned elsewhere, Southern states rewrote their laws and constitutions to strip Black citizens of political power, while the nation's energy poured into railroads, factories, and cities."
- },
- "stimulus_set": null,
- "themes": [
-  "PCE",
-  "SOC"
- ],
- "topics": [
-  "6.1"
- ],
- "totalPoints": 3,
- "type": "saq",
- "unit": 6
+ "totalPoints": 3
 }

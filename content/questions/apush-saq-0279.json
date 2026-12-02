@@ -1,87 +1,90 @@
 {
  "id": "apush-saq-0279",
+ "lesson": "apush-u3-l5",
  "type": "saq",
- "pool": "practice",
- "unit": 9,
+ "pool": "test",
+ "unit": 3,
  "topics": [
-  "9.3"
+  "3.10"
  ],
  "skills": [
-  "1.B",
-  "4.A"
+  "2.A",
+  "3.A"
  ],
  "themes": [
-  "WOR"
+  "PCE",
+  "WXT"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "difficulty": 3,
- "status": "final",
- "lesson": "apush-u9-l2",
- "source": "original; stimulus from the shared image pool or paraphrased from the grounding books",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "B. The Fall of the Berlin Wall and the End of the Cold War"
+    "chapter": "Chapter 5",
+    "section": "Topic 3.10 Shaping the New Republic, F. Policy Debates in the New Nation"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 29",
-    "section": "The Presidency of George H. W. Bush"
+    "chapter": "Chapter 11",
+    "section": "Establishment of New Political Systems (1787-1800)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "George H. W. Bush"
+    "chapter": "Chapter 7",
+    "section": "Unit 3: Conflict and American Independence (1754-1800)"
    }
   ],
   "primary_sources": []
  },
- "stimulus": {
-  "kind": "table",
-  "source_note": "Table compiled from Barron's Premium 2027, Chapter 11, 'The Fall of the Berlin Wall and the End of the Cold War.'",
-  "text": "Communist governments in Eastern Europe, 1989 (from Barron's Premium 2027, Chapter 11):\n\n| Country | 1989 |\n| Poland | Solidarity movement forced the Communists from power |\n| Hungary | Communist government gave way to a non-Communist regime |\n| East Germany | The Berlin Wall fell in November; the government collapsed |\n| Czechoslovakia | The Velvet Revolution replaced the Communist government |\n| Romania | The Ceausescu regime was overthrown in December |\n| Bulgaria | The Communist government was replaced |"
- },
+ "status": "final",
+ "saq_slot": 1,
  "stimulus_set": null,
- "saq_slot": 3,
+ "source": "original; stimulus is an original secondary passage written for this question.",
+ "stimulus": {
+  "type": "text",
+  "text": "Hamilton’s financial program did more than pay the nation’s debts. By funding the old debt at full value, assuming the states’ debts, and chartering a national bank, Hamilton tied the wealthiest Americans to the new federal government and gave that government a permanent role in the economy. The program also divided the country. Farmers and Southern planters, who saw little benefit in banks and bonds, gathered behind Jefferson and Madison in opposition, and that opposition hardened into the first political parties.",
+  "source": "Hamilton's financial program and the birth of parties",
+  "rights": "Original.",
+  "source_note": "Hamilton's financial program and the birth of parties"
+ },
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE pattern in the table.",
-   "modelAnswer": "Every Communist government in Eastern Europe fell or transformed within a single year, 1989. The change swept the whole region at once rather than striking one country at a time.",
+   "prompt": "Identify ONE goal of Hamilton’s financial program described in the passage.",
+   "modelAnswer": "One goal was to tie the wealthiest Americans to the new federal government. By funding the debt at full value and chartering a national bank, Hamilton gave creditors and merchants a stake in the government’s survival.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying the pattern that Communist governments fell across Eastern Europe in 1989, in rapid succession.",
-     "notEarned": "Naming one country's change with no pattern identified does not earn the point."
+     "criterion": "Names one goal of Hamilton’s program from the passage, such as paying the debts, tying wealthy Americans to the government, or giving the government a role in the economy.",
+     "notEarned": "Naming a program without stating its goal does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE cause of the pattern you identified.",
-   "modelAnswer": "Gorbachev refused to send Soviet troops to save the Communist regimes, breaking with the interventions of 1956 and 1968. Once the threat of Soviet force was gone, protests that would once have been crushed were able to topple the governments.",
+   "prompt": "Explain ONE way Hamilton’s program contributed to the formation of political parties.",
+   "modelAnswer": "The program gave opponents a shared cause to organize around. Farmers and Southern planters who saw little benefit in banks and bonds gathered behind Jefferson and Madison, and that opposition hardened into the Democratic-Republican Party against Hamilton’s Federalists.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one cause, such as Gorbachev's refusal to intervene, Soviet economic weakness, or the spread of protest from one country to the next.",
-     "notEarned": "Naming a cause with no explanation, or restating the pattern rather than explaining it, does not earn the point."
+     "criterion": "Explains one way the program fed party formation, such as giving opponents a shared cause, splitting the country over banks and bonds, or driving Jefferson and Madison to organize an opposition.",
+     "notEarned": "Saying only that parties formed, without linking the program to their formation, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE consequence of the pattern for Europe.",
-   "modelAnswer": "Germany reunified in October 1990, ending the division that had defined Europe since 1945. The Soviet Union itself dissolved in December 1991, ending Communist rule in Europe altogether.",
+   "prompt": "Explain ONE limit of the passage as evidence about the 1790s.",
+   "modelAnswer": "The passage states the author’s judgment that the program divided the country, but it gives no voices from the 1790s themselves. A reader cannot tell from this passage alone how ordinary farmers or merchants felt, or whether the parties formed because of the program or for other reasons.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one consequence, such as German reunification, the dissolution of the Soviet Union, or the end of the Cold War division of Europe.",
-     "notEarned": "Naming a consequence with no explanation, or describing a cause rather than a consequence, does not earn the point."
+     "criterion": "Explains one limit of the passage as evidence, such as that it gives a later judgment with no voices from the 1790s, or that it asserts a cause without showing it.",
+     "notEarned": "Saying only that one passage cannot show everything, with no specific limit, does not earn the point."
     }
    ]
   }

@@ -78,13 +78,13 @@ questions:
   - apush-mcq-2912
   - apush-mcq-2913
   - apush-mcq-2914
-  - apush-saq-0277
-  - apush-saq-0278
-  - apush-saq-0279
-  - apush-saq-0280
-  - apush-saq-0281
-  - apush-leq-0092
-  - apush-leq-0093
+  - apush-saq-0249
+  - apush-saq-0250
+  - apush-saq-0251
+  - apush-saq-0252
+  - apush-saq-0253
+  - apush-leq-0083
+  - apush-leq-0084
 status: final
 ---
 
@@ -127,7 +127,7 @@ The change swept Eastern Europe in a single year. In Poland, the **Solidarity** 
 The symbol of the whole change was the **Berlin Wall**, the concrete barrier that had divided Berlin since 1961. In November 1989, East Germany opened its borders, and crowds climbed onto the Wall and began tearing it down. Look at the photograph: a West German man stands on a ladder at Potsdamer Platz, chipping at the graffiti-covered Wall with a hammer and chisel while a crowd watches.
 
 ![A man chips at the Berlin Wall, November 1989](u9/saq-set-15-q3.jpg)
-Figure 1: A West German man chips at the Berlin Wall at Potsdamer Platz on November 14, 1989, days after the Wall opened. Public domain (U.S. federal government work).
+Figure 1: A West German man chips at the Berlin Wall at Potsdamer Platz on November 14, 1989, days after the Wall opened.
 
 Within a year, Germany reunified in October 1990, ending a division that had lasted since 1945. The Soviet Union itself dissolved in December 1991. The two superpowers had never fought a direct war, and now one of them was gone. The Cold War ended not with a battle, but with the collapse of a system that could no longer hold itself together.
 
@@ -140,7 +140,7 @@ After 1991, the United States stood alone as the world's **sole superpower**, th
 The first test came in August 1990, when Iraq invaded Kuwait. President George H. W. Bush built a coalition of 34 nations and won United Nations backing. American-led forces drove Iraq out of Kuwait by February 1991, in a war remembered as the **Persian Gulf War**. Look at the photograph: troops in desert camouflage march across the sand during the war.
 
 ![American troops in the desert during the Persian Gulf War](u9/pr25e-ch13-q07.jpg)
-Figure 2: American troops in desert camouflage march across the sand during the Persian Gulf War, 1990–1991. Public domain (U.S. federal government work).
+Figure 2: American troops in desert camouflage march across the sand during the Persian Gulf War, 1990–1991.
 
 Bush halted the advance at the Iraqi border and left Saddam Hussein in power. His mandate from the United Nations was limited to freeing Kuwait, not overthrowing Iraq's government. The decision kept the coalition together, but it left the question of Iraq unsettled, and American troops stayed in the region for years.
 
@@ -150,7 +150,7 @@ The Cold War's end had not ended conflict. It had changed the question. America 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0278 (Topic 9.3)
+### Worked item 1 — apush-saq-0250 (Topic 9.3)
 
 The stimulus is a paraphrase of President Ronald Reagan's address at the Brandenburg Gate, Berlin, June 12, 1987: Speaking beside the Berlin Wall, Reagan challenged Soviet leader Mikhail Gorbachev to prove his commitment to openness by removing the Wall. Reagan described the Wall as a scar across the city and a test of whether Moscow truly sought freedom for Eastern Europe.
 
@@ -168,9 +168,9 @@ Model answer: In his first term Reagan had denounced the Soviet Union as an evil
 
 How to think about it: part a asks for the situation, so set the scene — Gorbachev's reforms, the thaw, the Wall still standing. Part b asks why Reagan challenged Gorbachev in public, so name his purpose: testing whether the reforms were real. Part c asks what changed, so compare the two terms — denunciation gave way to direct engagement.
 
-### Worked item 2 — apush-saq-0279 (Topic 9.3)
+### Worked item 2 — apush-saq-0251 (Topic 9.3)
 
-The stimulus is a table compiled from Barron's Premium 2027, Chapter 11, "The Fall of the Berlin Wall and the End of the Cold War": Communist governments in Eastern Europe, 1989.
+The table below shows what happened to Communist governments in Eastern Europe in 1989:
 
 | Country | 1989 |
 | Poland | Solidarity movement forced the Communists from power |
@@ -194,9 +194,9 @@ Model answer: Germany reunified in October 1990, ending the division that had de
 
 How to think about it: part a asks for a pattern, so look across the whole table, not one row — every government fell in the same year. Part b asks for a cause, so name what changed in Moscow: Gorbachev would not send troops. Part c asks for a consequence, so name what the pattern made possible: reunification and the Soviet Union's end.
 
-### Worked item 3 — apush-saq-0280 (Topic 9.3)
+### Worked item 3 — apush-saq-0252 (Topic 9.3)
 
-The stimulus is an original summary based on the grounding books: Historians describe the Cold War's end as the meeting of two forces: a Soviet system that could no longer pay for its empire, and American pressure that raised the price of competing. The debate is over which force mattered more: the rot within the Soviet Union, or the push from Washington.
+Historians describe the Cold War's end as the meeting of two forces: a Soviet system that could no longer pay for its empire, and American pressure that raised the price of competing. The debate is over which force mattered more: the rot within the Soviet Union, or the push from Washington.
 
 a. Briefly explain ONE internal Soviet development that contributed to the end of the Cold War.
 

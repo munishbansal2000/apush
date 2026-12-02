@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.2"
+  "4.4"
  ],
- "lesson": "apush-u4-l1",
+ "lesson": "apush-u4-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,141 +14,167 @@
   "6.B"
  ],
  "themes": [
+  "WXT",
   "PCE"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.2 The Rise of Political Parties and the Era of Jefferson, B. The Supreme Court Asserts Federal Power and the Power of the Judiciary"
+    "section": "Topic 4.4 America on the World Stage, A. Trade, Diplomacy, and the Expansion of American Influence"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 12",
-    "section": "An Assertive Supreme Court"
+    "section": "The Louisiana Purchase"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 12",
+    "section": "The War of 1812"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "Monroe Doctrine"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 8",
-    "section": "Jefferson's First Term"
+    "section": "Monroe's Presidency"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Tecumseh to William Henry Harrison, August 1810",
+   "Henry Clay, Speech on the Increase of the Navy, January 22, 1812",
+   "James Monroe, seventh annual message to Congress, December 2, 1823"
+  ]
+ },
+ "stimulus": {
+  "kind": "mixed",
+  "source_note": "Seven documents, 1803-1844. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which the Marshall Court strengthened the federal government, 1801-1832.",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Tecumseh, Clay, and Monroe excerpts verified against Wikisource and the Avalon Project",
+ "prompt": "Evaluate the extent to which the United States expanded its power and territory on the world stage in the period 1800-1848.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1828",
-   "title": "The South Carolina Exposition and Protest",
-   "source": "South Carolina Exposition and Protest (John C. Calhoun, 1828), paraphrased. Public domain.",
-   "sourcing": "Calhoun, writing anonymously as Vice President, protesting the Tariff of 1828; his argument restates the 1798 claim that a state may judge federal overreach, a claim the Court had spent thirty years rejecting.",
-   "text": "The Exposition argued that the states had formed the Constitution as a compact, that each state kept the right to judge when the federal government overstepped it, and that a state could declare an unauthorized federal act void within its own borders — the same claim Jefferson and Madison had made in 1798, now aimed at the tariff."
+   "date": "1803",
+   "title": "The Louisiana Purchase",
+   "source": "Treaty between the United States and France, April 30, 1803, paraphrased.",
+   "sourcing": "The treaty France and the United States signed after Napoleon offered the whole Louisiana Territory.",
+   "text": "France ceded the Louisiana Territory to the United States for $15 million. The land stretched from the Mississippi River to the Rocky Mountains and from the Gulf of Mexico to Canada, and it included New Orleans, the port at the mouth of the Mississippi. The purchase nearly doubled the size of the United States in a single treaty."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1803",
-   "title": "Marbury: a law against the Constitution is void",
-   "source": "Chief Justice John Marshall, Marbury v. Madison (1803), abridged. Public domain.",
-   "sourcing": "Marshall writing the Court's opinion in a case about an undelivered judicial commission.",
-   "text": "“Certainly all those who have framed written constitutions contemplate them as forming the fundamental and paramount law of the nation, and consequently the theory of every such government must be, that an act of the legislature, repugnant to the constitution, is void.”"
+   "date": "1810",
+   "title": "Tecumseh warns Harrison",
+   "source": "Tecumseh to William Henry Harrison, Vincennes, August 1810, abridged.",
+   "sourcing": "Tecumseh, a Shawnee leader, speaking to the governor of the Indiana Territory about land sales.",
+   "text": "“Brother, since the peace was made, you have killed some of the Shawanoes, the Winnebagos, the Delawares and the Miamis, and have taken our lands. . . . The way, and the only way, to check and to stop this evil, is for all the red men to unite in claiming a common and equal right in the land, as it was at first, and should be yet, for it was never divided, but belongs to all.”"
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1819",
-   "title": "McCulloch on the bank and the tax",
-   "source": "Chief Justice John Marshall, McCulloch v. Maryland (1819), abridged. Public domain.",
-   "sourcing": "Marshall writing for a unanimous Court in a fight over Maryland's tax on the Second Bank.",
-   "text": "“Let the end be legitimate, let it be within the scope of the constitution, and all means which are appropriate, which are plainly adapted to that end, which are not prohibited, but consist with the letter and spirit of the constitution, are constitutional. That the power to tax involves the power to destroy.”"
+   "date": "1812",
+   "title": "Henry Clay urges war",
+   "source": "Henry Clay, Speech on the Increase of the Navy, House of Representatives, January 22, 1812, abridged.",
+   "sourcing": "Clay, a leader of the War Hawks, urging Congress to build a navy five months before war was declared.",
+   "text": "“Sir, if you wish to avoid foreign commerce; give up all your prosperity. It is the thing protected, not the instrument of protection, that involves you in war. Commerce engenders collision, collision war, and war, the argument supposes, leads to despotism. . . . No, sir.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1821",
-   "title": "Cohens v. Virginia",
-   "source": "Cohens v. Virginia (1821), paraphrased. Public domain.",
-   "sourcing": "The Court ruling in a case that began in a Virginia court over the sale of lottery tickets.",
-   "text": "The Court ruled that it could hear appeals from state courts, affirming federal judicial power over the states. At the same time it upheld Virginia's right to forbid the sale of lottery tickets inside Virginia."
+   "date": "1814",
+   "title": "The Treaty of Ghent",
+   "source": "Treaty of Ghent, December 24, 1814, paraphrased.",
+   "sourcing": "The peace treaty that ended the War of 1812, signed in Belgium after two and a half years of war.",
+   "text": "The treaty ended the war where it had begun. Both sides agreed to stop fighting, to give back any territory seized during the war, and to recognize the boundary between the United States and Canada that had been fixed before the war. The treaty said nothing about the American grievances that had caused the war: aid to Native peoples, interference with American shipping, or the impressment of American sailors."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1824",
-   "title": "Gibbons v. Ogden",
-   "source": "Gibbons v. Ogden (1824), paraphrased. Public domain.",
-   "sourcing": "The Court ruling in a fight over a New York steamboat monopoly.",
-   "text": "The Court struck down New York's grant of a steamboat monopoly on waters between New York and New Jersey, ruling that only Congress could regulate commerce between the states."
+   "date": "1815",
+   "title": "The Hartford Convention",
+   "source": "Report of the Hartford Convention, January 1815, paraphrased.",
+   "sourcing": "Federalist delegates from New England, meeting in Hartford, Connecticut, to protest the war.",
+   "text": "In December 1814, as diplomats negotiated an end to the War of 1812, Federalist delegates from New England met at Hartford to protest the war and the power of the Democratic-Republican government. A few radical delegates talked of New England leaving the Union, but the convention rejected secession. It proposed amendments to the Constitution, including a two-thirds vote of Congress to declare war, and sent delegates to Washington, arriving just as news came that the war had ended."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "September 1819",
-   "title": "Jefferson warns against the judiciary",
-   "source": "Thomas Jefferson to Spencer Roane, September 6, 1819, abridged. Public domain.",
-   "sourcing": "Jefferson writing privately after McCulloch, alarmed at the Court's growing power.",
-   "text": "“The constitution, on this hypothesis, is a mere thing of wax in the hands of the judiciary, which they may twist, and shape into any form they please.”"
+   "date": "1819",
+   "title": "The Adams-Onís Treaty",
+   "source": "Adams-Onís Treaty, 1819, paraphrased.",
+   "sourcing": "The treaty negotiated by Secretary of State John Quincy Adams, transferring Florida from Spain.",
+   "text": "Spain gave Florida to the United States, and the United States gave up any claim to Texas. The two nations also fixed the boundary between the Louisiana Territory and Spanish land to the west. Florida had become a concern because enslaved people escaping from Georgia found refuge there, and because General Andrew Jackson had invaded Florida during the First Seminole War."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "1832",
-   "title": "Worcester v. Georgia",
-   "source": "Chief Justice John Marshall, Worcester v. Georgia (1832), abridged. Public domain.",
-   "sourcing": "Marshall writing for the Court in a case the Jackson administration then ignored.",
-   "text": "“The Cherokee nation is a distinct community, occupying its own territory, in which the laws of Georgia can have no force.”"
+   "date": "1844",
+   "title": "The Treaty of Wanghia",
+   "source": "Treaty of Wanghia, 1844, paraphrased.",
+   "sourcing": "The treaty the United States signed with China after Britain won trading privileges there.",
+   "text": "In the Treaty of Wanghia, China extended to the United States the same trading privileges it had extended to Great Britain. American merchants could trade at Chinese ports on the same terms as the British, ending the unofficial Old China Trade that had run since the Revolution. The treaty carried American commerce into Asia on terms set by a European power's earlier bargain."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Marshall Court strengthened the federal government, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of strengthening does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the United States expanded its power and territory on the world stage, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of expansion does not earn the point.",
+   "workedExample": "Between 1800 and 1848 the United States expanded its territory enormously while expanding its independent power more slowly, because it nearly doubled through the Louisiana Purchase, acquired Florida, and reached Chinese ports, yet it fought Britain to a status-quo peace, depended on French and Spanish weakness for its greatest gains, and obtained Asian trade on terms Britain had already won rather than through American strength alone."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the party battles of the 1790s, the new republic's fragile institutions, or the Napoleonic Wars in Europe.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Napoleonic Wars disrupting American trade, the Louisiana Purchase opening the West, or the new Latin American republics winning independence.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Napoleonic Wars placed American commerce at the mercy of British and French sea power while the republic's army and navy remained small. Napoleon, needing money for European war and having lost Haiti to revolution, offered Louisiana for sale in 1803, creating an expansion opportunity American arms could never have seized. Spain's weakness in Florida and Latin America's independence struggles likewise opened doors that a stronger empire might have kept closed."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument, such as Marbury on judicial review, McCulloch on the bank, or Gibbons on commerce.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument, such as the Louisiana Purchase, Clay's speech, or the Monroe Doctrine.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, the Louisiana treaty ceding land from the Mississippi to the Rockies and including New Orleans for $15 million, supports the claim that territory expanded dramatically because a single purchase nearly doubled the United States. Document 6's Adams-Onís Treaty transferring Florida while fixing the western boundary shows expansion continuing by negotiation with declining Spain. Document 7's Treaty of Wanghia granting Americans the same Chinese trading privileges Britain enjoyed shows commercial reach extending to Asia, though on terms set by another power's prior bargain."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of the Court's power.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of expansion.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Louisiana Purchase for $15 million shows territory nearly doubled by treaty; Document 2's Tecumseh demanding common Native right in land shows expansion resisted by peoples losing it; Document 3's Clay urging naval increase because commerce engenders collision shows ambition preceding capability; Document 4's Ghent restoring prewar boundaries and ignoring impressment shows war gaining no territory; Document 6's Florida cession after Jackson's Seminole invasion shows Spanish weakness exploited; Document 7's Wanghia privileges matching Britain's shows Asian trade gained through British precedent."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as Fletcher v. Peck (1810), Dartmouth College v. Woodward (1819), or Martin v. Hunter's Lessee (1816).",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Barbary Wars, the Monroe Doctrine of 1823, the Webster-Ashburton Treaty of 1842, or the Oregon settlement of 1846.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The Monroe Doctrine of 1823 warned European powers against new colonization or interference in the Americas, asserting an American sphere across the hemisphere. Britain's navy, whose government also opposed Spanish reconquest, supplied the force that made the warning credible, while the United States lacked ships to enforce it alone, proving American pronouncements could claim world-stage influence faster than American power could guarantee it."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Tecumseh speaking to the governor who bought the land, or Clay urging war before it was declared.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Henry Clay spoke in January 1812 as a War Hawk urging Congress to build a navy before war was declared, Document 3's commerce-and-collision argument is useful for showing expansionist ambition, though it cannot prove the United States possessed the capability Clay demanded. Because the Treaty of Wanghia followed Britain's victory over China, Document 7's equal privileges are useful for showing American merchants benefiting from British power, supporting the claim that trade expanded faster than independent American strength."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Jefferson writing privately to Roane, or Marshall writing a unanimous opinion to speak for the whole Court.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
-  },
-  {
-   "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the Court strengthened the federal government and where its power stopped, or weighing the Court's rulings against the resistance they met.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the United States expanded and where it did not, or weighing territorial gains against the limits of American power.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Expansion was continental in land and derivative in power, because the republic bought Louisiana from a France at war, took Florida from a Spain unable to hold it, and entered China behind British guns, while the War of 1812 ended without Canada, impressment reform, or protection for Native allies. Hartford's protest against that war adds the domestic limit: even the attempt to assert power abroad divided the Union whose territory kept growing."
   }
  ],
- "modelOutline": "Thesis: The Marshall Court strengthened the federal government decisively, giving it the final word on the Constitution and shielding its institutions from the states, but its strength had a hard limit: it could rule, and others could refuse to obey.\nContext: The Constitution left the Court's power undefined, and the 1790s had seen states claim the right to judge federal law for themselves, in the Kentucky and Virginia Resolutions. The Federalists lost the elected branches in 1800 and turned to the bench.\nEvidence of strengthening: Document 2 claims judicial review, the power to void a law. Document 3 reads Congress's powers broadly and bars a state from taxing a federal bank. Document 5 gives Congress alone the power over trade between states, and Document 4 brings state courts under federal appeal.\nEvidence of limits: Document 1 shows the states'-rights claim outliving the Court's answers: in 1828 South Carolina restated it against the tariff, and Document 6 shows Jefferson's fury at what he saw as judicial overreach. Document 7 shows the limit in action: the Court ruled for the Cherokees, and the Jackson administration ignored it.\nBeyond the documents: Fletcher v. Peck (1810) first voided a state law, and Dartmouth College v. Woodward (1819) shielded private contracts from state interference, extending the same federal logic.\nSourcing: Jefferson writes privately to Roane, so his alarm is candid, while Marshall writes unanimous opinions meant to speak for the whole Court and bind the country.\nComplexity: The Court's strength was legal, not physical: it built a doctrine of federal supremacy that outlived Marshall, yet Worcester proves a ruling without an enforcer is only words, so the Court's power depended on the other branches after all.",
+ "modelOutline": "Thesis: The United States expanded its territory enormously between 1800 and 1848, nearly doubling in 1803 and adding Florida and a Pacific claim, but its power on the world stage grew more slowly: it could buy land and warn Europe, but it could not win a war outright or enforce its own warnings.\nContext: The Napoleonic Wars left American trade at the mercy of Britain and France, and the new republic's army and navy were small. Napoleon needed cash for war in Europe and had lost Haiti, which is why he sold Louisiana at all.\nEvidence of expansion: Document 1 gives the Louisiana Purchase, $15 million for land to the Rockies; Document 6 gives Florida from Spain in 1819; Document 7 shows American trade reaching China on British terms by 1844.\nEvidence of limits: Document 2 has Tecumseh resisting the land sales that expansion depended on; Document 3 shows Clay urging war because peaceful pressure had failed; Document 4 has the Treaty of Ghent ending the war with no territory gained and no grievance answered; Document 5 shows New England Federalists protesting the war itself.\nSourcing: Document 3 is Henry Clay, a War Hawk leader, urging the House in January 1812 to build a navy, so it proves expansionist ambition as an argument made before the war, not the capability to enforce it. Document 7 is the Treaty of Wanghia of 1844, signed with China after Britain had won trading privileges there, so it proves the United States gained access by riding British power. The pairing supports the thesis that territory and trade grew faster than independent American power.\nBeyond the documents: The Monroe Doctrine of 1823 warned Europe out of the Americas, but the British navy enforced it; the Webster-Ashburton Treaty of 1842 and the Oregon compromise of 1846 settled borders by bargain, not by force.\nComplexity: Expansion was real but uneven: the United States bought and bargained its way to a continental size, while its power abroad rested on other nations' navies and on the weakness of Spain and France, not on its own strength.",
  "totalPoints": 7
 }

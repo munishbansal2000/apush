@@ -53,8 +53,8 @@ questions:
   - apush-mcq-1204
   - apush-mcq-1205
   - apush-mcq-1206
-  - apush-saq-0134
-  - apush-saq-0135
+  - apush-saq-0121
+  - apush-saq-0122
   - apush-mcq-1207
   - apush-mcq-1208
   - apush-mcq-1209
@@ -93,12 +93,12 @@ questions:
   - apush-mcq-1242
   - apush-mcq-1243
   - apush-mcq-1244
-  - apush-saq-0136
-  - apush-saq-0137
-  - apush-saq-0138
-  - apush-dbq-0035
-  - apush-dbq-0036
-  - apush-leq-0055
+  - apush-saq-0123
+  - apush-saq-0124
+  - apush-saq-0125
+  - apush-dbq-0031
+  - apush-dbq-0032
+  - apush-leq-0095
 status: final
 ---
 
@@ -106,7 +106,7 @@ Between 1844 and 1877 the United States became a continental nation, tore itself
 
 ## A period in three acts
 
-Period 5 runs from 1844 to 1877, and it falls into three acts. First the nation spread across the continent, annexing Texas, settling Oregon, and taking California and the Southwest from Mexico. Then the question of slavery in the new lands split the nation and brought civil war. Then the war ended slavery, and Reconstruction tried to define what freedom would mean.
+Period 5 runs from 1844 to 1877, and it falls into three acts: the nation spread across the continent, the question of slavery in the new lands split it into civil war, and Reconstruction then tried to define what freedom would mean. First came expansion — annexing Texas, settling Oregon, and taking California and the Southwest from Mexico. Then slavery in those new lands brought war, and the war ended slavery.
 
 The thread is land. Every new territory raised the same question: would slavery be allowed there? Northerners and Southerners gave opposite answers, and each answer hardened into a political position. By 1860 the positions had hardened into parties, and the parties into separate nations.
 
@@ -127,7 +127,7 @@ The idea matched what many Americans already wanted. Settlers moved west for che
 Look at the painting. John Gast's American Progress, painted in 1872, shows a woman in white floating westward, carrying a school book and stringing telegraph wire. Settlers, wagons, and trains follow her. To the left, Native families and buffalo move away into darkness. The painting presents expansion as light bringing schools and railroads to an empty land. It shows the people who already lived there only as figures retreating into darkness, and it leaves out the wars that took their land.
 
 ![John Gast, American Progress, 1872](u5/original-ctx-u5-02.jpg)
-Figure 1: John Gast's American Progress, 1872. A woman carries a school book and telegraph wire westward as settlers follow. Public domain.
+Figure 1: John Gast's American Progress, 1872. A woman carries a school book and telegraph wire westward as settlers follow.
 
 ## Trails west
 
@@ -154,7 +154,7 @@ Gold changed the pace. In January 1848 gold was found at Sutter's Mill in Califo
 Expansion reached beyond the continent. With West Coast ports in American hands, the United States wanted trade with Japan, which had shut out Western ships for two centuries. In 1853–1854 Commodore Matthew C. Perry sailed into Japanese waters with a letter from President Fillmore and a show of force, and Japan opened its ports to American trade. Look at the scroll. A Japanese artist painted one of Perry's steam locomotives, a machine the Japanese had never seen, with the care of someone recording a wonder.
 
 ![A steam locomotive painted on a Japanese scroll of Perry's mission, 1854–1858](u5/barrons-2027-ch07-02.jpg)
-Figure 2: A steam locomotive from Perry's mission to Japan, painted on a Japanese scroll, 1854–1858. British Museum, public domain.
+Figure 2: A steam locomotive from Perry's mission to Japan, painted on a Japanese scroll, 1854–1858. British Museum.
 
 Expansion had a price, and others paid it. The Native peoples of California saw their population fall from about 150,000 in 1848 to under 30,000 by the Civil War, as disease, violence, and land loss struck together. The government pushed Native peoples onto reservations, and settlers broke the treaties that promised the remaining land would be left alone. Mexicans who stayed in the Southwest faced conflicts over control of the land after the war.
 
@@ -162,9 +162,9 @@ Every new territory raised the same question, and the next lesson follows it int
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0134 (Topic 5.1)
+### Worked item 1 — apush-saq-0121 (Topic 5.1)
 
-The stimulus is a short secondary passage. It traces three changes between 1844 and 1877: the nation spread across the continent, the slavery question tore it apart, and the war ended slavery and remade the Constitution with the 13th, 14th, and 15th Amendments, though much of what Reconstruction promised stayed undone by 1877.
+Read this passage, which traces three changes between 1844 and 1877: the nation spread across the continent, the slavery question tore it apart, and the war ended slavery and remade the Constitution with the 13th, 14th, and 15th Amendments, though much of what Reconstruction promised stayed undone by 1877.
 
 a. Identify one way the United States expanded its territory between 1844 and 1848, as described in the passage.
 
@@ -180,9 +180,9 @@ Model answer: Even after slavery was abolished, white supremacy continued: Black
 
 How to think about it: part a asks for one gain from the passage, so name a place and a date. Part b asks how expansion caused conflict, so name the question each new territory raised and the developments that hardened the answers. Part c asks for a continuity, so name something that stayed the same while everything else changed.
 
-### Worked item 2 — apush-saq-0136 (Topic 5.2)
+### Worked item 2 — apush-saq-0123 (Topic 5.2)
 
-The stimulus is a short secondary passage. It says that by the 1840s many Americans believed the nation had a special mission to spread across the continent, that John L. O’Sullivan named the idea “manifest destiny” in 1845, and that Texas, Oregon, and the Mexican Cession followed, each raising the question of slavery.
+Read this passage, which says that by the 1840s many Americans believed the nation had a special mission to spread across the continent, that John L. O’Sullivan named the idea “manifest destiny” in 1845, and that Texas, Oregon, and the Mexican Cession followed, each raising the question of slavery.
 
 a. Identify one territorial gain the United States made between 1844 and 1848, as described in the passage.
 
@@ -198,7 +198,7 @@ Model answer: Each new territory raised the question of whether slavery would be
 
 How to think about it: part a asks for one gain, so take it straight from the passage. Part b asks how the idea encouraged expansion, so link the belief to the action it justified. Part c asks for a conflict, so name the slavery question and one fight it caused.
 
-### Worked item 3 — apush-saq-0138 (Topic 5.2)
+### Worked item 3 — apush-saq-0125 (Topic 5.2)
 
 The stimulus is a table of California’s population from the United States Census: 92,597 in 1850, 379,994 in 1860, and 560,247 in 1870.
 

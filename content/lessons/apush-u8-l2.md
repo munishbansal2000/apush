@@ -60,11 +60,11 @@ grounding:
   - Eisenhower, Farewell Address, January 17, 1961
   - Truman, address to the NAACP, June 29, 1947
 questions:
-- apush-dbq-0088
-- apush-dbq-0089
-- apush-dbq-0090
-- apush-leq-0080
-- apush-leq-0081
+- apush-dbq-0079
+- apush-dbq-0080
+- apush-dbq-0081
+- apush-leq-0073
+- apush-leq-0074
 - apush-mcq-2512
 - apush-mcq-2513
 - apush-mcq-2514
@@ -149,12 +149,12 @@ questions:
 - apush-mcq-2844
 - apush-mcq-2845
 - apush-mcq-2846
-- apush-saq-0242
-- apush-saq-0243
-- apush-saq-0244
-- apush-saq-0245
-- apush-saq-0246
-- apush-saq-0247
+- apush-saq-0217
+- apush-saq-0218
+- apush-saq-0219
+- apush-saq-0220
+- apush-saq-0221
+- apush-saq-0222
 status: final
 ---
 The soldiers came home to a country that had never been richer and never felt safer, and most Americans believed the good years would last. Yet the boom rested on choices that left many people out, and the peace at home was already cracking. This lesson answers how the postwar boom remade where Americans lived and what they watched, and how the first cracks in segregation opened.
@@ -188,7 +188,7 @@ In 1973 Arab producers cut off oil exports to the United States, and drivers wai
 Television made the suburbs one audience. In 1950, only 9.0 percent of American households owned a set. By 1955 the share was 64.5 percent, and by 1960 it was 87.1 percent. Families gathered each evening around the same programs, and the country began to watch the same shows and hear the same jokes. The photograph shows a family of five in a living room, watching a small television together.
 
 ![Family of five watching television in a living room, 1958](u8/family-watching-tv-1958.jpg)
-Figure 1: A family watches television together, 1958. Public domain (National Archives photograph).
+Figure 1: A family watches television together, 1958. (National Archives photograph).
 
 Television also changed politics. In the 1960 presidential debates, people who watched on television thought John F. Kennedy had won, while people who listened on the radio thought Richard Nixon had won. The camera rewarded the younger, calmer man, and candidates learned that how they looked mattered as much as what they said. Politics had become a visual medium.
 
@@ -203,7 +203,7 @@ The domestic Cold War enforced conformity too: McCarthyism punished people accus
 **Rock 'n' roll** began in Black music: rhythm and blues, gospel, and country, played loud for teenagers. White performers carried it to white audiences, and Elvis Presley carried it furthest. The photograph shows Elvis in 1956, at the start of his fame. Parents heard noise and danger; teenagers heard their own music for the first time, and the record industry followed the money.
 
 ![Elvis Presley in 1956, arms folded](u8/elvis-presley-1956.jpg)
-Figure 2: Elvis Presley, 1956. Public domain (publicity photograph).
+Figure 2: Elvis Presley, 1956. (publicity photograph).
 
 Writers pushed back against the same conformity. The **Beat writers**, Jack Kerouac and Allen Ginsberg among them, wrote about life on the road and in the cities, outside the suburban routine. Kerouac's On the Road appeared in 1957, and Ginsberg's poem Howl attacked a society he called starving and hysterical. They spoke to young readers who wanted something looser than the Organization Man's life.
 
@@ -222,7 +222,7 @@ Black newspapers called for the **Double V**: victory over fascism abroad and ov
 In baseball, the color line fell. On April 15, 1947, Jackie Robinson took the field for the Brooklyn Dodgers, the first Black player in the modern major leagues. The photograph shows Robinson in his Dodgers uniform, bat ready, the number 42 on his back. Rookie of the Year in 1947, his steady play under abuse opened the door for other Black players.
 
 ![Jackie Robinson in Dodgers uniform, bat ready](u8/jackie-robinson-1954.jpg)
-Figure 3: Jackie Robinson with the Brooklyn Dodgers, 1954. Public domain (Library of Congress photograph).
+Figure 3: Jackie Robinson with the Brooklyn Dodgers, 1954. (Library of Congress photograph).
 
 The courts moved next. In 1950, Sweatt v. Painter and McLaurin v. Oklahoma ordered Black students admitted to graduate schools on equal terms. Then, in 1954, **Brown v. Board of Education** ruled separate schools unequal by nature, overturning Plessy v. Ferguson. A year later, Brown II told districts to desegregate with all deliberate speed, words that let many delay for years.
 
@@ -239,17 +239,17 @@ The act mainly protected the right to vote, and its enforcement was weak — but
 The movement kept growing: in 1957 King helped found the Southern Christian Leadership Conference, and in 1960 students in Greensboro, North Carolina, began the sit-ins at a segregated lunch counter.
 
 ![Rosa Parks being fingerprinted by a deputy, 1956](u8/rosa-parks-fingerprint-1956.jpg)
-Figure 4: Rosa Parks is fingerprinted in Montgomery, 1956. Public domain (Associated Press photograph).
+Figure 4: Rosa Parks is fingerprinted in Montgomery, 1956. (Associated Press photograph).
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0242 (Topic 8.4)
+### Worked item 1 — apush-saq-0217 (Topic 8.4)
 
 The stimulus is a paraphrase of Michael Harrington's The Other America (1962).
 
 > The writer Michael Harrington argued in The Other America (1962) that 40 to 50 million Americans lived in poverty in the early 1960s, many in decaying city slums and many in isolated rural towns. He wrote that machines and automation, which raised output for the nation, took jobs from farm workers and factory workers and left them poor.
 
-Source: Paraphrase of Michael Harrington, The Other America (1962), as summarized in Barron's Premium 2027, Chapter 10, Poverty Amid Affluence.
+Source: Paraphrase of Michael Harrington, The Other America (1962).
 
 a. Identify one group Harrington says lived in poverty.
 
@@ -265,13 +265,13 @@ Model answer: The federal government answered with the Great Society, creating t
 
 How to think about it: part a asks for a group, so name the city slums or the isolated rural towns. Part b asks how Harrington challenged the affluent image, so use his count of 40 to 50 million poor beside a growing middle class. Part c asks what the book's argument meant for the 1960s, so connect it to the War on Poverty.
 
-### Worked item 2 — apush-saq-0245 (Topic 8.5)
+### Worked item 2 — apush-saq-0220 (Topic 8.5)
 
 The stimulus is a paraphrase of Betty Friedan's The Feminine Mystique (1963).
 
 > Paraphrase of Betty Friedan, The Feminine Mystique (1963). Friedan wrote that many suburban housewives felt a deep dissatisfaction they could not name, which she called 'the problem that has no name.' These women had homes, husbands, and children, yet they felt empty and asked, in effect, 'Is this all?'
 
-Source: Paraphrase of Betty Friedan, The Feminine Mystique, 1963. Paraphrased, not quoted, except for two short phrases.
+Source: Paraphrase of Betty Friedan, The Feminine Mystique (1963), with two short quoted phrases.
 
 a. Identify one group Friedan says felt 'the problem that has no name.'
 
@@ -287,15 +287,15 @@ Model answer: Friedan's book gave a name to feelings many women shared, which he
 
 How to think about it: part a asks for a group, so name the suburban housewives. Part b asks how the book explained it, so use the culture that told women fulfillment came only through home and family. Part c asks what the book changed, so name the National Organization for Women, founded in 1966.
 
-### Worked item 3 — apush-saq-0246 (Topic 8.6)
+### Worked item 3 — apush-saq-0221 (Topic 8.6)
 
-The stimulus is a short secondary passage on the Montgomery Bus Boycott.
+Read this passage on the Montgomery Bus Boycott:
 
 > The Montgomery Bus Boycott did not begin with a single act of defiance. For years before Rosa Parks was arrested, the Women's Political Council in Montgomery had planned a boycott of the city buses.
 
 > When Parks was arrested on December 1, 1955, its leader, Jo Ann Robinson, wrote a leaflet that night, and she and her students ran off thousands of copies overnight, and Black residents of Montgomery stayed off the buses the next day. The boycott then lasted for more than a year, held together by carpools, church networks, and the Montgomery Improvement Association, led by the young minister Martin Luther King Jr.
 
-Source: Original secondary passage written for this question; facts from the grounding books.
+Source: Summary account of the Montgomery Bus Boycott.
 
 a. Identify one group the passage says helped plan or carry out the Montgomery Bus Boycott.
 

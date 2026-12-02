@@ -41,7 +41,7 @@
  "stimulus": {
   "kind": "table",
   "text": "The table shows the value of American foreign trade before and after the Embargo Act of 1807, which banned American ships from sailing to foreign ports.\n\n| Year | Value of U.S. exports | Value of U.S. imports |\n|------|----------------------|----------------------|\n| 1807 | $108 million | $138 million |\n| 1808 | $22 million | $56 million |",
-  "source_note": "Trade figures from U.S. trade statistics; export figures corroborated by Digital History, University of Houston."
+  "source_note": "United States foreign trade, 1807–1808. Figures: U.S. trade statistics."
  },
  "stimulus_set": "embargo-trade-table",
  "source": "original; stimulus as described in the stimulus source note",
@@ -50,12 +50,12 @@
   {
    "key": "A",
    "text": "a small rise in both exports and imports",
-   "misconception": "Both columns fall sharply, so nothing rose."
+   "misconception": "Reads collapsing trade columns as rising ones."
   },
   {
    "key": "B",
    "text": "a rise in exports and a fall in imports",
-   "misconception": "Exports fell from $108 million to $22 million."
+   "misconception": "Reverses a collapse in exports into a rise."
   },
   {
    "key": "C",
@@ -64,7 +64,7 @@
   {
    "key": "D",
    "text": "no change in the value of American trade",
-   "misconception": "Exports fell by about four-fifths in a single year."
+   "misconception": "Flattens a steep trade collapse into no change."
   }
  ],
  "rationales": {
@@ -72,6 +72,6 @@
   "B": "Exports did not rise. They fell from $108 million in 1807 to $22 million in 1808.",
   "C": "Both columns drop hard in one year. Exports fall by about four-fifths and imports by more than half.",
   "D": "Trade changed a great deal. Exports fell from $108 million to $22 million, and imports from $138 million to $56 million.",
-  "general": "1. Read the 1807 row. Exports were $108 million and imports $138 million.\n2. Read the 1808 row. Exports were $22 million and imports $56 million.\n3. Put it together. Both columns fell sharply in the year the embargo took hold.\nBackground: The Embargo Act banned American ships from sailing to foreign ports, so harbors went quiet.\nRemember: when a table shows before and after, compare the same column across the two rows."
+  "general": "1. Read the 1807 row. Exports were $108 million and imports $138 million.\n2. Read the 1808 row. Exports were $22 million and imports $56 million.\n3. Put it together. Both columns fell sharply in the year the embargo took hold.\nThe Embargo Act banned American ships from sailing to foreign ports, so harbors went quiet.\nRemember: when a table shows before and after, compare the same column across the two rows."
  }
 }

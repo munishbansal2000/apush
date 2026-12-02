@@ -1,1 +1,93 @@
-{"difficulty":3,"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 4","section":"Topic 2.2 European Colonization"},{"book":"5steps-2024","chapter":"Chapter 7","section":"Colonial America (1607–1650)"},{"book":"princeton-25e","chapter":"Chapter 6","section":"The English Arrive"}],"primary_sources":[]},"id":"apush-saq-0037","lesson":"apush-u2-l1","parts":[{"modelAnswer":"One motive was economic gain. Virginia began as a business venture in tobacco, founded to make money for its investors.","part":"a","points":1,"prompt":"Identify one motive for English colonization named in the passage.","scoring":[{"criterion":"Earns the point for naming one accurate motive from the passage, such as economic gain, religious refuge, or the search for land.","notEarned":"Naming a motive that does not appear in the passage, or restating the question with no motive named, does not earn the point.","points":1}]},{"modelAnswer":"The profit motive shaped Virginia into a plantation colony. Planters grew tobacco on large tracts worked by bound labor, first indentured servants and then enslaved Africans, because tobacco made money only at scale.","part":"b","points":1,"prompt":"Describe one way that motive shaped the colony it founded.","scoring":[{"criterion":"Earns the point for describing accurately how the motive shaped its colony, such as tobacco plantations and bound labor in Virginia, or a refuge community in Plymouth, Maryland, or Pennsylvania.","notEarned":"Stating only that the colony existed, with no description of how the motive shaped it, does not earn the point.","points":1}]},{"modelAnswer":"One difference is who did the founding. English colonies were founded by companies, proprietors, and religious groups, while Spanish colonies were ruled directly by the crown through viceroys. French colonization differed too, since France sent few settlers and built its empire on the fur trade and Native alliances.","part":"c","points":1,"prompt":"Explain one similarity or difference between English colonization and Spanish or French colonization in this period.","scoring":[{"criterion":"Earns the point for explaining one accurate similarity or difference, such as company and proprietary founding versus Spanish crown rule, or English farming families versus French fur traders.","notEarned":"Naming a colony with no comparison, or a comparison with no specific detail, does not earn the point.","points":1}]}],"pool":"test","reasoning":"causation","saq_slot":1,"skills":["1.B","2.C"],"source":"original; stimulus is an original secondary passage written for this question","status": "final","stimulus":{"kind":"text","source_note":"Original secondary passage written for this question, summarizing English colonization motives.","text":"English colonies in North America were founded for many reasons at once. Virginia began as a business venture in tobacco, Plymouth as a refuge for Separatists, Maryland as a refuge for Catholics, and Pennsylvania as a refuge for Quakers. Behind them all stood England itself: a crowded country where enclosure had fenced common land, where religious quarrels divided neighbors, and where younger sons with no inheritance looked across the ocean for land of their own."},"stimulus_set":null,"themes":["MIG","WXT"],"topics":["2.2"],"totalPoints":3,"type":"saq","unit":2}
+{
+ "difficulty": 3,
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Topic 2.2 European Colonization"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 7",
+    "section": "Colonial America (1607–1650)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "The English Arrive"
+   }
+  ],
+  "primary_sources": [
+   "William Penn, Frame of Government (1682)"
+  ]
+ },
+ "id": "apush-saq-0037",
+ "lesson": "apush-u2-l1",
+ "parts": [
+  {
+   "modelAnswer": "Penn claims that governments run on the motion men give them, like clocks. A government is made and moved by people, and the same people can ruin it.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify Penn's claim about government.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for identifying Penn's claim that governments are made, moved, and can be ruined by the people who run them.",
+     "notEarned": "Restating the clock image with no claim about government, or naming a claim Penn does not make, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "Pennsylvania's government gave settlers a real assembly and protected religious freedom. Penn's Frame of Government let the people he invited take part in making the laws that moved their colony.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Describe one way Pennsylvania's government reflected Penn's claim.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for describing one accurate reflection of the claim, such as the elected assembly, the Frame of Government, or religious freedom.",
+     "notEarned": "Stating only that Pennsylvania had a government, with no connection to Penn's claim, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "Pennsylvania differed in its religious tolerance. While most colonies had an established church, Penn welcomed Quakers, Germans, and others, and his colony grew quickly because persecuted people came for the freedom he promised.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way Pennsylvania differed from other English colonies in this period.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate difference, such as religious tolerance, the proprietary Frame of Government, or rapid growth from persecuted settlers.",
+     "notEarned": "Naming a difference with no explanation, or a difference that does not distinguish Pennsylvania, does not earn the point.",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "comparison",
+ "saq_slot": 2,
+ "skills": [
+  "1.B",
+  "4.B"
+ ],
+ "source": "original; stimulus is a verbatim excerpt from William Penn, Frame of Government (1682), public domain",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "William Penn, preface to the Frame of Government (1682).",
+  "text": "William Penn, in the preface to Pennsylvania's Frame of Government (1682): \"Governments, like clocks, go from the motion men give them; and as governments are made and moved by men, so by them they are ruined too.\""
+ },
+ "stimulus_set": null,
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "topics": [
+  "2.2"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
+}

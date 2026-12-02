@@ -72,11 +72,11 @@ questions:
   - apush-mcq-0034
   - apush-mcq-0035
   - apush-mcq-0036
+  - apush-saq-0271
   - apush-saq-0004
   - apush-saq-0005
   - apush-saq-0006
   - apush-saq-0007
-  - apush-saq-0008
   - apush-leq-0002
   - apush-leq-0003
 status: final
@@ -101,7 +101,7 @@ Where maize grew well, food surpluses followed. Surplus grain fed workers, chief
 The greatest of these cities was Cahokia, near present-day St. Louis. The great mound was raised around 1100, and at the city's peak in the 1200s it held about 10,000 to 20,000 people, roughly the size of London at the same time. Its people raised great earthen mounds, including Monks Mound, about a hundred feet tall, built basketful by basketful. Look at the photograph: the mound still rises above a farm field.
 
 ![Monks Mound at Cahokia, 1907](u1/anim-cahokia-mound-1907.jpg)
-Figure 1: Monks Mound at Cahokia, photographed in 1907. The mound still rises above a farm field near St. Louis. Library of Congress, public domain.
+Figure 1: Monks Mound at Cahokia, photographed in 1907. The mound still rises above a farm field near St. Louis. Library of Congress.
 
 Cahokia, a city of the **Mississippian culture**, was a trading hub, not an isolated town. Copper from the Great Lakes and shells from the Gulf Coast reached the city on foot over hundreds of miles. Its mounds, plazas, and wooden **palisade**, a fence of tall stakes, show a city that could organize large building projects. Far to the south, **Tenochtitlan**, capital of the Mexica (the Aztec) in central Mexico, held about 200,000 people, more than any city in Europe in 1500. Both cities ran on maize.
 
@@ -124,7 +124,7 @@ On the rainy Pacific coast, the **Chinook** peoples fished, hunted, and foraged 
 Look at the engraving below. It shows Florida Indians planting beans and maize in cleared fields. Theodor de Bry made it in Europe in 1591, from watercolors by Jacques Le Moyne de Morgues, who had visited Florida. He never saw these fields himself, so read it as a European view of Native farming, not a photograph. Notice the poses: the figures look like classical European art, because a European artist drew them.
 
 ![Florida Indians planting beans and maize, 1591](u1/original-u1-native-01.jpg)
-Figure 2: Florida Indians planting beans and maize, engraved by Theodor de Bry in 1591 after Jacques Le Moyne de Morgues. Library of Congress, public domain.
+Figure 2: Florida Indians planting beans and maize, engraved by Theodor de Bry in 1591 after Jacques Le Moyne de Morgues. Library of Congress.
 
 ## A managed land, not an empty one
 
@@ -141,7 +141,7 @@ Columbus crossed the Atlantic in 1492, sailing for Spain. He made four voyages b
 Look at the map below. Martin Waldseemuller published it in 1507, and it was the first map to call the western lands America, after Amerigo Vespucci. Vespucci had argued that these lands were a new world, not part of Asia. At the top, Vespucci stands beside Ptolemy, the ancient geographer: new knowledge beside old.
 
 ![Waldseemuller world map, 1507](u1/original-ctx-u1-03.jpg)
-Figure 3: Martin Waldseemuller's world map, 1507, the first to name the western lands America. Library of Congress, public domain.
+Figure 3: Martin Waldseemuller's world map, 1507, the first to name the western lands America. Library of Congress.
 
 Spain and Portugal moved fast to divide the new lands. The Treaty of Tordesillas of 1494 drew a line through the Atlantic, giving Portugal lands to the east and Spain lands to the west. A Portuguese map of 1502, the Cantino planisphere, already showed the Atlantic coast of South America, with the dividing line and each crown's flags.
 
@@ -153,7 +153,7 @@ Goods, crops, animals, diseases, and ideas soon crossed the Atlantic in both dir
 
 ### Worked item 1 — apush-saq-0001 (Topic 1.1)
 
-The stimulus is a short secondary passage: before 1492 the Americas held many different societies, from Cahokia to the Aztec and Inca empires, while Europeans sought a sea route to Asian spices, and Portuguese sailors had already sailed down the west coast of Africa, learning to use the winds and currents of the Atlantic.
+Read this passage: Before 1492 the Americas held many different societies, from Cahokia to the Aztec and Inca empires, while Europeans sought a sea route to Asian spices, and Portuguese sailors had already sailed down the west coast of Africa, learning to use the winds and currents of the Atlantic.
 
 a. Identify one characteristic of Indigenous societies in the Americas before 1492.
 
@@ -169,9 +169,9 @@ Model answer: European arrival brought conquest and forced labor, and it also br
 
 How to think about it: part a asks for one fact from the passage, so name the variety and give examples. Part b asks for a cause, so link a European skill to a European motive. Part c asks for a change, so name conquest, forced labor, and disease together.
 
-### Worked item 2 — apush-saq-0004 (Topic 1.2)
+### Worked item 2 — apush-saq-0271 (Topic 1.2)
 
-The stimulus is a short secondary passage: Mississippian chiefdoms farmed maize in river valleys, Pueblo peoples farmed dry land in the Southwest, and Iroquois villagers farmed the three sisters in the Northeast.
+Read this passage: Mississippian chiefdoms farmed maize in river valleys, Pueblo peoples farmed dry land in the Southwest, and Iroquois villagers farmed the three sisters in the Northeast.
 
 a. Identify one way in which environment shaped how a Native society in the passage lived.
 
@@ -187,7 +187,7 @@ Model answer: Both were settled farming peoples: Pueblo peoples farmed dry land 
 
 How to think about it: part a asks you to match one society to its land, so start with the environment. Part b asks for a chain, so run it from surplus to dense population to chiefs and building. Part c asks for a similarity, so name what both share, settled farming, before you name how they differ.
 
-### Worked item 3 — apush-saq-0008 (Topic 1.2)
+### Worked item 3 — apush-saq-0007 (Topic 1.2)
 
 The stimulus is the photograph you have already seen as Figure 1: the Great Cahokia Mound, also called Monks Mound, rising above a cultivated field near present-day St. Louis, photographed on October 16, 1907.
 

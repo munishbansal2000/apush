@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 5,
  "topics": [
-  "5.2"
+  "5.4"
  ],
- "lesson": "apush-u5-l1",
+ "lesson": "apush-u5-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,8 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "NAT",
-  "GEO"
+  "PCE",
+  "NAT"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -23,7 +23,7 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.2 Manifest Destiny"
+    "section": "Topic 5.4 The Compromise of 1850"
    },
    {
     "book": "5steps-2024",
@@ -36,120 +36,135 @@
     "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Henry Clay, resolutions offered in the Senate, January 29, 1850",
+   "Daniel Webster, speech in the Senate, March 7, 1850",
+   "John C. Calhoun, speech on the slavery question, March 4, 1850",
+   "Fugitive Slave Act, approved September 18, 1850",
+   "Constitution of the State of California, Article I, Section 18 (1849)",
+   "“Caution!! Colored people of Boston, one & all,” broadside, April 24, 1851",
+   "An Act proposing to the State of Texas the Establishment of her Northern and Western Boundaries, approved September 9, 1850"
+  ]
  },
  "stimulus_set": null,
  "source": "original; documents are public-domain primary sources (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which the idea of Manifest Destiny motivated American territorial expansion in the period 1844–1860.",
+ "prompt": "Evaluate the extent to which the Compromise of 1850 resolved the sectional conflict over slavery in the United States in the period 1848–1854.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "July 1845",
-   "title": "O'Sullivan names Manifest Destiny",
-   "source": "John L. O'Sullivan, “Annexation,” United States Magazine and Democratic Review, July 1845. Public domain.",
-   "sourcing": "O'Sullivan, a Democratic editor, writing in a party magazine to defend the annexation of Texas. He coined the phrase “manifest destiny” in this editorial.",
-   "text": "And that claim is by the right of our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions. California will, probably, next fall away from the loose adhesion which, in such a country as Mexico, holds a remote province in a slight equivocal kind of dependence on the metropolis."
+   "date": "January 29, 1850",
+   "title": "Clay proposes his compromise",
+   "source": "Henry Clay, resolutions offered in the Senate, January 29, 1850.",
+   "sourcing": "Clay, the Kentucky Whig senator who had brokered the Missouri Compromise thirty years earlier, offering his plan to settle every slavery question at once.",
+   "text": "It being desirable, for the peace, concord, and harmony of the Union of these States, to settle and adjust amicably all existing questions of controversy between them arising out of the institution of slavery upon a fair, equitable and just basis: therefore,\n\n1. Resolved, That California, with suitable boundaries, ought, upon her application to be admitted as one of the States of this Union, without the imposition by Congress of any restriction in respect to the exclusion or introduction of slavery within those boundaries.\n\n2. Resolved, That as slavery does not exist by law, and is not likely to be introduced into any of the territory acquired by the United States from the republic of Mexico, it is inexpedient for Congress to provide by law either for its introduction into, or exclusion from, any part of the said territory; and that appropriate territorial governments ought to be established by Congress in all of the said territory, not assigned as the boundaries of the proposed State of California, without the adoption of any restriction or condition on the subject of slavery."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "March 4, 1845",
-   "title": "Polk's inaugural on Texas and Oregon",
-   "source": "James K. Polk, Inaugural Address, March 4, 1845. Public domain.",
-   "sourcing": "Polk, the newly inaugurated Democratic president, stating his expansionist program in his first address to the nation.",
-   "text": "To enlarge its limits is to extend the dominions of peace over additional territories and increasing millions... Our title to the country of the Oregon is “clear and unquestionable,” and already are our people preparing to perfect that title by occupying it with their wives and children."
+   "date": "March 7, 1850",
+   "title": "Webster speaks for the Union",
+   "source": "Daniel Webster, speech in the Senate, March 7, 1850 (Congressional Globe Appendix — Webster's revised text).",
+   "sourcing": "Webster, the Massachusetts Whig senator, speaking for the compromise at the risk of his standing with antislavery voters at home.",
+   "text": "Mr. President, — I wish to speak to-day, not as a Massachusetts man, nor as a Northern man, but as an American, and a member of the Senate of the United States.\n\n. . .\n\nI speak to-day for the preservation of the Union. “Hear me for my cause.” I speak to-day, out of a solicitous and anxious heart, for the restoration to the country of that quiet and that harmony which make the blessings of this Union so rich and so dear to us all.\n\n. . .\n\nDesirous of immediate connection with the United States, [California's] Senators were appointed and representatives chosen, . . . asking, in behalf of their State, that the state may be admitted into this Union as one of the United States. This constitution, Sir, contains an express prohibition against slavery, or involuntary servitude, in the State of California. . . . This prohibition against slavery, it is said, was inserted with entire unanimity."
   },
   {
    "n": 3,
-   "kind": "map",
-   "date": "1846",
-   "title": "Map of the United States, including Oregon, Texas, and the Californias",
-   "source": "John Haven, map published by Haven & Emmerson, New York, 1846. Public domain.",
-   "sourcing": "A commercial broadside map printed in New York at the outset of the Mexican War, picturing Texas, Oregon, and the Californias inside an American frame, with the boundary the United States claimed.",
-   "figure": "u4/pr25e-test1-q21.jpg"
+   "kind": "text",
+   "date": "March 4, 1850",
+   "title": "Calhoun warns of disunion",
+   "source": "John C. Calhoun, speech on the slavery question, read in the Senate by Senator James M. Mason, March 4, 1850.",
+   "sourcing": "Calhoun, the South Carolina senator and slavery's leading defender, too ill to speak himself; he died on March 31, 1850, before the compromise passed.",
+   "text": "I have, Senators, believed from the first that the agitation of the subject of slavery would, if not prevented by some timely and effective measure, end in disunion.\n\n. . .\n\nTo this question there can be but one answer, — that the immediate cause is the almost universal discontent which pervades all the States composing the Southern section of the Union.\n\n. . .\n\nIt is a great mistake to suppose that disunion can be effected by a single blow. The cords which bind these States together in one common Union are far too numerous and powerful for that. Disunion must be the work of time.\n\n. . .\n\nI return to the question with which I commenced, How can the Union be saved? There is but one way by which it can with any certainty; and that is, by a full and final settlement, on the principle of justice, of all the questions at issue between the two sections."
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1849",
-   "title": "Thoreau refuses the government",
-   "source": "Henry David Thoreau, “Resistance to Civil Government,” published May 1849 in Aesthetic Papers. Public domain.",
-   "sourcing": "Thoreau, a Massachusetts writer, published this essay in 1849 after refusing to pay a tax in protest against slavery and the Mexican War.",
-   "text": "How does it become a man to behave toward the American government to-day? I answer, that he cannot without disgrace be associated with it. I cannot for an instant recognize that political organization as my government which is the slave's government also."
+   "date": "September 18, 1850",
+   "title": "The Fugitive Slave Act",
+   "source": "Fugitive Slave Act, approved September 18, 1850 (Statutes at Large, vol. 9).",
+   "sourcing": "The fourth of the five compromise laws, written to give Southern claimants a federal process for recovering people who had escaped slavery.",
+   "text": "Sec. 6. . . . In no trial or hearing under this act shall the testimony of such alleged fugitive be admitted in evidence; and the certificates in this and the first [fourth] section mentioned, shall be conclusive of the right of the person or persons in whose favor granted, to remove such fugitive to the State or Territory from which he escaped, and shall prevent all molestation of such person or persons by any process issued by any court, judge, magistrate, or other person whomsoever.\n\nSec. 8. . . . in all cases where the proceedings are before a commissioner, he shall be entitled to a fee of ten dollars in full for his services in each case, upon the delivery of the said certificate to the claimant, his agent or attorney; or a fee of five dollars in cases where the proof shall not, in the opinion of such commissioner, warrant such certificate and delivery, inclusive of all services incident to such arrest and examination, to be paid, in either case, by the claimant, his or her agent or attorney . . ."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "December 5, 1848",
-   "title": "Polk confirms the gold in California",
-   "source": "James K. Polk, Fourth Annual Message to Congress, December 5, 1848. Public domain.",
-   "sourcing": "Polk reporting to Congress on the gold discovery in California, using official reports to confirm stories that seemed unbelievable.",
-   "text": "The accounts of the abundance of gold in that territory are of such an extraordinary character as would scarcely command belief were they not corroborated by the authentic reports of officers in the public service, who have visited the mineral district, and derived the facts which they detail from personal observation."
+   "date": "1849",
+   "title": "California's constitution bans slavery",
+   "source": "Constitution of the State of California, Article I, Section 18, adopted 1849.",
+   "sourcing": "The constitution written by California's own convention at Monterey in 1849, as the territory rushed toward statehood.",
+   "text": "Neither slavery, nor involuntary servitude, unless for the punishment of crimes, shall ever be tolerated in this State."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "February 2, 1848",
-   "title": "Treaty of Guadalupe Hidalgo, Article IX",
-   "source": "Treaty of Guadalupe Hidalgo, signed February 2, 1848 (ratified text). Public domain.",
-   "sourcing": "The peace treaty ending the Mexican War, setting the terms on which Mexicans in the ceded lands would become Americans.",
-   "text": "The Mexicans who, in the territories aforesaid, shall not preserve the character of citizens of the Mexican Republic... shall be incorporated into the Union of the United States, and be admitted at the proper time (to be judged of by the Congress of the United States) to the enjoyment of all the rights of citizens of the United States..."
+   "date": "April 24, 1851",
+   "title": "A warning to Black Bostonians",
+   "source": "“Caution!! Colored people of Boston, one & all,” broadside posted in Boston, April 24, 1851 (Library of Congress, Printed Ephemera Collection).",
+   "sourcing": "A street broadside posted by Boston abolitionists after the Fugitive Slave Act, warning Black residents that the city's own police had become slave catchers.",
+   "text": "Caution!! Colored people of Boston, one & all, You are hereby respectfully cautioned and advised, to avoid conversing with the Watchmen and Police Officers of Boston, For since the recent Order of the Mayor & Aldermen, they are empowered to act as Kidnappers and Slave Catchers, And they have already been actually employed in Kidnapping, Catching, and Keeping Slaves. Therefore, if you value your Liberty, and the Welfare of the Fugitives among you, Shun them in every possible manner, as so many Hounds on the track of the most unfortunate of your race. Keep a Sharp Look Out for Kidnappers, and have Top Eye open. April 24, 1851."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "September 27, 1850",
-   "title": "Donation Land Claim Act, Section 4",
-   "source": "Donation Land Claim Act, September 27, 1850, Section 4. Public domain.",
-   "sourcing": "An act of Congress granting free land in Oregon Territory to white settlers, passed in September 1850.",
-   "text": "There shall be, and hereby is, granted to every white settler or occupant of the public lands, American half-breed Indians included, above the age of eighteen years, being a citizen of the United States... the quantity of one-half section, or 320 acres of land, if a single man, and if a married man the quantity of one section, or 640 acres; one-half to himself and the other half to his wife, to be held in her own right."
+   "date": "September 9, 1850",
+   "title": "Texas gives up land and takes ten million dollars",
+   "source": "An Act proposing to the State of Texas the Establishment of her Northern and Western Boundaries, approved September 9, 1850 (Statutes at Large, vol. 9).",
+   "sourcing": "The first of the five compromise laws, settling the boundary between Texas and New Mexico and paying Texas for the land it gave up.",
+   "text": "FIRST. The State of Texas will agree that her boundary on the north shall commence at the point at which the meridian of one hundred degrees west from Greenwich is intersected by the parallel of thirty-six degrees thirty minutes north latitude, and shall run from said point due west to the meridian of one hundred and three degrees west from Greenwich; thence her boundary shall run due south to the thirty-second degree of north latitude; thence on the said parallel of thirty-two degrees of north latitude to the Rio Bravo del Norte, and thence with the channel of said river to the Gulf of Mexico.\n\n. . .\n\nFOURTH. The United States, in consideration of said establishment of boundaries, cession of claim to territory, and relinquishment of claims, will pay to the State of Texas the sum of ten millions of dollars in a stock bearing five per cent. interest, and redeemable at the end of fourteen years, the interest payable half-yearly at the treasury of the United States."
   }
  ],
  "rubric": [
   {
    "points": 1,
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which Manifest Destiny motivated American territorial expansion in 1844–1860, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of motivation does not earn the point.",
-   "skill": "6.A"
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Compromise of 1850 resolved the sectional conflict, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of resolution does not earn the point.",
+   "workedExample": "Between 1848 and 1854 the Compromise of 1850 resolved the sectional conflict only to a limited extent, because it settled California's admission and the Texas boundary in Congress while making slavery a daily federal presence in Northern communities. The settlement bought a brief legislative peace, yet its Fugitive Slave Act guaranteed that ordinary Northerners would confront slavery personally and that the territorial argument would return."
   },
   {
    "points": 1,
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the westward migration of the 1840s, the Texas Revolution, or the Oregon boundary dispute.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
-   "skill": "4.B"
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Mexican-American War, the Wilmot Proviso, or the sectional balance before 1850.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The Mexican-American War added California and the Southwest in 1848, the Wilmot Proviso had already divided Congress by section, and California arrived in 1849 with a free-state constitution while the Senate stood balanced at fifteen free and fifteen slave states. Any settlement therefore had to admit California without tipping the balance openly, which forced compromisers to trade territorial decisions against fugitive-slave enforcement."
   },
   {
    "points": 1,
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the role of Manifest Destiny.",
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
    "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
-   "skill": "6.B"
+   "workedExample": "Document 1, Henry Clay's resolutions admitting California without a slavery restriction and organizing the remaining Mexican cession without one either, supports the claim that compromise worked by postponing territorial choice because Clay proposed silence where Wilmot had demanded a ban. Document 5, California's constitution declaring slavery shall never be tolerated, shows the free-state outcome Clay accommodated. Document 4, the Fugitive Slave Act barring the alleged fugitive's testimony and paying commissioners ten dollars for delivery, shows the price Southerners demanded."
   },
   {
    "points": 1,
+   "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
    "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
-   "skill": "6.B"
+   "workedExample": "The full set shows legislation succeeding where settlement failed. Document 1 offers Clay's package, Document 2, Daniel Webster speaking 'not as a Massachusetts man' but for the Union, supplies Northern support, and Document 5 confirms California's free constitution. Document 7 pays Texas ten million dollars for surrendered boundary claims, settling that dispute, while Document 4 makes certificates conclusive against fugitives and Document 6, a Boston broadside warning Black residents that police act as 'Kidnappers and Slave Catchers,' shows Northern streets rejecting the bargain."
   },
   {
    "points": 1,
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Wilmot Proviso of 1846, the Gadsden Purchase of 1853, or Perry's mission to Japan.",
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Kansas-Nebraska Act of 1854, the personal liberty laws, or Uncle Tom's Cabin.",
    "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
-   "skill": "6.B"
+   "workedExample": "The Kansas-Nebraska Act of 1854 organized Kansas and Nebraska under popular sovereignty and repealed the Missouri Compromise ban on slavery north of 36 degrees 30 minutes. That repeal supports the limited-resolution argument because the territorial question Clay had muted in 1850 returned within four years in a form that destroyed the Whig Party and created the Republican Party, proving the compromise had postponed the conflict rather than settled its principle."
   },
   {
    "points": 1,
+   "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
    "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
-   "skill": "3.B"
+   "workedExample": "Because Daniel Webster delivered Document 2 as a Massachusetts senator risking antislavery voters at home, his plea for 'the preservation of the Union' is useful for proving Unionist motive among Northern compromisers, not Southern satisfaction with the terms. Because Document 6 is a street broadside posted by Boston abolitionists after the Fugitive Slave Act, its warning to shun police proves the act's effect on Black daily life and neighborhood trust, which congressional speeches alone would hide."
   },
   {
    "points": 1,
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of motivation, explaining why expansion had other causes, or showing how the idea was contested.",
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of resolution, explaining why the settlement held in Congress but failed in the streets, or showing how the same compromise pulled in opposite directions.",
    "notEarned": "A second example with no qualification or weighing does not earn the point.",
-   "skill": "6.B"
+   "workedExample": "The compromise worked as legislation and failed as a settlement because the same package that admitted California free in Document 5 put federal slave-catching into Northern neighborhoods through Document 4. Texas accepted payment and a boundary in Document 7, showing bargains over land could hold, while Calhoun's demand in Document 3 for a 'full and final settlement' on Southern terms showed the slavery principle itself remained unsettled, so peace in Congress rested on anger outside it."
   }
  ],
- "modelOutline": "Thesis: Manifest Destiny was the language of American expansion in 1844–1860, but it was a justification more than a cause — it gave a moral frame to gains driven by land hunger, gold, and politics.\nContext: By 1844 Texas was an independent republic, Oregon was disputed with Britain, and migrants were already crossing the continent on the overland trails.\nEvidence: Documents 1–3 show the idea at work — O'Sullivan coining the phrase, Polk claiming Texas and Oregon, and a commercial map picturing a continent-wide nation. Documents 4–7 show its limits — Thoreau refusing the government, gold drawing migrants for profit rather than principle, a treaty absorbing Mexicans, and Congress giving away Oregon land to settlers.\nBeyond the documents: The Wilmot Proviso of 1846 shows the idea splitting the nation over slavery, and the Gadsden Purchase of 1853 shows expansion continuing as a railroad bargain.\nSourcing: O'Sullivan wrote as a Democratic editor defending his party's policy; Thoreau wrote as a dissenter who had gone to jail over the war; the map was a commercial broadside meant to sell.\nComplexity: The idea mattered most as language — it let Americans call conquest destiny, while the land itself was taken by treaty, war, purchase, and settlement.",
+ "modelOutline": "Thesis: The Compromise of 1850 resolved the sectional conflict in Congress but not in the country — it settled the map and the boundary lines, while its Fugitive Slave Act made the slavery question personal for Northerners and guaranteed the argument would return.\nContext: The Mexican-American War added California and the Southwest in 1848, the Wilmot Proviso had already split Congress by section, and California's free-state constitution arrived in 1849 with the Senate balanced fifteen to fifteen.\nEvidence: Documents 1, 2, and 5 show the settlement taking shape — Clay's resolutions, Webster's plea for the Union, and California banning slavery itself. Document 7 shows the boundary bargain working, with Texas paid ten million dollars for land it gave up. Documents 3, 4, and 6 show the settlement failing — Calhoun's demand for a final settlement, the Fugitive Slave Act's one-sided hearings, and a Boston broadside warning Black residents against their own police.\nBeyond the documents: The Kansas-Nebraska Act of 1854 reopened the territorial question the compromise had postponed, and Northern personal liberty laws and Uncle Tom's Cabin spread resistance to the Fugitive Slave Act.\nSourcing: Document 2, Daniel Webster, the Massachusetts Whig senator speaking in March 1850 for 'the preservation of the Union' at risk with antislavery voters at home, proves Unionist motive among Northern compromisers, not Southern satisfaction. Document 6, a Boston abolitionist street broadside of April 1851 warning Black residents to shun police empowered as slave catchers, proves the Fugitive Slave Act's effect on daily life and trust that congressional speeches hide. Together they show a settlement that held in Congress while failing in the country.\nComplexity: The compromise worked as legislation and failed as a settlement — the same law that admitted California free also put federal slave catchers on Northern streets, so the peace it bought in Congress was paid for with anger in the North.",
  "totalPoints": 7
 }

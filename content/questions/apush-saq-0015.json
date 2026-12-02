@@ -1,1 +1,101 @@
-{"difficulty":3,"figures":[],"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 3","section":"Topic 1.4 Columbian Exchange, Spanish Exploration, and Conquest"},{"book":"barrons-2027","chapter":"Chapter 3","section":"Disease and Death"},{"book":"barrons-2027","chapter":"Chapter 3","section":"The Columbian Exchange Transforms the Americas"},{"book":"5steps-2024","chapter":"Chapter 6","section":"Columbus"},{"book":"princeton-25e","chapter":"Chapter 6","section":"The Early Colonial Era: Spain Colonizes the New World"}],"primary_sources":["Nahua account of smallpox, Florentine Codex (16th century), compiled by Bernardino de Sahagun with Nahua scholars"]},"id":"apush-saq-0015","lesson":"apush-u1-l3","parts":[{"modelAnswer":"The account describes the sick lying in their houses, unable to move or stir. So many fell ill at once that the healthy could not bury the dead.","part":"a","points":1,"prompt":"Identify one feature of the epidemic described in the account.","scoring":[{"criterion":"Earns the point for naming one accurate feature from the account, such as the sick unable to move, the unburied dead, or whole neighborhoods falling ill at once.","notEarned":"Naming a feature not in the account, such as Spanish soldiers spreading the disease on purpose, does not earn the point.","points":1}]},{"modelAnswer":"The epidemic emptied towns and broke the systems that fed and defended them. With so many dead or too sick to fight, Spanish forces faced far less resistance than an untouched empire would have offered.","part":"b","points":1,"prompt":"Explain how the epidemic described in the account helped Spanish conquest.","scoring":[{"criterion":"Earns the point for explaining how the epidemic aided conquest, such as by emptying towns, breaking food systems, or leaving too few fighters to resist.","notEarned":"Stating only that many people died, with no link to conquest, does not earn the point.","points":1}]},{"modelAnswer":"The account was compiled by a Spanish friar working with Nahua scholars, so it reaches us through Spanish mediation. A student must therefore check its details against other records before treating any single claim as settled fact.","part":"c","points":1,"prompt":"Explain one limitation of using this account as evidence about the epidemic.","scoring":[{"criterion":"Earns the point for explaining one accurate limitation, such as Spanish mediation, the account's focus on one city, or the lack of numbers in the text.","notEarned":"Stating only that the account is old, with no limitation explained, does not earn the point.","points":1}]}],"pool":"test","reasoning":"causation","saq_slot":2,"skills":["3.B","2.C"],"source":"original; stimulus is a paraphrase of a public-domain primary source","status":"final","stimulus":{"kind":"text","source_note":"Paraphrase of a Nahua account in the Florentine Codex (16th century), public domain; compiled by Bernardino de Sahagun with Nahua scholars.","text":"Paraphrase of a Nahua account of smallpox in Tenochtitlan, recorded in the Florentine Codex, compiled by the Franciscan friar Bernardino de Sahagun with Nahua scholars in the 1500s. The account describes the sick lying in their houses and sleeping places, no longer able to move or stir, while the healthy could not bury the dead fast enough. Whole neighborhoods fell ill at once."},"themes":["GEO","SOC"],"topics":["1.4"],"totalPoints":3,"type":"saq","unit":1}
+{
+ "difficulty": 3,
+ "figures": [],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "Topic 1.4 Columbian Exchange, Spanish Exploration, and Conquest"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "The Economic Impact of Conquest"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "Silver and the Encomienda System"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 6",
+    "section": "Columbus"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "The Early Colonial Era: Spain Colonizes the New World"
+   }
+  ],
+  "primary_sources": []
+ },
+ "id": "apush-saq-0015",
+ "lesson": "apush-u1-l3",
+ "parts": [
+  {
+   "modelAnswer": "Spain used Potosi silver to pay for its armies in Europe. The silver funded the wars Spain fought to hold its empire and to match its rivals.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one way Potosi silver was used by Spain.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for naming one accurate use, such as paying for armies and wars, buying Asian goods, or funding the state.",
+     "notEarned": "Naming a use the passage does not support, such as giving silver away as gifts, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "Spanish silver crossed the Pacific to buy Asian spices, silks, and porcelain. The metal mined in the Andes became the currency of trade between the Americas, Europe, and Asia.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain how Potosi silver connected the Americas to Asia.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining the silver link, such as silver buying Asian goods or silver moving through world trade networks.",
+     "notEarned": "Stating only that silver was valuable, with no connection explained, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "The mines ran on the mit'a draft, which forced Indigenous workers to labor in Potosi. Without that drafted labor, the silver could not have been mined at the scale Spain demanded.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way the silver economy depended on Indigenous labor.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining the labor link, such as the mit'a draft supplying mine workers or forced Indigenous labor making the output possible.",
+     "notEarned": "Stating only that Indigenous people worked in the mines, with no link to the silver economy, does not earn the point.",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 1,
+ "skills": [
+  "1.B",
+  "5.A"
+ ],
+ "source": "original; stimulus is an original secondary passage written for this question",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Potosí silver and the world economy",
+  "text": "Silver from Potosi, the great mine opened in 1545, flowed into Spanish treasuries and then into trade around the world. Spanish silver bought Asian spices, silks, and porcelain, and it paid for the armies Spain kept in Europe. The same silver that enriched the crown was mined by Indigenous laborers working under the mit'a draft, a forced labor system the Spanish took over from the Inca."
+ },
+ "themes": [
+  "WXT",
+  "PCE"
+ ],
+ "topics": [
+  "1.4"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 1
+}

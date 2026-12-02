@@ -3,9 +3,9 @@
  "type": "leq",
  "unit": 5,
  "topics": [
-  "5.5"
+  "5.8"
  ],
- "lesson": "apush-u5-l3",
+ "lesson": "apush-u5-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,8 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "WXT",
-  "PCE"
+  "PCE",
+  "WOR"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -23,39 +23,40 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.5 Sectional Conflict: Regional Differences"
+    "section": "Topic 5.8 Military Conflict in the Civil War"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 15",
+    "section": "Union Divided: The Civil War (1861–1865)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 9",
     "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
-  ],
-  "primary_sources": []
+  ]
  },
+ "source": "original; prompt written for this question",
  "stimulus": {
   "kind": "none",
   "source_note": "No stimulus; LEQ prompt only."
  },
  "stimulus_set": null,
- "source": "original; prompt written for this question",
- "prompt": "From the mills of Lowell to the crowded ports of New York and Boston, the North changed rapidly in the decades before the Civil War, while the South’s cotton economy bound it ever tighter to slavery. Those two different economies pulled the sections apart.\n\nEvaluate the extent to which the growth of industry and immigration in the North changed the sectional conflict over slavery in the United States in the period 1844–1860.\n\nYour argument must be supported by specific evidence from the period 1844–1860.",
+ "prompt": "The Civil War began in 1861 as a war to preserve the Union. By 1865 it had become a war that ended slavery and vastly expanded the power of the federal government.\n\nEvaluate the extent to which Union military victory in the Civil War caused the expansion of federal power in the period 1861–1877.\n\nYour argument must address causation, and must be supported by specific evidence from the period 1861–1877.",
+ "totalPoints": 6,
+ "modelOutline": "Thesis: Union military victory caused the expansion of federal power to a great extent, because winning the war required the federal government to raise armies, print money, and free enslaved people, and the victory then let Washington impose new terms on the defeated South, though the expansion was checked after 1877 when federal troops left the South and the old order returned in new forms.\nEvidence bucket 1 — the war itself: Lincoln’s suspension of habeas corpus, the draft of 1863, greenbacks and the National Banks Acts, and the Emancipation Proclamation as a war measure.\nEvidence bucket 2 — victory’s settlement: the Thirteenth, Fourteenth, and Fifteenth Amendments, the Freedmen’s Bureau, and the Reconstruction Acts with federal troops in the South.\nEvidence bucket 3 — the limits: the Supreme Court’s narrowing of the amendments, the Compromise of 1877, and the return of home rule in the South.\nComplexity: the same victory that expanded federal power also showed its limits, since the government that could win a war could not hold the South’s consent once its armies left.",
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or difference, with a clear line of reasoning.",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which Union military victory caused the expansion of federal power, with a clear line of reasoning.",
    "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the market revolution, the Mexican-American War and the new territories, or the Compromise of 1850.",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the secession crisis, the war’s outbreak, or the antebellum limits on federal power.",
    "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
   },
   {
@@ -73,8 +74,8 @@
   {
    "points": 1,
    "skill": "6.C",
-   "criterion": "Analysis and reasoning (causation): earns the point for explaining how the evidence shows the change or difference claimed, linking examples to the thesis.",
-   "notEarned": "Listing examples with no explanation of how they show change or difference does not earn the point."
+   "criterion": "Analysis and reasoning (causation): earns the point for explaining how the evidence shows the causation claimed, linking examples to the thesis.",
+   "notEarned": "Listing examples with no explanation of how they show causation does not earn the point."
   },
   {
    "points": 1,
@@ -82,7 +83,5 @@
    "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by region or by group, or weighing change against continuity.",
    "notEarned": "A second example with no qualification or weighing does not earn the point."
   }
- ],
- "modelOutline": "Thesis: Industry and immigration changed the sectional conflict to a great extent, because they gave the North the people, the wealth, and the free-labor creed to fight slavery’s expansion, turning a political argument into a clash of two ways of life.\nChange: the North’s factories, railroads, and cities grew on immigrant labor — about 4.3 million arrivals in the 1840s and 1850s — and by 1860 the free states counted about 19 million people and 22,000 railroad miles against the slave states’ 12 million and 9,000.\nChange: the free-labor ideal gave Northerners a reason to fight expansion, and abolitionists like Garrison and Douglass, and Stowe’s Uncle Tom’s Cabin, turned that economic fear into a moral case.\nChange: immigration’s backlash, the Know-Nothing movement, showed the North changing in ways that frightened even Northerners, and its voters later fed the new Republican Party.\nContinuity: the sections still traded — Southern cotton fed Northern mills — and most Northerners in 1850 were not abolitionists.\nComplexity: industry and immigration changed the conflict’s balance of power more than its subject, since the fight was still about slavery; what changed was that the North could now afford to fight it.",
- "totalPoints": 6
+ ]
 }

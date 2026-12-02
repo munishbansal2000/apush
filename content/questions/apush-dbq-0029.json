@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.9"
+  "4.12"
  ],
- "lesson": "apush-u4-l4",
+ "lesson": "apush-u4-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,8 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "ARC",
-  "NAT"
+  "SOC",
+  "ARC"
  ],
  "reasoning": "continuity-change",
  "grounding": {
@@ -23,150 +23,156 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.9 The Development of an American Culture, A. The Emergence of a National Culture"
+    "section": "Topic 4.12 African Americans in the Early Republic, A. Slave Rebellions"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.9 The Development of an American Culture, B. European Romanticism and American Culture"
+    "section": "Topic 4.12 African Americans in the Early Republic, B. The Cultures of African-American Communities"
    },
    {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.10 The Second Great Awakening, Transcendentalism"
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "An Age of Reform"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 8",
-    "section": "Religious and Social Movements"
+    "section": "The Abolition Movement"
    }
   ],
   "primary_sources": [
-   "Noah Webster, An American Dictionary of the English Language, 1828",
-   "Washington Irving, \"Rip Van Winkle,\" 1819",
-   "James Fenimore Cooper, The Last of the Mohicans, 1826",
-   "Ralph Waldo Emerson, \"The American Scholar,\" 1837",
-   "Ralph Waldo Emerson, \"Self-Reliance,\" 1841",
-   "Margaret Fuller, Woman in the Nineteenth Century, 1845"
+   "David Walker, Appeal to the Coloured Citizens of the World, 1829",
+   "Nat Turner, The Confessions of Nat Turner, 1831",
+   "Freedom's Journal, “To Our Patrons,” March 16, 1827",
+   "Henry Highland Garnet, “An Address to the Slaves of the United States,” 1843",
+   "Frederick Douglass, Narrative of the Life of Frederick Douglass, 1845",
+   "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave, 1845"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1819-1845. See documents."
+  "source_note": "Seven documents, 1800-1845. See documents."
  },
  "stimulus_set": null,
  "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which a distinct American culture developed in the period 1800-1848.",
+ "prompt": "Evaluate the extent to which African Americans shaped the struggle against slavery in the United States in the period 1800–1848.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1828",
-   "title": "Webster's American dictionary",
-   "source": "Paraphrase of Noah Webster, An American Dictionary of the English Language, 1828. Public domain.",
-   "sourcing": "A dictionary maker states his purpose: American words spelled the American way.",
-   "text": "Webster published a dictionary of American English, giving American words American spellings: color for colour, center for centre, defense for defence. He meant the book to belong to the United States, not to Britain, and to teach American children to spell as Americans."
+   "date": "1800",
+   "title": "Gabriel’s rising",
+   "source": "Account of Gabriel's planned rebellion, Richmond, Virginia, 1800.",
+   "sourcing": "An account of a planned rising by an enslaved Richmond blacksmith, written long after the event.",
+   "text": "In 1800, Gabriel, an enslaved blacksmith in Richmond, Virginia, planned a rising with as many as a thousand men, hoping to win freedom and a republican government. A heavy rainstorm delayed the march, two enslaved men warned their owners, and the militia stopped the rising before it began. Gabriel and 25 others were hanged."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1819",
-   "title": "Rip Van Winkle wakes up",
-   "source": "Paraphrase of Washington Irving, \"Rip Van Winkle,\" 1819. Public domain.",
-   "sourcing": "A popular story writer sets a fantasy in an American village after the Revolution.",
-   "text": "A Dutch settler in the Catskill Mountains falls asleep for twenty years and wakes to a changed village: the portrait of King George III has become one of George Washington, and his neighbors argue about the new republic. The tale mixes humor, fantasy, and a fond look at a simpler past."
+   "date": "1816",
+   "title": "A church of their own",
+   "source": "Account of the founding of the African Methodist Episcopal Church, 1816.",
+   "sourcing": "An account of free Black Philadelphians founding their own denomination.",
+   "text": "In 1816, Richard Allen and other Black Methodist ministers in Philadelphia formed the African Methodist Episcopal Church, the first independent Black denomination in the United States. Allen, who had bought his own freedom from slavery, became its first bishop. Black Methodists had left white-led churches after Black worshippers were pulled from their knees at prayer."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1826",
-   "title": "Cooper's frontier novels",
-   "source": "Paraphrase of James Fenimore Cooper, The Last of the Mohicans, 1826. Public domain.",
-   "sourcing": "A novelist describes his own frontier stories, which sold widely at home and abroad.",
-   "text": "Cooper's Leatherstocking Tales follow the frontiersman Natty Bumppo through the forests of New York during the wars of the 1700s. The novels mixed adventure with descriptions of the wilderness and sold widely in the United States and in Europe."
+   "date": "1827",
+   "title": "Pleading their own cause",
+   "source": "Freedom's Journal, first issue, March 16, 1827.",
+   "sourcing": "The first issue of the first Black-owned newspaper, written by its own editors to their readers.",
+   "text": "\"We wish to plead our own cause. Too long have others spoken for us. Too long has the publick been deceived by misrepresentations, in things which concern us dearly.\""
   },
   {
    "n": 4,
-   "kind": "image",
-   "date": "1836",
-   "title": "Cole paints The Oxbow",
-   "source": "Thomas Cole, The Oxbow (View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm), 1836 (Metropolitan Museum of Art). Public domain.",
-   "sourcing": "A landscape painter shows the American wilderness meeting settled farmland.",
-   "text": "The painting looks down from a storm-darkened hillside. On the left, a gnarled tree leans over wild forest under black clouds. On the right, the Connecticut River bends through sunny, cleared farmland. A tiny figure with an easel stands on the rocks at lower right.",
-   "figure": "u4/original-misc-us-culture-13.jpg"
+   "kind": "text",
+   "date": "1829",
+   "title": "Walker’s Appeal",
+   "source": "David Walker, Appeal to the Coloured Citizens of the World (Boston, September 28, 1829).",
+   "sourcing": "A free Black Bostonian writing to his fellow Black Americans, urging them to stay and resist.",
+   "text": "\"Let no man of us budge one step, and let slave-holders come to beat us from our country. America is more our country, than it is the whites—we have enriched it with our blood and tears.\""
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1837",
-   "title": "Emerson's American Scholar",
-   "source": "Ralph Waldo Emerson, \"The American Scholar,\" address at Cambridge, Massachusetts, August 31, 1837. Public domain.",
-   "sourcing": "A lecturer tells Harvard's Phi Beta Kappa Society that American learning must stand on its own.",
-   "text": "\"Our day of dependence, our long apprenticeship to the learning of other lands, draws to a close. The millions that around us are rushing into life cannot always be fed on the sere remains of foreign harvests. Events, actions arise, that must be sung, that will sing themselves.\""
+   "date": "1831",
+   "title": "Turner’s vision",
+   "source": "Nat Turner, speaking to Thomas R. Gray, The Confessions of Nat Turner (Baltimore, 1831).",
+   "sourcing": "Turner’s words as recorded by the white lawyer who questioned him in jail; Gray shaped the published text.",
+   "text": "\"And about this time I had a vision—and I saw white spirits and black spirits engaged in battle, and the sun was darkened—the thunder rolled in the heavens, and blood flowed in streams—and I heard a voice saying, “Such is your luck, such you are called to see, and let it come rough or smooth, you must surely bear it.”\""
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1841",
-   "title": "Emerson on self-reliance",
-   "source": "Ralph Waldo Emerson, \"Self-Reliance,\" Essays: First Series, 1841. Public domain.",
-   "sourcing": "An essayist tells readers to trust their own judgment over custom and conformity.",
-   "text": "\"Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events.\""
+   "date": "1843",
+   "title": "Garnet’s call",
+   "source": "Henry Highland Garnet, “An Address to the Slaves of the United States,” National Negro Convention, Buffalo, New York, August 1843.",
+   "sourcing": "A Black minister addressing enslaved people through a convention that refused to endorse his call.",
+   "text": "\"Brethren, arise, arise! Strike for your lives and liberties. Now is the day and the hour. . . . Rather die freemen than live to be slaves. Remember that you are FOUR MILLIONS!\""
   },
   {
    "n": 7,
    "kind": "text",
    "date": "1845",
-   "title": "Fuller on women",
-   "source": "Paraphrase of Margaret Fuller, Woman in the Nineteenth Century, 1845. Public domain.",
-   "sourcing": "A writer in Emerson's circle extends the idea of self-trust to women.",
-   "text": "Fuller argued that women, like men, should be free to develop their minds and characters. She wrote as a member of the transcendentalist circle in Concord, and her book fed the generation that met for women's rights at Seneca Falls in 1848."
+   "title": "A slave made a man",
+   "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845), Chapter X.",
+   "sourcing": "Douglass tells how he fought back against the slave-breaker Edward Covey.",
+   "text": "In 1845, Frederick Douglass published his Narrative, telling how he fought the slave-breaker Edward Covey in August 1833: \"You have seen how a man was made a slave; you shall see how a slave was made a man.\""
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which a distinct American culture developed, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which African Americans shaped the struggle against slavery, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of Black shaping does not earn the point.",
+   "workedExample": "Between 1800 and 1848 African Americans shaped the struggle against slavery to a great extent by leading it through rebellion, church-building, publishing, and oratory from inside slavery and from free Black communities. They set the movement's moral terms and forced white Americans to respond, although violent repression and tighter slave codes prevented them from ending slavery in this period."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as national pride after the War of 1812, the market revolution, or the expansion of white male democracy.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the growth of slavery with the cotton market, the Second Great Awakening, or the rise of white abolitionism.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The cotton market drove slavery's rapid expansion into the Southwest, increasing both the number of enslaved people and white determination to protect the system, while the Second Great Awakening supplied a language of sin and redemption. Black activists used that religious language and built independent institutions because white churches and parties largely excluded them, which is why Black leadership took distinctive forms."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Gabriel's planned rising of as many as a thousand men in Richmond in 1800, supports the claim that enslaved people initiated resistance because Gabriel sought freedom and republican government, not merely escape. Document 2, Richard Allen's founding of the African Methodist Episcopal Church in 1816 after Black worshippers were pulled from their knees, shows institution-building as protest. Document 3, Freedom's Journal vowing to 'plead our own cause,' shows Black editors claiming public speech for themselves."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Across the set, Black action spans conspiracy, print, and open defiance. Document 1 shows Gabriel organizing, Document 4 shows Walker insisting 'America is more our country' than whites', and Document 6 shows Henry Highland Garnet urging the enslaved to 'strike for your lives and liberties.' Document 2 builds an independent church, Document 3 founds a Black newspaper, and Document 7 shows Douglass fighting the slave-breaker Edward Covey and publishing his Narrative, so shaping meant acting as well as arguing."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Hudson River School, Thoreau's Walden, Hawthorne and Melville, or the Lowell Offering.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the 1830 National Negro Convention, Maria Stewart’s lectures, or the domestic slave trade.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The first National Negro Convention met in Philadelphia in 1830, bringing free Black delegates together to debate colonization, education, and abolition strategy and to assert a collective political voice. That meeting supports the shaping argument because Black leaders organized nationally on their own terms, rejecting white colonization schemes and coordinating resistance a decade before white abolitionism fully adopted immediatism."
   },
   {
    "points": 1,
    "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document’s author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Document 5 preserves Nat Turner's vision through Thomas R. Gray, the white lawyer who questioned Turner in jail and shaped the published Confessions, Turner's account of battling spirits is useful for his religious motives but limited by his captor's mediation. Because Document 3 was written by Freedom's Journal's Black editors to their own readers, its promise to plead their own cause proves an independent Black public voice rather than white abolitionists speaking for Black Americans."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where American culture became distinct and where it still borrowed from Europe, or who the new culture included and left out.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where Black action changed the struggle and where slavery’s power limited it, or who acted and who was left out.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Black shaping is clearest when action and repression are read together, because the harshest white answers prove how seriously Black initiative was feared. Gabriel's rising in Document 1 and Turner's rebellion behind Document 5 ended in hangings and tighter laws, and Garnet's own convention refused to endorse his call in Document 6, yet Allen's church, the Black press, and Douglass's Narrative endured as institutions that kept the struggle alive."
   }
  ],
- "modelOutline": "Thesis: A distinct American culture developed to a great extent between 1800 and 1848, as writers, painters, and thinkers gave American subjects an American voice, yet it stayed rooted in European forms and spoke mostly for white, educated men.\nContext: The War of 1812 stirred national pride, the market revolution remade daily life, and white male democracy expanded, all pushing Americans to ask what was American about them.\nGrouping: Documents 1, 2, and 3 show the new culture in language and story: Webster's American spellings, Irving's American village tale, and Cooper's frontier novels selling abroad. Documents 4, 5, and 6 show it in paint and philosophy: Cole's wilderness landscape, Emerson's call for intellectual independence, and his doctrine of self-trust. Document 7 extends it: Fuller carries self-trust to women.\nBeyond the documents: The Hudson River School painted wilderness where Europe had ruins, Thoreau lived the philosophy at Walden Pond, and Hawthorne and Melville made the Puritan past into American novels.\nComplexity: The culture was distinct in subject and voice but European in form — romanticism itself was imported — and its audience was narrow: enslaved people, immigrants, and most women stood outside the circle it celebrated.",
+ "modelOutline": "Thesis: African Americans shaped the struggle against slavery to a great extent between 1800 and 1848, leading it from inside slavery and from free Black communities, yet they did not end slavery, and their struggle met violent answers at every turn.\nContext: The cotton market drove the dramatic growth of slavery, while the Second Great Awakening and white abolitionism gave the struggle new language.\nEvidence for shaping: Gabriel and Turner rose against slavery; Allen built a church of his own; Russwurm and Cornish founded a Black press; Walker called Black Americans to resist at home; Garnet called the enslaved to rise; Douglass fought the slave-breaker Covey and told his own story in print.\nEvidence for limits: Gabriel’s rising was stopped and Turner’s put down, both ending in hangings; Southern states tightened their laws; Garnet’s own convention refused his call.\nSourcing: Document 5 is Nat Turner's Confessions of 1831, Turner's words recorded by Thomas R. Gray, the white lawyer who questioned him in jail and shaped the text, so it proves his religious motives only filtered through his captor. Document 3 is Freedom's Journal's first issue in 1827, written by its Black editors to plead their own cause, so it proves an independent Black public voice, not white abolitionists speaking for Black Americans. Together they show Black agency in print, and mediation surrounding an enslaved rebel's voice.\nComplexity: Black Americans shaped the struggle by acting as well as by arguing, and the harshest answers to their actions prove how much those actions were feared.",
  "totalPoints": 7
 }

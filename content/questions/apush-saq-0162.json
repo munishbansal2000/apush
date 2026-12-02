@@ -1,93 +1,89 @@
 {
- "id": "apush-saq-0162",
- "type": "saq",
- "unit": 5,
- "topics": [
-  "5.10"
- ],
- "lesson": "apush-u5-l5",
- "status": "final",
- "pool": "practice",
  "difficulty": 3,
- "skills": [
-  "5.A",
-  "2.A"
- ],
- "themes": [
-  "PCE",
-  "SOC"
- ],
- "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.10 Reconstruction"
+    "chapter": "Chapter 8",
+    "section": "Corporations Look Abroad"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 16",
-    "section": "Era of Reconstruction (1865–1877)"
+    "chapter": "Chapter 18",
+    "section": "Big Business"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
+    "chapter": "Chapter 10",
+    "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
    }
-  ],
-  "primary_sources": [
-   "Fourteenth Amendment to the Constitution, Section 1 (ratified 1868)"
   ]
  },
- "source": "original; stimulus as noted in stimulus.source_note",
- "saq_slot": 2,
- "stimulus": {
-  "kind": "text",
-  "text": "“Section 1. All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.”\n\n—Fourteenth Amendment, Section 1, ratified 1868",
-  "source_note": "Fourteenth Amendment, Section 1, ratified 1868. Public domain. Wording verified against the Constitution Annotated (Congress.gov)."
- },
- "stimulus_set": null,
- "totalPoints": 3,
+ "id": "apush-saq-0162",
+ "lesson": "apush-u6-l3",
  "parts": [
   {
+   "modelAnswer": "American exports grew sharply between 1870 and 1900, rising from about $400 million to about $1,400 million. Exports more than tripled across the thirty years shown.",
    "part": "a",
    "points": 1,
-   "prompt": "Briefly explain ONE way the federal government attempted to assist African Americans in the South during Reconstruction.",
-   "modelAnswer": "One way was the Freedmen’s Bureau, created by Congress in 1865 to provide food, schools, and labor contracts for formerly enslaved people. The Bureau also ran courts where freedpeople could bring complaints against employers. It gave freed families a federal ally in a South that was writing Black Codes against them.",
+   "prompt": "Identify the trend shown in the table.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one federal effort to assist African Americans, such as the Freedmen’s Bureau, with what it did.",
-     "notEarned": "Naming a federal effort with no explanation of its work does not earn the point."
+     "criterion": "Earns the point for identifying the trend, such as exports more than tripling from 1870 to 1900.",
+     "notEarned": "Naming one year’s figure without stating the trend does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Mass production in factories and on farms created more goods than Americans at home could buy, leaving a surplus to sell abroad. Businessmen therefore sought foreign buyers for goods their home market could not absorb.",
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain a SECOND example of a way the federal government attempted to assist African Americans during Reconstruction.",
-   "modelAnswer": "A second way was the Fourteenth Amendment, ratified in 1868, which made freedpeople citizens and guaranteed them equal protection of the laws. The amendment gave the federal government a constitutional weapon against Southern discrimination. Congress then used the Reconstruction Acts to require Black suffrage before a Southern state could return.",
+   "prompt": "Briefly explain one reason American exports grew in this period.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining a second, different federal effort, such as the Fourteenth Amendment or the Reconstruction Acts.",
-     "notEarned": "Repeating the answer to part (a), or naming an effort with no explanation, does not earn the point."
+     "criterion": "Earns the point for explaining one reason for export growth, such as surplus production or the search for foreign markets.",
+     "notEarned": "Restating the trend without explaining why exports grew does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Selling abroad let firms keep their factories running when home demand fell, as after the Panic of 1893, when businessmen looked harder for foreign markets. It also pushed firms like Standard Oil to open branches in other countries, making American business international.",
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE way white Southerners resisted the federal government’s attempts to assist African Americans during Reconstruction.",
-   "modelAnswer": "White Southerners resisted through the Black Codes of 1865 and 1866, which restricted Black movement and labor and barred freedpeople from renting farmland. They also used terror groups like the Ku Klux Klan, founded in 1866, to murder Black and white Republicans and keep Black men from voting. Both the laws and the violence aimed to keep freedpeople subordinate despite federal help.",
+   "prompt": "Briefly explain one way the growth of foreign trade affected American businesses.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one form of white Southern resistance, such as the Black Codes or Klan violence.",
-     "notEarned": "Saying Southerners resisted, with no specific example, does not earn the point."
+     "criterion": "Earns the point for explaining one effect on American businesses, such as keeping factories running in hard times or opening foreign branches.",
+     "notEarned": "Naming foreign trade without explaining its effect on businesses does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 3,
+ "skills": [
+  "2.A",
+  "5.A"
+ ],
+ "source": "original; stimulus written for this question from the grounding books",
+ "status": "final",
+ "stimulus": {
+  "kind": "table",
+  "source_note": "The value of American exports, 1870–1900.",
+  "text": "| Year | Value of American exports |\n| 1870 | About $400 million |\n| 1880 | About $850 million |\n| 1900 | About $1,400 million |"
+ },
+ "stimulus_set": null,
+ "themes": [
+  "WXT"
+ ],
+ "topics": [
+  "6.6"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 6
 }

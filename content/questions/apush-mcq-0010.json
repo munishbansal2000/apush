@@ -21,7 +21,7 @@
  "stimulus": {
   "kind": "mixed",
   "text": "The map shows the four voyages of Christopher Columbus, 1492 to 1504. | Voyage | Years | Main landfalls | | First | 1492 to 1493 | Bahamas, Cuba, Hispaniola | | Second | 1493 to 1496 | Lesser Antilles, Puerto Rico, Jamaica, Hispaniola | | Third | 1498 to 1500 | Trinidad and the South American mainland near Venezuela | | Fourth | 1502 to 1504 | Coast of Central America, from Honduras to Panama |",
-  "source_note": "Map by Albert Bushnell Hart, 1906, public domain; voyage dates verified against standard accounts."
+  "source_note": "Albert Bushnell Hart, map of the four voyages of Christopher Columbus, 1492–1504, 1906."
  },
  "source": "original; stimulus map from the shared pool, Hart 1906, public domain; voyage dates verified against standard accounts",
  "grounding": {
@@ -47,7 +47,7 @@
   {
    "key": "A",
    "text": "The first voyage, 1492 to 1493",
-   "misconception": "Confuses the first Caribbean landfall with a mainland landfall; the first voyage reached islands."
+   "misconception": "Confuses a first Caribbean landfall with reaching the mainland."
   },
   {
    "key": "B",
@@ -61,7 +61,7 @@
   {
    "key": "D",
    "text": "The fourth voyage, 1502 to 1504",
-   "misconception": "Names the voyage that sailed the Central American coast, four years after the mainland was first reached."
+   "misconception": "Picks the later coastal voyage over the earlier mainland landfall."
   }
  ],
  "answerKey": "C",

@@ -1,95 +1,91 @@
 {
  "id": "apush-saq-0253",
  "type": "saq",
- "unit": 8,
- "topics": [
-  "8.9"
- ],
- "lesson": "apush-u8-l3",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 9,
+ "topics": [
+  "9.3"
+ ],
  "skills": [
-  "1.B",
-  "3.A"
+  "2.B",
+  "3.B"
  ],
  "themes": [
-  "PCE",
-  "SOC"
+  "WXT",
+  "WOR"
  ],
  "reasoning": "causation",
+ "difficulty": 3,
+ "status": "final",
+ "lesson": "apush-u9-l2",
+ "source": "original; stimulus from the shared image pool or paraphrased from the grounding books",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.9 The Great Society"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "The Great Society"
+    "chapter": "Chapter 11",
+    "section": "A. Soviet-American Relations from Détente to Confrontation"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 27",
-    "section": "The Liberal Hour of the 1960s"
+    "chapter": "Chapter 28",
+    "section": "Decline and Rebirth (1968-1988)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "Lyndon Johnson's Social Agenda"
+    "chapter": "Chapter 13",
+    "section": "Foreign Policy Under Reagan"
    }
-  ]
+  ],
+  "primary_sources": []
  },
- "source": "original; stimulus is an original secondary passage written for this question, facts from the grounding books",
- "saq_slot": 1,
- "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
-  "text": "The laws passed in 1965 and 1966 were the most sweeping change to the federal government since the New Deal. Medicare and Medicaid gave health coverage to older Americans and to the poor. Federal aid reached schools in poor areas, and Head Start prepared disadvantaged preschool children for school. The poverty rate fell from 19.0 percent in 1964 to 12.1 percent in 1969. Yet poverty did not end, and critics said the programs cost too much and made people dependent on government."
+  "source_note": "After President Ronald Reagan's address to the British Parliament, June 8, 1982.",
+  "text": "Reagan predicted that the advance of freedom and democracy would leave Marxism-Leninism behind, as a system that could not survive the longing of ordinary people for liberty. He called on the democracies to stand firm and to have faith that free societies would outlast the Soviet system."
  },
  "stimulus_set": null,
+ "saq_slot": 2,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one Great Society program described in the passage.",
-   "modelAnswer": "Medicare gave health insurance to Americans 65 and older, so it is one Great Society program in the passage. It was signed into law in 1965 alongside Medicaid.",
+   "prompt": "Briefly describe Reagan's view of communism's future, as shown in the passage.",
+   "modelAnswer": "Reagan believed communism was doomed because it denied people the freedom they naturally wanted. He expected free societies to outlast the Soviet system as democracy advanced around the world.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one program from the passage, such as Medicare, Medicaid, federal aid to schools in poor areas, or Head Start.",
-     "notEarned": "Naming a program that is not in the passage, such as the Peace Corps, does not earn the point."
+     "criterion": "Earns the point for describing Reagan's view that communism would fail because it denied freedom, and that free societies would outlast it.",
+     "notEarned": "Quoting the passage with no description, or describing a different view, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason the Great Society programs were able to pass in 1964 and 1965.",
-   "modelAnswer": "Johnson won the 1964 election with 61.1 percent of the popular vote, which gave him large Democratic majorities in Congress. Those majorities let him move bills that had stalled for years, including Medicare.",
+   "prompt": "Briefly explain ONE reason Reagan spoke this way in 1982.",
+   "modelAnswer": "In 1982 Reagan was in the confrontational phase of his presidency, rebuilding American military strength after the Soviet invasion of Afghanistan. He used moral language to rally the West behind a hard line against Moscow.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason the programs passed, such as Johnson's 1964 landslide and large Democratic majorities, Johnson's skill as a legislator, or the sympathy after Kennedy's assassination.",
-     "notEarned": "Restating that the laws passed, without a reason they passed, does not earn the point."
+     "criterion": "Earns the point for explaining one reason, such as the post-Afghanistan confrontation, the military buildup, or the need to rally Western opinion behind a hard line.",
+     "notEarned": "Naming a reason with no explanation, or describing the speech's later effects, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one limit of the Great Society shown in the passage.",
-   "modelAnswer": "The poverty rate fell from 19.0 percent to 12.1 percent, but poverty did not end, so the goal of ending poverty was not met. The programs reduced poverty without eliminating it.",
+   "prompt": "Briefly explain ONE way later events bore out Reagan's prediction.",
+   "modelAnswer": "In 1989 Communist governments fell across Eastern Europe as ordinary people took to the streets, and the Soviet Union dissolved in 1991. The system Reagan had predicted would fail did collapse within a decade of his speech.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limit from the passage, such as poverty not ending, the high cost of the programs, or the criticism that they made people dependent on government.",
-     "notEarned": "Saying only that the Great Society was a failure, without a limit from the passage, does not earn the point."
+     "criterion": "Earns the point for explaining one later event that matched the prediction, such as the 1989 revolutions, the fall of the Berlin Wall, or the Soviet dissolution in 1991.",
+     "notEarned": "Naming an event with no link to the prediction does not earn the point."
     }
    ]
   }
- ]
+ ],
+ "totalPoints": 3
 }

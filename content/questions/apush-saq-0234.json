@@ -1,92 +1,93 @@
 {
-  "id": "apush-saq-0234",
-  "type": "saq",
-  "unit": 7,
-  "topics": [
-    "7.15"
+ "id": "apush-saq-0234",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.12"
+ ],
+ "lesson": "apush-u8-l4",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "2.A",
+  "3.B"
+ ],
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.12 Youth Culture of the 1960s"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Expansion of Rights Movements"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "The New Left, Feminism, and the Counterculture"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "1.B",
-    "2.A"
-  ],
-  "themes": [
-    "PCE"
-  ],
-  "reasoning": "comparison",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.4 The Progressives"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 20",
-        "section": "Progressive Era (1895-1914)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "Progressive Era and WWI (1900-1920)"
-      }
-    ],
-    "primary_sources": [
-      "President Theodore Roosevelt, \"The New Nationalism,\" Osawatomie, Kansas, August 31, 1910"
-    ]
-  },
-  "stimulus": {
-    "kind": "text",
-    "text": "President Theodore Roosevelt, \"The New Nationalism,\" Osawatomie, Kansas, August 31, 1910: \"The New Nationalism regards the executive power as the steward of the public welfare. It demands of the judiciary that it shall be interested primarily in human welfare rather than in property, just as it demands that the representative body shall represent all the people rather than any one class or section of the people.\"",
-    "source_note": "Verbatim quotation from President Theodore Roosevelt, \"The New Nationalism,\" Osawatomie, Kansas, August 31, 1910 (public domain, pre-1930)."
-  },
-  "stimulus_set": null,
-  "source": "original; stimulus is a verbatim public-domain quotation from Theodore Roosevelt, 1910",
-  "saq_slot": 2,
-  "totalPoints": 3,
-  "parts": [
-    {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify the claim Roosevelt makes about the executive power.",
-      "modelAnswer": "Roosevelt claims the president should act as the steward of the public welfare, using executive power for the good of all the people. The president's job is to serve human welfare, not any one class or section.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Names the claim: the executive power is the steward of the public welfare.",
-          "notEarned": "Naming a fact about Roosevelt with no claim about the executive power."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain ONE way the New Deal went further than Roosevelt's New Nationalism.",
-      "modelAnswer": "The New Deal went further by having the federal government provide direct relief, jobs, and income security, such as the Works Progress Administration and Social Security, rather than mainly regulating business. Roosevelt's New Nationalism asked government to referee the economy, while Franklin Roosevelt's New Deal asked it to rescue and support people directly.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a way the New Deal went further, such as direct relief, jobs programs, or Social Security.",
-          "notEarned": "Naming a New Deal program with no comparison to Roosevelt's New Nationalism."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain ONE continuity between Roosevelt's New Nationalism and the New Deal.",
-      "modelAnswer": "Both trusted an active federal government to solve national problems that states and markets could not solve alone. Both used presidential leadership and federal power to protect ordinary people against concentrated economic power.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a continuity, such as trusting an active federal government or using presidential leadership to protect ordinary people.",
-          "notEarned": "Naming a feature of one movement with no link to the other movement."
-        }
-      ]
-    }
+  "primary_sources": [
+   "Mario Savio, ‘Bodies Upon the Gears’ speech, December 2, 1964 (paraphrased)"
   ]
+ },
+ "source": "original; stimulus is a paraphrase of Mario Savio’s speech of December 2, 1964",
+ "saq_slot": 2,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Mario Savio’s ‘Bodies Upon the Gears’ speech, delivered at Sproul Hall, UC Berkeley, December 2, 1964.",
+  "text": "Paraphrase of Mario Savio’s speech at the University of California, Berkeley, on December 2, 1964.\n\nSavio told the rally that the university was run like a machine, and that when its workings became unbearable, students had to block them with their own bodies to bring the machine to a halt. He said students had to show the people who ran the university that unless students were free, the machine would not be allowed to work at all."
+ },
+ "stimulus_set": null,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one claim Savio makes about the university in the speech.",
+   "modelAnswer": "Savio claims the university is run like a machine, and that its workings can become so unbearable that students can no longer take part in them. He says students must block the machine with their own bodies to bring it to a halt.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for identifying one claim from the speech, such as the university being run like a machine, its workings becoming unbearable, or students having to block it with their bodies.",
+     "notEarned": "Naming the Free Speech Movement without a claim from the speech does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason students protested at Berkeley in 1964.",
+   "modelAnswer": "Background: Students protested because the university banned political activity on campus, including tables, leaflets, and fundraising for off-campus causes. Background: Many of the protesters had worked in the civil rights movement in the South and refused to accept a campus where they could not speak for those causes.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Background: Earns the point for explaining one reason, such as the ban on political tables and fundraising, the arrest of a student staffing a table on October 1, 1964, or the university’s refusal to allow free speech on campus.",
+     "notEarned": "Restating that students protested, without a reason, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one effect of the Free Speech Movement on student activism in the later 1960s.",
+   "modelAnswer": "Background: The Free Speech Movement showed students on other campuses that direct action could force a university to change its rules, and Berkeley-style protests spread across the country. Background: Veterans of the Berkeley protests went on to organize against the Vietnam War, carrying the sit-in tactic onto campuses nationwide.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Background: Earns the point for explaining one effect, such as Berkeley-style protests spreading to other campuses, students gaining a model for direct action against university rules, or FSM veterans carrying sit-in tactics into the antiwar movement.",
+     "notEarned": "Saying only that the Free Speech Movement happened, without an effect on later activism, does not earn the point."
+    }
+   ]
+  }
+ ]
 }

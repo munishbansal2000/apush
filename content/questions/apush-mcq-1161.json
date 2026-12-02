@@ -36,7 +36,7 @@
  "stimulus": {
   "kind": "text",
   "text": "A summary of the 1840 census: about one in three white families in the slave states owned enslaved people. In South Carolina, nearly half of white families owned slaves. Most slaveholders owned few enslaved people: about half held fewer than five, and nearly nine in ten held fewer than twenty. Only a small number held more than one hundred.",
-  "source_note": "Figures from the 1840 census: about one in three white families in the slave states owned enslaved people, South Carolina 48%, and the distribution of holdings from the census returns. Checked against Barron's Premium 2027, Chapter 6, Topic 4.13 A, which states that the majority of white Southerners owned no slaves."
+  "source_note": "Slaveholding among white families in the slave states, 1840. Figures: United States Census, 1840."
  },
  "stimulus_set": "slaveholding-1840",
  "source": "original; data summary from the 1840 United States census",
@@ -44,8 +44,8 @@
  "options": [
   {
    "key": "A",
-   "text": "Every white family in the South owned the same number of slaves",
-   "misconception": "The figures show a wide range, from fewer than five to more than one hundred."
+   "text": "Every white family in the South owned the same number of slaves in 1840",
+   "misconception": "Flattens wide holding range into equal shares."
   },
   {
    "key": "B",
@@ -54,12 +54,12 @@
   {
    "key": "C",
    "text": "No white Southerner owned more than twenty enslaved people",
-   "misconception": "The figures say a small number held more than one hundred."
+   "misconception": "Caps holdings at twenty despite hundred-plus holders."
   },
   {
    "key": "D",
    "text": "Large planters owned no enslaved people at all",
-   "misconception": "Large planters owned the most enslaved people, not none."
+   "misconception": "Empties largest planters of enslaved holdings entirely."
   }
  ],
  "rationales": {
@@ -67,6 +67,6 @@
   "B": "About half of holders owned fewer than five, most owned fewer than twenty, and only a few owned more than one hundred.",
   "C": "The figures say a small number held more than one hundred.",
   "D": "Large planters owned the most enslaved people, not none.",
-  "general": "1. Read the middle. About half of holders owned fewer than five enslaved people.\n2. Read the top. Only a small number held more than one hundred.\n3. Name the shape. Most holders were small, and a few planters held very large numbers.\nBackground: The famous image of the great planter covers only the top of this range.\nRemember: a range is not an average; read the ends as well as the middle."
+  "general": "1. Read the middle. About half of holders owned fewer than five enslaved people.\n2. Read the top. Only a small number held more than one hundred.\n3. Name the shape. Most holders were small, and a few planters held very large numbers.\nThe famous image of the great planter covers only the top of this range.\nRemember: a range is not an average; read the ends as well as the middle."
  }
 }

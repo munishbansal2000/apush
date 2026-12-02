@@ -43,7 +43,7 @@
  "source": "original; stimulus is a data table from the U.S. Census Bureau, Historical Poverty Tables, Table 2",
  "stimulus": {
   "kind": "table",
-  "source_note": "Data table from the U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2.",
+  "source_note": "Official poverty rate in the United States, 1959–1973. Source: U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2.",
   "text": "| Year | 1959 | 1964 | 1965 | 1966 | 1969 | 1973 |\n| Poverty rate | 22.4% | 19.0% | 17.3% | 14.7% | 12.1% | 11.1% |\n\nOfficial poverty rate, all people. Source: U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2."
  },
  "stimulus_set": "poverty-rate-table",
@@ -52,7 +52,7 @@
   {
    "key": "A",
    "text": "The table covers too many years to be useful",
-   "misconception": "The span of years is what lets a reader see the change; it is not a limit."
+   "misconception": "Treats timespan evidence as limitation."
   },
   {
    "key": "B",
@@ -61,12 +61,12 @@
   {
    "key": "C",
    "text": "The table hides the fact that poverty rose in 1966",
-   "misconception": "The table shows the rate falling in 1966, from 17.3 percent to 14.7 percent."
+   "misconception": "Hides a 1966 rise where rates fell."
   },
   {
    "key": "D",
    "text": "The table counts only people over 65",
-   "misconception": "The table counts all people, not only those over 65."
+   "misconception": "Narrows all-people rate to elderly."
   }
  ],
  "answerKey": "B",

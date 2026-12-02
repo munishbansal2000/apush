@@ -1,92 +1,93 @@
 {
+ "id": "apush-saq-0293",
+ "type": "saq",
+ "unit": 7,
+ "topics": [
+  "7.10"
+ ],
+ "lesson": "apush-u7-l4",
+ "status": "final",
+ "pool": "test",
  "difficulty": 3,
- "figures": [],
+ "skills": [
+  "1.A",
+  "3.A"
+ ],
+ "themes": [
+  "PCE",
+  "NAT"
+ ],
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "Topic 9.6 Defining America's Role in the World in the 21st Century"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.10 The New Deal"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 30",
-    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001-2016)"
+    "chapter": "Chapter 23",
+    "section": "Great Depression and the New Deal (1929-1939)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "America and the War on Terror"
+    "chapter": "Chapter 11",
+    "section": "New Deal and WWII (1934-1945)"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Barron's Premium 2027, Chapter 9, Topic 7.10; 5 Steps to a 5 2024, Chapter 23"
+  ]
  },
- "id": "apush-saq-0293",
- "lesson": "apush-u9-l5",
+ "stimulus": {
+  "kind": "text",
+  "text": "The First New Deal of 1933 tried to revive separate parts of the economy: the FDIC steadied banks, the AAA paid farmers to grow less, and the NIRA set industry codes. By early 1936 the Supreme Court had struck down the NIRA (1935) and the AAA (1936), unemployment still stood near 20 percent, and critics on the left were demanding more. The Second New Deal of 1935 shifted toward direct help for working people: the WPA gave jobs to the unemployed, the Wagner Act protected unions, and the Social Security Act created pensions and unemployment insurance.",
+  "source_note": "The First and Second New Deals, 1933–1935"
+ },
+ "stimulus_set": null,
+ "source": "original; stimulus paraphrased from Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23",
+ "saq_slot": 1,
+ "totalPoints": 3,
  "parts": [
   {
-   "modelAnswer": "The Patriot Act let the FBI use National Security Letters to obtain telephone, email, and financial records without a court order. It greatly expanded the government's power to investigate suspected terrorists.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one power the USA Patriot Act gave the government.",
+   "prompt": "Identify ONE program of the First New Deal described in the passage.",
+   "modelAnswer": "The Federal Deposit Insurance Corporation was a First New Deal program. Created by the Banking Act of 1933, it insured individual bank deposits so that a bank failure would not wipe out a family's savings.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one power the act gave the government, such as obtaining records through National Security Letters without a court order or expanded investigation powers.",
      "points": 1,
-     "notEarned": "Naming a power the act did not give, or a vague answer with nothing identified, does not earn the point."
+     "criterion": "Names a First New Deal program from the passage, such as the FDIC, the AAA, or the NIRA, with what it did.",
+     "notEarned": "Naming a Second New Deal program, such as the WPA or the Social Security Act, does not earn the point."
     }
    ]
   },
   {
-   "modelAnswer": "Supporters argued that the government needed stronger tools to find terrorists before they could strike again. The September 11 attacks had shown that the existing rules had kept agencies from sharing what they knew.",
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason supporters backed the Patriot Act.",
+   "prompt": "Explain ONE reason Roosevelt launched a Second New Deal in 1935.",
+   "modelAnswer": "The Supreme Court had struck down the NIRA and the AAA, and unemployment still stood near 20 percent. Roosevelt needed new measures that could survive the Court and reach working people directly.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one reason supporters backed the act, such as preventing another attack or fixing the failure to share information before September 11.",
      "points": 1,
-     "notEarned": "Naming a reason with no explanation, or describing a criticism instead, does not earn the point."
+     "criterion": "Explains a specific reason, such as the Court striking down the NIRA and the AAA, unemployment near 20 percent, or pressure from critics on the left.",
+     "notEarned": "A vague statement that Roosevelt wanted to do more, with no specific reason named."
     }
    ]
   },
   {
-   "modelAnswer": "Critics warned that the new investigation powers risked civil liberties, since the government could obtain private records without a court order. The Supreme Court agreed in part in 2006, ruling that detainees could not be held without due process.",
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE concern critics raised about the war on terrorism.",
+   "prompt": "Explain ONE way the Second New Deal differed from the First New Deal.",
+   "modelAnswer": "The Second New Deal shifted from reviving separate sectors of the economy toward direct help for working people. The Wagner Act protected unions and the Social Security Act built a safety net, rather than setting industry codes or farm prices.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one concern critics raised, such as the risk to civil liberties from warrantless record searches or the indefinite detention of suspects.",
      "points": 1,
-     "notEarned": "Naming a concern with no explanation, or describing a supporter's argument instead, does not earn the point."
+     "criterion": "Explains a specific difference, such as the shift from sector revival to direct help for workers, from codes and price supports to unions and social insurance.",
+     "notEarned": "A vague statement that the Second New Deal was bigger, with no specific difference named."
     }
    ]
   }
- ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 1,
- "skills": [
-  "2.A",
-  "3.B"
- ],
- "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
- "source_notes": "Barron's Premium 2027 Ch. 11, Topic 9.6; 5 Steps 2024 Ch. 30; Princeton Review Ch. 13.",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Secondary account paraphrased from the grounding books (Barron's Premium 2027 Ch. 11, Topic 9.6; 5 Steps 2024 Ch. 30).",
-  "text": "Paraphrase of a secondary account: Six weeks after the September 11 attacks, Congress passed the USA Patriot Act, which greatly expanded the government's power to investigate suspected terrorists. The act let the FBI use National Security Letters to obtain telephone, email, and financial records without a court order.\n\nIn 2003, Congress created the Department of Homeland Security, a cabinet department that took in the Immigration and Naturalization Service. Critics warned that the new powers risked civil liberties, and the Supreme Court ruled in Hamdan v. Rumsfeld (2006) that detainees could not be held without due process."
- },
- "stimulus_set": null,
- "themes": [
-  "PCE"
- ],
- "topics": [
-  "9.6"
- ],
- "totalPoints": 3,
- "type": "saq",
- "unit": 9
+ ]
 }

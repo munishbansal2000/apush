@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "John Brown, address to the Virginia court, November 2, 1859, before sentencing for the Harpers Ferry raid. Public domain. Wording verified against the Gilder Lehrman transcript (Address of John Brown to the Virginia Court, GLC05508.051) and the Dickinson House Divided text. The two passages appear in this order in the address; omissions are marked.",
+  "source_note": "John Brown, address to the Virginia court, November 2, 1859, before sentencing for the Harpers Ferry raid.",
   "text": "I never did intend murder, or treason, or the destruction of property, or to excite or incite slaves to rebellion, or to make insurrection. . . . I believe that to have interfered as I have done . . . in behalf of His despised poor, was not wrong, but right."
  },
  "stimulus_set": "harpers-ferry-1859",
@@ -56,17 +56,17 @@
   {
    "key": "B",
    "text": "murder slaveholders.",
-   "misconception": "Brown denies intending murder; he says his design was to free slaves, not to kill slaveholders."
+   "misconception": "Overrides Brown's denial of murderous intent toward slaveholders."
   },
   {
    "key": "C",
    "text": "seize land for himself.",
-   "misconception": "Brown wanted the arsenal’s rifles to arm enslaved people, not land for himself."
+   "misconception": "Makes Harpers Ferry a personal property seizure."
   },
   {
    "key": "D",
-   "text": "start a war with Virginia.",
-   "misconception": "Brown’s quarrel was with slavery, not with Virginia as a state."
+   "text": "start war with Virginia.",
+   "misconception": "Makes Brown's antislavery raid a war against Virginia statehood."
   }
  ],
  "rationales": {

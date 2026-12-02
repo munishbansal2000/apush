@@ -1,92 +1,93 @@
 {
-  "id": "apush-saq-0232",
-  "type": "saq",
-  "unit": 7,
-  "topics": [
-    "7.14"
+ "id": "apush-saq-0232",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.11"
+ ],
+ "lesson": "apush-u8-l4",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "2.A",
+  "3.B"
+ ],
+ "themes": [
+  "SOC",
+  "NAT"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The American Indian Movement"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Expansion of Rights Movements"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "The Civil Rights Movement"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "2.B",
-    "3.B"
-  ],
-  "themes": [
-    "WOR"
-  ],
-  "reasoning": "causation",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.14 Postwar Diplomacy"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": [
-      "Paraphrase of the Potsdam Declaration, July 26, 1945"
-    ]
-  },
-  "stimulus": {
-    "kind": "text",
-    "text": "Paraphrase of the Potsdam Declaration, issued July 26, 1945, by the United States, Britain, and China: The declaration called on Japan to surrender without conditions. It warned that refusal would bring swift and total ruin upon Japan. It promised that the Japanese people would not be enslaved or wiped out as a nation, but it said the military leaders who had led Japan into war would have to give up power for good. The Soviet Union had not signed the declaration. At the same conference, the United States and the Soviet Union disagreed over Germany: the Soviets took heavy reparations from their zone, while the Western Allies wanted Germany rebuilt enough to feed itself. Truman, who distrusted Stalin more than Roosevelt had, now spoke for the United States.",
-    "source_note": "Paraphrase of the Potsdam Declaration, July 26, 1945 (United States, Britain, and China). The 1945 declaration is paraphrased, not quoted verbatim. The closing sentences are original secondary text on the Potsdam Conference, drawn from Barron's Premium 2027, Chapter 9, Topic 7.14."
-  },
-  "stimulus_set": null,
-  "source": "original; stimulus is a paraphrase of the Potsdam Declaration, July 26, 1945",
-  "saq_slot": 2,
-  "totalPoints": 3,
-  "parts": [
-    {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify the demand the Potsdam Declaration made of Japan.",
-      "modelAnswer": "The declaration demanded that Japan surrender unconditionally to the Allies. It offered no negotiated terms and warned that refusal would bring swift and total ruin.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Names the demand: unconditional surrender.",
-          "notEarned": "Naming a fact about the Potsdam Conference with no demand made of Japan."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain ONE reason the Allies issued the declaration before invading Japan.",
-      "modelAnswer": "The Allies hoped a clear demand for surrender might end the war without an invasion, which American planners feared would cost hundreds of thousands of lives. A public declaration also let Japan's leaders see the terms before the atomic bombs were used in August.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a reason for issuing the declaration, such as avoiding a costly invasion or giving Japan a chance to surrender first.",
-          "notEarned": "Stating that the declaration demanded surrender, with no reason it was issued first."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain ONE way the Potsdam Conference showed growing tension between the United States and the Soviet Union.",
-      "modelAnswer": "At Potsdam the leaders disagreed over Germany's future, with the Soviets taking heavy reparations from their zone while the Western Allies wanted Germany rebuilt enough to feed itself. The change of leaders also mattered: Truman, who distrusted Stalin more than Roosevelt had, now spoke for the United States.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a sign of tension at Potsdam, such as disagreement over Germany or reparations, or the change from Roosevelt to Truman.",
-          "notEarned": "Naming a Potsdam decision with no link to American-Soviet tension."
-        }
-      ]
-    }
+  "primary_sources": [
+   "Indians of All Tribes, Proclamation to the Great White Father and All His People, November 1969 (paraphrased)"
   ]
+ },
+ "source": "original; stimulus is a paraphrase of the Alcatraz Proclamation of November 1969",
+ "saq_slot": 2,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Indians of All Tribes, Proclamation to the Great White Father and All His People, November 1969. The $24 offer, the claim by right of discovery, and the plan for a school, cultural center, and museum are in the proclamation, as reproduced by OpenStax and the Bill of Rights Institute.",
+  "text": "Paraphrase of the Proclamation to the Great White Father and All His People, issued by Indians of All Tribes in November 1969. The proclamation says: We, the Native Americans, reclaim the land known as Alcatraz Island in the name of all American Indians by right of discovery. We offer to buy the island for twenty-four dollars in glass beads and red cloth, following the white man's purchase of a similar island about 300 years ago.\n\nWe will build an Indian school, cultural center, and museum on the island. Alcatraz is suitable as an Indian reservation because it is isolated, has no fresh running water, no health care, and no industry, just as reservations do."
+ },
+ "stimulus_set": null,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one claim the occupiers make about Alcatraz Island in the proclamation.",
+   "modelAnswer": "The proclamation claims Alcatraz Island for all American Indians by right of discovery. The occupiers say the island belongs to Indians as the first inhabitants of the land.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for identifying one claim from the proclamation, such as claiming the island by right of discovery, offering to buy it for $24 in glass beads and red cloth, or planning an Indian school, cultural center, and museum there.",
+     "notEarned": "Naming the occupation without a claim from the proclamation does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason the occupiers chose Alcatraz Island for their protest.",
+   "modelAnswer": "Background: The occupiers chose Alcatraz because it was a closed federal prison on unused federal land. Background: They argued that treaty terms said such land should return to Indians, and the island sat in San Francisco Bay where reporters could see the protest.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Background: Earns the point for explaining one reason Alcatraz was chosen, such as it being abandoned federal land covered by a treaty claim, a closed prison that symbolized federal power, or a visible island in San Francisco Bay that drew press attention.",
+     "notEarned": "Restating that the occupiers went to Alcatraz, without a reason they chose it, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one effect of the Alcatraz occupation on the Native American rights movement.",
+   "modelAnswer": "Background: The occupation drew national press attention to Native grievances for nineteen months and inspired later actions. Background: Activists went on to the Trail of Broken Treaties in 1972 and the Wounded Knee occupation in 1973, and the federal government moved toward a policy of tribal self-determination in the 1970s.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Background: Earns the point for explaining one effect, such as drawing national attention to Native grievances, inspiring the Trail of Broken Treaties or Wounded Knee, or helping push federal policy toward tribal self-determination in the 1970s.",
+     "notEarned": "Saying only that the occupation happened, without an effect on the movement, does not earn the point."
+    }
+   ]
+  }
+ ]
 }

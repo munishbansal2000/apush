@@ -1,98 +1,90 @@
 {
  "id": "apush-saq-0251",
  "type": "saq",
- "unit": 8,
+ "pool": "practice",
+ "unit": 9,
  "topics": [
-  "8.8"
+  "9.3"
  ],
- "lesson": "apush-u8-l3",
- "status": "final",
- "pool": "test",
- "difficulty": 3,
  "skills": [
-  "2.A",
-  "3.A"
+  "1.B",
+  "4.A"
  ],
  "themes": [
-  "WOR",
-  "WXT"
+  "WOR"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
+ "difficulty": 3,
+ "status": "final",
+ "lesson": "apush-u9-l2",
+ "source": "original; stimulus from the shared image pool or paraphrased from the grounding books",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.8 The Vietnam War"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Background to American Involvement in Vietnam"
+    "chapter": "Chapter 11",
+    "section": "B. The Fall of the Berlin Wall and the End of the Cold War"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 27",
-    "section": "The Vietnam War"
+    "chapter": "Chapter 29",
+    "section": "The Presidency of George H. W. Bush"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "American Involvement in Vietnam, World War II\u20131963"
+    "chapter": "Chapter 13",
+    "section": "George H. W. Bush"
    }
   ],
-  "primary_sources": [
-   "Ho Chi Minh, Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945 (paraphrased)"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus paraphrased from Ho Chi Minh's Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945",
- "saq_slot": 2,
- "totalPoints": 3,
  "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of Ho Chi Minh, Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945. The quoted words \"All men are created equal\" are from the United States Declaration of Independence, 1776, public domain.",
-  "text": "Paraphrase of Ho Chi Minh, Declaration of Independence of the Democratic Republic of Vietnam, September 2, 1945. Ho opens by quoting the American Declaration of Independence: \"All men are created equal.\" He says the Vietnamese people have fought the French for decades to win that equality and freedom. He declares that Vietnam is now free and independent, and that the Vietnamese people are determined to defend that independence against any attempt to take it away."
+  "kind": "table",
+  "source_note": "Communist governments in Eastern Europe, 1989",
+  "text": "Communist governments in Eastern Europe, 1989:\n\n| Country | 1989 |\n| Poland | Solidarity movement forced the Communists from power |\n| Hungary | Communist government gave way to a non-Communist regime |\n| East Germany | The Berlin Wall fell in November; the government collapsed |\n| Czechoslovakia | The Velvet Revolution replaced the Communist government |\n| Romania | The Ceausescu regime was overthrown in December |\n| Bulgaria | The Communist government was replaced |"
  },
  "stimulus_set": null,
+ "saq_slot": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one claim Ho Chi Minh makes in the passage.",
-   "modelAnswer": "Ho claims that Vietnam is now free and independent. He also claims the Vietnamese people have fought the French for decades to win the equality the American Declaration promises.",
+   "prompt": "Identify ONE pattern in the table.",
+   "modelAnswer": "Every Communist government in Eastern Europe fell or transformed within a single year, 1989. The change swept the whole region at once rather than striking one country at a time.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one claim from the passage, such as Vietnam being free and independent, the Vietnamese people fighting the French for decades, or the Vietnamese being determined to defend their independence.",
-     "notEarned": "Naming a fact about Vietnam that Ho does not claim in the passage does not earn the point."
+     "criterion": "Earns the point for identifying the pattern that Communist governments fell across Eastern Europe in 1989, in rapid succession.",
+     "notEarned": "Naming one country's change with no pattern identified does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason Ho Chi Minh quoted the American Declaration of Independence in 1945.",
-   "modelAnswer": "Ho quoted the American Declaration to claim the same rights for Vietnam that Americans claimed for themselves. He appealed to the United States as a fellow people that had once fought a colonial power for independence, hoping for American support against France.",
+   "prompt": "Briefly explain ONE cause of the pattern you identified.",
+   "modelAnswer": "Gorbachev refused to send Soviet troops to save the Communist regimes, breaking with the interventions of 1956 and 1968. Once the threat of Soviet force was gone, protests that would once have been crushed were able to topple the governments.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason Ho quoted the American Declaration, such as claiming the same rights for Vietnam, appealing to American anticolonial ideals, or seeking American support against French rule.",
-     "notEarned": "Restating that Ho quoted the Declaration without explaining why does not earn the point."
+     "criterion": "Earns the point for explaining one cause, such as Gorbachev's refusal to intervene, Soviet economic weakness, or the spread of protest from one country to the next.",
+     "notEarned": "Naming a cause with no explanation, or restating the pattern rather than explaining it, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one reason the United States later opposed Ho Chi Minh's government despite his appeal to American ideals.",
-   "modelAnswer": "The United States saw Ho as a Communist, and its policy of containment aimed to stop the spread of communism. American leaders feared that a Communist Vietnam would lead other Southeast Asian countries to fall, so they backed France and then South Vietnam against him.",
+   "prompt": "Briefly explain ONE consequence of the pattern for Europe.",
+   "modelAnswer": "Germany reunified in October 1990, ending the division that had defined Europe since 1945. The Soviet Union itself dissolved in December 1991, ending Communist rule in Europe altogether.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason the United States opposed Ho, such as his communism, the policy of containment, the domino theory, or the fear that communism would spread in Southeast Asia.",
-     "notEarned": "Naming a later American policy without explaining why it led the United States to oppose Ho does not earn the point."
+     "criterion": "Earns the point for explaining one consequence, such as German reunification, the dissolution of the Soviet Union, or the end of the Cold War division of Europe.",
+     "notEarned": "Naming a consequence with no explanation, or describing a cause rather than a consequence, does not earn the point."
     }
    ]
   }
- ]
+ ],
+ "totalPoints": 3
 }

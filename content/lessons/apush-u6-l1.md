@@ -65,8 +65,8 @@ questions:
 - apush-mcq-1619
 - apush-mcq-1620
 - apush-mcq-1621
-- apush-saq-0168
-- apush-saq-0169
+- apush-saq-0151
+- apush-saq-0152
 - apush-mcq-1622
 - apush-mcq-1623
 - apush-mcq-1624
@@ -101,12 +101,12 @@ questions:
 - apush-mcq-1653
 - apush-mcq-1654
 - apush-mcq-1655
-- apush-saq-0170
-- apush-saq-0171
-- apush-saq-0172
-- apush-dbq-0052
-- apush-dbq-0053
-- apush-leq-0056
+- apush-saq-0288
+- apush-saq-0153
+- apush-saq-0154
+- apush-dbq-0046
+- apush-dbq-0047
+- apush-leq-0051
 - apush-mcq-1656
 - apush-mcq-1657
 - apush-mcq-1658
@@ -137,10 +137,10 @@ questions:
 - apush-mcq-1683
 - apush-mcq-1684
 - apush-mcq-1685
-- apush-saq-0173
-- apush-saq-0174
-- apush-dbq-0054
-- apush-leq-0057
+- apush-saq-0155
+- apush-saq-0156
+- apush-dbq-0048
+- apush-leq-0052
 status: final
 ---
 
@@ -153,7 +153,7 @@ The Civil War ended in 1865, and Reconstruction followed. For twelve years the f
 Four years later, the **Transcontinental railroad** joined the coasts. On May 10, 1869, two locomotives met nose to nose at Promontory Summit, Utah, and a golden spike joined the Union Pacific and Central Pacific lines. Look at the photograph: a crowd of workers and officials stands between the two engines on bare ground. The line meant fast, cheap travel and shipping between the two coasts, and it meant settlers could reach the Plains in days instead of months.
 
 ![Two locomotives meet nose to nose at Promontory Summit, Utah, May 10, 1869](u6/5s24-ch17-mcq-07.jpg)
-Figure 1: The golden spike ceremony at Promontory Summit, Utah, May 10, 1869. Public domain (Andrew J. Russell photograph, National Archives).
+Figure 1: The golden spike ceremony at Promontory Summit, Utah, May 10, 1869. (Andrew J. Russell photograph, National Archives).
 
 The government paid for this growth with land. The Pacific Railway Acts gave railroad companies more than 175 million acres, which they sold to finance the lines. Railroad track grew from about 35,000 miles in 1865 to over 190,000 miles by 1900. Every new mile of track pulled settlers, towns, and markets further west.
 
@@ -207,7 +207,7 @@ Federal officials read it as a threat. In December 1890 reservation police tried
 Days later, on December 29, 1890, the Seventh Cavalry surrounded Big Foot's band of Minneconjou Lakota at **Wounded Knee** Creek, South Dakota. During the disarmament a shot was fired, and the soldiers opened up with rifles and Hotchkiss guns, killing roughly 250 to 300 Lakota, many of them women and children. Look at the photograph: men load bodies onto a wagon in the snow while mounted soldiers watch from a ridge. Organized Native military resistance effectively ended there.
 
 ![Men loading bodies onto a wagon in the snow at Wounded Knee](u6/original-misc-ghostdance-05.jpg)
-Figure 3: Burial of the Lakota dead at Wounded Knee, winter of 1890-1891. Public domain (Library of Congress).
+Figure 3: Burial of the Lakota dead at Wounded Knee, winter of 1890-1891. (Library of Congress).
 
 ## A settled continent, an unsettled question
 
@@ -255,13 +255,13 @@ You should be able to explain what changed and what stayed the same in the Unite
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0168 (Topic 6.1)
+### Worked item 1 — apush-saq-0151 (Topic 6.1)
 
-The stimulus is an original secondary passage written for this question, following 5 Steps to a 5, 2024, Chapter 16, and Barron's Premium 2027, Chapter 8, Topic 6.1.
+Read this passage on the end of Reconstruction and the start of the Gilded Age:
 
 > Historians often describe the Compromise of 1877 as the hinge between Reconstruction and the Gilded Age. In that bargain, Republican Rutherford B. Hayes took the presidency and the last federal troops left the South. With Washington's attention turned elsewhere, Southern states rewrote their laws and constitutions to strip Black citizens of political power, while the nation's energy poured into railroads, factories, and cities.
 
-Source: Original secondary passage written for this question, following 5 Steps to a 5, 2024, Chapter 16, and Barron's Premium 2027, Chapter 8, Topic 6.1.
+Source: Summary account of the end of Reconstruction and the start of the Gilded Age.
 
 a. Identify ONE way the end of Reconstruction changed the South after 1877.
 
@@ -277,14 +277,14 @@ Model answer: Racial inequality continued: slavery was gone, but Black Southerne
 
 How to think about it: part a asks for one Southern change after 1877, so name disfranchisement, Jim Crow, or the loss of federal protection. Part b asks for one industrial change, so name cities, factories, or tenements. Part c asks for one continuity from before the Civil War, so name racial inequality, which outlived slavery.
 
-### Worked item 2 — apush-saq-0172 (Topic 6.2)
+### Worked item 2 — apush-saq-0154 (Topic 6.2)
 
 The stimulus is a photograph: The photograph shows four sisters standing before their sod house on the Nebraska Plains in 1886, with two saddled horses and open grassland around them. The house is built of blocks of cut prairie sod, with grass still growing from its roof.
 
 ![Four young women in long dresses stand in tall prairie grass before a low house built of sod blocks, with two saddled horses at either side and open grassland behind](u6/5s24-ch17-mcq-01.jpg)
 Figure: The Chrisman sisters beside their sod house in Nebraska, photographed by Solomon Butcher, 1886
 
-Source: Photograph by Solomon Butcher, 1886. Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chrisman_sisters_by_Solomon_Butcher.jpg
+Source: Photograph by Solomon Butcher, 1886. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chrisman_sisters_by_Solomon_Butcher.jpg
 
 a. Identify one challenge of farming on the Great Plains that is visible in the photograph.
 
@@ -300,13 +300,13 @@ Model answer: The Sioux and their Cheyenne allies destroyed Custer's command at 
 
 How to think about it: part a asks what the photograph shows, so start with the sod house itself: no trees meant houses of cut sod. Part b asks how settlement transformed the West, so use the Homestead Act, the railroad, and the new states. Part c asks how Native peoples resisted, so name Little Bighorn or the Ghost Dance.
 
-### Worked item 3 — apush-saq-0174 (Topic 6.3)
+### Worked item 3 — apush-saq-0156 (Topic 6.3)
 
 Helen Hunt Jackson, A Century of Dishonor (1881) (ellipses mark omissions):
 
 > "There is not among these three hundred bands of Indians [in the United States] one which has not suffered cruelly at the hands either of the Government or of white settlers. ... It makes little difference, however, where one opens the record of the history of the Indians; every page and every year has its dark stain. ... The history of the Government connections with the Indians is a shameful record of broken treaties and unfulfilled promises."
 
-Source: Helen Hunt Jackson, A Century of Dishonor (1881). Public domain. Text verified against the Tennessee State University and Read Closely transcriptions of the 1881 edition.
+Source: Helen Hunt Jackson, A Century of Dishonor (1881).
 
 a. Identify Jackson's central claim about the federal government's treatment of Native peoples.
 

@@ -4,7 +4,7 @@
  "unit": 3,
  "lesson": "apush-u3-l3",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 4,
  "topics": [
   "3.5"
@@ -15,11 +15,11 @@
  ],
  "themes": [
   "WOR",
-  "PCE"
+  "SOC"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources (see each document's sourcing note).",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note).",
  "grounding": {
   "books": [
    {
@@ -43,66 +43,63 @@
    }
   ],
   "primary_sources": [
-   "Patrick Henry (1775)",
-   "Declaration of Independence (1776)",
-   "Treaty of Alliance between the United States and France (1778)",
-   "George Washington to Henry Laurens (1777)",
+   "George Washington to John Hancock (1776)",
    "Treaty of Paris (1783)"
   ]
  },
- "prompt": "Evaluate the extent to which foreign assistance was decisive in the American victory in the Revolutionary War, 1775\u20131783.",
+ "prompt": "Evaluate the extent to which the Continental Army, rather than the militia, was responsible for the American victory in the Revolutionary War, 1775–1783.",
  "documents": [
   {
    "n": 1,
-   "kind": "text",
-   "date": "March 1775",
-   "title": "Patrick Henry calls for arms",
-   "source": "Patrick Henry, speech to the Second Virginia Convention, March 23, 1775, abridged. Public domain.",
-   "sourcing": "Henry speaking to Virginia's convention months before independence, urging military preparation on the strength of American numbers and resolve.",
-   "text": "\u201cThey tell us, sir, that we are weak \u2014 unable to cope with so formidable an adversary. But when shall we be stronger? \u2026 Three millions of people, armed in the holy cause of liberty, and in such a country as that which we possess, are invincible by any force which our enemy can send against us. \u2026 Is life so dear, or peace so sweet, as to be purchased at the price of chains and slavery? Forbid it, Almighty God! I know not what course others may take; but as for me, give me liberty or give me death!\u201d"
+   "kind": "image",
+   "date": "1775",
+   "title": "The Battle of Lexington",
+   "source": "After Amos Doolittle, The Battle of Lexington, 1775. U.S. National Archives.",
+   "sourcing": "An engraving of the first clash of the war, made after the battle from American accounts, showing militia facing British regulars.",
+   "figure": "u3/5s24-ch03-mcq-48.jpg"
   },
   {
    "n": 2,
-   "kind": "text",
-   "date": "July 1776",
-   "title": "The Declaration lists the king's abuses",
-   "source": "Declaration of Independence, July 4, 1776, abridged. Public domain.",
-   "sourcing": "The Second Continental Congress announcing independence and listing the king's crimes, in a document printed for the world to read.",
-   "text": "\u201cHe has kept among us, in times of peace, Standing Armies without the Consent of our legislatures. \u2026 He has cut off our Trade with all parts of the world. \u2026 He has plundered our seas, ravaged our Coasts, burnt our towns, and destroyed the lives of our people.\u201d"
+   "kind": "image",
+   "date": "1834",
+   "title": "Trumbull's death of General Warren at Bunker Hill",
+   "source": "John Trumbull, The Death of General Warren at the Battle of Bunker's Hill, June 17, 1775 (1834 version).",
+   "sourcing": "Trumbull painting the battle of Bunker Hill nearly sixty years later, showing militiamen fighting British regulars hand to hand.",
+   "figure": "u3/death-general-warren-bunker-hill-trumbull.jpg"
   },
   {
    "n": 3,
-   "kind": "image",
-   "date": "1821",
-   "title": "Trumbull's surrender at Saratoga",
-   "source": "John Trumbull, Surrender of General Burgoyne, December 1821. Public domain; image from the shared image pool.",
-   "sourcing": "Trumbull painting the surrender of Burgoyne's army forty-four years after the event, showing the victory that persuaded France to ally.",
-   "figure": "u3/surrender-burgoyne-saratoga-trumbull.jpg"
+   "kind": "text",
+   "date": "September 1776",
+   "title": "Washington on the militia",
+   "source": "George Washington to John Hancock, September 24, 1776.",
+   "sourcing": "Washington writing to Congress after the defeats around New York, arguing that the army cannot depend on militia.",
+   "text": "“To place any dependence upon militia is assuredly resting upon a broken staff. Men just dragged from the tender scenes of domestic life, unaccustomed to the din of arms, totally unacquainted with every kind of military skill, which being followed by a want of confidence in themselves when opposed to troops regularly trained, disciplined, and appointed, superior in knowledge and superior in arms, makes them timid and ready to fly from their own shadows.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "February 1778",
-   "title": "The Treaty of Alliance with France",
-   "source": "Treaty of Alliance between the United States and France, Article 2, February 6, 1778. Public domain.",
-   "sourcing": "The formal alliance France signed after Saratoga, promising to defend American independence.",
-   "text": "\u201cThe essential and direct End of the present defensive alliance is to maintain effectually the liberty, Sovereignty, and independance absolute and unlimited of the said united States, as well in Matters of Gouvernement as of commerce.\u201d"
+   "date": "Winter 1777–1778",
+   "title": "Steuben drills the army at Valley Forge",
+   "source": "Account of Baron von Steuben's training of the Continental Army at Valley Forge, winter 1777–1778.",
+   "sourcing": "A later account of the winter camp, describing how the Prussian officer Baron von Steuben trained the Continentals in drill and discipline.",
+   "text": "At Valley Forge the Prussian officer Baron von Steuben drilled the Continental soldiers through the winter, teaching them to march, load, and fight in formation. The ragged army that marched in became a disciplined force that stood against British regulars at Monmouth the following June."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "December 1777",
-   "title": "Washington warns the army may starve",
-   "source": "George Washington to Henry Laurens, president of Congress, Valley Forge, December 23, 1777. Public domain.",
-   "sourcing": "Washington writing to Congress from winter camp, warning that the army may starve or dissolve for lack of supplies \u2014 before any French aid had arrived.",
-   "text": "\u201cI am now convinced beyond a doubt, that unless some great and capital change suddenly takes place in that line this Army must inevitably be reduced to one or other of these three things. Starve\u2014dissolve\u2014or disperse, in order to obtain subsistence in the best manner they can.\u201d"
+   "date": "January 1781",
+   "title": "Cowpens in the southern campaign",
+   "source": "Account of the Battle of Cowpens, January 1781.",
+   "sourcing": "A later account of Daniel Morgan's victory in South Carolina, where militia and Continentals fought together under a single plan.",
+   "text": "At Cowpens in January 1781, Daniel Morgan placed his militia in front with orders to fire twice and then fall back, drawing the British into the Continentals' waiting lines. The militia's retreat was planned, not a rout, and the British light troops were destroyed."
   },
   {
    "n": 6,
    "kind": "image",
    "date": "1820",
    "title": "Trumbull's surrender at Yorktown",
-   "source": "John Trumbull, Surrender of Lord Cornwallis, 1820. Public domain; image from the shared image pool.",
+   "source": "John Trumbull, Surrender of Lord Cornwallis, 1820.",
    "sourcing": "Trumbull painting the surrender at Yorktown thirty-nine years after the event, showing Cornwallis's deputy presenting his sword.",
    "figure": "u3/surrender-cornwallis-yorktown.jpg"
   },
@@ -111,55 +108,62 @@
    "kind": "text",
    "date": "September 1783",
    "title": "The Treaty of Paris recognizes independence",
-   "source": "Treaty of Paris, Article 1, September 3, 1783, abridged. Public domain.",
+   "source": "Treaty of Paris, Article 1, September 3, 1783, abridged.",
    "sourcing": "The peace treaty in which Britain recognized the United States as free, sovereign, and independent states.",
-   "text": "\u201cHis Britannic Majesty acknowledges the said United States, viz., New Hampshire, Massachusetts Bay, Rhode Island and Providence Plantations, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina and Georgia, to be free sovereign and independent states, that he treats with them as such, and for himself, his heirs, and successors, relinquishes all claims to the government, propriety, and territorial rights of the same and every part thereof.\u201d"
+   "text": "“His Britannic Majesty acknowledges the said United States, viz., New Hampshire, Massachusetts Bay, Rhode Island and Providence Plantations, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina and Georgia, to be free sovereign and independent states, that he treats with them as such, and for himself, his heirs, and successors, relinquishes all claims to the government, propriety, and territorial rights of the same and every part thereof.”"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which foreign assistance was decisive in the American victory, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Continental Army, rather than the militia, was responsible for the American victory, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The Continental Army was responsible for the victory's final form while the militia was responsible for the war's survival, because militiamen began the fighting, filled the countryside between campaigns, and harassed British forces locally, whereas Steuben-trained Continentals learned to stand in line, conduct sieges, and finish the war at Yorktown — neither force alone could have won, but only the Continentals could do what victory ultimately required."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the imperial crisis after 1763, the colonies' resistance and the outbreak of war in 1775, or the long war against a stronger empire.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the outbreak of war in 1775, the colonial militia tradition, or the long war against a professional British army.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "When fighting began in 1775, the colonies had no standing army, only militia companies of farmers and tradesmen who drilled locally and served short terms near home. Congress created the Continental Army that year and placed Washington in command, yet enlistments expired every winter and pay often failed. Against a professional British army, the new nation therefore had to invent long-service soldiers while still depending on the militia it inherited."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument, such as Henry on American resolve, the Treaty of Alliance promising to maintain independence, or Washington on the army's supply crisis.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument, such as Washington on the militia as a broken staff, Steuben's drill at Valley Forge, or the militia's role at Cowpens.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 3, Washington's warning that dependence on militia is resting on a broken staff because untrained men fly from their own shadows before regulars, supports the claim that militia alone could not win a conventional war. Document 4's Steuben drilling Continentals at Valley Forge to march, load, and fight in formation shows the remedy that let them stand at Monmouth. Document 5's Cowpens, where militia fired twice and fell back by plan into Continental lines, shows the two forces winning together."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show American endurance without foreign help, such as Henry's speech and Washington's letter, against documents that show French aid, such as the alliance and the Yorktown surrender.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the militia's early role, such as Lexington and Bunker Hill, against documents that show the Continental Army's later role, such as Valley Forge and Yorktown.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Lexington engraving showing militia facing British regulars marks the war's militia beginning; Document 2's Trumbull Bunker Hill showing militiamen fighting hand to hand shows their costly early stand; Document 3's Washington calling militia a broken staff shows their limits against regulars; Document 4's Steuben drilling Continentals at Valley Forge shows professionalization; Document 5's Cowpens militia firing twice then falling back by plan shows partnership under Morgan; Document 6's Trumbull Yorktown surrender shows a Continental-led siege finishing the war."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the French fleet at the Battle of the Virginia Capes, Spanish and Dutch pressure on Britain, or Steuben's training at Valley Forge.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the militia victory at Kings Mountain, Greene's southern campaign, or the French alliance.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "At Kings Mountain in October 1780, frontier militia from the Carolinas and Virginia surrounded and destroyed Major Patrick Ferguson's Loyalist force without Continental troops present. The victory shattered British hopes of rallying the southern backcountry and forced Cornwallis to abandon his first invasion of North Carolina, proving the militia could still decide campaigns where local knowledge, numbers, and terrain mattered more than formal drill."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington writing to Congress to argue for a standing army, or Trumbull painting commemorations decades after the events.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Washington wrote to Congress in September 1776 after defeats around New York to argue for a long-service army, Document 3's broken-staff attack is useful for showing what the commander believed the war required, though it is advocacy rather than a neutral report. Because Trumbull painted decades after the fighting, Document 2's hand-to-hand Bunker Hill and Document 6's Yorktown surrender are useful for showing how Americans remembered militia sacrifice and Continental triumph, though neither is an eyewitness record."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington writing a desperate appeal to Congress before French aid arrived, or Trumbull painting commemorations decades after the events.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
-  },
-  {
-   "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where foreign aid was decisive, as at Yorktown, and where American endurance carried the war, as in the long years before 1778, or weighing foreign aid against American persistence as causes of victory.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the militia carried the war and where only the Continentals could, or weighing the two forces as partners rather than rivals.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The two forces were partners in sequence more than rivals, because the militia carried the war when no professional army existed and kept British control shallow between battles, while the Continentals supplied the disciplined core that made Cowpens and Yorktown possible. Even Yorktown required French ships and soldiers alongside Continentals, so victory rested on layered dependence — local numbers, professional endurance, and foreign alliance — rather than on either American force alone."
   }
  ],
- "modelOutline": "Thesis: Foreign assistance was decisive, but not by itself \u2014 it decided the war's end, while American endurance decided that there would still be a war for France to join. Without French money, troops, and navy the Americans could not have forced Cornwallis to surrender at Yorktown; without the Americans' refusal to quit in the years before 1778, France would never have allied.\nContext: Before 1775 the colonies had resisted British taxes and controls for a decade, and after Lexington they were at war with the strongest empire on earth. Britain had the navy, the money, and a professional army; the Americans had militia, a new Continental Army, and a Congress that struggled to pay for it. France watched for proof the Americans could win before risking war with Britain.\nEvidence: Documents 1-2 show the American case before any foreign help \u2014 Henry calling Virginians to arms on their own numbers, the Declaration listing the king's crimes for the world. Document 5 shows the cost of fighting alone: Washington warning from Valley Forge that his army might starve or dissolve.\nDocuments 3-4 show the turn: Saratoga proved the Americans could win, and France signed an alliance promising to maintain American independence. Document 6 shows the payoff: at Yorktown the French fleet blocked escape by sea while Washington besieged Cornwallis by land. Document 7 shows the result: Britain recognized independence in 1783.\nEvidence of limits: The war went on for nearly three years before the alliance, carried by American endurance alone, and the southern campaign under Greene wore the British down without a French army present. Foreign aid did not win the early battles; it finished a war the Americans had refused to lose.\nBeyond the documents: The French fleet under de Grasse won the Battle of the Virginia Capes on September 5, 1781, the single naval action that sealed Cornwallis in; Spain and the Dutch also pressured Britain, stretching its navy across the world; and Steuben's drill at Valley Forge made the Continental Army a force that could stand against British regulars.\nSourcing: Washington wrote to Congress to demand supplies, so his warning is a plea as well as a report; Trumbull painted both surrenders decades later, so his images are national memory, not records of the days themselves.\nComplexity: Foreign assistance was decisive at the end and unnecessary at the start \u2014 the alliance decided Yorktown, while American endurance decided that the war would last long enough for the alliance to matter; the victory belongs to both, in sequence.",
+ "modelOutline": "Thesis: The Continental Army was responsible for the victory's final form, but the militia was responsible for the war's survival — the Continentals won the sieges and stood in the line, while the militia kept the rebellion alive between them. Neither force alone could have won; the victory was their partnership, with the Continentals doing what only a professional army could do.\nContext: When the war began, the colonies had no standing army, only militia companies of ordinary men who drilled on weekends. Congress created the Continental Army in 1775 and put Washington in command, but it struggled to enlist and pay long-service soldiers, and Washington fought the whole war with an army that shrank every winter.\nEvidence: Documents 1-2 show the militia's war: at Lexington the militia scattered before regulars, yet at Bunker Hill militiamen fought hand to hand and cost the British nearly 1,000 men. Document 3 shows Washington's frustration: he called dependence on militia resting on a broken staff, because militiamen left when their enlistments ended. Document 4 shows the remedy: Steuben's drill at Valley Forge turned the Continentals into soldiers who could stand in line.\nDocument 5 shows the partnership working: at Cowpens the militia fired twice, fell back by plan, and drew the British into the Continentals' waiting lines. Document 6 shows the end: a Continental-led siege at Yorktown, with French help, forced Cornwallis to surrender. Document 7 shows the result: independence recognized in 1783.\nEvidence of limits: The militia won Kings Mountain without Continentals, and Greene's southern campaign depended on militia harassing the British between battles. The Continentals alone, without the militia's numbers and local knowledge, could not have held the countryside.\nBeyond the documents: At Kings Mountain in October 1780, American frontier militia destroyed a Loyalist force, showing the backcountry would not rally to the king; and in the southern campaign Greene's army was rebuilt again and again by militia recruits.\nSourcing: Washington wrote to Congress to win support for a long-service army, so his attack on the militia is an argument, not a neutral report; Trumbull painted his battle scenes decades later, so they show how Americans remembered the war, not what witnesses saw.\nComplexity: The Continental Army and the militia were not rivals but partners in sequence — the militia began the war and sustained it, the Continentals professionalized it and finished it, and the victory needed both.",
  "totalPoints": 7
 }

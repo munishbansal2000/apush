@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.6"
+  "4.8"
  ],
- "lesson": "apush-u4-l3",
+ "lesson": "apush-u4-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,167 +14,169 @@
   "6.B"
  ],
  "themes": [
-  "SOC",
-  "WXT",
+  "PCE",
+  "NAT",
   "MIG"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.6 Market Revolution: Society and Culture, A. Migrations and New Communities in the Age of the Market Revolution"
+    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.6 Market Revolution: Society and Culture, B. The Market Revolution's Impact on Economic Class"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.6 Market Revolution: Society and Culture, C. Workers and New Methods of Production"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.6 Market Revolution: Society and Culture, D. Gender and Family Roles in the Age of the Market Revolution"
+    "section": "Topic 4.8 Jackson and Federal Power, B. Contention Between Whites and American Indians over Western Lands"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "The Rise of Manufacturing"
+    "section": "Native American Removal"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "The Nullification Controversy"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 8",
-    "section": "SOCIAL HISTORY, 1800-1860"
+    "section": "The Jackson Presidency and Jacksonian Democracy"
    }
   ],
   "primary_sources": [
-   "John L. O'Sullivan, “The Great Nation of Futurity” (1839)",
-   "Catharine Beecher, A Treatise on Domestic Economy (1841)",
-   "Charles Dickens, American Notes (1842)",
-   "“Dignity of Labor,” The Lowell Offering, 1842"
+   "John C. Calhoun, South Carolina Exposition and Protest, 1828",
+   "Robert Y. Hayne, speech in the Senate, January 1830"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1823-1847. See documents."
+  "source_note": "Seven documents, 1830-1840. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Lowell Offering and Dickens wording verified against the Project Gutenberg texts; O'Sullivan wording verified against Wikisource",
- "prompt": "Evaluate the extent to which the market revolution changed the lives of American workers in the period 1800-1848.",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "prompt": "Evaluate the extent to which federal power grew relative to state power in the period 1828-1840.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1823",
-   "title": "The Lowell mills open",
-   "source": "Account of the opening of the Lowell mills, 1823, paraphrased. Public domain.",
-   "sourcing": "A description of the new textile mills at Lowell, Massachusetts, and the workers they hired.",
-   "text": "In 1823, textile mills opened at Lowell, Massachusetts, along the Merrimack River. The mills hired young women from New England farm families, housed them in supervised company boardinghouses, and paid them cash wages for a few years of work before they returned home to marry."
+   "date": "1828",
+   "title": "Calhoun states the compact theory",
+   "source": "Paraphrase of John C. Calhoun, South Carolina Exposition and Protest, 1828 (published anonymously).",
+   "sourcing": "The vice president, writing anonymously, sets out the doctrine South Carolina later used.",
+   "text": "Calhoun argued that the Constitution was a compact among sovereign states. Since the states created the federal government, any state could declare a federal law it found unconstitutional null and void within its borders."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1834",
-   "title": "The mill women strike",
-   "source": "Account of the Lowell turn-out of 1834, paraphrased. Public domain.",
-   "sourcing": "A description of the mill women's turn-outs, written from the workers' side.",
-   "text": "In 1834, the mill women of Lowell staged a turn-out to protest a cut in their wages. The strike failed, but two years later the women organized as the Factory Girls Association and had greater success protesting a rent increase in the company boardinghouses."
+   "date": "1830",
+   "title": "Hayne defends the states",
+   "source": "Paraphrase of Robert Y. Hayne, speech in the Senate, January 1830.",
+   "sourcing": "A South Carolina senator answers Webster in the debate over tariffs and nullification.",
+   "text": "Hayne argued that the Union was created by the states to serve their interests, so the states kept the right to judge federal laws. He warned that the tariff served northern manufacturers at the South's expense."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1839",
-   "title": "A nation of many nations",
-   "source": "John L. O'Sullivan, “The Great Nation of Futurity,” United States Magazine and Democratic Review, November 1839. Public domain.",
-   "sourcing": "A journalist's celebration of America as a nation built by immigrants from many nations.",
-   "text": "“American patriotism is not of soil; we are not aborigines, nor of ancestry, for we are of all nations; but it is essentially personal enfranchisement, for ‘where liberty dwells,’ said Franklin, the sage of the Revolution, ‘there is my country.’”"
+   "date": "1830",
+   "title": "The Removal Act",
+   "source": "Account of the Indian Removal Act of 1830.",
+   "sourcing": "A summary of the federal law that set removal in motion.",
+   "text": "Congress passed the Indian Removal Act, authorizing the president to negotiate the removal of tribes east of the Mississippi to land west of the river. Jackson presented the move as protection for the tribes; Georgia pressed for Cherokee land."
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "1841",
-   "title": "Women's proper sphere",
-   "source": "Catharine Beecher, A Treatise on Domestic Economy (1841). Public domain.",
-   "sourcing": "A best-selling advice book telling middle-class women that their place was the home.",
-   "text": "“In this Country, it is established, both by opinion and by practice, that women have an equal interest in all social and civil concerns. . . . But in order to secure her the more firmly in all these privileges, it is decided, that in the domestic relation, she take a subordinate station.”"
+   "kind": "image",
+   "date": "1838",
+   "title": "Se-Quo-Yah",
+   "source": "Portrait 'Se-Quo-Yah,' McKenney-Hall series, published 1838 (Library of Congress).",
+   "sourcing": "A portrait of the Cherokee leader who invented the Cherokee syllabary.",
+   "text": "The portrait shows Sequoyah (Se-Quo-Yah), a Cherokee leader, holding a tablet covered with the characters of the Cherokee syllabary, the writing system he invented. The Cherokee used the syllabary to print their own newspaper, the Cherokee Phoenix, beginning in 1828.",
+   "figure": "u4/barrons-2027-ch06-04.jpg"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1842",
-   "title": "A visitor sees the mills",
-   "source": "Charles Dickens, American Notes (1842). Public domain.",
-   "sourcing": "An English novelist's account of a visit to Lowell, written for readers in Britain.",
-   "text": "“These girls, as I have said, were all well dressed. . . . They were healthy in appearance, many of them remarkably so, and had the manners and deportment of young women: not of degraded brutes of burden.” Dickens also noted that in July 1841, no fewer than 978 of the girls were depositors in the Lowell Savings Bank."
+   "date": "1833",
+   "title": "The Force Bill",
+   "source": "Paraphrase of the Force Bill and the Compromise Tariff of 1833.",
+   "sourcing": "A summary of Congress's two-part answer to nullification.",
+   "text": "Congress passed the Force Bill, authorizing the president to use military force to collect the tariff in South Carolina. On the same day it passed a compromise tariff that cut rates gradually to 20 percent by 1842."
   },
   {
    "n": 6,
-   "kind": "text",
-   "date": "1842",
-   "title": "Unions declared lawful",
-   "source": "Commonwealth v. Hunt, Massachusetts Supreme Judicial Court, 1842, paraphrased. Public domain.",
-   "sourcing": "The court's decision in a case charging a union of shoemakers with criminal conspiracy.",
-   "text": "The Massachusetts Supreme Judicial Court decided in 1842 that unions were lawful organizations as long as they used legal means, including striking, to achieve their goals. A union was not a criminal conspiracy simply because its members acted together."
+   "kind": "image",
+   "date": "1838",
+   "title": "The Trail of Tears map",
+   "source": "Map: 'Trail of Tears National Historic Trail,' U.S. National Park Service.",
+   "sourcing": "A National Park Service map of the routes the Cherokee were forced to travel.",
+   "text": "The National Park Service map shows the Trail of Tears National Historic Trail. Routes run from the Cherokee homelands in Georgia, Tennessee, and North Carolina west to Tahlequah in present-day Oklahoma: a dotted land route, a blue water route along the Tennessee and Mississippi Rivers, and green 'other major routes.'",
+   "figure": "u4/pr25e-test3-q19.jpg"
   },
   {
    "n": 7,
-   "kind": "text",
-   "date": "1847",
-   "title": "Famine brings a new workforce",
-   "source": "Immigration figures from the Statistical Abstract of the United States. Public domain.",
-   "sourcing": "Official arrival figures for the year the Irish potato famine struck hardest.",
-   "text": "In 1847, the year the potato famine struck hardest, 234,968 immigrants arrived in the United States, nearly half of them Irish. Four-fifths of Irish immigrants settled in the port cities of the Northeast, where many took mill work and canal and railroad work for lower wages than the farm daughters they replaced."
+   "kind": "table",
+   "date": "1840",
+   "title": "The election of 1840",
+   "source": "National Archives, Electoral College results, 1840; U.S. Bureau of the Census, Historical Statistics of the United States.",
+   "sourcing": "Official results of the election that ended Van Buren's presidency.",
+   "text": "Electoral votes, 1840: William Henry Harrison (Whig), 234; Martin Van Buren (Democratic), 60. Share of eligible voters who voted: 80.2 percent."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the market revolution changed workers' lives, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Federal power grew relative to state power to a great extent between 1828 and 1840, because Congress authorized Cherokee removal, threatened military collection of tariffs in South Carolina, and sustained a presidency claiming a national mandate, even as Calhoun's compact theory denied federal supremacy and Georgia's defiance over Cherokee land, left unanswered by enforcement, showed states retaining decisive power where federal leaders chose accommodation over confrontation."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the cutoff of British goods during the Embargo and the War of 1812, or the growth of a national market after 1815.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Marshall Court's assertion of federal power, the fall of property qualifications, or the rise of mass parties.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Marshall Court had spent three decades asserting federal supremacy through judicial review, broad congressional powers, and exclusive interstate commerce regulation, giving nationalists a legal doctrine before Jackson took office. Mass parties and expanded white male suffrage simultaneously gave presidents a popular mandate earlier executives lacked. Nullification and Cherokee removal therefore tested whether doctrine plus democratic legitimacy could overcome states claiming to judge the Constitution themselves."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Calhoun's compact theory holding that sovereign states created the federal government and may declare unauthorized laws null and void, supports the claim that federal growth faced a constitutional counterclaim because South Carolina denied Washington final authority. Document 5's Force Bill authorizing military tariff collection in South Carolina shows Congress answering that denial with coercive federal power. Document 3's Removal Act authorizing presidential negotiation to move eastern tribes west of the Mississippi shows the same federal government legislating over Native nations and state-encircled land."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of the change.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Calhoun compact theory claiming state nullification shows federal supremacy denied; Document 3's Removal Act authorizing negotiated tribal removal shows federal statute directing western policy; Document 4's Sequoyah portrait with syllabary tablet shows a literate Cherokee nation facing that policy; Document 5's Force Bill threatening military tariff collection shows Congress coercing South Carolina; Document 6's Trail of Tears map routing Cherokee families to Tahlequah shows removal enforced geographically; Document 7's Harrison defeating Van Buren 234 to 60 shows voters transferring the enlarged presidency."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Panic of 1837, the putting-out system, or the free-labor ideology.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Bank War, Jackson's refusal to enforce Worcester v. Georgia, or the Webster-Hayne debate.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "In Worcester v. Georgia in 1832, the Supreme Court held the Cherokee nation a distinct community where Georgia law could have no force, but President Jackson refused to enforce the ruling and Georgia continued extending its laws over Cherokee land. The non-enforcement proves federal growth had a selective limit: Washington would threaten South Carolina over tariffs yet bow to Georgia over removal, leaving state power decisive when it served expansion the president favored."
   },
   {
    "points": 1,
-   "skill": "6.B",
+   "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Calhoun published the South Carolina Exposition anonymously while serving as Vice President, Document 1's compact theory is useful for showing states'-rights doctrine crafted as a political weapon by a federal officeholder concealing his name. Because the Removal Act was a federal statute presenting removal as negotiated protection, Document 3's authorization to exchange eastern land for western land is useful for showing federal power exercised through law, though its protective language cannot prove Cherokee consent."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where workers' lives changed and where older ways persisted.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D",
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where federal power grew and where states still held power, such as Georgia defying the Court or the states keeping control of slavery.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Federal power grew by coercion, concession, and selective surrender together, because the Force Bill threatened South Carolina while the companion tariff cut rates toward twenty percent, and removal crushed Cherokee sovereignty while Georgia's defiance of Worcester went unenforced. Hayne's complaint that tariffs served northern manufacturers at southern expense reveals the material interest beneath compact theory, so the Union prevailed not by pure supremacy but by pairing threats with bargains and choosing which state challenges to fight."
   }
  ],
- "modelOutline": "Thesis: The market revolution changed workers' lives to a great extent: it moved work from the home to the factory, paid it in cash wages, and drew immigrants and farm daughters into a new kind of working life, but it left most workers poor, and its gains were uneven.\nContext: Before 1800, most Americans farmed for their families and made goods at home. The Embargo Act of 1807 and the War of 1812 cut off British goods, and after the war, mills, canals, and wage work spread.\nGrouping: Documents 1, 2, and 5 show the new mill workforce and its strikes; Documents 3 and 7 show immigration feeding the workforce; Documents 4 and 6 show the limits on women and the legal standing of unions.\nBeyond the documents: The putting-out system survived in some trades, and the free-labor ideology promised wage earners a rise to independence that most never reached; the Panic of 1837 undercut the Lowell strikes.\nComplexity: The change was deep but uneven: farm daughters won cash wages and savings, yet ended as a passing workforce, while immigrants won work at lower wages, and women were told their place was the home.",
+ "modelOutline": "Thesis: Federal power grew to a great extent between 1828 and 1840, as the presidency and Congress asserted the Union over a defiant state and over Native nations, yet states kept real power where federal leaders chose not to use it.\nContext: The Marshall Court had spent three decades asserting federal supremacy, and the 1820s brought mass parties and a broader electorate that gave presidents a popular mandate.\nGrouping: Documents 1 and 2 state the states'-rights claim: the compact theory and Hayne's defense of it. Documents 3, 5, and 6 show federal power in action: the Removal Act, the Force Bill, and the forced march west. Documents 4 and 7 show the human stakes and the political verdict: a Cherokee nation with its own press, and voters turning Jackson's successor out by 234 to 60.\nSourcing: Document 1 is John C. Calhoun's South Carolina Exposition of 1828, written anonymously while he was Vice President, so it proves the states'-rights compact theory was crafted as a political weapon by a federal officeholder hiding his name. Document 3 is the Indian Removal Act of 1830, a federal law authorizing the president to negotiate removal, so it proves federal power exercised through statute while being presented as protection. Together they show federal power growing against Native nations even as its theory was challenged from inside the government.\nBeyond the documents: Jackson vetoed the Bank's recharter and claimed each branch must judge the Constitution for itself, while refusing to enforce Worcester v. Georgia, which had ruled for the Cherokee.\nComplexity: Federal power grew unevenly: it crushed nullification and removed Native peoples, but it bowed to Georgia on removal and left slavery entirely to the states.",
  "totalPoints": 7
 }

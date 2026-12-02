@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Population figures as stated in Barron’s, Chapter 7 (22 million versus less than 6 million, excluding enslaved people); railroad mileage and factory output from the 1860 census, as summarized in the books’ accounts of Northern industrial advantage. Figures are rounded.",
+  "source_note": "The North and the South on the eve of war, 1860. Population figures exclude enslaved people. Railroad mileage and factory output: United States Census, 1860. Figures are rounded.",
   "text": "The North and the South on the eve of war, 1860.\n\n| Measure (1860) | Free states (Union) | Confederate states |\n| Free population | about 22,000,000 | under 6,000,000 |\n| Railroad miles | about 22,000 | about 9,000 |\n| Share of the nation’s factory output | about 9 in 10 | about 1 in 10 |"
  },
  "stimulus_set": "war-resources-1860",
@@ -50,17 +50,17 @@
   {
    "key": "A",
    "text": "The South could win by outproducing the North.",
-   "misconception": "The table shows the South with about 1 in 10 of factory output, not more."
+   "misconception": "Reverses a small factory share into outproduction advantage."
   },
   {
    "key": "B",
    "text": "The South had more men to replace its losses.",
-   "misconception": "The table shows under 6 million free people in the South against about 22 million in the North."
+   "misconception": "Reverses a deep manpower deficit into surplus."
   },
   {
    "key": "C",
    "text": "The South’s factories made the blockade useless.",
-   "misconception": "Background: with so little factory output, the South needed imports, which the blockade cut off."
+   "misconception": "Neutralizes blockade despite import-dependent factory weakness."
   },
   {
    "key": "D",
@@ -70,8 +70,8 @@
  "rationales": {
   "A": "The table shows the South with about 1 in 10 of factory output, not more.",
   "B": "The table shows under 6 million free people in the South against about 22 million in the North.",
-  "C": "Background: with so little factory output, the South needed imports, which the blockade cut off.",
-  "D": "Background from the books: Northern advantages grew more important as the war dragged on.",
-  "general": "1. The table is a snapshot of 1860, before a shot was fired.\n2. In every row the South starts behind, and behind by a lot.\n3. A side that starts behind in men and factories cannot afford a long war.\n4. Background from the books: Northern advantages grew more important as the war dragged on.\nRemember: a table of starting resources tells you who needs a short war."
+  "C": "With so little factory output, the South needed imports, which the blockade cut off.",
+  "D": "Northern advantages grew more important as the war dragged on.",
+  "general": "1. The table is a snapshot of 1860, before a shot was fired.\n2. In every row the South starts behind, and behind by a lot.\n3. A side that starts behind in men and factories cannot afford a long war.\n4. Northern advantages grew more important as the war dragged on.\nRemember: a table of starting resources tells you who needs a short war."
  }
 }

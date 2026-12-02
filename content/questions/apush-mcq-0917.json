@@ -35,8 +35,8 @@
  },
  "stimulus": {
   "kind": "table",
-  "text": "The cost of moving goods, from Barron's Premium 2027, Chapter 6, Topic 4.5 C, and Princeton Review, Chapter 8:\n\n| Way to move a ton of wheat one mile | Cost, about |\n|---|---|\n| By wagon, 1800 | 30 to 70 cents |\n| By railroad, 1860 | about 1.2 cents |\n\nThe first railroad tracks in the United States were laid in 1829 by the Baltimore and Ohio Railroad. By 1853, New York and Chicago were linked by rail.",
-  "source_note": "Figures from Barron's Premium 2027, Chapter 6, Topic 4.5 C (wagon and railroad costs per ton-mile); railroad dates from Barron's and Princeton Review, Chapter 8. Data table, not an image."
+  "text": "The cost of moving goods:\n\n| Way to move a ton of wheat one mile | Cost, about |\n|---|---|\n| By wagon, 1800 | 30 to 70 cents |\n| By railroad, 1860 | about 1.2 cents |\n\nThe first railroad tracks in the United States were laid in 1829 by the Baltimore and Ohio Railroad. By 1853, New York and Chicago were linked by rail.",
+  "source_note": "The cost of moving goods, 1800 and 1860"
  },
  "stimulus_set": "railroad-costs",
  "source": "original; stimulus as described in the stimulus source note",
@@ -45,12 +45,12 @@
   {
    "key": "A",
    "text": "were cheaper than wagons from the very first year",
-   "misconception": "The table compares a wagon in 1800 with a railroad in 1860, after decades of building; it does not price the first railroad."
+   "misconception": "Backdates 1860's mature rail costs to railroads' first year."
   },
   {
    "key": "B",
    "text": "carried only wheat and no other freight",
-   "misconception": "Wheat is the example measured in the table; railroads carried many goods, not wheat alone."
+   "misconception": "Reads a measured example as the only freight."
   },
   {
    "key": "C",
@@ -59,7 +59,7 @@
   {
    "key": "D",
    "text": "were built mainly to carry passengers, not freight",
-   "misconception": "The table measures freight cost per ton, and railroads moved freight heavily; passengers were only part of the business."
+   "misconception": "Makes freight-priced railroads mainly passenger carriers."
   }
  ],
  "rationales": {
@@ -67,6 +67,6 @@
   "B": "The table uses wheat as its measure because wheat was a common bulk freight. Railroads also carried cotton, coal, timber, and more.",
   "C": "A ton of wheat moved one mile for 30 to 70 cents by wagon in 1800, but about 1.2 cents by rail in 1860. That is a steep fall.",
   "D": "Freight is what the table prices, and freight paid for the railroads. Passenger travel mattered, but the table is about goods.",
-  "general": "1. Read the two numbers. Wagon freight in 1800 cost 30 to 70 cents a ton-mile; rail freight in 1860 cost about 1.2 cents.\n2. Compare them. The railroad figure is a small fraction of the wagon figure.\n3. Put it together. Railroads made moving goods far cheaper than wagons ever had.\nBackground: By 1860, railroads connected the far reaches of the country east of the Mississippi River.\nRemember: in a table, compare the numbers before you compare the things."
+  "general": "1. Read the two numbers. Wagon freight in 1800 cost 30 to 70 cents a ton-mile; rail freight in 1860 cost about 1.2 cents.\n2. Compare them. The railroad figure is a small fraction of the wagon figure.\n3. Put it together. Railroads made moving goods far cheaper than wagons ever had.\nBy 1860, railroads connected the far reaches of the country east of the Mississippi River.\nRemember: in a table, compare the numbers before you compare the things."
  }
 }

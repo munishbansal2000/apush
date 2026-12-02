@@ -133,10 +133,10 @@ questions:
   - apush-mcq-1071
   - apush-mcq-1072
   - apush-mcq-1073
-  - apush-saq-0122
-  - apush-saq-0123
-  - apush-dbq-0030
-  - apush-leq-0042
+  - apush-saq-0111
+  - apush-saq-0112
+  - apush-dbq-0026
+  - apush-leq-0038
   - apush-mcq-1074
   - apush-mcq-1075
   - apush-mcq-1076
@@ -169,12 +169,12 @@ questions:
   - apush-mcq-1103
   - apush-mcq-1104
   - apush-mcq-1105
-  - apush-saq-0124
-  - apush-saq-0125
-  - apush-saq-0126
-  - apush-dbq-0031
-  - apush-dbq-0032
-  - apush-leq-0043
+  - apush-saq-0113
+  - apush-saq-0114
+  - apush-saq-0282
+  - apush-dbq-0027
+  - apush-dbq-0028
+  - apush-leq-0039
   - apush-mcq-1106
   - apush-mcq-1107
   - apush-mcq-1108
@@ -205,10 +205,10 @@ questions:
   - apush-mcq-1133
   - apush-mcq-1134
   - apush-mcq-1135
-  - apush-saq-0127
-  - apush-saq-0128
-  - apush-dbq-0033
-  - apush-leq-0044
+  - apush-saq-0115
+  - apush-saq-0116
+  - apush-dbq-0029
+  - apush-leq-0040
   - apush-mcq-1136
   - apush-mcq-1137
   - apush-mcq-1138
@@ -239,9 +239,9 @@ questions:
   - apush-mcq-1163
   - apush-mcq-1164
   - apush-mcq-1165
-  - apush-saq-0129
-  - apush-saq-0130
-  - apush-dbq-0034
+  - apush-saq-0117
+  - apush-saq-0118
+  - apush-dbq-0030
   - apush-mcq-1166
   - apush-mcq-1167
   - apush-mcq-1168
@@ -259,8 +259,8 @@ questions:
   - apush-mcq-1180
   - apush-mcq-1181
   - apush-mcq-1182
-  - apush-saq-0131
-  - apush-saq-0132
+  - apush-saq-0119
+  - apush-saq-0120
 status: final
 ---
 
@@ -274,7 +274,7 @@ The **Second Great Awakening** was a wave of evangelical revivals that swept the
 Look at the engraving below. A preacher stands on a raised platform at Eastham, Massachusetts, in 1852, arm lifted, speaking to a crowd on benches under the trees. The scene was still ordinary fifty years after Cane Ridge: the revival had become a lasting American form.
 
 ![Exhortation and preaching at the camp meeting at Eastham, 1852](u2/barrons-2027-pt2-49.jpg)
-Figure 1: Exhortation and preaching at the camp meeting at Eastham, Massachusetts, 1852. Public domain.
+Figure 1: Exhortation and preaching at the camp meeting at Eastham, Massachusetts, 1852.
 
 The revival's great preacher was Charles Grandison Finney, whose Rochester revivals of 1830-1831 made him famous. Finney taught that any sinner could choose conversion, rejecting the old Puritan doctrine of predestination, which held that God had fixed each soul's fate in advance. The canal country of upstate New York, where his preaching burned hottest, came to be called the **burned-over district**. The same belief powered **perfectionism**, the idea that people could perfect themselves and then perfect society, which turned converts into reformers against drink, slavery, and vice.
 
@@ -310,7 +310,7 @@ Black writers carried the argument further. David Walker, a free Black Bostonian
 And Frederick Douglass, who escaped slavery in 1838, told his story in the Narrative of 1845 — and posed for the portrait below, a free Black man presenting himself as dignified and commanding. He later founded the North Star, an abolitionist newspaper, in 1847.
 
 ![Frederick Douglass, daguerreotype portrait by Samuel J. Miller, 1847–1852](u4/frederick-douglass-miller-1847-52.jpg)
-Figure 3: Frederick Douglass, photographed by Samuel J. Miller between 1847 and 1852. Public domain.
+Figure 3: Frederick Douglass, photographed by Samuel J. Miller between 1847 and 1852.
 
 ## Cotton, slavery, and the Southern way of life
 
@@ -333,7 +333,7 @@ Step back: what caused all of this? The market revolution is the first link: the
 Look at the print below: New York harbor celebrates the Erie Canal's opening in 1825, sailing ships and steamboats. The canal tied western farms to New York instead of New Orleans, turning the West's trade toward the Northeast.
 
 ![New York harbor celebrates the Erie Canal's opening, 1825](u4/original-misc-us-culture-02.png)
-Figure 4: New York harbor celebrates the Erie Canal's opening, 1825. Public domain.
+Figure 4: New York harbor celebrates the Erie Canal's opening, 1825.
 
 Tocqueville, visiting in the 1830s, wrote that the white and Black races "do not amalgamate" — two communities living side by side, he warned, would one day collide.
 
@@ -371,10 +371,10 @@ John Quincy Adams called the Missouri question, in his diary in January 1820, "a
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0122
+### Worked item 1 — apush-saq-0111
 
 
-Paraphrase of Barron's on Topic 4.10:
+Read this passage on the Second Great Awakening:
 
 In the early nineteenth century, American clergy sought to revive religious feeling. The result was the Second Great Awakening: large camp meetings began in Kentucky and spread to other states, strongest in upstate New York and western Pennsylvania. Preachers such as Charles Grandison Finney told audiences that a person could determine his or her own eternal life, rejecting the old Puritan idea of predestination. That sense that salvation lay in one's own hands encouraged the work of perfecting society.
 
@@ -392,7 +392,7 @@ Model answer: The passage describes Protestant revival preaching, mostly among w
 
 The reasoning to practice: part (a) reads the passage for a fact, part (b) gives a cause for the spread it describes, and part (c) tests the source by asking whose religion it leaves out.
 
-### Worked item 2 — apush-saq-0124
+### Worked item 2 — apush-saq-0113
 
 
 In the first half of the nineteenth century, reform movements grew in importance. The largest was the temperance movement, which sought to limit or ban alcohol. The American Temperance Society, founded in 1826, claimed 1.5 million members by 1835, and drinking per person fell by about half between 1830 and 1860. Reformers also built new institutions, including asylums for people with mental illness and free public schools. The reform impulse came partly from the Second Great Awakening, whose perfectionism taught that people could improve themselves and then improve society.
@@ -411,9 +411,9 @@ Model answer: The passage describes Northern, mostly Protestant reform movements
 
 The reasoning to practice: part (a) reads the passage for a fact, part (b) gives a cause for the following it describes, and part (c) tests the source by asking whose reform it leaves out.
 
-### Worked item 3 — apush-saq-0131
+### Worked item 3 — apush-saq-0119
 
-Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.1: The first half of the nineteenth century witnessed a series of economic, territorial, and demographic changes that led to struggles over the definition and limits of democratic control. The economy was rapidly changing and growing, as an older semi-subsistence economy gave way to a market economy with national, and even international, reach.
+The first half of the nineteenth century witnessed a series of economic, territorial, and demographic changes that led to struggles over the definition and limits of democratic control. The economy was rapidly changing and growing, as an older semi-subsistence economy gave way to a market economy with national, and even international, reach.
 
 The “market revolution” affected various parts of the country differently. In some ways, the regions became more interlinked as local economies were drawn into national markets, but at the same time, the issue of free labor versus slave labor pushed the country further apart.
 
@@ -427,9 +427,9 @@ Model answer: The market revolution gave the North wage labor and factories whil
 
 c) Briefly explain ONE limitation of the passage as evidence about how ordinary Americans experienced the market revolution.
 
-Model answer: The passage is a textbook summary that describes the whole period in broad terms. It gives no voice to the farmers, mill workers, or enslaved people who lived through the change, so it cannot show how they experienced it.
+Model answer: The passage is a summary account that describes the whole period in broad terms. It gives no voice to the farmers, mill workers, or enslaved people who lived through the change, so it cannot show how they experienced it.
 
-The reasoning to practice: part (a) names a change from the passage, part (b) ties the regions' split to the labor systems the market revolution gave each, and part (c) tests the passage by asking whose experience a textbook summary leaves out.
+The reasoning to practice: part (a) names a change from the passage, part (b) ties the regions' split to the labor systems the market revolution gave each, and part (c) tests the passage by asking whose experience a summary account leaves out.
 
 ## Closing check
 

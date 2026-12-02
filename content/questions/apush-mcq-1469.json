@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Abraham Lincoln, letter to Horace Greeley, August 22, 1862. Public domain. Wording verified against the Collected Works text. “. . .” marks omitted text between passages, quoted in their order in the source.",
+  "source_note": "Abraham Lincoln, letter to Horace Greeley, August 22, 1862.",
   "text": "“My paramount object in this struggle is to save the Union, and is not either to save or to destroy slavery. . . . I have here stated my purpose according to my view of official duty; and I intend no modification of my oft-expressed personal wish that all men everywhere could be free.”\n\n—Abraham Lincoln, letter to Horace Greeley, August 22, 1862"
  },
  "stimulus_set": "lincoln-greeley-1862",
@@ -52,7 +52,7 @@
   {
    "key": "A",
    "text": "whether abolitionists would support his reelection.",
-   "misconception": "Background: Lincoln judges emancipation by whether it saves the Union, not by who supports his reelection."
+   "misconception": "Substitutes reelection support for Union-saving test."
   },
   {
    "key": "B",
@@ -61,18 +61,18 @@
   {
    "key": "C",
    "text": "whether Britain would recognize the Confederacy.",
-   "misconception": "Background: Lincoln judges emancipation by whether it saves the Union; British recognition is a separate consequence, not his stated test."
+   "misconception": "Substitutes British recognition for Union-saving test."
   },
   {
    "key": "D",
    "text": "whether the Supreme Court would approve it.",
-   "misconception": "Background: Lincoln judges emancipation by whether it saves the Union, not by what the Court might say."
+   "misconception": "Substitutes judicial approval for Union-saving test."
   }
  ],
  "rationales": {
-  "A": "Background: Lincoln judges emancipation by whether it saves the Union, not by who supports his reelection.",
-  "C": "Background: Lincoln judges emancipation by whether it saves the Union; British recognition is a separate consequence, not his stated test.",
-  "D": "Background: Lincoln judges emancipation by whether it saves the Union, not by what the Court might say.",
+  "A": "Lincoln judges emancipation by whether it saves the Union, not by who supports his reelection.",
+  "C": "Lincoln judges emancipation by whether it saves the Union; British recognition is a separate consequence, not his stated test.",
+  "D": "Lincoln judges emancipation by whether it saves the Union, not by what the Court might say.",
   "B": "Lincoln says he does what he does about slavery because he believes it helps to save the Union, and forbears what he thinks would not help.",
   "general": "1. Greeley presses Lincoln to act on slavery now, as a moral duty.\n2. Lincoln answers with a different yardstick: his official duty to save the Union.\n3. Every move about slavery is measured against that one yardstick.\n4. His personal wish for freedom is real, but it is not the yardstick he governs by.\nRemember: a public letter can state the rule a leader will use before he acts."
  }

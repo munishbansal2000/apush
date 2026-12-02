@@ -5,173 +5,169 @@
  "pool": "practice",
  "unit": 3,
  "topics": [
-  "3.10"
+  "3.12"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "WOR"
+  "MIG",
+  "GEO"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "difficulty": 4,
+ "status": "final",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.10 Shaping the New Republic, A. Spain and Great Britain Challenge American Growth"
+    "section": "Topic 3.12 Movement in the Early Republic"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 5",
+    "section": "Topic 3.7 The Articles of Confederation"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 11",
     "section": "Establishment of New Political Systems (1787-1800)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 7",
-    "section": "Unit 3: Conflict and American Independence (1754-1800)"
    }
   ],
   "primary_sources": [
-   "George Washington, Neutrality Proclamation (April 22, 1793)",
-   "Treaty of Amity, Commerce, and Navigation between the United States and Great Britain (Jay\u2019s Treaty), signed November 19, 1794",
-   "Treaty of San Lorenzo (Pinckney\u2019s Treaty), October 27, 1795",
-   "George Washington, Proclamation on the Whiskey Rebellion (August 7, 1794)",
-   "Frederick Kemmelmeyer (attributed), Washington Reviewing the Western Army at Fort Cumberland, Maryland (after 1795)",
-   "George Washington, Farewell Address (published September 19, 1796)",
-   "James Madison, Virginia Resolution (December 24, 1798)"
+   "Treaty of Paris, September 3, 1783",
+   "Land Ordinance of 1785",
+   "Northwest Ordinance, July 13, 1787",
+   "Treaty of Fort Harmar, January 9, 1789",
+   "United States Census, 1790",
+   "Act admitting Kentucky, June 1, 1792",
+   "Act admitting Tennessee, June 1, 1796"
   ]
  },
- "status": "final",
- "source": "original; documents viewed before writing \u2014 all pre-1930 public-domain sources.",
+ "source": "original; documents viewed before writing — all pre-1930 public-domain sources.",
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1793-1798. See documents."
+  "source_note": "Seven documents, 1783-1796. See documents."
  },
- "totalPoints": 7,
- "prompt": "Evaluate the extent to which the new federal government established its authority in the period 1789\u20131800.",
+ "prompt": "Evaluate the extent to which westward movement changed the United States in the period 1783–1800.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "April 22, 1793",
-   "title": "George Washington, Neutrality Proclamation",
-   "source": "Paraphrased from George Washington, Neutrality Proclamation, April 22, 1793. Public domain.",
-   "sourcing": "Washington\u2019s own declaration as France and Britain went to war, showing the president setting foreign policy.",
-   "text": "Paraphrase: With France and Great Britain at war, the United States would be friendly and impartial toward both sides and would not take part in the fighting."
+   "date": "1783",
+   "title": "Treaty of Paris",
+   "source": "After the Treaty of Paris, September 3, 1783.",
+   "sourcing": "A treaty between the United States and Britain, settling the borders of the new nation after the war.",
+   "text": "In the Treaty of Paris, Britain recognized American independence and ceded the land between the Appalachian Mountains and the Mississippi River to the United States. The treaty made no provision for the Native nations who lived on that land."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "November 19, 1794",
-   "title": "Jay\u2019s Treaty (Treaty of Amity, Commerce, and Navigation)",
-   "source": "Paraphrased from the Treaty of Amity, Commerce, and Navigation between the United States and Great Britain, signed November 19, 1794; ratified 1795. Public domain.",
-   "sourcing": "The treaty Washington sent John Jay to negotiate, showing what the new government could and could not win from Britain.",
-   "text": "Paraphrase: Great Britain agreed to leave its forts in the American Northwest within eighteen months. American merchants got only limited trading rights in the British West Indies, and Britain agreed to compensate merchants for cargoes its ships had seized, through a commission that settled the claims."
+   "date": "May 20, 1785",
+   "title": "Land Ordinance of 1785",
+   "source": "After the Land Ordinance of May 20, 1785; the section 16 clause is quoted verbatim.",
+   "sourcing": "A law of the Confederation Congress, setting out how western land would be measured and sold.",
+   "text": "Congress ordered the western lands surveyed into townships six miles square, each cut into thirty-six sections of 640 acres, before sale. The ordinance reserved lot number 16 of every township “for the maintenance of public schools, within the said township,” and set a minimum price of $1 an acre."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "October 27, 1795",
-   "title": "Pinckney\u2019s Treaty (Treaty of San Lorenzo)",
-   "source": "Paraphrased from the Treaty of San Lorenzo (Pinckney\u2019s Treaty), signed October 27, 1795. Public domain.",
-   "sourcing": "The treaty with Spain, showing the government settling a border and winning use of the Mississippi.",
-   "text": "Paraphrase: Spain agreed to open the Mississippi River to American shipping and to set the boundary between the United States and Spanish Florida, settling disputes that had lingered since the Treaty of Paris of 1783."
+   "date": "July 13, 1787",
+   "title": "Northwest Ordinance, Article VI",
+   "source": "Northwest Ordinance, July 13, 1787, Article VI.",
+   "sourcing": "A law of the Confederation Congress, setting the terms on which new states would join the Union.",
+   "text": "“There shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes whereof the party shall have been duly convicted: Provided, always, That any person escaping into the same, from whom labor or service is lawfully claimed in any one of the original states, such fugitive may be lawfully reclaimed and conveyed to the person claiming his or her labor or service as aforesaid.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "August 7, 1794",
-   "title": "George Washington, Proclamation on the Whiskey Rebellion",
-   "source": "Paraphrased from George Washington, Proclamation on the Whiskey Rebellion, August 7, 1794. Public domain.",
-   "sourcing": "Washington\u2019s proclamation to the western counties, showing the president calling resistance to the laws an attack on the government itself.",
-   "text": "Paraphrase: Washington declared that the opposition to the laws in the western counties of Pennsylvania amounted to levying war against the United States, and he called on the militia of four states to put the rebellion down."
+   "date": "January 9, 1789",
+   "title": "Treaty of Fort Harmar",
+   "source": "After the Treaty of Fort Harmar, January 9, 1789.",
+   "sourcing": "A treaty made by the United States with Native leaders, showing how the government tried to gain land by agreement.",
+   "text": "Leaders of several Native nations signed the Treaty of Fort Harmar, ceding lands north of the Ohio River to the United States. The Shawnee, who lived in the region, did not sign, and the treaty did not settle control of the Ohio country."
   },
   {
    "n": 5,
-   "kind": "image",
-   "date": "After 1795",
-   "title": "Washington Reviewing the Western Army at Fort Cumberland, Maryland",
-   "source": "Washington Reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795, Metropolitan Museum of Art 63.201.2. Public domain.",
-   "sourcing": "A painting of Washington on horseback before the army, showing the president leading troops in person.",
-   "text": "The painting shows George Washington on a white horse reviewing the Western Army at Fort Cumberland, Maryland: long ranks of soldiers in blue coats with a cannon at the left and mountains behind them.",
-   "figure": "u3/washington-reviews-western-army-1794.jpg"
+   "kind": "table",
+   "date": "1790",
+   "title": "United States Census, 1790",
+   "source": "United States Census, 1790 (United States Census Bureau).",
+   "sourcing": "The first federal census, counting the people of the new nation, including its western districts.",
+   "text": "| 1790 census | Population |\n|---|---:|\n| United States, total | 3,929,214 |\n| Enslaved people | 697,681 |\n| Kentucky district | 73,677 |\n| Southwest Territory (Tennessee) | 35,691 |"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "September 19, 1796",
-   "title": "George Washington, Farewell Address",
-   "source": "George Washington, Farewell Address, published September 19, 1796. Public domain.",
-   "sourcing": "Washington\u2019s advice as he left office, showing the limits he set on the nation\u2019s foreign ties.",
-   "text": "\u201cIt is our true policy to steer clear of permanent alliances with any portion of the foreign world.\u201d"
+   "date": "June 1, 1792",
+   "title": "Kentucky Admitted to the Union",
+   "source": "After the act admitting Kentucky, February 4, 1791 (1 Stat. 189); admission effective June 1, 1792.",
+   "sourcing": "An act of Congress admitting a new western state, the first formed from an existing state.",
+   "text": "On June 1, 1792, Kentucky joined the Union as the fifteenth state, formed from Virginia's District of Kentucky west of the Appalachian Mountains."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "December 24, 1798",
-   "title": "James Madison, Virginia Resolution",
-   "source": "James Madison, Virginia Resolution, December 24, 1798. Public domain.",
-   "sourcing": "Madison\u2019s claim for the states, showing that the government\u2019s authority was still contested from within.",
-   "text": "\u201cIn case of a deliberate, palpable, and dangerous exercise of other powers, not granted by the said compact, the states who are parties thereto, have the right, and are in duty bound, to interpose for arresting the progress of the evil.\u201d"
-  }
- ],
- "figures": [
-  {
-   "id": "fig-apush-dbq-0015",
-   "file": "u3/washington-reviews-western-army-1794.jpg",
-   "caption": "Washington reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795",
-   "alt": "Painting of George Washington on a white horse, pointing toward long ranks of soldiers in blue coats with a cannon at the left, mountains behind them",
-   "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Washington_Reviewing_the_Western_Army_at_Fort_Cumberland%2C_Maryland_-_MET_63.201.2.jpg"
+   "date": "June 1, 1796",
+   "title": "Tennessee Admitted to the Union",
+   "source": "After the 1795 territorial census of the Southwest Territory and the act admitting Tennessee, June 1, 1796.",
+   "sourcing": "A territorial count and an act of Congress, showing how population growth turned a territory into a state.",
+   "text": "A territorial census in 1795 counted 77,262 people in the Southwest Territory, more than the 60,000 needed for statehood. On June 1, 1796, Tennessee joined the Union as the sixteenth state, the first formed from a federal territory."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the new federal government established its authority in the period 1789\u20131800, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which westward movement changed the United States in the period 1783–1800, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "Westward movement changed the United States to a great extent between 1783 and 1800, because the republic gained land to the Mississippi, surveyed and sold it under national rules, counted western settlers in its first census, and admitted Kentucky and Tennessee as states, transforming a coastal confederation into an expanding union — though that growth carried slavery south of the Ohio and took land from Native nations who had never consented to the transfers."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the weakness of the government under the Articles of Confederation, the fear of distant authority after British rule, or the wars between France and Britain in the 1790s.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the new republic holding land to the Mississippi with no plan to govern it, or the weak government under the Articles of Confederation that still organized the West.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Independence in 1783 gave the United States a paper claim to land between the Appalachians and the Mississippi, but no settled plan for governing territories or admitting new states. The Articles government was weak in taxation and defense, yet western land was the one asset states could surrender to the nation. How Congress organized that domain would decide whether expansion strengthened the Union or dissolved it into rival settlements."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about the federal government\u2019s authority.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about westward movement.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 2, the Land Ordinance ordering townships six miles square with lot sixteen reserved for public schools and land sold at a dollar an acre, supports the claim that westward movement was nationally organized because settlement followed survey, sale, and schooling rules rather than mere squatting. Document 3's Northwest Ordinance banning slavery north of the Ohio shows Congress setting moral and legal terms for new territory. Document 6's Kentucky admission in 1792 as the fifteenth state shows western population converting settlement into equal membership in the Union."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both the government\u2019s authority and its limits.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both how the West changed the nation and the limits of that change.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Treaty of Paris ceding land to the Mississippi without provision for Native nations shows expansion by diplomatic transfer; Document 2's surveyed townships and school lots show Congress organizing settlement; Document 3's Northwest Ordinance banning slavery while protecting fugitive reclaim shows a free-slave line drawn; Document 4's Fort Harmar cession unsigned by the Shawnee shows Native consent incomplete; Document 5's census counting 73,677 people in Kentucky district shows settlers filling the West; Document 7's Tennessee admission after counting 77,262 people shows population producing statehood."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as Hamilton\u2019s financial program and the national bank, the Judiciary Act of 1789, the Alien and Sedition Acts, or the election of 1800.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the cotton gin of 1793, the Wilderness Road through the Cumberland Gap, Vermont's admission in 1791, or backcountry tensions such as Shays's Rebellion.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "Daniel Boone blazed the Wilderness Road through the Cumberland Gap in 1775, opening a route by which thousands of settlers reached Kentucky in the following decades. The road proves westward change depended on practical access as well as treaties and ordinances: without a passable route through the Appalachians, Kentucky's census growth and statehood in 1792 would have remained a paper claim rather than a populated district demanding admission."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington speaking as president to the whole nation, the painting showing the president as a commander, or Madison writing to defend the states against the Sedition Act.",
-   "notEarned": "Naming a document\u2019s author without explaining how it shapes the argument does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as the Treaty of Paris ignoring Native nations, the census counting settlers for representation, or the Fort Harmar treaty speaking for nations that did not sign it.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because the Treaty of Paris was a bargain between the United States and Britain, Document 1's cession to the Mississippi is useful for showing land gained on paper, though its silence about Native nations limits it as proof of legitimate possession. Because the 1790 census was a federal count for representation and taxation, Document 5's Kentucky and Tennessee figures are useful for proving western growth in counted people, including 697,681 enslaved people nationally, rather than in expansionist rhetoric alone."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing that the government\u2019s authority grew at home while it stayed limited abroad, or that the same decade that proved federal power also produced the first claims that states could defy it.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing that westward movement built equal new states while also drawing a free-slave line at the Ohio River and taking land from Native nations.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Expansion built the republic and its deepest division at the same time, because the Northwest Ordinance promised equal statehood and banned slavery north of the Ohio while Kentucky and Tennessee entered as slave states south of it and Native nations lost land through treaties some residents never signed. Westward movement therefore changed the United States by making growth its organizing principle — and by embedding a geographic argument over slavery and Native sovereignty in every new state."
   }
  ],
- "modelOutline": "Thesis: The new federal government established its authority to a great extent, because it enforced its laws at home, settled its borders and trade abroad, and set the precedents of the presidency, though its authority stayed limited by British and French power and by the states\u2019 claim to judge federal laws.\nContext: Under the Articles the national government could not tax, raise troops, or enforce its laws, and Shays\u2019s Rebellion had to be put down by a privately paid militia, so the Constitution\u2019s government had to prove it could act.\nAuthority at home: Document 4 shows Washington calling resistance to the whiskey tax levying war against the United States and calling out the militia of four states, and Document 5 shows him on horseback reviewing that army, so the government enforced its tax law with force.\nAuthority abroad, settled borders: Document 3 shows Spain opening the Mississippi to American shipping and setting the Florida boundary, and Document 2 shows Britain agreeing to leave its western forts, so the government settled the disputes left over from 1783.\nAuthority abroad, limited gains: Document 2 also shows Britain compensating merchants for seized cargoes only through a commission and giving only limited trade, and Document 1 shows the United States declaring itself neutral rather than choosing a side, so the government avoided war it could not afford.\nPrecedents: Document 6 shows Washington advising the nation to steer clear of permanent alliances, setting a rule for foreign policy, and his two terms set the example for the presidency itself.\nThe limit within: Document 7 shows Madison claiming the states could interpose against unconstitutional federal laws, so the government\u2019s authority was challenged from inside even as it grew.\nBeyond the documents: Hamilton\u2019s financial program and the national bank gave the government money and credit, the Judiciary Act of 1789 built the federal courts, and the election of 1800 passed power peacefully between rival parties.\nComplexity: The government\u2019s authority was real but uneven, because it could march an army into Pennsylvania and settle a border with Spain, yet it could not stop British seizures at sea or silence the claim that a state could defy its laws."
+ "modelOutline": "Thesis: Westward movement changed the United States to a great extent between 1783 and 1800, because it added new land, new states, and new people to the Union, though it also carried slavery west and pushed Native nations off their land.\nContext: Independence in 1783 left the United States with land to the Mississippi but no plan for governing it, and with a weak government under the Articles of Confederation that still managed to organize the West.\nA plan for new states: Documents 2 and 3 show Congress surveying the land into townships and setting a path from territory to equal statehood, with slavery banned north of the Ohio.\nLand and Native nations: Documents 1 and 4 show the United States gaining land by treaty while leaving Native nations out of the bargain, since the Treaty of Paris ignored them and the Shawnee did not sign at Fort Harmar.\nPeople and new states: Documents 5, 6, and 7 show settlers filling Kentucky and Tennessee until their counts passed the mark for statehood, so the Union grew westward by adding states.\nSourcing: Document 1 is the Treaty of Paris of 1783, a bargain between the United States and Britain making no provision for Native nations, so it proves land was gained on paper without consent of the peoples living on it. Document 5 is the first federal census of 1790, a government count including western districts and the enslaved population, so it proves westward growth in numbers, not rhetoric. Together they show expansion as both diplomatic transfer and counted movement of people, including enslaved people.\nOutside evidence: The cotton gin of 1793 made cotton pay, so slavery spread with settlers into Kentucky and Tennessee, and the Wilderness Road of 1775 had already opened the path through the Cumberland Gap.\nComplexity: The same movement that built equal new states also drew a line at the Ohio River between free and slave territory and took land from Native nations, so westward growth spread both the republic and its deepest divisions.",
+ "totalPoints": 7
 }

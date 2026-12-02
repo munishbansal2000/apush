@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 8,
  "topics": [
-  "8.3"
+  "8.11"
  ],
- "lesson": "apush-u8-l1",
+ "lesson": "apush-u8-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,8 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "SOC",
+  "PCE"
  ],
  "reasoning": "continuity-change",
  "grounding": {
@@ -23,143 +23,179 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 10",
-    "section": "Topic 8.3 The Red Scare"
+    "section": "Topic 8.11 The Civil Rights Movement Expands"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The American Indian Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Political Activism in the Latino Community"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Women's Liberation Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Gay Liberation Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Title IX (1972)"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 25",
-    "section": "The Second Red Scare"
+    "chapter": "Chapter 27",
+    "section": "The Expansion of Rights Movements"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 28",
+    "section": "Nixon's Southern Strategy"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 12",
-    "section": "McCarthyism"
+    "section": "The Civil Rights Movement"
    }
   ],
   "primary_sources": [
-   "Harry S. Truman, Executive Order 9835, March 1947",
-   "Whittaker Chambers, testimony before the House Committee on Un-American Activities, 1948",
-   "Joseph McCarthy, speech in Wheeling, West Virginia, February 9, 1950",
-   "Harry S. Truman, veto message on the McCarran Internal Security Act, September 22, 1950"
+   "Indians of All Tribes, Proclamation to the Great White Father and All His People, November 1969 (paraphrased)",
+   "National Organization for Women, Statement of Purpose, 1966 (paraphrased)",
+   "Regents of the University of California v. Bakke, 438 U.S. 265 (1978) (paraphrased)",
+   "National Federation of State High School Associations, High School Athletics Participation Survey"
   ]
  },
- "source": "original; documents are paraphrases of public sources (see each document's sourcing note)",
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the table is from the National Federation of State High School Associations; the photograph is public domain",
  "stimulus": {
   "kind": "none",
   "source_note": "DBQ: documents below are the stimulus."
  },
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which the fear of communism changed American life and government between 1947 and 1957.",
+ "prompt": "Evaluate the extent to which movements for equality expanded the achievements of the civil rights movement from 1965 to 1980.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "March 1947",
-   "title": "Truman creates the loyalty program",
-   "source": "Harry S. Truman, Executive Order 9835, March 1947. Paraphrased.",
-   "sourcing": "Truman, issuing an executive order to answer charges that his administration was soft on communism, setting up the first loyalty program.",
-   "text": "President Truman's order barred communists and fascists from federal jobs and set up loyalty boards to investigate millions of government workers. Employees could be dismissed if investigators found disloyalty or associations that made them security risks."
+   "date": "September 1965-July 1970",
+   "title": "Grapes and the boycott",
+   "source": "Account of the Delano grape strike and boycott, 1965–1970.",
+   "sourcing": "The account is written from the farmworkers' side, so it stresses the tactics that won the contracts rather than the growers' view of the dispute.",
+   "text": "In September 1965, Filipino grape workers in Delano, California, went on strike for higher wages, and Cesar Chavez's National Farm Workers Association joined them. The strikers could not shut down the harvest alone, so the union asked shoppers across the country to stop buying California table grapes. In July 1970, growers signed contracts with the union, agreeing to higher wages and health and safety protections."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "October 1947",
-   "title": "HUAC investigates Hollywood",
-   "source": "House Committee on Un-American Activities, hearings on the movie industry, 1947. Paraphrased.",
-   "sourcing": "HUAC, a House committee investigating communism in the movie industry, questioning witnesses in public hearings.",
-   "text": "The House Committee on Un-American Activities called writers and directors to testify about their politics and to name others with communist ties. Ten witnesses refused to answer, citing the First Amendment, and were jailed for contempt of Congress."
+   "date": "November 1969",
+   "title": "Reclaiming Alcatraz",
+   "source": "Paraphrase of Indians of All Tribes, Proclamation to the Great White Father and All His People, November 1969.",
+   "sourcing": "The proclamation is addressed to the federal government, so it states the occupiers' claims in bold, public terms meant to be read by the whole country.",
+   "text": "Paraphrase of the Proclamation to the Great White Father and All His People, November 1969. The occupiers reclaim Alcatraz Island in the name of all American Indians by right of discovery. They offer to buy the island for twenty-four dollars in glass beads and red cloth, following the white man's purchase of a similar island about 300 years ago. They say they will build an Indian school, cultural center, and museum there."
   },
   {
    "n": 3,
-   "kind": "text",
-   "date": "1948",
-   "title": "The Hiss case",
-   "source": "Whittaker Chambers, testimony before the House Committee on Un-American Activities, 1948. Paraphrased.",
-   "sourcing": "Chambers, a former communist testifying before HUAC, accusing a respected official; his testimony made the spy threat seem real.",
-   "text": "Whittaker Chambers told HUAC that Alger Hiss, a former State Department official, had passed secret documents to the Soviet Union in the 1930s. Hiss denied the charges, Chambers produced copies of the documents, and Hiss was later convicted of perjury."
+   "kind": "image",
+   "date": "1973",
+   "title": "Indian and proud",
+   "source": "Photograph: American Indian Movement member at the Wounded Knee occupation, 1973 (Alliance Times-Herald photograph, via Wikimedia Commons).",
+   "sourcing": "The photograph shows an occupier from behind, with AIM and INDIAN AND PROUD on his jacket, so it presents the protest as the occupiers wanted to be seen: proud and armed.",
+   "figure": "u8/aim-wounded-knee-1973.jpg"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "February 1950",
-   "title": "McCarthy speaks at Wheeling",
-   "source": "Joseph McCarthy, speech in Wheeling, West Virginia, February 9, 1950. Paraphrased.",
-   "sourcing": "McCarthy, a junior senator seeking national attention, making a dramatic claim he never documented.",
-   "text": "Senator Joseph McCarthy told an audience in Wheeling, West Virginia, that he held a list of 205 communists working in the State Department. The number changed in later speeches, and the list was never fully shown."
+   "date": "1966",
+   "title": "Women into the mainstream",
+   "source": "Paraphrase of the National Organization for Women, Statement of Purpose, 1966.",
+   "sourcing": "The statement is NOW's founding declaration, so it states the organization's aims as broadly as possible to gather support.",
+   "text": "Paraphrase of the National Organization for Women, Statement of Purpose, 1966. NOW declares its purpose is to bring women into full participation in the mainstream of American society, exercising all the privileges and responsibilities of citizenship in truly equal partnership with men."
   },
   {
    "n": 5,
-   "kind": "text",
-   "date": "September 1950",
-   "title": "Truman vetoes the McCarran Act",
-   "source": "Harry S. Truman, veto message on the McCarran Internal Security Act, September 22, 1950. Paraphrased.",
-   "sourcing": "Truman, vetoing a bill he saw as a threat to civil liberties, speaking against the anti-communist measures of his own era.",
-   "text": "President Truman vetoed the McCarran Internal Security Act, warning that it threatened basic freedoms and moved the government toward controlling thought. Congress passed the act over his veto."
+   "kind": "table",
+   "date": "1971-72 to 1977-78",
+   "title": "Girls take the field",
+   "source": "Table: Girls playing high school sports, National Federation of State High School Associations, High School Athletics Participation Survey.",
+   "sourcing": "The table comes from the federation that surveys high school sports, so it counts participation rather than arguing for Title IX.",
+   "text": "Girls playing high school sports. 1971-72: 294,015. 1977-78: more than 2,000,000. All high school athletes, boys and girls together: about 3.9 million in 1971-72; about 6.4 million in 1977-78. Title IX of the Education Amendments of 1972 banned sex discrimination in any education program receiving federal money."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "June 1953",
-   "title": "The Rosenbergs are executed",
-   "source": "Account of the Rosenberg espionage case, 1950-1953. Paraphrased.",
-   "sourcing": "A newspaper-style account of the executions, showing how far the punishment of espionage reached.",
-   "text": "Julius and Ethel Rosenberg, convicted of passing atomic secrets to the Soviet Union, were executed in the electric chair. Both had insisted they were innocent, and pleas for clemency came from around the world."
+   "date": "June 1978",
+   "title": "The limits of remedy",
+   "source": "Paraphrase of Regents of the University of California v. Bakke, 438 U.S. 265 (1978).",
+   "sourcing": "The decision is a Supreme Court ruling, so its words show what the law allowed and forbade, not what either side in the case hoped for.",
+   "text": "Paraphrase of Regents of the University of California v. Bakke, decided June 28, 1978. The University of California at Davis had set aside 16 of its 100 medical school places each year for minority applicants. The Court ruled that the fixed quota was unconstitutional, but that race could be one factor among others in admissions decisions."
   },
   {
    "n": 7,
-   "kind": "image",
-   "date": "1954",
-   "title": "The Army-McCarthy hearings",
-   "source": "Photograph: Army-McCarthy hearings, 1954, public domain (PD-USGov-Congress), via Wikimedia Commons.",
-   "sourcing": "A photograph from the televised Army-McCarthy hearings, the event that turned public opinion against McCarthy.",
-   "figure": "u8/5s24-ch25-mcq-01.jpg",
-   "text": "The photograph shows Senator Joseph McCarthy standing at a hearing table, pointing at a large map of the United States headed COMMUNIST PARTY, while the Army's lawyer, Joseph Welch, sits at the left. The hearings were carried live on television, and Welch's public rebuke of McCarthy drew loud applause."
+   "kind": "text",
+   "date": "June 1969",
+   "title": "Fighting back at Stonewall",
+   "source": "Account of the Stonewall Inn raid and the founding of the Gay Liberation Front, June 1969.",
+   "sourcing": "The account is written after Stonewall became a symbol, so it stresses the turning point rather than the everyday harassment that came before it.",
+   "text": "In the early morning of June 28, 1969, New York City police raided the Stonewall Inn, a bar in Greenwich Village that served gay men and lesbians. Raids on such bars were common, but this time the patrons fought back, and crowds gathered outside for several nights. In the weeks that followed, activists formed the Gay Liberation Front, which protested press coverage of gay people and challenged the classification of homosexuality as a mental disorder."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the fear of communism changed American life and government between 1947 and 1957, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which movements for equality expanded the achievements of the civil rights movement, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "Movements for equality expanded the civil rights movement's achievements greatly from 1965 to 1980, carrying boycotts, occupations, and rights claims to farmworkers, Native Americans, women, and gay Americans. The expansion remained unfinished because courts limited some remedies, ratification campaigns stalled, and public resistance narrowed what new movements could win."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the wartime alliance with the Soviet Union, the Cold War abroad, or the First Red Scare of 1919-1920.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Black civil rights movement of the 1960s, the growth of federal power, or the social upheavals of the late 1960s.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Black civil rights movement of the early 1960s had won the Civil Rights Act of 1964 and the Voting Rights Act of 1965 by combining protest, litigation, and federal legislation. Those victories supplied both a model and a language of equal citizenship that other groups adapted, while the expanding federal government offered new laws and courts through which claims could be pressed."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in American life and government.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific examples from at least three documents that support the argument.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, the Delano grape boycott ending in 1970 contracts with higher wages and health protections, shows boycott tactics winning gains for farmworkers. Document 4, NOW's purpose of bringing women into full participation in American society in equal partnership with men, shows civil-rights language extended to sex equality. Document 7, Stonewall patrons fighting back in 1969 and activists forming the Gay Liberation Front, shows protest expanding to gay Americans."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for using the content of at least six documents to support the argument.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "Document 1, grape boycott contracts in 1970, shows farmworkers winning enforceable gains. Document 2, the Alcatraz proclamation offering twenty-four dollars in beads and cloth, shows Native occupiers dramatizing dispossession. Document 3, the Wounded Knee occupier's 'INDIAN AND PROUD' jacket, shows Native protest asserting pride. Document 4, NOW's equal-partnership purpose, shows women claiming full citizenship. Document 5, girls' high-school sports rising from 294,015 to over 2,000,000 after Title IX, shows participation transformed. Document 6, Bakke striking down a fixed quota while allowing race as one factor, shows expansion meeting judicial limits."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Smith Act prosecutions, the Hollywood blacklist, the Taft-Hartley loyalty oath, or the Yates decision of 1957.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence (outside evidence): earns the point for describing at least one specific piece of evidence beyond the documents that supports the argument.",
+   "notEarned": "Repeating a document's content as outside evidence does not earn the point.",
+   "workedExample": "The Indian Self-Determination and Education Assistance Act of 1975 extended the expansion into tribal governance. The law allowed federally recognized tribes to contract to run programs and services previously administered by the Bureau of Indian Affairs. It supports the argument because Native activism after Alcatraz and Wounded Knee coincided with a policy shift toward tribal self-government, moving equality claims from protest symbolism toward control over institutions serving Native communities."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the point of view, purpose, historical situation, or audience of at least one document shapes what it says.",
+   "notEarned": "Naming a document's author without explaining how that shapes the document does not earn the point.",
+   "workedExample": "Because the Alcatraz occupiers addressed Document 2 to the federal government and the whole country, their offer of twenty-four dollars in glass beads and red cloth stated Native claims in deliberately bold terms, making it useful for showing how occupiers presented expansion rather than for proving any government concession. Because Document 5 comes from the federation that surveys high-school sports, its count of girls rising past two million is useful for measuring Title IX's effect on participation, though it cannot by itself prove equality in classrooms, jobs, or pay."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why the change was uneven, or connecting the Red Scare to the limits placed on it by the courts and the Senate.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining both expansion and limits, or qualifying the argument with evidence that cuts the other way.",
+   "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point.",
+   "workedExample": "Expansion and limitation proceeded together. Document 5 shows Title IX helping girls' sports participation grow from under 300,000 to more than two million, a concrete widening of opportunity. Document 6 shows the Supreme Court in Bakke rejecting a fixed set-aside of 16 of 100 medical-school places while permitting race as one admissions factor. The same legal order that opened institutions to new groups therefore also defined how far group-conscious remedies could go, making the expansion real and contested at once."
   }
  ],
- "modelOutline": "Thesis: The fear of communism changed American life and government deeply between 1947 and 1957, building a loyalty apparatus that reached federal workers, Hollywood, and labor unions, though the change was checked by dissenters like Truman and by the courts.\nContext: The United States and the Soviet Union had been wartime allies, and the First Red Scare of 1919-1920 had already shown how fear of radicals could cost Americans their jobs and freedom.\nEvidence: Documents 1-4 show the change spreading, the loyalty program, the Hollywood hearings, the Hiss case, and McCarthy's list. Documents 5-7 show its reach and its limits, Truman's veto, the Rosenberg executions, and the televised hearings that broke McCarthy.\nBeyond the documents: The Smith Act prosecutions jailed Communist Party leaders, the Hollywood blacklist kept accused writers out of work until 1960, and the Yates decision of 1957 overturned Smith Act convictions.\nSourcing: Truman writes both as the author of the loyalty program and as the vetoer of the McCarran Act, so his two documents show the tension inside the government itself. McCarthy speaks as a junior senator seeking fame, so his list is a claim to weigh, not a fact to accept.\nComplexity: The change was real but uneven. The government grew powerful enough to investigate millions, yet it could not silence Truman's veto, Welch's rebuke, or the Supreme Court, so the scare ended where the Constitution pushed back.",
+ "modelOutline": "Thesis: Movements for equality greatly expanded the civil rights movement's achievements by carrying its tactics and ideas to new groups, but they also met limits, in the courts and in public resistance, that kept the expansion unfinished.\nGrouping: Documents 1-3 show the expansion to farmworkers and Native Americans (grape boycott, Alcatraz, Wounded Knee); Documents 4-5 show the expansion to women (NOW, Title IX table); Documents 6-7 show expansion and its limits (Bakke, Stonewall).\nSourcing: Document 2 is the November 1969 proclamation reclaiming Alcatraz, addressed to the federal government by Native American occupiers. Stating claims in bold public terms for the whole country, it proves civil-rights tactics expanding to Native Americans as occupiers presented it, not any government concession. Document 5 is a girls' high-school sports participation table, 1971–72 to 1977–78, from the federation surveying high-school sports. Counting participation, not arguing for Title IX, it proves expansion to women as measured school change, saying nothing about equality beyond the playing field.\nOutside evidence: Background: The Equal Rights Amendment passed Congress in 1972 but fell three states short of ratification by 1982; the Indian Self-Determination and Education Assistance Act of 1975 let tribes run their own programs; the American Psychiatric Association removed homosexuality from its list of mental disorders in 1973.\nComplexity: The same period that opened schools and jobs to new groups also produced Bakke's limit on quotas, so the expansion was real and contested at once. Background: Resistance to busing sometimes turned violent, as in Boston in 1974.",
  "totalPoints": 7
 }

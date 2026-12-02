@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Thirteenth Amendment to the Constitution, proposed by Congress January 31, 1865, ratified December 6, 1865. Public domain. Wording verified against the Constitution Annotated text.",
+  "source_note": "Thirteenth Amendment to the Constitution, proposed by Congress January 31, 1865, ratified December 6, 1865.",
   "text": "“Section 1. Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.\n\nSection 2. Congress shall have power to enforce this article by appropriate legislation.”\n\n—Thirteenth Amendment, as ratified December 6, 1865"
  },
  "stimulus_set": "thirteenth-amendment-1865",
@@ -51,8 +51,8 @@
  "options": [
   {
    "key": "A",
-   "text": "only the states that had been in rebellion against the Union.",
-   "misconception": "Background: the amendment covers the whole country, while the proclamation covered only rebel territory."
+   "text": "only states in rebellion against the Union during the war in 1863.",
+   "misconception": "Limits a nationwide ban to the former rebel states."
   },
   {
    "key": "B",
@@ -60,20 +60,20 @@
   },
   {
    "key": "C",
-   "text": "only the territories, and not the states themselves.",
-   "misconception": "Background: the amendment covers the United States and every place under its jurisdiction, states included."
+   "text": "only the territories, and not the states themselves at all.",
+   "misconception": "Excludes states from language covering every U.S. Jurisdiction."
   },
   {
    "key": "D",
-   "text": "only the District of Columbia, and nowhere else at all.",
-   "misconception": "Background: the amendment covers the whole country, not the District of Columbia alone."
+   "text": "only the District of Columbia, and nowhere else in the country or its territories.",
+   "misconception": "Shrinks a national amendment to the federal district alone."
   }
  ],
  "rationales": {
-  "A": "Background: the amendment covers the whole country, while the proclamation covered only rebel territory.",
-  "C": "Background: the amendment covers the United States and every place under its jurisdiction, states included.",
-  "D": "Background: the amendment covers the whole country, not the District of Columbia alone.",
+  "A": "The amendment covers the whole country, while the proclamation covered only rebel territory.",
+  "C": "The amendment covers the United States and every place under its jurisdiction, states included.",
+  "D": "The amendment covers the whole country, not the District of Columbia alone.",
   "B": "The amendment bans slavery within the United States and every place under its jurisdiction, so it reaches the border states the proclamation left out.",
-  "general": "1. Read the reach of the words: within the United States, or any place under its jurisdiction.\n2. That is everywhere, with no list of excepted places.\n3. Background: the proclamation named only rebel territory and left the border states out.\n4. The amendment fills exactly the gap the proclamation left.\nRemember: compare two documents by their reach, and the wider one finishes the job."
+  "general": "1. Read the reach of the words: within the United States, or any place under its jurisdiction.\n2. That is everywhere, with no list of excepted places.\n3. The proclamation named only rebel territory and left the border states out.\n4. The amendment fills exactly the gap the proclamation left.\nRemember: compare two documents by their reach, and the wider one finishes the job."
  }
 }

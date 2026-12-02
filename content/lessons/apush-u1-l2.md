@@ -60,11 +60,11 @@ questions:
   - apush-mcq-0056
   - apush-mcq-0057
   - apush-mcq-0058
+  - apush-saq-0008
   - apush-saq-0009
   - apush-saq-0010
   - apush-saq-0011
   - apush-saq-0012
-  - apush-saq-0013
   - apush-leq-0004
 status: final
 ---
@@ -88,7 +88,7 @@ Motive alone could not cross an ocean. For centuries, European ships hugged the 
 Three more tools completed the kit. The **astrolabe** read latitude from the stars, so a captain could tell how far north or south he had sailed. The compass kept a steady course when land was out of sight. **Portolan charts**, hand-drawn coastal maps that sailors actually trusted, recorded what earlier voyages had found. None of these was new by itself. Together, they made the open ocean a road instead of a wall.
 
 ![A fleet of galleys and lateen-sailed ships](u1/u1-caravel-fleet-huys.jpg)
-Figure 1: A fleet of galleys and lateen-sailed ships. Engraving by Frans Huys after Pieter Bruegel the Elder, 16th century. Metropolitan Museum of Art, public domain.
+Figure 1: A fleet of galleys and lateen-sailed ships. Engraving by Frans Huys after Pieter Bruegel the Elder, 16th century. Metropolitan Museum of Art.
 
 The money behind the voyages came from a prince who never sailed. Henry the Navigator of Portugal spent decades funding voyages down the African coast and hiring cartographers to map what they found. You may have heard that he ran a navigation school at Sagres. That is mostly legend: there was no formal academy, only a patron paying for ships. The money was real. The school is the story.
 
@@ -103,7 +103,7 @@ Portugal checked his numbers and refused him. Its experts knew the earth was too
 On October 12, 1492, Columbus landed in the Bahamas and named the island San Salvador. He believed he had reached the East Indies, so he called the people he met Indians, and the name stuck for centuries. He made four voyages in all, dying still insistent he had found Asia. Theodor de Bry made the engraving in 1594, a century after the landing, and he never visited the Americas. It shows a European picture of the landing, not the landing itself.
 
 ![Columbus lands in the Americas](u1/5s24-ch06-mcq-04.jpg)
-Figure 2: Columbus lands in the Americas. Engraving by Theodor de Bry, 1594; de Bry never visited the Americas. Wikimedia Commons, public domain.
+Figure 2: Columbus lands in the Americas. Engraving by Theodor de Bry, 1594; de Bry never visited the Americas. Wikimedia Commons.
 
 His first report home set the pattern. In a letter to Luis de Santángel in 1493, Columbus described fertile land, gentle people, and gold to be found in great quantity. He wrote to win funding for more voyages, and his glowing account did its work. His journal from the first voyage shows his aim: the people he met, he wrote, would make fine servants, and fifty men could subjugate them all. The passage reaches us only through Las Casas's copy.
 
@@ -114,14 +114,14 @@ Columbus called the lands Asia, but others soon argued they were something else.
 Johannes Stradanus designed the engraving below around 1600, in a series celebrating new inventions. Amerigo Vespucci stands at the left, holding a flag and an astrolabe, while a Native woman reclines in a hammock and his ships wait at anchor. The image tells you how Europe saw the meeting: the explorer as hero, the land as a woman to be claimed. It is a European imagining, not a record.
 
 ![Amerigo Vespucci meets America](u1/5s24-ch06-mcq-01.jpg)
-Figure 3: Amerigo Vespucci meets America. Engraving after Johannes Stradanus, about 1600. Metropolitan Museum of Art, public domain.
+Figure 3: Amerigo Vespucci meets America. Engraving after Johannes Stradanus, about 1600. Metropolitan Museum of Art.
 
 The name stuck because the idea stuck. Once Europe accepted that a new world existed, the question changed from how to reach Asia to who would own these lands.
 
 Not every European admired what Spain was doing. Bartolomé de Las Casas, a Spanish friar, wrote an account in 1542 charging Spaniards with cruelty toward Native peoples. Protestant printers in England, Holland, and Germany translated it and printed it with violent engravings, like the German title page below from 1665. The image of Spain as uniquely cruel that grew from those printings is called the **Black Legend**, a name first used in 1914. Judge each source by its maker and its purpose.
 
 ![Title page of a 1665 German edition of Las Casas's account](u1/original-ctx-u1-05.jpg)
-Figure 4: Title page of a 1665 German edition of Las Casas's account, with scenes of Spanish violence. Wikimedia Commons, public domain.
+Figure 4: Title page of a 1665 German edition of Las Casas's account, with scenes of Spanish violence. Wikimedia Commons.
 
 ## A line through the ocean
 
@@ -135,9 +135,9 @@ Spain, meanwhile, planted its own flag on the North American coast. In 1565, Ped
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0009 (Topic 1.3)
+### Worked item 1 — apush-saq-0008 (Topic 1.3)
 
-The stimulus is a short secondary passage: in the late 1400s, Europeans wanted the spices and silks of Asia, but the overland routes ran through lands ruled by Muslim powers and grew costly after Constantinople fell in 1453, while new ships and tools, the caravel, the compass, the astrolabe, and portolan charts, made long ocean voyages possible.
+Read this passage: In the late 1400s, Europeans wanted the spices and silks of Asia, but the overland routes ran through lands ruled by Muslim powers and grew costly after Constantinople fell in 1453, while new ships and tools, the caravel, the compass, the astrolabe, and portolan charts, made long ocean voyages possible.
 
 a. Identify one economic motive that led Europeans to seek new sea routes to Asia.
 
@@ -153,7 +153,7 @@ Model answer: The search turned trade into a race between crowns, as Portugal bu
 
 How to think about it: part a asks for one motive, so name the demand for Asian spices and silks and the cost of the overland routes. Part b asks how a tool helped, so pick the caravel and explain what its lateen sails let ships do. Part c asks for a change in rivalries, so show how the search for routes turned trade into a race between crowns.
 
-### Worked item 2 — apush-saq-0010 (Topic 1.3)
+### Worked item 2 — apush-saq-0009 (Topic 1.3)
 
 The stimulus is a paraphrase of Columbus's letter to Luis de Santángel, written in 1493 after his first voyage: Columbus wrote that the islands were fertile and well watered, the people gentle, timid, and well built, with no iron weapons, giving freely what they had, and that gold could be found in great quantity.
 
@@ -171,7 +171,7 @@ Model answer: His reports of gold and gentle peoples encouraged Spain to fund mo
 
 How to think about it: part a asks for one claim, so take it straight from the letter: gentle, timid, unarmed, giving freely. Part b asks for a purpose, so ask what Columbus wanted from his readers: funding for more voyages. Part c asks for an effect, so follow the letter's picture of gold and gentle peoples to the voyages and claims that followed.
 
-### Worked item 3 — apush-saq-0011 (Topic 1.3)
+### Worked item 3 — apush-saq-0010 (Topic 1.3)
 
 The stimulus is a painting by Dioscoro Puebla, 1862, imagining Columbus's landing in 1492: Columbus stands at the center holding a Spanish flag, armed men around him, Indigenous people watching from the trees at the right, ships at anchor behind. The painting was made nearly four centuries after the event it shows.
 

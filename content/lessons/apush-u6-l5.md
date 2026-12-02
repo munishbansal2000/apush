@@ -83,12 +83,12 @@ questions:
 - apush-mcq-1921
 - apush-mcq-1922
 - apush-mcq-1923
-- apush-saq-0191
-- apush-saq-0192
-- apush-saq-0193
-- apush-dbq-0065
-- apush-dbq-0066
-- apush-leq-0064
+- apush-saq-0172
+- apush-saq-0173
+- apush-saq-0174
+- apush-dbq-0057
+- apush-dbq-0058
+- apush-leq-0058
 - apush-mcq-1924
 - apush-mcq-1925
 - apush-mcq-1926
@@ -119,10 +119,10 @@ questions:
 - apush-mcq-1951
 - apush-mcq-1952
 - apush-mcq-1953
-- apush-saq-0194
-- apush-saq-0195
-- apush-dbq-0067
-- apush-leq-0065
+- apush-saq-0175
+- apush-saq-0176
+- apush-dbq-0059
+- apush-leq-0059
 - apush-mcq-1954
 - apush-mcq-1955
 - apush-mcq-1956
@@ -157,10 +157,10 @@ questions:
 - apush-mcq-1985
 - apush-mcq-1986
 - apush-mcq-1987
-- apush-saq-0196
-- apush-saq-0197
-- apush-dbq-0068
-- apush-leq-0066
+- apush-saq-0177
+- apush-saq-0178
+- apush-dbq-0060
+- apush-leq-0060
 - apush-mcq-1988
 - apush-mcq-1989
 - apush-mcq-1990
@@ -186,8 +186,8 @@ questions:
 - apush-mcq-2010
 - apush-mcq-2011
 - apush-mcq-2012
-- apush-saq-0198
-- apush-saq-0199
+- apush-saq-0179
+- apush-saq-0180
 status: final
 ---
 
@@ -210,7 +210,7 @@ The platform's words were blunt: "Transportation being a means of exchange and a
 In 1894 the unemployed marched on Washington. Jacob Coxey led an army of jobless men from Ohio to the capital, demanding public works and more money in circulation. Look at the stereograph: a column of men marches along a dirt road toward Washington, carrying banners that read "More Money Less Misery Good Roads." The marchers reached the capital and were arrested. Their demand, that the government act directly against hard times, was the Populist idea carried into the streets.
 
 ![A column of unemployed men marching toward Washington in 1894](u6/original-u6-coxeys-army-approaching-washington.jpg)
-Figure 1: Coxey's Army approaching Washington, stereograph, 1894. Public domain (Library of Congress).
+Figure 1: Coxey's Army approaching Washington, stereograph, 1894. (Library of Congress).
 
 ## The money question
 
@@ -223,7 +223,7 @@ The money question came to a head in 1896. William Jennings Bryan won the Democr
 Look at the cartoon: a giant silver mine owner sits on a box marked "16 to 1" and works a small Bryan dummy waving a paper that reads "Free Silver Harangues," while other dummies wait in boxes at each side. The caption reads, "If the show succeeds, he'll get all the profits." The charge is that Bryan was the silver interests' puppet, not the farmers' champion.
 
 ![A giant silver mine owner working a small Bryan dummy](u6/pr25e-test1-q29.jpg)
-Figure 2: "The Silver-Tongued Ventriloquist and His Dummies," Puck, August 12, 1896. Public domain.
+Figure 2: "The Silver-Tongued Ventriloquist and His Dummies," Puck, August 12, 1896.
 
 ## A government that would not act
 
@@ -252,7 +252,7 @@ Look at the cartoon: giant money-bag figures in top hats, labeled with trust nam
 The cartoon is a joke about a Senate, not the Senate, but its charge is serious: the trusts owned the chamber that was supposed to regulate them. Voters had little reason to expect reform from Congress.
 
 ![Giant money-bag figures towering over tiny senators at their desks](u6/u6-bosses-of-senate.jpg)
-Figure 3: Joseph Keppler, "The Bosses of the Senate," Puck, January 23, 1889. Public domain.
+Figure 3: Joseph Keppler, "The Bosses of the Senate," Puck, January 23, 1889.
 
 The near-tie broke in 1896. William McKinley, standing for the gold standard, won with 51 percent of the popular vote, the first winning majority since Grant's in 1872, and Republicans dominated national politics for a generation.
 
@@ -300,15 +300,15 @@ You should be able to explain why the federal government regulated business weak
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0194 (Topic 6.12)
+### Worked item 1 — apush-saq-0175 (Topic 6.12)
 
-The stimulus is an original secondary passage written for this question, from Barron's Premium 2027, Chapter 8 (Topic 6.12) and 5 Steps to a 5, 2024, Chapters 17 and 18.
+The passage below describes early federal efforts to regulate railroads and trusts in the Gilded Age.
 
-Original secondary passage, written for this question from the grounding books:
+Read the passage:
 
 > In the Gilded Age, reformers pressed the federal government to restrain railroads and trusts. Congress answered with the Interstate Commerce Act of 1887, which created the Interstate Commerce Commission, and the Sherman Antitrust Act of 1890, which outlawed combinations in restraint of trade. Both laws looked strong on paper, but both proved weak in practice. The Commission was chronically short of money, and the courts narrowed its powers; the Sherman Act was narrowed by the Supreme Court in United States v. E. C. Knight Company in 1895, which held that manufacturing was not interstate commerce.
 
-Source: Original secondary passage, written for this question from Barron's Premium 2027, Chapter 8 (Topic 6.12) and 5 Steps to a 5, 2024, Chapter 17 ('The Populist Revolt') and Chapter 18 ('Gilded Age Politics'). Dates and holdings follow the books.
+Source: Summary account of Gilded Age federal regulation of business.
 
 a. Identify one federal law passed in the Gilded Age to regulate business.
 
@@ -324,7 +324,7 @@ Model answer: Federal regulation changed the economy only a little in this perio
 
 How to think about it: part a asks for one federal law, so name the Interstate Commerce Act of 1887 or the Sherman Antitrust Act of 1890. Part b asks why regulation proved weak, so name short funding and courts that narrowed the laws. Part c asks you to judge the extent of change, so weigh new federal power against business still setting the terms.
 
-### Worked item 2 — apush-saq-0197 (Topic 6.13)
+### Worked item 2 — apush-saq-0178 (Topic 6.13)
 
 The stimulus is Section 2 of the Pendleton Civil Service Reform Act, January 16, 1883.
 
@@ -336,7 +336,7 @@ The stimulus is Section 2 of the Pendleton Civil Service Reform Act, January 16,
 >
 > President James A. Garfield had been shot in July 1881 by a disappointed office seeker and died that September.
 
-Source: Pendleton Civil Service Reform Act, January 16, 1883, Section 2 (National Archives transcript). Both quoted rules are exact.
+Source: Pendleton Civil Service Reform Act, January 16, 1883, Section 2 (National Archives transcript).
 
 a. Identify the change the Pendleton Act made in federal hiring.
 
@@ -352,13 +352,13 @@ Model answer: The act ended the spoils system only partly. At first it covered o
 
 How to think about it: part a asks what the Pendleton Act changed, so name open competitive examinations for classified jobs. Part b asks how Garfield's assassination led to the Act, so link the killer's search for office to the demand for reform. Part c asks how far the Act ended the spoils system, so note that it covered only classified jobs at first.
 
-### Worked item 3 — apush-saq-0199 (Topic 6.14)
+### Worked item 3 — apush-saq-0180 (Topic 6.14)
 
 The stimulus is an excerpt from Booker T. Washington's Atlanta Exposition address, September 18, 1895.
 
 > In his 1895 address at the Atlanta Exposition, Booker T. Washington told this story: “A ship lost at sea for many days suddenly sighted a friendly vessel. From the mast of the unfortunate vessel was seen a signal, ‘Water, water; we die of thirst!’ The answer from the friendly vessel at once came back, ‘Cast down your bucket where you are.’” He then applied the story to Black Southerners: “To those of my race who depend on bettering their condition in a foreign land or who underestimate the importance of cultivating friendly relations with the Southern white man, who is their nextdoor neighbour, I would say: ‘Cast down your bucket where you are’-cast it down in making friends in every manly way of the people of all races by whom we are surrounded. Cast it down in agriculture, mechanics, in commerce, in domestic service, and in the professions.” And he told the white South that the races could live together this way: “In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress.”
 
-Source: Booker T. Washington, Atlanta Exposition address, September 18, 1895. Public domain; wording and punctuation follow The Booker T. Washington Papers, vol. 3. The lead-in and bridge sentences are the writer’s framing; the quoted story, the application passage, and the ‘separate as the fingers’ sentence are Washington’s own words.
+Source: Booker T. Washington, Atlanta Exposition address, September 18, 1895. The lead-in and bridge sentences are framing; the quoted passages are Washington’s own words.
 
 a. Identify Washington’s advice to Black Southerners in this passage.
 

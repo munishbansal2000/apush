@@ -1,88 +1,101 @@
 {
- "id": "apush-saq-0243",
- "type": "saq",
- "unit": 8,
- "topics": [
-  "8.4"
- ],
- "lesson": "apush-u8-l2",
- "status": "final",
- "pool": "practice",
  "difficulty": 3,
- "skills": [
-  "3.A",
-  "4.A"
+ "figures": [
+  {
+   "alt": "Large statue in the foreground with smoke rising over a city skyline across a harbor",
+   "caption": "U.S. Navy photograph, September 2001",
+   "file": "u9/saq-set-17-q3.jpg",
+   "id": "fig-apush-saq-0270",
+   "license": "Public domain (U.S. Navy photograph)",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/US_Navy_010917-N-7479T-512_World_Trade_Center_collapse.jpg"
+  }
  ],
- "themes": [
-  "PCE",
-  "WXT"
- ],
- "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.4 The Economy After 1945"
+    "chapter": "Chapter 11",
+    "section": "Topic 9.1 Contextualizing Period 9"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 26",
-    "section": "The Return of Prosperity"
+    "chapter": "Chapter 30",
+    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001–2016)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 13",
+    "section": "America and the War on Terror"
    }
   ],
-  "primary_sources": [
-   "Dwight D. Eisenhower, Farewell Address, January 17, 1961"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus paraphrased from Dwight D. Eisenhower, Farewell Address, January 17, 1961 (public domain, U.S. government)",
- "saq_slot": 2,
- "totalPoints": 3,
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of Dwight D. Eisenhower, Farewell Address, January 17, 1961. Paraphrased, not quoted.",
-  "text": "Paraphrase of President Dwight D. Eisenhower's farewell address, January 17, 1961. Eisenhower warned that the United States had built a large military establishment and a huge arms industry. He said their combined influence, economic, political, and even spiritual, was felt in every city, every statehouse, and every federal office, and he warned Americans to guard against the acquisition of unwarranted influence by what he called the military-industrial complex."
- },
- "stimulus_set": null,
+ "id": "apush-saq-0243",
+ "lesson": "apush-u9-l1",
  "parts": [
   {
+   "modelAnswer": "The photograph shows smoke still rising over lower Manhattan days after the attacks, with the Statue of Liberty standing in the foreground. The smoke marks the place where the World Trade Center towers had stood.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one part of the military-industrial complex Eisenhower names.",
-   "modelAnswer": "Eisenhower names a large military establishment, the armed forces built up during the Cold War. He also names a huge arms industry, the factories that made the weapons the military bought.",
+   "prompt": "Identify one thing the photograph shows about the September 11 attacks.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying one part Eisenhower names, such as the large military establishment or the huge arms industry.",
-     "notEarned": "Naming something Eisenhower does not name, such as the interstate highways, does not earn the point."
+     "criterion": "Earns the point for identifying one thing the photograph shows, such as smoke rising over lower Manhattan after the attacks or the Statue of Liberty standing before the damaged skyline.",
+     "notEarned": "Naming something the photograph does not show, or a vague answer with nothing identified, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The attacks launched the War on Terror, beginning with the invasion of Afghanistan in 2001 to remove the Taliban and pursue al-Qaeda. The United States then invaded Iraq in 2003 and built a lasting global counterterrorism effort.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason defense spending grew after World War II.",
-   "modelAnswer": "Defense spending grew because the Cold War turned the Soviet Union into a rival that the United States felt it must match. The Korean War and the arms race that followed kept military budgets high through the 1950s.",
+   "prompt": "Explain one way the September 11 attacks changed American foreign policy.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one reason defense spending grew, such as the Cold War rivalry, the Korean War, or the arms race.",
-     "notEarned": "Naming a war or a rival without explaining how it raised defense spending does not earn the point."
+     "criterion": "Earns the point for explaining one foreign-policy change, such as the invasion of Afghanistan, the invasion of Iraq, or the lasting counterterrorism effort.",
+     "notEarned": "Naming a domestic change instead of a foreign-policy change, or a change with no explanation, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Congress passed the Patriot Act in 2001, expanding federal surveillance powers, and the government created the Department of Homeland Security in 2003. The attacks made security a central job of the federal government in daily American life.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the military-industrial complex affected the postwar economy.",
-   "modelAnswer": "Defense spending stimulated the economy by pouring billions of dollars into weapons systems and technological research. That spending created jobs and new industries, which is why Eisenhower called the complex's influence economic as well as political.",
+   "prompt": "Explain one way the September 11 attacks changed the federal government at home.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one economic effect, such as billions spent on weapons and research or jobs and new industries created by defense spending.",
-     "notEarned": "Restating Eisenhower's warning without explaining an economic effect does not earn the point."
+     "criterion": "Earns the point for explaining one domestic change, such as the Patriot Act, the Department of Homeland Security, or expanded federal surveillance.",
+     "notEarned": "Naming a foreign-policy change instead of a domestic change, or a change with no explanation, does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 3,
+ "skills": [
+  "3.A",
+  "1.B"
+ ],
+ "source": "original; stimulus image from the shared pool, U.S. Navy photograph of the Statue of Liberty and smoke over Manhattan, September 2001, public domain",
+ "status": "final",
+ "stimulus": {
+  "kind": "image",
+  "source_note": "U.S. Navy photograph, September 2001; U.S. federal government photograph.",
+  "text": "A U.S. Navy photograph, September 2001. A large statue stands in the foreground, with a city skyline across a harbor behind it and smoke rising above the skyline."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "WOR",
+  "PCE"
+ ],
+ "topics": [
+  "9.1"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 9
 }

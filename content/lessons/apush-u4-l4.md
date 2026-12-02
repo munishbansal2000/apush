@@ -104,12 +104,12 @@ questions:
   - apush-mcq-0981
   - apush-mcq-0982
   - apush-mcq-0983
-  - apush-saq-0114
-  - apush-saq-0115
-  - apush-saq-0116
-  - apush-dbq-0025
-  - apush-dbq-0026
-  - apush-leq-0039
+  - apush-saq-0104
+  - apush-saq-0105
+  - apush-saq-0106
+  - apush-dbq-0022
+  - apush-dbq-0023
+  - apush-leq-0036
   - apush-mcq-0984
   - apush-mcq-0985
   - apush-mcq-0986
@@ -144,12 +144,12 @@ questions:
   - apush-mcq-1188
   - apush-mcq-1189
   - apush-mcq-1190
-  - apush-saq-0117
-  - apush-saq-0118
-  - apush-saq-0119
-  - apush-dbq-0027
-  - apush-dbq-0028
-  - apush-leq-0040
+  - apush-saq-0107
+  - apush-saq-0281
+  - apush-saq-0108
+  - apush-dbq-0094
+  - apush-dbq-0024
+  - apush-leq-0094
   - apush-mcq-1014
   - apush-mcq-1015
   - apush-mcq-1016
@@ -180,10 +180,10 @@ questions:
   - apush-mcq-1041
   - apush-mcq-1042
   - apush-mcq-1043
-  - apush-saq-0120
-  - apush-saq-0121
-  - apush-dbq-0029
-  - apush-leq-0041
+  - apush-saq-0109
+  - apush-saq-0110
+  - apush-dbq-0025
+  - apush-leq-0037
 status: final
 ---
 
@@ -213,7 +213,7 @@ He won the rematch in 1828, and his victory swept in the **spoils system**, givi
 Look at the cartoon below. Jackson's opponents answered his strong presidency with a royal portrait: crown, robes, scepter, a "VETO" scroll and the torn Constitution under his feet.
 
 ![King Andrew the First, 1832](u4/pr25e-test2-q27.jpg)
-Figure 1: King Andrew the First, 1832. Library of Congress, public domain.
+Figure 1: King Andrew the First, 1832. Library of Congress.
 
 The cartoon's fear was real even though its charge was partisan. Jackson's veto of the Bank's recharter in 1832 made him a hero to friends and a king to enemies. A second print of 1836 cheered him on, slaying the Bank's many-headed monster with his "VETO" cane.
 
@@ -257,7 +257,7 @@ Georgia wanted Cherokee land, especially after gold was found there. The Cheroke
 Look at the map below. Routes run from the Cherokee homelands west to Tahlequah in Oklahoma, by way of Nashville, Hopkinsville, and Cape Girardeau, down the Tennessee and Mississippi rivers.
 
 ![Trail of Tears National Historic Trail map](u4/pr25e-test3-q19.jpg)
-Figure 2: Trail of Tears National Historic Trail map. Land, water, and other routes. U.S. National Park Service, public domain.
+Figure 2: Trail of Tears National Historic Trail map. Land, water, and other routes. U.S. National Park Service.
 
 In 1838 federal troops escorted the Cherokee west, and thousands died on the march, remembered as the **Trail of Tears**. The Bank War and Specie Circular contributed to the Panic of 1837. After removal, the Cherokee established a new homeland and government in Indian Territory. After Harrison's death, Tyler vetoed the Whigs' bank bills.
 
@@ -273,7 +273,7 @@ The new culture borrowed from Europe. **Romanticism** reacted against the market
 Look at the painting below. Thomas Cole's The Oxbow (1836) splits in two: storm-darkened wilderness on the left, sunny farmland on the right. Cole founded the **Hudson River School**, which made the American wilderness its subject. His Course of Empire (1833–36) carried an imaginary city from wilderness to ruin, a warning that republics could fall.
 
 ![The Oxbow, 1836](u4/original-misc-us-culture-13.jpg)
-Figure 3: The Oxbow, 1836, by Thomas Cole. Metropolitan Museum of Art, public domain.
+Figure 3: The Oxbow, 1836, by Thomas Cole. Metropolitan Museum of Art.
 
 Irving's "Rip Van Winkle" (1819) turned an American village into popular fiction — its hero wakes to find King George's portrait replaced by Washington's, the Revolution remaking everyday life — and Irving invented Diedrich Knickerbocker, a humorous, homegrown voice. Cooper's The Last of the Mohicans (1826) won readers in Europe as well as America, though his Native peoples are a romantic stereotype, the vanishing Indian. Then came the **American Renaissance**: Hawthorne's The Scarlet Letter (1850), Melville's Moby-Dick (1851), Thoreau's Walden (1854), and Whitman's Leaves of Grass (1855).
 
@@ -314,10 +314,10 @@ Emerson's call for intellectual independence — an American Declaration of Inde
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0114
+### Worked item 1 — apush-saq-0104
 
 
-Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.7 A: As the electorate grew, candidates had to campaign more aggressively and tailor their appeal to reach a broader audience. Related to the democratization of voting was an increased focus on character and personality: voters judged candidates as men, not only as bearers of policies. The election of 1828 showed the new style, as Jackson's supporters painted John Quincy Adams as out of touch and elitist, while Adams's supporters portrayed Jackson as ill-tempered.
+As the electorate grew, candidates had to campaign more aggressively and tailor their appeal to reach a broader audience. Related to the democratization of voting was an increased focus on character and personality: voters judged candidates as men, not only as bearers of policies. The election of 1828 showed the new style, as Jackson's supporters painted John Quincy Adams as out of touch and elitist, while Adams's supporters portrayed Jackson as ill-tempered.
 
 a) Briefly identify ONE way political campaigning changed in the 1820s.
 
@@ -333,10 +333,10 @@ Model answer: The expanded electorate still covered only free white men. Women, 
 
 The reasoning to practice: part (a) names a change in how campaigns worked, part (b) gives a cause for that change, and part (c) tests the boundary by asking who was still left out.
 
-### Worked item 2 — apush-saq-0117
+### Worked item 2 — apush-saq-0107
 
 
-Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.8 A: Jackson revived the old criticism of a national bank. Despite the fact that the bank was performing its function admirably, Jackson insisted that it put too much power into the hands of a small elite.
+Jackson revived the old criticism of a national bank. Despite the fact that the bank was performing its function admirably, Jackson insisted that it put too much power into the hands of a small elite.
 
 His opponents brought the recharter to Congress in 1832, four years before the charter expired, thinking a veto would hurt his reelection. Jackson vetoed the bill, and his forceful veto message played well with voters, so he won reelection. He then moved federal deposits from the Bank to state banks in Democratic-leaning states.
 
@@ -354,10 +354,10 @@ Model answer: The passage reports Jackson's charge that the Bank served an elite
 
 The reasoning to practice: part (a) names Jackson's reason in his own terms, part (b) turns the veto into a change in how the presidency worked, and part (c) tests the passage by asking what it shows about the Bank itself, not only about Jackson.
 
-### Worked item 3 — apush-saq-0120
+### Worked item 3 — apush-saq-0109
 
 
-Paraphrase of Barron's on Topic 4.9:
+Read this passage on American literature in the decades before the Civil War:
 
 In the decades before the Civil War, American literature flowered. The early 1850s saw Herman Melville's Moby-Dick (1851), the first edition of Walt Whitman's Leaves of Grass (1855), Nathaniel Hawthorne's The Scarlet Letter (1850) and The House of the Seven Gables (1851), and Henry David Thoreau's Walden (1854). This literature grappled with religious and existential questions raised by the legacy of the Puritans and with the promise and the contradictions of America's democratic experiment.
 

@@ -41,7 +41,7 @@
  "source": "original; stimulus paraphrased from Senator Joseph McCarthy's speech in Wheeling, West Virginia, February 9, 1950",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of Senator Joseph McCarthy's speech in Wheeling, West Virginia, February 9, 1950. Paraphrased, not quoted, because the source is after 1929.",
+  "source_note": "Paraphrase of Senator Joseph McCarthy's speech in Wheeling, West Virginia, February 9, 1950.",
   "text": "On February 9, 1950, Senator Joseph McCarthy of Wisconsin spoke in Wheeling, West Virginia. He claimed that he held a list of 205 communists working in the State Department. The number changed in later speeches, and the list was never fully shown. Within weeks, McCarthy was the most famous anti-communist in the country, and his name became the label for the whole movement."
  },
  "stimulus_set": "mccarthy-wheeling-1950",
@@ -50,17 +50,17 @@
   {
    "key": "A",
    "text": "The Soviet Union had invaded South Korea.",
-   "misconception": "Background from the books: North Korea invaded the South in June 1950, months after Wheeling. The speech was about communists in the State Department, not Korea."
+   "misconception": "Substitutes June's Korean invasion for February's State Department list."
   },
   {
    "key": "B",
    "text": "Hollywood studios were run by communists.",
-   "misconception": "Background from the books: HUAC investigated Hollywood, not McCarthy in this speech. His Wheeling claim named the State Department, not the studios."
+   "misconception": "Assigns HUAC's Hollywood investigation to McCarthy's Wheeling speech."
   },
   {
    "key": "C",
    "text": "President Truman was a member of the Communist Party.",
-   "misconception": "Background from the books: McCarthy later charged Truman with softness toward communism, but his Wheeling claim was about 205 communists in the State Department, not about the president's membership."
+   "misconception": "Turns later softness charges into a membership claim."
   },
   {
    "key": "D",
@@ -69,9 +69,9 @@
  ],
  "answerKey": "D",
  "rationales": {
-  "A": "Background from the books: North Korea invaded the South in June 1950, months after Wheeling. The speech was about communists in the State Department, not Korea.",
-  "B": "Background from the books: HUAC investigated Hollywood, not McCarthy in this speech. His Wheeling claim named the State Department, not the studios.",
-  "C": "Background from the books: McCarthy later charged Truman with softness toward communism, but his Wheeling claim was about 205 communists in the State Department, not about the president's membership.",
+  "A": "North Korea invaded the South in June 1950, months after Wheeling. The speech was about communists in the State Department, not Korea.",
+  "B": "HUAC investigated Hollywood, not McCarthy in this speech. His Wheeling claim named the State Department, not the studios.",
+  "C": "McCarthy later charged Truman with softness toward communism, but his Wheeling claim was about 205 communists in the State Department, not about the president's secret membership.",
   "D": "McCarthy claimed he held a list of 205 communists in the State Department. The number made headlines, and the senator became famous overnight.",
   "general": "1. McCarthy told the Wheeling audience he held a list of 205 communists in the State Department.\n2. A specific number in a specific place sounds like documented proof, even when no list is ever shown to anyone.\n3. The claim made headlines across the country, and the senator became famous overnight.\nRemember: A precise-sounding number can make an unproven charge sound proven."
  }

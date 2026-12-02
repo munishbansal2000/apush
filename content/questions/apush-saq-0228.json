@@ -1,91 +1,98 @@
 {
-  "id": "apush-saq-0228",
-  "type": "saq",
-  "unit": 7,
-  "topics": [
-    "7.12"
+ "id": "apush-saq-0228",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.9"
+ ],
+ "lesson": "apush-u8-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "2.A",
+  "1.B"
+ ],
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.9 The Great Society"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Great Society"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Liberal Hour of the 1960s"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "Lyndon Johnson's Social Agenda"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "test",
-  "difficulty": 3,
-  "skills": [
-    "3.A",
-    "5.A"
-  ],
-  "themes": [
-    "WXT",
-    "SOC"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.12 World War II: Mobilization"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": []
-  },
-  "stimulus": {
-    "kind": "table",
-    "text": "Women in the paid workforce, 1940 and 1945.\n\n| 1940 | About 12 million women employed |\n| 1945 | More than 19 million women employed |",
-    "source_note": "Figures from standard histories of wartime mobilization: about 12 million women in the labor force in 1940 and over 19 million employed by 1945, with about six million new women workers during the war."
-  },
-  "stimulus_set": null,
-  "source": "original; stimulus table drawn from standard histories of wartime mobilization",
-  "saq_slot": 3,
-  "totalPoints": 3,
-  "parts": [
-    {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify the change shown in the table.",
-      "modelAnswer": "The number of women in the paid workforce rose sharply during the war. It grew from about 12 million in 1940 to more than 19 million in 1945, a rise of about seven million.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Names the rise in women's paid employment from about 12 million to more than 19 million.",
-          "notEarned": "A vague statement that women worked, with no change from the table named."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain ONE cause of the change shown in the table.",
-      "modelAnswer": "Millions of men left their jobs for the military, so war plants faced a labor shortage. The government recruited women for industrial work, and about six million women entered the workforce or returned to it.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a specific cause, such as the wartime labor shortage or government recruitment of women.",
-          "notEarned": "Restating that more women worked, with no cause given."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain ONE limit on how much wartime work changed women's long-term position.",
-      "modelAnswer": "Most women were urged to give up their factory jobs to returning veterans once the war ended. Women in war plants were also often paid less than men for the same work, so the wartime opening did not bring equality.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a specific limit, such as women being pushed out of jobs after the war or lower pay than men.",
-          "notEarned": "A vague statement that change was limited, with no specific limit named."
-        }
-      ]
-    }
+  "primary_sources": [
+   "Lyndon B. Johnson, Remarks at the University of Michigan, May 22, 1964 (Public Papers of the Presidents)"
   ]
+ },
+ "source": "original; stimulus paraphrased from Johnson, Remarks at the University of Michigan, May 22, 1964",
+ "saq_slot": 2,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Johnson's University of Michigan address, May 22, 1964; quotations are from the Public Papers of the Presidents.",
+  "text": "Paraphrase of President Lyndon Johnson's commencement address at the University of Michigan, May 22, 1964. Johnson said, \"The Great Society rests on abundance and liberty for all. It demands an end to poverty and racial injustice, to which we are totally committed in our time. But that is just the beginning.\"\n\nHe named three places to begin building it: \"in our cities, in our countryside, and in our classrooms.\""
+ },
+ "stimulus_set": null,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one goal of the Great Society stated in the passage.",
+   "modelAnswer": "Johnson says the Great Society demands an end to poverty, so ending poverty is one goal stated in the passage. He pairs it with an end to racial injustice.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for identifying one goal from the passage, such as ending poverty or ending racial injustice.",
+     "notEarned": "Naming a goal that is not in the passage, such as winning a war, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason Johnson believed the federal government could end poverty in the 1960s.",
+   "modelAnswer": "The postwar economy had grown fast, so Johnson believed the nation's abundance gave the government the wealth to act. He trusted that federal programs could fix social problems, as the New Deal had done in the 1930s.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one reason for Johnson's confidence, such as postwar abundance and growth, faith in activist government, or the example of the New Deal.",
+     "notEarned": "Restating that Johnson wanted to end poverty, without a reason he believed it possible, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way the Great Society changed the role of the federal government.",
+   "modelAnswer": "The Great Society put the federal government into new areas of daily life, such as health care for older Americans through Medicare. Washington took on duties that states and private charities had handled before.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one change in the federal role, such as federal health insurance, federal aid to poor schools, federal housing programs, or the Office of Economic Opportunity.",
+     "notEarned": "Naming a program without saying how it changed the federal role does not earn the point."
+    }
+   ]
+  }
+ ]
 }

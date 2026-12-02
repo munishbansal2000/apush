@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "image",
-  "source_note": "Detroit Photographic Co. photochrom, copyright 1900, Library of Congress cph.3g03933; public domain.",
+  "source_note": "Detroit Photographic Co. photochrom, copyright 1900, Library of Congress cph.3g03933.",
   "text": "The photograph is a photochrom print, copyrighted 1900 by the Detroit Photographic Co., titled \"Restos del U.S.S. Maine, Habana.\" It shows the wrecked battleship USS Maine sitting low in the water of Havana harbor, its hull twisted and broken with one tall mast still standing. Small boats float nearby, and the Havana waterfront stands across the harbor behind it."
  },
  "stimulus_set": "maine-wreck-1900",
@@ -49,13 +49,13 @@
  "options": [
   {
    "key": "A",
-   "text": "The explosion happened in 1900",
-   "misconception": "The Maine exploded on February 15, 1898. The photograph was made two years later."
+   "text": "The explosion happened in the year 1900",
+   "misconception": "Confuses the photograph's date with the explosion's date."
   },
   {
    "key": "B",
-   "text": "The navy had already solved the mystery of the explosion",
-   "misconception": "The cause was never settled; a later photograph cannot show a finding that never came."
+   "text": "The navy had already solved the mystery of the explosion itself",
+   "misconception": "Treats a later photograph as a solved investigation."
   },
   {
    "key": "C",
@@ -63,8 +63,8 @@
   },
   {
    "key": "D",
-   "text": "Spain rebuilt the Maine",
-   "misconception": "The photograph shows a broken wreck, not a rebuilt ship, and Spain never rebuilt it."
+   "text": "Spain rebuilt the Maine after the explosion",
+   "misconception": "Rebuilds a half-sunk wreck Spain never repaired."
   }
  ],
  "rationales": {

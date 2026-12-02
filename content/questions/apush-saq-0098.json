@@ -1,95 +1,86 @@
 {
  "id": "apush-saq-0098",
- "lesson": "apush-u3-l5",
  "type": "saq",
- "pool": "practice",
- "unit": 3,
+ "unit": 4,
  "topics": [
-  "3.12"
+  "4.4"
  ],
+ "lesson": "apush-u4-l2",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "saq_slot": 1,
+ "totalPoints": 3,
  "skills": [
-  "2.B",
-  "3.B"
+  "1.B",
+  "5.B"
  ],
  "themes": [
-  "NAT",
-  "SOC"
+  "WXT",
+  "PCE"
  ],
- "reasoning": "continuity-change",
- "difficulty": 3,
- "status": "final",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.7 The Articles of Confederation"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.12 Movement in the Early Republic"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.4 America on the World Stage, A. Trade, Diplomacy, and the Expansion of American Influence"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 11",
-    "section": "Establishment of New Political Systems (1787-1800)"
+    "chapter": "Chapter 13",
+    "section": "The Rise of Manufacturing"
    }
   ],
-  "primary_sources": [
-   "Northwest Ordinance, July 13, 1787"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus is the Northwest Ordinance, July 13, 1787, Article VI, quoted verbatim (public domain).",
- "stimulus_set": null,
  "stimulus": {
-  "type": "text",
-  "text": "Northwest Ordinance, July 13, 1787, Article VI:\n\n“There shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes whereof the party shall have been duly convicted: Provided, always, That any person escaping into the same, from whom labor or service is lawfully claimed in any one of the original states, such fugitive may be lawfully reclaimed and conveyed to the person claiming his or her labor or service as aforesaid.”",
-  "source": "Northwest Ordinance, July 13, 1787, Article VI. Public domain.",
-  "rights": "Public domain.",
-  "source_note": "Northwest Ordinance, July 13, 1787, Article VI, quoted verbatim. Public domain."
+  "kind": "text",
+  "text": "In the early 1800s the United States tried to build trade across both oceans. In the Mediterranean, the Barbary states of North Africa demanded tribute payments from trading nations and seized the ships of those that refused. Jefferson refused a higher demand from Tripoli in 1801, and the First Barbary War followed; a second war in 1815 finally ended American tribute payments. In Asia, American merchants opened a profitable trade with China after the Revolution, selling furs and buying tea, porcelain, and silk. The Chinese saw this trade as a favor granted by the emperor in return for tribute, while Americans saw trade as a right. In 1844 the Treaty of Wanghia gave the United States the same trading privileges in China that Britain held.",
+  "source_note": "American trade in the Mediterranean and China, 1801–1844"
  },
- "saq_slot": 2,
+ "stimulus_set": null,
+ "source": "original; stimulus is a secondary-text paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.4 A",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE thing Article VI banned in the Northwest Territory.",
-   "modelAnswer": "Article VI banned slavery and involuntary servitude in the Northwest Territory. The only exception it named was punishment for a crime after a person had been duly convicted.",
+   "prompt": "Briefly explain ONE reason the United States fought the Barbary Wars in the early 1800s.",
+   "modelAnswer": "The Barbary states demanded tribute payments and seized American merchant ships that did not pay. Jefferson refused Tripoli's higher demand in 1801, and the war was fought to protect American shipping in the Mediterranean without paying tribute.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one thing Article VI banned, such as slavery or involuntary servitude in the territory.",
-     "notEarned": "Naming only that the Ordinance dealt with slavery, with nothing banned, does not earn the point."
+     "criterion": "Earns the point for explaining one reason the United States fought the Barbary Wars, such as protecting American shipping from seizure or refusing to pay tribute.",
+     "notEarned": "Naming the Barbary Wars with no reason for fighting them does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE way the proviso in Article VI limited the ban on slavery.",
-   "modelAnswer": "The proviso let an owner reclaim a person who escaped from a state where labor was lawfully claimed. That meant the ban stopped slavery inside the territory but did not free people who fled into it.",
+   "prompt": "Briefly explain ONE way American trade with China differed from the way the Chinese government viewed that trade.",
+   "modelAnswer": "Americans saw trade as a basic right and a way to build wealth, so they expected open commerce. Chinese officials saw trade as a favor the emperor granted in return for tribute, and they looked down on commerce itself.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the proviso limited the ban, such as letting owners reclaim escapees from slave states.",
-     "notEarned": "Saying only that the ban had limits, with no proviso named, does not earn the point."
+     "criterion": "Earns the point for explaining one difference between the American and Chinese views of trade, such as trade as a right versus trade as an imperial favor for tribute.",
+     "notEarned": "Naming a traded good with no difference in views explained does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE effect of the ban on slavery in the Northwest Territory.",
-   "modelAnswer": "The ban made the Ohio River a line between free territory to the north and slave states to the south. Background: as settlers carried slavery into Kentucky and Tennessee, that line shaped where slavery grew in the West.",
+   "prompt": "Briefly explain ONE similarity between the Barbary Wars and the China trade as examples of early American foreign policy.",
+   "modelAnswer": "Both show the United States pushing American commerce into new parts of the world. In the Mediterranean it used warships to protect its merchants, and in China it used diplomacy to win the same trading rights Britain held.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one effect of the ban, such as making the Ohio River a free-slave line, or shaping where slavery grew in the West.",
-     "notEarned": "Saying only that the ban ended slavery everywhere, with no effect named, does not earn the point."
+     "criterion": "Earns the point for explaining one similarity between the Barbary Wars and the China trade, such as both extending American commerce abroad by force or by diplomacy.",
+     "notEarned": "Repeating the answer to part (a) or part (b) with no similarity drawn does not earn the point."
     }
    ]
   }
- ],
- "totalPoints": 3
+ ]
 }

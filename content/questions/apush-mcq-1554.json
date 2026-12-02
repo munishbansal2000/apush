@@ -42,7 +42,7 @@
  "stimulus": {
   "kind": "text",
   "text": "“That all political disabilities imposed by the third section of the fourteenth article of amendments of the Constitution of the United States are hereby removed from all persons whomsoever, except Senators and Representatives of the thirty-sixth and thirty-seventh Congresses, officers in the judicial, military, and naval service of the United States, heads of departments, and foreign ministers of the United States.”\n\n—Amnesty Act, May 22, 1872 (17 Stat. 142)",
-  "source_note": "Amnesty Act of May 22, 1872, ch. 193, 17 Stat. 142. Public domain (federal statute; text verified against the Statutes at Large as quoted by the U.S. Court of Appeals for the Fourth Circuit and Congress.gov)."
+  "source_note": "Amnesty Act of May 22, 1872, ch. 193, 17 Stat. 142."
  },
  "stimulus_set": "amnesty-act-1872",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -55,24 +55,24 @@
   {
    "key": "B",
    "text": "given Black men the right to vote.",
-   "misconception": "Background: voting rights are in the Fifteenth Amendment, not the Fourteenth."
+   "misconception": "Assigns Fifteenth Amendment voting rights to Fourteenth Section 3."
   },
   {
    "key": "C",
    "text": "abolished slavery throughout the United States.",
-   "misconception": "Background: slavery was abolished by the Thirteenth Amendment."
+   "misconception": "Assigns Thirteenth Amendment abolition to Fourteenth Section 3."
   },
   {
    "key": "D",
    "text": "divided the South into military districts.",
-   "misconception": "Background: the military districts came from the Reconstruction Acts of 1867."
+   "misconception": "Assigns military districts to the Fourteenth's third section."
   }
  ],
  "rationales": {
   "A": "Section 3 of the Fourteenth Amendment barred anyone who had sworn to uphold the Constitution and then joined the rebellion from holding office. The Amnesty Act removed that bar for nearly all of them.",
-  "B": "Background: voting rights are in the Fifteenth Amendment, not the Fourteenth.",
-  "C": "Background: slavery was abolished by the Thirteenth Amendment.",
-  "D": "Background: the military districts came from the Reconstruction Acts of 1867.",
+  "B": "Voting rights are in the Fifteenth Amendment, not the Fourteenth.",
+  "C": "Slavery was abolished by the Thirteenth Amendment.",
+  "D": "The military districts came from the Reconstruction Acts of 1867.",
   "general": "1. The Act removes “political disabilities imposed by the third section.”\n2. A disability is a penalty, and this one was the ban on holding office.\n3. It fell on men who had sworn an oath to the Constitution and then joined the rebellion.\n4. The Act lifts the ban, which only makes sense if the ban had kept them out of office.\nRemember: to read a repeal, first ask what was being repealed."
  }
 }

@@ -71,11 +71,11 @@ questions:
   - apush-mcq-0374
   - apush-mcq-0375
   - apush-mcq-0376
-  - apush-saq-0067
-  - apush-saq-0068
+  - apush-saq-0061
+  - apush-saq-0062
   - apush-dbq-0001
   - apush-dbq-0002
-  - apush-leq-0023
+  - apush-leq-0021
   - apush-mcq-0377
   - apush-mcq-0378
   - apush-mcq-0379
@@ -110,9 +110,9 @@ questions:
   - apush-mcq-0408
   - apush-mcq-0409
   - apush-mcq-0410
-  - apush-saq-0069
-  - apush-saq-0070
-  - apush-saq-0071
+  - apush-saq-0063
+  - apush-saq-0064
+  - apush-saq-0065
 status: final
 ---
 
@@ -129,7 +129,7 @@ That spring Benjamin Franklin published a cartoon in the Pennsylvania Gazette: a
 Look at Franklin's cartoon. The snake is cut into eight labeled pieces, and the caption gives the colonies a choice: join together or die separately. The cartoon's warning came true in reverse: the colonies stayed divided, and the plan died where it was born, in the assemblies themselves.
 
 ![Franklin's "Join, or Die" cartoon, 1754](u3/pr25e-test2-q10.jpg)
-Figure 1: Benjamin Franklin, "Join, or Die," 1754. A snake cut into eight labeled pieces beneath the words JOIN, or DIE. Public domain.
+Figure 1: Benjamin Franklin, "Join, or Die," 1754. A snake cut into eight labeled pieces beneath the words JOIN, or DIE.
 
 ## Pitt's war and the fall of Canada
 
@@ -140,7 +140,7 @@ The turning point came at Louisbourg in 1758, whose fall opened the St. Lawrence
 Look at Benjamin West's painting of Wolfe's death at Quebec, painted in 1770, eleven years after the battle. Wolfe lies dying in the center, surrounded by his officers, with a Native man kneeling at the lower left. The painting idealizes the scene — the Native figure was not a documented witness — but it shows how Britain remembered the victory that made it the dominant power in North America.
 
 ![Benjamin West, The Death of General Wolfe, 1770](u3/death-of-general-wolfe-1770.jpg)
-Figure 2: Benjamin West, "The Death of General Wolfe," 1770. Wolfe dies at Quebec in 1759, surrounded by officers. Public domain.
+Figure 2: Benjamin West, "The Death of General Wolfe," 1770. Wolfe dies at Quebec in 1759, surrounded by officers.
 
 Colonial soldiers had fought bravely, but British officers treated them as inferiors — denying them equal rank, paying them less, and punishing them harshly. The shared fighting left colonists more confident in their own arms and more aware of how London saw them. The war gave them military experience, a sense of shared identity, and grievances that would shape later resistance.
 
@@ -149,7 +149,7 @@ Colonial soldiers had fought bravely, but British officers treated them as infer
 Look at the map. The thirteen colonies run down the Atlantic coast in pink, Canada stretches to the north, and Florida sits to the south — all British now. France is reduced to the tiny islands of Miquelon and St. Pierre off Newfoundland, with fishing rights there. Spain holds Louisiana west of the Mississippi. A red line runs along the Appalachians: the Proclamation Line of 1763.
 
 ![British North America, 1763–1775, Shepherd's Historical Atlas](u3/barrons-2027-ch05-02.png)
-Figure 3: British North America, 1763–1775, Shepherd's Historical Atlas. The Proclamation Line of 1763 runs along the Appalachians. Public domain.
+Figure 3: British North America, 1763–1775, Shepherd's Historical Atlas. The Proclamation Line of 1763 runs along the Appalachians.
 
 The map shows the scale of Britain's problem. The empire was now vast, and governing it would be expensive. Britain's national debt had nearly doubled in the war, from about £75 million in 1754 to about £133 million in 1763, with annual interest of more than £4.4 million. Ministers concluded the colonies should help pay for their own defense, since the victory had removed the French threat.
 
@@ -177,9 +177,9 @@ John Dickinson's Letters from a Farmer in Pennsylvania (1767–68) drew the line
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0067 (Topic 3.1)
+### Worked item 1 — apush-saq-0061 (Topic 3.1)
 
-The stimulus is a short secondary passage: between 1754 and 1800 the colonies passed through three great changes — imperial crisis, independence and a new Constitution, and the shaping of the republic — while slavery and westward expansion continued throughout.
+Read this passage: Between 1754 and 1800 the colonies passed through three great changes — imperial crisis, independence and a new Constitution, and the shaping of the republic — while slavery and westward expansion continued throughout.
 
 a. Identify one way Britain tried to tighten its control over the colonies after the Seven Years' War.
 
@@ -195,9 +195,9 @@ Model answer: Slavery continued through the Revolution and the founding of the r
 
 How to think about it: Part a asks for one tightening measure from the passage, so name a tax or a restriction. Part b asks for a difference between the Articles and the Constitution, so name a power the Constitution added. Part c asks for a continuity, so name something that held steady through all three changes.
 
-### Worked item 2 — apush-saq-0069 (Topic 3.2)
+### Worked item 2 — apush-saq-0063 (Topic 3.2)
 
-The stimulus is a short secondary passage: the Seven Years' War left Britain deeply in debt, ministers concluded the colonies should help pay for their own defense, and the colonists answered that they had already paid in blood, supplies, and their own assemblies' taxes.
+Read this passage: The Seven Years' War left Britain deeply in debt, ministers concluded the colonies should help pay for their own defense, and the colonists answered that they had already paid in blood, supplies, and their own assemblies' taxes.
 
 a. Identify ONE way in which the Seven Years' War changed the relationship between Britain and its American colonies.
 
@@ -213,7 +213,7 @@ Model answer: Colonists argued they had already paid for the war in blood and in
 
 How to think about it: Part a asks for one change the war caused, so name what London started doing differently. Part b asks for London's reason, so follow the money: who benefited from the victory. Part c asks for the colonists' objection, so name what they had already paid and who they said could tax them.
 
-### Worked item 3 — apush-saq-0071 (Topic 3.2)
+### Worked item 3 — apush-saq-0065 (Topic 3.2)
 
 The stimulus is Shepherd's Historical Atlas map of North America in 1763–1775: British territory in pink along the coast, Canada, and Florida; France reduced to the green islands of Miquelon and St. Pierre; Spanish Louisiana in orange west of the Mississippi; and the Proclamation Line of 1763 in red along the Appalachians.
 

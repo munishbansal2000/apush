@@ -78,12 +78,12 @@ questions:
 - apush-mcq-2014
 - apush-mcq-2015
 - apush-mcq-2016
-- apush-saq-0179
-- apush-saq-0180
-- apush-saq-0181
-- apush-dbq-0057
-- apush-dbq-0058
-- apush-leq-0060
+- apush-saq-0161
+- apush-saq-0289
+- apush-saq-0162
+- apush-dbq-0097
+- apush-dbq-0051
+- apush-leq-0096
 - apush-mcq-1772
 - apush-mcq-1773
 - apush-mcq-1774
@@ -118,12 +118,12 @@ questions:
 - apush-mcq-1803
 - apush-mcq-1804
 - apush-mcq-1805
-- apush-saq-0182
-- apush-saq-0183
-- apush-saq-0184
-- apush-dbq-0059
-- apush-dbq-0060
-- apush-leq-0061
+- apush-saq-0163
+- apush-saq-0164
+- apush-saq-0165
+- apush-dbq-0052
+- apush-dbq-0053
+- apush-leq-0055
 status: final
 ---
 
@@ -138,7 +138,7 @@ In the oil business, John D. Rockefeller joined many rival refineries under one 
 Look at the cartoon: a giant octopus labeled Standard Oil wraps its tentacles around the Capitol and a state capitol and reaches toward the White House while crushing small businessmen below. Puck published it in 1904, after the period, but it draws the fear that filled the Gilded Age: one company reaching into government itself. The cartoonist's point is that size had become power, and power had become political.
 
 ![A giant octopus labeled Standard Oil reaching for government buildings](u6/5s24-ch18-mcq-07.jpg)
-Figure 1: Standard Oil as a giant octopus reaching for government buildings, Puck, 1904. Public domain.
+Figure 1: Standard Oil as a giant octopus reaching for government buildings, Puck, 1904.
 
 Rockefeller practiced **horizontal integration**, buying out rival refineries until he controlled the market. Carnegie practiced **vertical integration**, owning every step from the iron mine to the finished rail. Both men cut prices and raised output, and both made fortunes that had no precedent in American history. The country got cheaper steel and cheaper oil, and it got a new question: who controlled the controllers?
 
@@ -163,7 +163,7 @@ The Knights had played no part in that strike, but they kept growing anyway. The
 On May 4, 1886, workers gathered in Chicago's Haymarket Square to rally for the eight-hour day. A bomb exploded among the police who had come to disperse the meeting, killing police and protesters alike. No one proved who threw it. Look at the engraving: a speaker stands on a wagon at the left while police move through smoke in the center and men fall in the street. Harper's Weekly printed it eleven days later, and the image fixed the night in the public mind.
 
 ![A Harper’s Weekly engraving of the Haymarket Square bombing in 1886, showing a speaker on a wagon at left, police moving through smoke in the center, and men falling in the street](u6/pr25e-ch10-q05.jpg)
-Figure 2: The Haymarket Square bombing, Chicago, May 4, 1886, Harper's Weekly, May 15, 1886. Public domain.
+Figure 2: The Haymarket Square bombing, Chicago, May 4, 1886, Harper's Weekly, May 15, 1886.
 
 The **Haymarket affair** broke the Knights of Labor. Eight anarchists were tried for the bombing, and four were hanged, though the evidence against most of them was thin. The public, frightened by the bomb, linked unions with violence and foreign radicalism, and employers used the fear to blacklist union members and break strikes. The Knights, open to all and tied to reform, lost members fast. A movement that had welcomed everyone could not survive being blamed for one bomb.
 
@@ -215,15 +215,15 @@ You should be able to explain why labor lost the big strikes at Homestead and Pu
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0179 (Topic 6.6)
+### Worked item 1 — apush-saq-0161 (Topic 6.6)
 
-The stimulus is an original secondary passage written for this question, from Barron's Premium 2027, Chapter 8 (Topic 6.6), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.
+The passage below describes how American businesses combined into larger firms after the Civil War.
 
-Original secondary passage, written for this question from the grounding books:
+Read the passage:
 
 > After the Civil War, American businesses grew so large that the old ways of running them no longer worked. In the oil business, John D. Rockefeller joined many rival refineries under one board of trustees, forming the Standard Oil Trust in 1882. When trusts were attacked in the courts, businesses found a new form: the holding company, which owned enough stock in other companies to control them. In 1889, New Jersey became the first state to let a company incorporated there own stock in other corporations. After the Ohio courts dissolved the Standard Oil Trust in 1892, Standard Oil reorganized as a holding company, Standard Oil of New Jersey, in 1899. By the 1890s, Rockefeller’s company refined about nine-tenths of the oil used in the United States.
 
-Source: Original secondary passage, written for this question from Barron’s Premium 2027 Chapter 8 (Topic 6.6), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.
+Source: Summary account of business combinations in the Gilded Age.
 
 a. Identify one way businesses combined into larger firms in the late nineteenth century.
 
@@ -239,15 +239,15 @@ Model answer: Reformers and the public feared that trusts and combinations had g
 
 How to think about it: part a asks for one way businesses combined, so name the trust or the holding company. Part b asks how a holding company worked, so explain control through stock ownership. Part c asks why Congress passed the Sherman Act in 1890, so name public fear of monopoly power.
 
-### Worked item 2 — apush-saq-0182 (Topic 6.7)
+### Worked item 2 — apush-saq-0163 (Topic 6.7)
 
-The stimulus is an original secondary passage written for this question, from Barron's Premium 2027, Chapter 8 (Topic 6.7), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.
+The passage below compares the Knights of Labor and the American Federation of Labor in the Gilded Age.
 
-Original secondary passage, written for this question from the grounding books:
+Read the passage:
 
 > The Knights of Labor and the American Federation of Labor both organized workers in the Gilded Age, but they organized different workers for different ends. The Knights, founded in 1869, welcomed skilled and unskilled workers, women, and Black workers, and campaigned for broad reforms such as the eight-hour day and an end to child labor. The American Federation of Labor, founded in 1886 under Samuel Gompers, organized only skilled workers by craft and sought higher wages and shorter hours. After the Haymarket bombing of 1886, the Knights lost members as the public linked them with violence, while the AFL kept growing into the twentieth century.
 
-Source: Original secondary passage, written for this question from Barron’s Premium 2027 Chapter 8 (Topic 6.7), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.
+Source: Summary account of the Knights of Labor and the American Federation of Labor.
 
 a. Identify one group of workers the Knights of Labor welcomed that the AFL did not organize.
 
@@ -263,14 +263,14 @@ Model answer: The AFL sought higher wages and shorter hours for its own skilled 
 
 How to think about it: part a asks for a group the Knights welcomed, so name the unskilled, women, or Black workers. Part b asks why the Knights lost members after 1886, so name Haymarket and the fear it spread. Part c asks how the AFL's goals differed, so contrast broad reform with higher wages and shorter hours for skilled crafts.
 
-### Worked item 3 — apush-saq-0184 (Topic 6.7)
+### Worked item 3 — apush-saq-0165 (Topic 6.7)
 
 The stimulus is a photograph: Photograph of Illinois National Guard troops outside the Arcade Building in Pullman, Chicago, during the Pullman strike of 1894. A large brick building fills the frame, and a long line of uniformed Illinois National Guard troops stands in formation in front of it, with a band at the left. A crowd of onlookers watches from the foreground.
 
 ![A photograph of the Arcade Building in Pullman, Chicago, in 1894, with a long line of uniformed Illinois National Guard troops in formation in front of it and a crowd of onlookers in the foreground](u6/original-u6-labor-pullman-arcade.jpg)
-Figure 3: Illinois National Guard troops at the Arcade Building, Pullman, Chicago, 1894. Public domain.
+Figure 3: Illinois National Guard troops at the Arcade Building, Pullman, Chicago, 1894.
 
-Source: Photograph of Illinois National Guard troops outside the Arcade Building in Pullman, Chicago, during the Pullman strike of 1894. Public domain (Wikimedia Commons).
+Source: Photograph of Illinois National Guard troops outside the Arcade Building in Pullman, Chicago, during the Pullman strike of 1894. (Wikimedia Commons).
 
 a. Identify one thing the photograph shows about the government’s response to the Pullman strike.
 

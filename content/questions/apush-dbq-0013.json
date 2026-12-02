@@ -1,11 +1,11 @@
 {
  "id": "apush-dbq-0013",
- "lesson": "apush-u3-l4",
+ "lesson": "apush-u3-l5",
  "type": "dbq",
  "pool": "practice",
  "unit": 3,
  "topics": [
-  "3.9"
+  "3.10"
  ],
  "skills": [
   "6.A",
@@ -13,168 +13,172 @@
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "WOR"
  ],
  "reasoning": "causation",
  "difficulty": 4,
- "stimulus_set": null,
- "source": "original; documents viewed before writing \u2014 all pre-1930 public-domain sources.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.9 The Constitution"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.9 The Constitution, Federalism\u2014the National Government and the States"
+    "section": "Topic 3.10 Shaping the New Republic, A. Spain and Great Britain Challenge American Growth"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 11",
-    "section": "The Bill of Rights"
+    "section": "Establishment of New Political Systems (1787-1800)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "A New Constitution"
+    "section": "Unit 3: Conflict and American Independence (1754-1800)"
    }
   ],
   "primary_sources": [
-   "Constitution of the United States, Preamble, Article I, Section 8, and Article VI (September 17, 1787)",
-   "James Madison, speech in the House of Representatives, June 8, 1789",
-   "First and Tenth Amendments (proposed September 25, 1789; ratified December 15, 1791)",
-   "The engrossed Bill of Rights, proposed September 25, 1789"
+   "George Washington, Neutrality Proclamation (April 22, 1793)",
+   "Treaty of Amity, Commerce, and Navigation between the United States and Great Britain (Jay’s Treaty), signed November 19, 1794",
+   "Treaty of San Lorenzo (Pinckney’s Treaty), October 27, 1795",
+   "George Washington, Proclamation on the Whiskey Rebellion (August 7, 1794)",
+   "Frederick Kemmelmeyer (attributed), Washington Reviewing the Western Army at Fort Cumberland, Maryland (after 1795)",
+   "George Washington, Farewell Address (published September 19, 1796)",
+   "James Madison, Virginia Resolution (December 24, 1798)"
   ]
  },
  "status": "final",
- "totalPoints": 7,
+ "source": "original; documents viewed before writing — all pre-1930 public-domain sources.",
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1787-1791. See documents."
+  "source_note": "Seven documents, 1793-1798. See documents."
  },
- "prompt": "Evaluate the extent to which the Constitution created a government that balanced power with liberty in the period 1787\u20131791.",
+ "totalPoints": 7,
+ "prompt": "Evaluate the extent to which the new federal government established its authority in the period 1789–1800.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "September 17, 1787",
-   "title": "Preamble to the Constitution",
-   "source": "Constitution of the United States, Preamble, signed September 17, 1787. Public domain.",
-   "sourcing": "The opening words of the Constitution, stating the purposes the new government was meant to serve.",
-   "text": "\u201cWe the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.\u201d"
+   "date": "April 22, 1793",
+   "title": "George Washington, Neutrality Proclamation",
+   "source": "After George Washington, Neutrality Proclamation, April 22, 1793.",
+   "sourcing": "Washington’s own declaration as France and Britain went to war, showing the president setting foreign policy.",
+   "text": "With France and Great Britain at war, the United States would be friendly and impartial toward both sides and would not take part in the fighting."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "September 17, 1787",
-   "title": "Constitution of the United States, Article I, Section 8",
-   "source": "Constitution of the United States, Article I, Section 8, signed September 17, 1787. Public domain.",
-   "sourcing": "The Constitution's own list of Congress's powers, showing how far the national government's reach extended.",
-   "text": "\u201cThe Congress shall have Power To lay and collect Taxes, Duties, Imposts and Excises, to pay the Debts and provide for the common Defence and general Welfare of the United States; . . . To regulate Commerce with foreign Nations, and among the several States, and with the Indian Tribes; . . . To coin Money, regulate the Value thereof, and of foreign Coin; . . . To declare War, grant Letters of Marque and Reprisal, and make Rules concerning Captures on Land and Water; . . . To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers.\u201d"
+   "date": "November 19, 1794",
+   "title": "Jay’s Treaty (Treaty of Amity, Commerce, and Navigation)",
+   "source": "After the Treaty of Amity, Commerce, and Navigation between the United States and Great Britain, signed November 19, 1794; ratified 1795.",
+   "sourcing": "The treaty Washington sent John Jay to negotiate, showing what the new government could and could not win from Britain.",
+   "text": "Great Britain agreed to leave its forts in the American Northwest within eighteen months. American merchants got only limited trading rights in the British West Indies, and Britain agreed to compensate merchants for cargoes its ships had seized, through a commission that settled the claims."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "September 17, 1787",
-   "title": "Constitution of the United States, Article VI",
-   "source": "Constitution of the United States, Article VI, signed September 17, 1787. Public domain.",
-   "sourcing": "The Constitution's own words on which law stands highest when laws clash.",
-   "text": "\u201cThis Constitution, and the Laws of the United States which shall be made in Pursuance thereof; and all Treaties made, or which shall be made, under the Authority of the United States, shall be the supreme Law of the Land; and the Judges in every State shall be bound thereby, any Thing in the Constitution or Laws of any State to the Contrary notwithstanding.\u201d"
+   "date": "October 27, 1795",
+   "title": "Pinckney’s Treaty (Treaty of San Lorenzo)",
+   "source": "After the Treaty of San Lorenzo (Pinckney’s Treaty), signed October 27, 1795.",
+   "sourcing": "The treaty with Spain, showing the government settling a border and winning use of the Mississippi.",
+   "text": "Spain agreed to open the Mississippi River to American shipping and to set the boundary between the United States and Spanish Florida, settling disputes that had lingered since the Treaty of Paris of 1783."
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "June 8, 1789",
-   "title": "James Madison, Speech in the House of Representatives",
-   "source": "Paraphrased from James Madison, speech in the House of Representatives, June 8, 1789. Public domain.",
-   "sourcing": "Madison speaking to the House to win support for amendments, showing why he thought the Constitution needed them.",
-   "text": "Paraphrase: Madison said that many who opposed the Constitution disliked it because it contained no guard for particular rights. He urged Congress to add amendments protecting freedom of conscience, freedom of speech, freedom of the press, and trial by jury, arguing that adding such amendments would give the government the confidence of the people and quiet the fears of those who doubted it."
+   "date": "August 7, 1794",
+   "title": "George Washington, Proclamation on the Whiskey Rebellion",
+   "source": "After George Washington, Proclamation on the Whiskey Rebellion, August 7, 1794.",
+   "sourcing": "Washington’s proclamation to the western counties, showing the president calling resistance to the laws an attack on the government itself.",
+   "text": "Washington declared that the opposition to the laws in the western counties of Pennsylvania amounted to levying war against the United States, and he called on the militia of four states to put the rebellion down."
   },
   {
    "n": 5,
-   "kind": "text",
-   "date": "Proposed September 25, 1789; ratified December 15, 1791",
-   "title": "First Amendment",
-   "source": "First Amendment to the Constitution, proposed September 25, 1789, ratified December 15, 1791. Public domain.",
-   "sourcing": "The first of the amendments added to the Constitution, limiting what Congress may do.",
-   "text": "\u201cCongress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.\u201d"
+   "kind": "image",
+   "date": "After 1795",
+   "title": "Washington Reviewing the Western Army at Fort Cumberland, Maryland",
+   "source": "Washington Reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795, Metropolitan Museum of Art 63.201.2.",
+   "sourcing": "A painting of Washington on horseback before the army, showing the president leading troops in person.",
+   "text": "The painting shows George Washington on a white horse reviewing the Western Army at Fort Cumberland, Maryland: long ranks of soldiers in blue coats with a cannon at the left and mountains behind them.",
+   "figure": "u3/washington-reviews-western-army-1794.jpg"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "Proposed September 25, 1789; ratified December 15, 1791",
-   "title": "Tenth Amendment",
-   "source": "Tenth Amendment to the Constitution, proposed September 25, 1789, ratified December 15, 1791. Public domain.",
-   "sourcing": "The last amendment of the Bill of Rights, on the powers the states and the people kept.",
-   "text": "\u201cThe powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.\u201d"
+   "date": "September 19, 1796",
+   "title": "George Washington, Farewell Address",
+   "source": "George Washington, Farewell Address, published September 19, 1796.",
+   "sourcing": "Washington’s advice as he left office, showing the limits he set on the nation’s foreign ties.",
+   "text": "“It is our true policy to steer clear of permanent alliances with any portion of the foreign world.”"
   },
   {
    "n": 7,
-   "kind": "image",
-   "date": "September 25, 1789",
-   "title": "The Engrossed Bill of Rights",
-   "source": "The engrossed Bill of Rights, proposed September 25, 1789, National Archives and Records Administration. Public domain.",
-   "sourcing": "The page Congress sent to the states, showing twelve proposed articles where the Bill of Rights would later hold ten.",
-   "figure": "u3/bill-of-rights-engrossed-1789.jpg",
-   "text": "The page opens \u201cCongress of the United States, begun and held at the City of New York, on Wednesday the fourth of March, one thousand seven hundred and eighty nine.\u201d It records Congress resolving, with two-thirds of both houses concurring, to propose \u201cArticles in addition to, and Amendment of the Constitution,\u201d and twelve articles follow, headed \u201cArticle the first\u201d through \u201cArticle the twelfth.\u201d"
+   "kind": "text",
+   "date": "December 24, 1798",
+   "title": "James Madison, Virginia Resolution",
+   "source": "James Madison, Virginia Resolution, December 24, 1798.",
+   "sourcing": "Madison’s claim for the states, showing that the government’s authority was still contested from within.",
+   "text": "“In case of a deliberate, palpable, and dangerous exercise of other powers, not granted by the said compact, the states who are parties thereto, have the right, and are in duty bound, to interpose for arresting the progress of the evil.”"
   }
  ],
  "figures": [
   {
-   "id": "fig-apush-dbq-0013",
-   "file": "u3/bill-of-rights-engrossed-1789.jpg",
-   "caption": "The engrossed Bill of Rights, proposed September 25, 1789",
-   "alt": "Handwritten first page of the proposed amendments headed Congress of the United States, listing twelve articles and signed by Frederick Augustus Muhlenberg and John Adams",
+   "id": "fig-apush-dbq-0015",
+   "file": "u3/washington-reviews-western-army-1794.jpg",
+   "caption": "Washington reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795",
+   "alt": "Painting of George Washington on a white horse, pointing toward long ranks of soldiers in blue coats with a cannon at the left, mountains behind them",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Bill_of_Rights_Pg1of1_AC.jpg"
+   "source_url": "https://commons.wikimedia.org/wiki/File:Washington_Reviewing_the_Western_Army_at_Fort_Cumberland%2C_Maryland_-_MET_63.201.2.jpg"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Constitution balanced power with liberty, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the new federal government established its authority in the period 1789–1800, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The new federal government established its authority to a great extent between 1789 and 1800, because it enforced tax law against armed resistance in Pennsylvania, settled borders and river access with Spain, extracted British evacuation of western forts, and set presidential precedents for neutrality and foreign policy, though British seizures, limited trade concessions, and the Virginia Resolution's interposition claim showed that authority remained contested at sea and at home."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the weaknesses of the Articles of Confederation, the fear of distant authority after British rule, or the demand for a bill of rights during ratification.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the weakness of the government under the Articles of Confederation, the fear of distant authority after British rule, or the wars between France and Britain in the 1790s.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Under the Articles, Congress could not tax, raise a reliable army, or enforce its laws, and Shays's Rebellion had been suppressed by Massachusetts forces rather than national authority. The Constitution gave the new government those missing powers, but habits of state loyalty and suspicion of distant rule survived ratification. When Britain and France went to war in 1793, the young republic had to prove it could act as one nation without being dragged into a European conflict it could not afford."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about how the Constitution balanced power with liberty.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about the federal government’s authority.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 4, Washington's proclamation declaring western Pennsylvania resistance to the whiskey tax levying war and calling militia from four states, supports the claim that federal authority became enforceable because the president treated tax resistance as rebellion against the United States itself. Document 3's Pinckney Treaty opening the Mississippi and fixing Florida's boundary shows that authority winning tangible gains from Spain. Document 2's Jay Treaty securing British evacuation of northwestern forts only with limited West Indies trade and commission-settled compensation shows the same authority bargaining from weakness against Britain."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both the powers the Constitution granted and the limits it set.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both the government’s authority and its limits.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Neutrality Proclamation declaring impartial friendship toward Britain and France shows the president setting foreign policy; Document 2's Jay Treaty winning fort evacuation with limited trade shows authority constrained by British power; Document 3's Pinckney Treaty opening the Mississippi shows authority succeeding against Spain; Document 4's Whiskey Proclamation calling resistance levying war shows domestic law enforced by militia; Document 6's Farewell warning against permanent alliances shows precedent limiting future commitments; Document 7's Virginia Resolution claiming state interposition shows federal authority challenged from within."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Article V amendment process, the president's veto and Congress's override, the life tenure of federal judges, or the December 15, 1791 ratification of the Bill of Rights.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as Hamilton’s financial program and the national bank, the Judiciary Act of 1789, the Alien and Sedition Acts, or the election of 1800.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The Judiciary Act of 1789 created a Supreme Court, circuit courts, and district courts staffed by federal judges across the states. The statute proves authority was institutional as well as military and diplomatic: federal law now had courts to interpret and enforce it in citizens' own districts, turning constitutional supremacy from a clause on paper into a daily presence that state courts had to reckon with."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Madison speaking to persuade the House, the Preamble stating purposes rather than powers, or the engrossed page as the official proposal sent to the states.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington speaking as president to the whole nation, the painting showing the president as a commander, or Madison writing to defend the states against the Sedition Act.",
+   "notEarned": "Naming a document’s author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Washington issued his Whiskey Proclamation as president to the western counties, Document 4's levying-war language is useful for showing federal authority asserted in the government's own words and backed by four states' militia. Because Madison wrote the Virginia Resolution as a partisan answer to the Sedition Act, Document 7's interposition claim is useful for showing that assertion contested by a state legislature, proving authority could be exercised before it was accepted as settled."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing that the balance protected liberty for some while leaving slavery and the status of Native peoples unaddressed, or that the same document that limited power also made the national government far stronger than before.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing that the government’s authority grew at home while it stayed limited abroad, or that the same decade that proved federal power also produced the first claims that states could defy it.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Authority grew unevenly by arena, because the government could march an army into Pennsylvania and settle a Mississippi boundary with Spain while still accepting limited trade from Britain and hearing Virginia claim a right to interpose against federal law. The decade therefore established federal power as a fact of action — taxes collected, forts evacuated, precedents set — without establishing it as unquestioned, leaving the Union stronger and its central argument unresolved."
   }
  ],
- "modelOutline": "Thesis: The Constitution balanced power with liberty to a great extent, because it gave the national government real power to act while binding it with divided powers, a supreme law that still left the states their own sphere, and a Bill of Rights that put named freedoms beyond the government's reach, though the balance left slavery and Native peoples outside its protection.\nContext: The Articles had left Congress unable to tax, raise troops, or stop disorders, and Americans still feared distant power after British rule, so the framers had to build a government strong enough to work and limited enough to trust.\nPower granted: Document 2 shows Congress given the powers to tax, regulate trade, coin money, and declare war, and Document 3 shows federal law made supreme over state law, so the new government could act where the Articles could not.\nPower divided: Document 1 lists the purposes the government must serve, and Document 6 reserves the powers not delegated to the states or the people, so the grant of power in Document 2 was bounded by a federal division.\nLiberty guarded: Document 5 bars Congress from establishing a church or abridging speech, press, assembly, and petition, and Document 4 shows Madison urging these amendments so the government would win the people's confidence.\nThe proposal itself: Document 7 shows the twelve articles Congress sent to the states in 1789, of which ten were ratified by December 15, 1791, so the Bill of Rights was itself the product of the amendment process.\nBeyond the documents: The Article V amendment process, the president's veto with Congress's two-thirds override, and the life tenure of federal judges were further checks that kept any one branch from ruling alone.\nComplexity: The balance was real but partial, because the same Constitution that limited power also counted enslaved people for representation and protected the slave trade until 1808, so liberty was guarded for some while denied to others."
+ "modelOutline": "Thesis: The new federal government established its authority to a great extent, because it enforced its laws at home, settled its borders and trade abroad, and set the precedents of the presidency, though its authority stayed limited by British and French power and by the states’ claim to judge federal laws.\nContext: Under the Articles the national government could not tax, raise troops, or enforce its laws, and Shays’s Rebellion had to be put down by a privately paid militia, so the Constitution’s government had to prove it could act.\nAuthority at home: Document 4 shows Washington calling resistance to the whiskey tax levying war against the United States and calling out the militia of four states, and Document 5 shows him on horseback reviewing that army, so the government enforced its tax law with force.\nAuthority abroad, settled borders: Document 3 shows Spain opening the Mississippi to American shipping and setting the Florida boundary, and Document 2 shows Britain agreeing to leave its western forts, so the government settled the disputes left over from 1783.\nAuthority abroad, limited gains: Document 2 also shows Britain compensating merchants for seized cargoes only through a commission and giving only limited trade, and Document 1 shows the United States declaring itself neutral rather than choosing a side, so the government avoided war it could not afford.\nPrecedents: Document 6 shows Washington advising the nation to steer clear of permanent alliances, setting a rule for foreign policy, and his two terms set the example for the presidency itself.\nThe limit within: Document 7 shows Madison claiming the states could interpose against unconstitutional federal laws, so the government’s authority was challenged from inside even as it grew.\nSourcing: Document 4 is Washington's August 1794 proclamation to the western counties, in which the president publicly frames tax resistance as levying war, so it proves authority being asserted by the government in its own words. Document 7 is Madison's Virginia Resolution of December 1798, a partisan answer to the Sedition Act claiming the states could interpose, so it proves that assertion was contested from within the Union. Together they show authority established in action but not yet accepted as settled.\nBeyond the documents: Hamilton’s financial program and the national bank gave the government money and credit, the Judiciary Act of 1789 built the federal courts, and the election of 1800 passed power peacefully between rival parties.\nComplexity: The government’s authority was real but uneven, because it could march an army into Pennsylvania and settle a border with Spain, yet it could not stop British seizures at sea or silence the claim that a state could defy its laws."
 }

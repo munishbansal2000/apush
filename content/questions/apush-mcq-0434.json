@@ -18,10 +18,10 @@
  "stimulus_set": "revere-massacre",
  "stimulus": {
   "kind": "image",
-  "text": "The engraving, 'The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,' was engraved, printed, and sold by Paul Revere. It shows a neat line of British soldiers firing a single volley into a crowd of Bostonians, with five men fallen in the foreground. Below the image, the names of the dead are listed: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr \u2014 'Killed. Six wounded.'",
-  "source_note": "Paul Revere, 1770. Library of Congress. Public domain (pre-1930)."
+  "text": "The engraving, 'The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,' was engraved, printed, and sold by Paul Revere. It shows a neat line of British soldiers firing a single volley into a crowd of Bostonians, with five men fallen in the foreground. Below the image, the names of the dead are listed: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr — 'Killed. Six wounded.'",
+  "source_note": "Paul Revere, “The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,” engraving, 1770 (Library of Congress)."
  },
- "source": "original; stimulus viewed before writing \u2014 Paul Revere, 1770, Library of Congress, public domain.",
+ "source": "original; stimulus viewed before writing — Paul Revere, 1770, Library of Congress, public domain.",
  "grounding": {
   "books": [
    {
@@ -48,12 +48,12 @@
   {
    "key": "A",
    "text": "That colonial juries always convicted British soldiers",
-   "misconception": "The jury acquitted six of the eight soldiers \u2014 the opposite of always convicting, and the verdict came from a colonial court."
+   "misconception": "Overstates jury bias, treating mostly acquittals as automatic convictions."
   },
   {
    "key": "B",
    "text": "That Samuel Adams controlled the Massachusetts courts",
-   "misconception": "Adams spread the propaganda, but he did not control the court \u2014 John Adams, his cousin, defended the soldiers, and the jury decided on the evidence."
+   "misconception": "Credits Samuel Adams with court control despite John Adams's defense role."
   },
   {
    "key": "C",
@@ -62,16 +62,16 @@
   {
    "key": "D",
    "text": "That Parliament immediately withdrew all troops from Boston",
-   "misconception": "The troops were not withdrawn after the trial \u2014 they remained in Boston, and tensions continued until the Tea Party four years later."
+   "misconception": "Misdates the troops' harbor relocation as a post-trial parliamentary withdrawal."
   }
  ],
  "answerKey": "C",
  "rationales": {
-  "C": "Background: John Adams \u2014 a leading Patriot \u2014 defended the soldiers in court, and six of the eight were acquitted. The Patriots who denounced the Massacre still gave the accused a fair trial, with a defense lawyer and a jury.",
+  "C": "John Adams — a leading Patriot — defended the soldiers in court, and six of the eight were acquitted. The Patriots who denounced the Massacre still gave the accused a fair trial, with a defense lawyer and a jury.",
   "A": "The jury acquitted six of eight. A court that always convicted would not have done that.",
   "B": "Samuel Adams had no control over the court. His cousin John defended the soldiers, and the jury weighed the evidence.",
-  "D": "The troops had already left the town for Castle William in Boston Harbor in March 1770, before the trial \u2014 so there was no withdrawal to follow it, and Boston's tensions carried on to 1773.",
-  "general": "1. Ask who defended the accused. John Adams, a leading Patriot \u2014 the same side that called the shooting a massacre.\n2. Ask what the verdict was. Six of the eight soldiers were acquitted; two received only a brand on the thumb.\n3. Ask what that shows. The Patriots' commitment to a fair trial held even for the men they denounced \u2014 a principle applied to their enemies, not just their friends.\nRemember: a principle is proved by its hardest case \u2014 a fair trial for the accused is the test, not the exception."
+  "D": "The troops had already left the town for Castle William in Boston Harbor in March 1770, before the trial — so there was no withdrawal to follow it, and Boston's tensions carried on to 1773.",
+  "general": "1. Ask who defended the accused. John Adams, a leading Patriot — the same side that called the shooting a massacre.\n2. Ask what the verdict was. Six of the eight soldiers were acquitted; two received only a brand on the thumb.\n3. Ask what that shows. The Patriots' commitment to a fair trial held even for the men they denounced — a principle applied to their enemies, not just their friends.\nRemember: a principle is proved by its hardest case — a fair trial for the accused is the test, not the exception."
  },
  "figures": [
   {

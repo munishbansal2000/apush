@@ -43,7 +43,7 @@
  "stimulus": {
   "kind": "table",
   "text": "Motor vehicles registered in the United States:\n\n| Year | Motor vehicles registered |\n| 1910 | 469,000 |\n| 1920 | 9,239,000 |\n| 1925 | 20,069,000 |\n| 1930 | 26,750,000 |\n\nSource: U.S. Census Bureau, Statistical Abstract of the United States, Table HS-41, “Transportation Indicators for Motor Vehicles and Airlines, 1900 to 2001.”",
-  "source_note": "Table from the U.S. Census Bureau, Statistical Abstract, Table HS-41."
+  "source_note": "Motor vehicles registered in the United States, 1910–1930. Source: U.S. Census Bureau, Statistical Abstract, Table HS-41."
  },
  "stimulus_set": "cars-registrations",
  "source": "original; stimulus table from the U.S. Census Bureau, Statistical Abstract, Table HS-41",
@@ -52,7 +52,7 @@
   {
    "key": "A",
    "text": "depended on new factories owned by government",
-   "misconception": "No government-owned factories built cars or radios. Private companies like Ford and Westinghouse built them."
+   "misconception": "Assigns production government factories private firms ran."
   },
   {
    "key": "B",
@@ -61,17 +61,17 @@
   {
    "key": "C",
    "text": "were limited to wealthy city dwellers only",
-   "misconception": "Both stayed costly for the wealthy at first, then spread. Neither was limited to wealthy city dwellers by the late 1920s."
+   "misconception": "Confines technologies ordinary families widely adopted."
   },
   {
    "key": "D",
    "text": "ended as soon as the decade ended",
-   "misconception": "Both kept growing after the 1920s. Radios reached most homes by the 1930s, and car ownership kept rising."
+   "misconception": "Ends technologies whose growth continued afterward."
   }
  ],
  "rationales": {
   "A": "No government-owned factories built cars or radios. Private companies like Ford and Westinghouse built them.",
-  "B": "Background: by 1930, 40 homes in 100 had a radio, and nearly 27 million motor vehicles were registered. Both technologies moved from luxuries to ordinary family goods.",
+  "B": "By 1930, 40 homes in 100 had a radio, and nearly 27 million motor vehicles were registered. Both technologies moved from luxuries to ordinary family goods.",
   "C": "Both stayed costly for the wealthy at first, then spread. Neither was limited to wealthy city dwellers by the late 1920s.",
   "D": "Both kept growing after the 1920s. Radios reached most homes by the 1930s, and car ownership kept rising.",
   "general": "1. Recall radio's path: a few stations and sets, then tens of millions of homes.\n2. Recall the car's path: under half a million vehicles, then nearly 27 million.\n3. Find the shared pattern: each moved from a luxury to an ordinary family good.\n4. Check the owners: private companies built both, and ordinary families bought both.\nRemember: to compare two growth stories, match the shape of the spread, not the products."

@@ -1,103 +1,93 @@
 {
  "id": "apush-saq-0220",
  "type": "saq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.9"
+  "8.5"
  ],
- "lesson": "apush-u7-l3",
+ "lesson": "apush-u8-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.A",
-  "3.A"
+  "2.B",
+  "3.B"
  ],
  "themes": [
-  "MIG",
-  "GEO"
+  "SOC",
+  "PCE"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.9 The Great Depression"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.5 Culture After 1945"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 23",
-    "section": "Great Depression and the New Deal (1929-1939)"
+    "chapter": "Chapter 27",
+    "section": "The Counterculture"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "Jazz Age and Great Depression (1920-1933)"
+    "chapter": "Chapter 12",
+    "section": "The New Left, Feminism, and the Counterculture"
    }
   ],
   "primary_sources": [
-   "Dorothea Lange, “Migrant Mother,” March 1936"
+   "Betty Friedan, The Feminine Mystique (1963)"
   ]
  },
- "source": "original; stimulus photograph by Dorothea Lange, March 1936, public domain (U.S. federal government)",
+ "source": "original; stimulus paraphrased from Betty Friedan, The Feminine Mystique (1963)",
+ "saq_slot": 2,
+ "totalPoints": 3,
  "stimulus": {
-  "kind": "image",
-  "text": "Dorothea Lange, “Migrant Mother,” Nipomo, California, March 1936. The photograph shows Florence Owens Thompson, a 32-year-old mother of seven and a pea picker, seated with her hand to her chin while two of her children lean against her shoulders, their faces turned away.",
-  "source_note": "Dorothea Lange, “Migrant Mother,” March 1936, Nipomo, California. Public domain (U.S. federal government photograph, Farm Security Administration); via Wikimedia Commons."
+  "kind": "text",
+  "source_note": "After Betty Friedan, The Feminine Mystique (1963), with two short quoted phrases.",
+  "text": "Friedan wrote that many suburban housewives felt a deep dissatisfaction they could not name, which she called 'the problem that has no name.' These women had homes, husbands, and children, yet they felt empty and asked, in effect, 'Is this all?'"
  },
  "stimulus_set": null,
- "saq_slot": 3,
- "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify the group of Americans shown in the photograph.",
-   "modelAnswer": "The photograph shows a Dust Bowl migrant family in California. Florence Owens Thompson was a pea picker who had left the Plains with her children after drought and dust storms ruined the farms.",
+   "prompt": "Identify one group Friedan says felt 'the problem that has no name.'",
+   "modelAnswer": "Friedan says suburban housewives felt the problem. These women had homes, husbands, and children, yet they felt empty and unsatisfied with their lives.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names the group: Dust Bowl migrants, or a migrant farm family in California, such as Florence Owens Thompson and her children.",
-     "notEarned": "A vague statement that the photograph shows a poor family, without naming Dust Bowl migrants."
+     "criterion": "Earns the point for identifying suburban housewives, or housewives with homes, husbands, and children, as the group Friedan describes.",
+     "notEarned": "Naming a group Friedan does not describe, such as factory workers or college students, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE cause of the migration shown in the photograph.",
-   "modelAnswer": "An extended drought struck the Great Plains, where years of over-farming had stripped the soil. Dust storms ruined the farms, and by the end of the decade nearly 60 percent of farms in the region had been ruined or abandoned.",
+   "prompt": "Explain one reason many suburban women felt frustrated in the 1950s and early 1960s.",
+   "modelAnswer": "The postwar ideal told women that a home, a husband, and children should satisfy them fully. Women who wanted work, study, or a life beyond the house found that ideal left them with no respected role outside homemaking.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific cause, such as drought, over-farming and poor soil conservation, or falling farm prices and debt.",
-     "notEarned": "A vague statement that life was hard, with no specific cause named."
+     "criterion": "Earns the point for explaining one reason for the frustration, such as the domestic ideal, limited careers or education, or isolation in the suburbs.",
+     "notEarned": "Restating Friedan's claim without explaining a reason for the frustration does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE effect of this migration on the migrants or on California.",
-   "modelAnswer": "Many migrants became farm laborers in California, working long days in the fields for low wages. Californians often looked down on these newcomers, called “Okies,” and the migrants lived in camps with little help.",
+   "prompt": "Explain one effect of Friedan's book on the women's movement of the 1960s.",
+   "modelAnswer": "Friedan's book gave a name to feelings many women shared, which helped them organize together. In 1966 Friedan helped found the National Organization for Women, which pressed for laws on equal pay and equal opportunity.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific effect, such as migrant farm labor for low wages, hostility toward “Okies,” or crowded migrant camps.",
-     "notEarned": "A vague statement that the migrants had a hard time, with no specific effect named."
+     "criterion": "Earns the point for explaining one effect, such as the founding of NOW in 1966, the push for the Equal Rights Amendment, or the growth of women's groups on campuses and in suburbs.",
+     "notEarned": "Naming a later event without explaining how Friedan's book helped cause it does not earn the point."
     }
    ]
-  }
- ],
- "figures": [
-  {
-   "id": "fig-apush-saq-0220",
-   "file": "u8/saq-set-04-q3.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lange-MigrantMother02.jpg",
-   "license": "Public domain (U.S. federal government photograph, Farm Security Administration, 1936)",
-   "caption": "Dorothea Lange's “Migrant Mother,” Nipomo, California, March 1936.",
-   "alt": "A worried woman rests her chin on her hand while two children lean against her shoulders with their faces turned away."
   }
  ]
 }

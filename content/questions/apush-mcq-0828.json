@@ -41,7 +41,7 @@
  "stimulus": {
   "kind": "text",
   "text": "Thomas Jefferson, retired at Monticello, wrote to Congressman John Holmes about the Missouri question on April 22, 1820:\n\n“but this momentous question, like a fire bell in the night, awakened and filled me with terror. I considered it at once as the knell of the Union. it is hushed indeed for the moment. but this is a reprieve only, not a final sentence. a geographical line, coinciding with a marked principle, moral and political, once conceived and held up to the angry passions of men, will never be obliterated; and every new irritation will mark it deeper and deeper.”",
-  "source_note": "Thomas Jefferson to John Holmes, April 22, 1820; text verified against Founders Online and the Library of Congress. Public domain."
+  "source_note": "Thomas Jefferson to John Holmes, April 22, 1820."
  },
  "stimulus_set": "jefferson-fire-bell",
  "source": "original; stimulus is a verbatim excerpt from Jefferson to John Holmes, April 22, 1820 (public domain, verified against Founders Online)",
@@ -54,17 +54,17 @@
   {
    "key": "B",
    "text": "Maine had applied for statehood as a slave state, not as a free state",
-   "misconception": "Maine entered as a free state; Missouri was the slave-state applicant."
+   "misconception": "Swaps the paired states, making free Maine the slave applicant."
   },
   {
    "key": "C",
    "text": "Congress had voted to ban slavery in all new territories",
-   "misconception": "Congress banned slavery only north of 36°30′ in the Louisiana territory, not everywhere."
+   "misconception": "Stretches a geographic line into a universal territorial ban."
   },
   {
    "key": "D",
-   "text": "the Supreme Court had ruled on slavery in the territories",
-   "misconception": "No Court ruling on slavery in the territories existed in 1820; the Court first took up the question decades later."
+   "text": "the Supreme Court in Washington had already ruled on slavery in the western territories in 1820",
+   "misconception": "Assigns Congress's statehood fight to a courtroom ruling."
   }
  ],
  "rationales": {

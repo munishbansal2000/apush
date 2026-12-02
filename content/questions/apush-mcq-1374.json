@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Abraham Lincoln, “A House Divided” speech, Springfield, Illinois, June 16, 1858. Public domain. Wording verified against the Collected Works of Abraham Lincoln (Miller Center transcript). Omissions between the quoted passages are marked.",
+  "source_note": "Abraham Lincoln, “A House Divided” speech, Springfield, Illinois, June 16, 1858.",
   "text": "We are now far into the fifth year, since a policy was initiated, with the avowed object, and confident promise, of putting an end to slavery agitation. Under the operation of that policy, that agitation has not only, not ceased, but has constantly augmented. In my opinion, it will not cease, until a crisis shall have been reached, and passed — “A house divided against itself cannot stand.” I believe this government cannot endure, permanently half slave and half free. . . . It will become all one thing, or all the other."
  },
  "stimulus_set": "house-divided-1858-u5",
@@ -50,18 +50,18 @@
  "options": [
   {
    "key": "A",
-   "text": "President of the United States.",
-   "misconception": "Background from the books: Lincoln would not run for president until 1860; in 1858 he sought the Senate."
+   "text": "President of the United States in 1860.",
+   "misconception": "Moves Lincoln's presidential run two years too early."
   },
   {
    "key": "B",
-   "text": "governor of Illinois.",
-   "misconception": "Background from the books: Lincoln never ran for governor; in 1858 he sought Douglas’s Senate seat."
+   "text": "governor of the state of Illinois.",
+   "misconception": "Assigns Lincoln a governorship he never sought."
   },
   {
    "key": "C",
-   "text": "the House of Representatives.",
-   "misconception": "Background from the books: Lincoln had served one term in the House in the 1840s; in 1858 he sought the Senate."
+   "text": "the House of Representatives from Illinois.",
+   "misconception": "Returns Lincoln to a House seat from the previous decade."
   },
   {
    "key": "D",
@@ -69,10 +69,10 @@
   }
  ],
  "rationales": {
-  "A": "Background from the books: Lincoln would not run for president until 1860; in 1858 he sought the Senate.",
-  "B": "Background from the books: Lincoln never ran for governor; in 1858 he sought Douglas’s Senate seat.",
-  "C": "Background from the books: Lincoln had served one term in the House in the 1840s; in 1858 he sought the Senate.",
-  "D": "Background from the books: the Illinois Republicans nominated Lincoln for the Senate, and he accepted with this speech on June 16, 1858.",
+  "A": "Lincoln would not run for president until 1860; in 1858 he sought the Senate.",
+  "B": "Lincoln never ran for governor; in 1858 he sought Douglas’s Senate seat.",
+  "C": "Lincoln had served one term in the House in the 1840s; in 1858 he sought the Senate.",
+  "D": "The Illinois Republicans nominated Lincoln for the Senate, and he accepted with this speech on June 16, 1858.",
   "general": "1. Place the speech: Springfield, Illinois, June 16, 1858, at the Republican state convention.\n2. Name the occasion: the convention had just nominated Lincoln for the Senate.\n3. See the target: the speech is aimed at Douglas, the senator Lincoln hoped to replace.\nRemember: a speech’s occasion tells you its audience; Lincoln was speaking to Illinois, and through it, to the nation."
  }
 }

@@ -1,94 +1,91 @@
 {
+ "id": "apush-saq-0294",
+ "type": "saq",
+ "unit": 7,
+ "topics": [
+  "7.12"
+ ],
+ "lesson": "apush-u7-l5",
+ "status": "final",
+ "pool": "test",
  "difficulty": 3,
- "figures": [],
+ "skills": [
+  "3.A",
+  "5.A"
+ ],
+ "themes": [
+  "WXT",
+  "SOC"
+ ],
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "Topic 9.6 Defining America's Role in the World in the 21st Century"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.12 World War II: Mobilization"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 30",
-    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001-2016)"
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "America and the War on Terror"
+    "chapter": "Chapter 11",
+    "section": "New Deal and WWII (1934-1945)"
    }
   ],
-  "primary_sources": [
-   "President George W. Bush, address to a joint session of Congress, September 20, 2001, paraphrased"
-  ]
+  "primary_sources": []
  },
- "id": "apush-saq-0294",
- "lesson": "apush-u9-l5",
+ "stimulus": {
+  "kind": "table",
+  "text": "Women in the paid workforce, 1940 and 1945.\n\n| 1940 | About 12 million women employed |\n| 1945 | More than 19 million women employed |",
+  "source_note": "Women in the paid workforce, 1940 and 1945. Figures: standard histories of wartime mobilization."
+ },
+ "stimulus_set": null,
+ "source": "original; stimulus table drawn from standard histories of wartime mobilization",
+ "saq_slot": 3,
+ "totalPoints": 3,
  "parts": [
   {
-   "modelAnswer": "Bush demanded that the Taliban hand over the leaders of al-Qaeda and close the terrorist training camps in Afghanistan. He said the Taliban had sheltered the network behind the attacks.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one demand Bush made of the Taliban in the address.",
+   "prompt": "Identify the change shown in the table.",
+   "modelAnswer": "The number of women in the paid workforce rose sharply during the war. It grew from about 12 million in 1940 to more than 19 million in 1945, a rise of about seven million.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one demand Bush made, such as handing over al-Qaeda's leaders or closing its training camps.",
      "points": 1,
-     "notEarned": "Naming something Bush did not demand, or a vague answer with nothing identified, does not earn the point."
+     "criterion": "Names the rise in women's paid employment from about 12 million to more than 19 million.",
+     "notEarned": "A vague statement that women worked, with no change from the table named."
     }
    ]
   },
   {
-   "modelAnswer": "Bush said al-Qaeda had carried out the September 11 attacks as acts of war, and the Taliban government had sheltered the network. Afghanistan was therefore the place where the attackers were based and protected.",
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason Bush gave for acting against Afghanistan.",
+   "prompt": "Explain ONE cause of the change shown in the table.",
+   "modelAnswer": "Millions of men left their jobs for the military, so war plants faced a labor shortage. The government recruited women for industrial work, and about six million women entered the workforce or returned to it.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one reason Bush gave for acting against Afghanistan, such as al-Qaeda's responsibility for the attacks or the Taliban's shelter for the network.",
      "points": 1,
-     "notEarned": "Naming a reason with no explanation, or describing a later war instead, does not earn the point."
+     "criterion": "Explains a specific cause, such as the wartime labor shortage or government recruitment of women.",
+     "notEarned": "Restating that more women worked, with no cause given."
     }
    ]
   },
   {
-   "modelAnswer": "The address set out the war on terrorism, and less than a month later the United States invaded Afghanistan in October 2001 and overthrew the Taliban. The line Bush drew also pressed other nations to join the campaign against al-Qaeda.",
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE effect of the address.",
+   "prompt": "Explain ONE limit on how much wartime work changed women's long-term position.",
+   "modelAnswer": "Most women were urged to give up their factory jobs to returning veterans once the war ended. Women in war plants were also often paid less than men for the same work, so the wartime opening did not bring equality.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one effect, such as the invasion of Afghanistan in October 2001 or other nations joining the campaign against terrorism.",
      "points": 1,
-     "notEarned": "Naming an effect with no explanation, or describing the address itself instead, does not earn the point."
+     "criterion": "Explains a specific limit, such as women being pushed out of jobs after the war or lower pay than men.",
+     "notEarned": "A vague statement that change was limited, with no specific limit named."
     }
    ]
   }
- ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 2,
- "skills": [
-  "2.A",
-  "3.A"
- ],
- "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
- "source_notes": "Barron's Premium 2027 Ch. 11, Topic 9.6; 5 Steps 2024 Ch. 30; Princeton Review Ch. 13. Paraphrase of a primary source: President George W. Bush, address to a joint session of Congress, September 20, 2001.",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of a primary source: President George W. Bush, address to a joint session of Congress, September 20, 2001.",
-  "text": "Paraphrase of President George W. Bush's address to Congress, September 20, 2001: Bush said the attacks had been acts of war carried out by al-Qaeda, a network sheltered by the Taliban government in Afghanistan. He demanded that the Taliban hand over al-Qaeda's leaders and close their training camps. He drew a line for the rest of the world, saying every nation must choose between standing with the United States against terror and standing with the terrorists."
- },
- "stimulus_set": null,
- "themes": [
-  "WOR"
- ],
- "topics": [
-  "9.6"
- ],
- "totalPoints": 3,
- "type": "saq",
- "unit": 9
+ ]
 }

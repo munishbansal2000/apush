@@ -74,14 +74,14 @@ questions:
   - apush-mcq-0084
   - apush-mcq-0085
   - apush-mcq-0086
+  - apush-saq-0013
+  - apush-saq-0272
   - apush-saq-0014
   - apush-saq-0015
   - apush-saq-0016
   - apush-saq-0017
-  - apush-saq-0018
-  - apush-saq-0019
+  - apush-leq-0091
   - apush-leq-0005
-  - apush-leq-0006
 status: final
 ---
 
@@ -109,7 +109,7 @@ Table 1: The Columbian Exchange in both directions. Disease traveled west only.
 
 The deadliest cargo was the one nobody loaded on purpose. **Smallpox**, measles, and influenza sailed west with the colonists, striking Native peoples who had been separated from the rest of humanity's germs for thousands of years. They had no immunity, no childhood exposure, and no resistance. In the hardest-hit towns, eight or nine out of ten people died.
 
-The numbers are hard to hold in mind, so hold two. On Hispaniola, the island Columbus first settled, the Native population fell from over one million in 1492 to about five hundred by the 1540s. Across the Americas, Barron's estimates that between 50 and 90 percent of Native peoples died between 1500 and 1650. War and slavery helped the dying along, and broken food systems made it worse, but disease led.
+The numbers are hard to hold in mind, so hold two. On Hispaniola, the island Columbus first settled, the Native population fell from over one million in 1492 to about five hundred by the 1540s. Across the Americas, historians estimate that between 50 and 90 percent of Native peoples died between 1500 and 1650. War and slavery helped the dying along, and broken food systems made it worse, but disease led.
 
 The dying had a witness. The **Florentine Codex**, compiled by the Franciscan friar Bernardino de Sahagún with **Nahua** scholars in the 1500s, preserves a Nahua account of smallpox in Tenochtitlan. The sick lay in their houses and sleeping places, no longer able to move or stir, while the healthy could not bury the dead fast enough. Whole neighborhoods fell ill at once. The account reaches us through Spanish mediation, so check its details against other records, but the scale of the dying it describes is confirmed by the numbers.
 
@@ -124,7 +124,7 @@ Cortés rebuilt his forces, and his real army was not Spanish. He organized a co
 Theodor de Bry engraved the view of Cusco below, after the mapmaker Giacomo Gastaldi, showing the Inca capital as a walled grid city in the mountains. Pizarro's conquest of the Inca in 1532 followed the same pattern: a small Spanish force, an empire weakened by civil war, and disease running ahead of the soldiers. The Inca civil war had already divided the empire before Pizarro arrived; it followed the death of the emperor Huayna Capac, probably from smallpox.
 
 ![Cusco, capital of the Inca Empire](u1/u1-debry-cusco-fall.jpg)
-Figure 1: Cusco, capital of the Inca Empire. Engraving by Theodor de Bry after Giacomo Gastaldi, 16th century. Wikimedia Commons, public domain.
+Figure 1: Cusco, capital of the Inca Empire. Engraving by Theodor de Bry after Giacomo Gastaldi, 16th century. Wikimedia Commons.
 
 Cortés wrote home. In his Second Letter to Charles V, dated October 30, 1520, he described casting the Aztec idols down the temple steps and setting up images of the Virgin and the saints in their place. He was writing to win the king's support, so read his letter for its purpose. The letter shows the conquest as Cortés wanted it seen: a Christian mission.
 
@@ -133,7 +133,7 @@ Cortés wrote home. In his Second Letter to Charles V, dated October 30, 1520, h
 The wealth that paid for Spain's empire came from a mountain. In 1545, silver was found at **Potosí**, in the high Andes of what is now Bolivia. The town that grew at the foot of the mountain existed for one reason: to dig silver out of it. The woodcut below was printed in Pedro Cieza de León's Chronicle of Peru in 1553. The mountain towers over the town, and its ore veins are named on the slopes, like streets on a map.
 
 ![The Cerro de Potosí over its mining town](u1/barrons-2027-ch03-01.jpg)
-Figure 2: The Cerro de Potosí over its mining town. Woodcut from Pedro Cieza de León, Chronicle of Peru, 1553. Wikimedia Commons, public domain.
+Figure 2: The Cerro de Potosí over its mining town. Woodcut from Pedro Cieza de León, Chronicle of Peru, 1553. Wikimedia Commons.
 
 Silver poured into Spain, and Spain spent it as fast as it arrived. The crown paid for armies and wars, and borrowed heavily from European bankers to pay for more. Taxes rose more than fivefold. At the same time, the growing supply of silver money pushed prices up across Western Europe. Silver made Spain the richest crown in Europe and one of the most indebted.
 
@@ -146,7 +146,7 @@ The labor that dug the silver was coerced. Spain kept the Inca tribute and labor
 Silver was not the only wealth, and it was not the first to demand forced labor. Sugar was the hungriest crop of all: it needed vast fields, hard cutting, and constant boiling. The engraving below comes from Stradanus's Nova Reperta series around 1600. Workers cut cane, crush it, boil the juice in great vats, and mold the sugar into cones.
 
 ![Making sugar: cutting cane, crushing it, boiling the juice, molding loaves](u1/gap-g-v01-1-columbian-sugar-engraving.jpg)
-Figure 3: Making sugar: cutting cane, crushing it, boiling the juice, molding loaves. Engraving after Johannes Stradanus, about 1600. Public domain.
+Figure 3: Making sugar: cutting cane, crushing it, boiling the juice, molding loaves. Engraving after Johannes Stradanus, about 1600.
 
 Europe already had the machine before the Americas did. On the Atlantic islands of Madeira and São Tomé, Portuguese planters were growing sugar with enslaved African labor in the 1500s. Spain's first answer in the Americas was different: it forced Native workers into the **encomienda**, on plantations and in the mines. As disease emptied the Native towns, the encomienda faded, and the island machine moved across the ocean.
 
@@ -156,9 +156,9 @@ Keep the order straight. The chains came first, on the Atlantic islands, before 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0014 (Topic 1.4)
+### Worked item 1 — apush-saq-0013 (Topic 1.4)
 
-The stimulus is a short secondary passage: after 1492, plants, animals, and diseases crossed the Atlantic in both directions. Wheat, sugarcane, horses, cattle, and pigs sailed west to the Americas. Maize, potatoes, tomatoes, and tobacco sailed east to Europe. Smallpox, measles, and influenza sailed west with the colonists, striking Native peoples who had no immunity.
+Read this passage: After 1492, plants, animals, and diseases crossed the Atlantic in both directions. Wheat, sugarcane, horses, cattle, and pigs sailed west to the Americas. Maize, potatoes, tomatoes, and tobacco sailed east to Europe. Smallpox, measles, and influenza sailed west with the colonists, striking Native peoples who had no immunity.
 
 a. Identify one crop or animal that moved from the Americas to Europe.
 
@@ -174,7 +174,7 @@ Model answer: Maize and potatoes from the Americas gave Europeans new foods that
 
 How to think about it: part a asks for one item moving east, so pick maize and say where it came from and where it went. Part b asks for a change for Native peoples, so name the diseases, the death rate, and what the dying broke. Part c asks for a change for Europeans, so run the chain from new foods to more people to more workers and soldiers.
 
-### Worked item 2 — apush-saq-0015 (Topic 1.4)
+### Worked item 2 — apush-saq-0272 (Topic 1.4)
 
 The stimulus is a paraphrase of a Nahua account of smallpox in Tenochtitlan, recorded in the Florentine Codex, compiled by the Franciscan friar Bernardino de Sahagún with Nahua scholars in the 1500s: the sick lay in their houses and sleeping places, no longer able to move or stir, while the healthy could not bury the dead fast enough, and whole neighborhoods fell ill at once.
 
@@ -192,7 +192,7 @@ Model answer: The account was compiled by a Spanish friar working with Nahua sch
 
 How to think about it: part a asks for one feature, so take it straight from the account: the sick unable to move, the dead unburied. Part b asks how the epidemic helped conquest, so connect the emptied towns to the weakened resistance. Part c asks for a limit, so name the mediation: a Spanish friar compiled a Nahua account, so check it against other records.
 
-### Worked item 3 — apush-saq-0019 (Topic 1.4)
+### Worked item 3 — apush-saq-0017 (Topic 1.4)
 
 The stimulus is the woodcut you have already seen as Figure 2: the Cerro de Potosí, the great silver mountain, rising over the mining town below, printed in Pedro Cieza de León's Chronicle of Peru in 1553. The slopes are labeled with the names of the ore veins, and the town at the foot of the mountain holds churches and houses.
 

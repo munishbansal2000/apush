@@ -1,1 +1,93 @@
-{"difficulty":3,"figures":[{"alt":"Robert Weir's 1843 painting of the Pilgrims praying on the deck of the Speedwell before sailing, with Bibles, armor, and muskets laid aside","caption":"Embarkation of the Pilgrims, painted 1843","file":"u2/5s24-ch07-mcq-07.jpg","id":"fig-apush-saq-0039","license":"Public domain","source_url":"https://upload.wikimedia.org/wikipedia/commons/d/da/Embarkation_of_the_Pilgrims.jpg"}],"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 4","section":"Topic 2.2 European Colonization"},{"book":"5steps-2024","chapter":"Chapter 7","section":"Colonial America (1607–1650)"},{"book":"princeton-25e","chapter":"Chapter 6","section":"The English Arrive"}],"primary_sources":[]},"id":"apush-saq-0039","lesson":"apush-u2-l1","parts":[{"modelAnswer":"The painting shows the Pilgrims praying on the deck of the Speedwell before sailing for America in 1620. They kneel together around an open Bible, with their armor and muskets laid aside.","part":"a","points":1,"prompt":"Identify what the painting shows.","scoring":[{"criterion":"Earns the point for identifying the Pilgrims praying aboard the Speedwell before sailing in 1620.","notEarned":"Naming only the Pilgrims, or only a ship, with no description of the prayer scene, does not earn the point.","points":1}]},{"modelAnswer":"The painting cannot prove what the Pilgrims looked like or how they prayed. It was painted in 1843, more than two centuries later, so the faces, the clothes, and the prayer scene are the artist's imagining, not a record.","part":"b","points":1,"prompt":"Describe one thing the painting cannot prove about the Pilgrims in 1620.","scoring":[{"criterion":"Earns the point for describing one accurate limit, such as the Pilgrims' appearance, the prayer scene, or any detail of 1620, because the painting was made in 1843.","notEarned":"Stating only that the painting is old, or that it might be wrong, with no limit described, does not earn the point.","points":1}]},{"modelAnswer":"The painting shows that nineteenth-century Americans remembered the Pilgrims as godly founders. Weir paints them in prayer with their weapons set aside, turning a risky voyage into a holy mission and making the Pilgrims the spiritual ancestors of the nation.","part":"c","points":1,"prompt":"Explain what the painting shows about how nineteenth-century Americans remembered the Pilgrims.","scoring":[{"criterion":"Earns the point for explaining that the painting presents the Pilgrims as godly, prayerful founders, showing how nineteenth-century Americans remembered them as the nation's spiritual ancestors.","notEarned":"Describing only what the painting shows, with no explanation of what it reveals about nineteenth-century memory, does not earn the point.","points":1}]}],"pool":"practice","reasoning":"comparison","saq_slot":3,"skills":["3.A","2.C"],"source":"original; stimulus image from the shared pool, Robert W. Weir, Embarkation of the Pilgrims (1843), public domain","status": "final","stimulus":{"kind":"image","source_note":"Painting from the shared image pool; Robert W. Weir, Embarkation of the Pilgrims (1843), public domain.","text":"Robert W. Weir's painting Embarkation of the Pilgrims, painted in 1843 — more than two centuries after the event it shows. On the deck of the ship Speedwell, the Pilgrims kneel in prayer before sailing in 1620. A Bible lies open, armor and muskets are laid aside on the deck, and a rainbow breaks over the harbor behind them."},"stimulus_set":null,"themes":["ARC","SOC"],"topics":["2.2"],"totalPoints":3,"type":"saq","unit":2}
+{
+ "difficulty": 3,
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "B. The New England Colonies"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 7",
+    "section": "Massachusetts and the New England Colonies"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "Massachusetts Bay"
+   }
+  ],
+  "primary_sources": [
+   "Fundamental Orders of Connecticut (1639)"
+  ]
+ },
+ "id": "apush-saq-0039",
+ "lesson": "apush-u2-l2",
+ "parts": [
+  {
+   "modelAnswer": "The Fundamental Orders set out how Connecticut would govern itself, creating regular assemblies and elected offices. They gave the colony a written frame of government.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify the purpose of the Fundamental Orders.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for identifying the purpose, such as setting out Connecticut's government or creating regular assemblies.",
+     "notEarned": "Restating the excerpt with no purpose, or naming a purpose the Orders do not serve, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "The Orders created assemblies that met on a regular schedule and chose the colony's leaders. They put government on a written footing, with elections and set meetings rather than a governor's whim.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Describe one way the Fundamental Orders reflected the colonists' ideas about government.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for describing one accurate reflection, such as regular elected assemblies or a written frame of government.",
+     "notEarned": "Stating only that the Orders created a government, with no connection to the colonists' ideas, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "Connecticut's Orders gave the vote more broadly than Massachusetts Bay, where only church members could vote. Hooker's colony also wrote its government down in 1639, while Massachusetts Bay ruled by charter and church membership.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way the Fundamental Orders differed from the government of Massachusetts Bay.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate difference, such as Connecticut's broader vote or its written frame of government.",
+     "notEarned": "Naming a difference with no explanation, or a difference that does not distinguish the two colonies, does not earn the point.",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 2,
+ "skills": [
+  "2.B",
+  "4.B"
+ ],
+ "source": "original; stimulus is the Fundamental Orders of Connecticut (1639), verbatim, public domain",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "The Fundamental Orders of Connecticut (1639).",
+  "text": "The Fundamental Orders of Connecticut (1639): '…it is Ordered, sentenced and decreed, that there shall be yearly two several General Assemblies or Courts, the one the second Thursday in April, the other the seventh Thursday after the election of Governor, or the first Thursday in October…'"
+ },
+ "stimulus_set": "saq-fundamental-orders",
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "topics": [
+  "2.3"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
+}

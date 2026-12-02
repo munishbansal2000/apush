@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 8,
  "topics": [
-  "8.6"
+  "8.14"
  ],
- "lesson": "apush-u8-l2",
+ "lesson": "apush-u8-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -23,144 +23,176 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 10",
-    "section": "Topic 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)"
+    "section": "Topic 8.14 Society in Transition"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Decline of Public Trust in the 1970s"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Christian Fundamentalism and the Religious Right"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Clashing Political Values"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Clashes over Equal Rights"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 26",
-    "section": "Prosperity and Anxiety: The 1950s"
+    "chapter": "Chapter 28",
+    "section": "The Carter Administration"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 28",
+    "section": "The Election of 1980"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+    "chapter": "Chapter 12"
    }
   ],
   "primary_sources": [
-   "Executive Order 8802, June 25, 1941",
-   "Executive Order 9981, July 26, 1948",
-   "Brown v. Board of Education, 347 U.S. 483 (1954)",
-   "Brown II, 349 U.S. 294 (1955)",
-   "Civil Rights Act of 1957, Pub. L. 85-315, September 9, 1957"
+   "U.S. Bureau of Labor Statistics, annual average unemployment rates and CPI changes, 1970-1980",
+   "Roe v. Wade, 410 U.S. 113 (1973) (paraphrased)",
+   "Phyllis Schlafly, STOP ERA campaign (paraphrased)",
+   "Photograph by David E. Lucas, 'I Love America' rally, Ohio Statehouse, September 17, 1979",
+   "U.S. Census Bureau, Historical Apportionment Data, 1960-1980",
+   "Jimmy Carter, televised address, July 15, 1979 (paraphrased)",
+   "Furman v. Georgia, 1972, and Gregg v. Georgia, 1976 (paraphrased)"
   ]
  },
- "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the photograph is a public-domain U.S. Army photograph viewed before writing",
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the tables are from the U.S. Bureau of Labor Statistics and the U.S. Census Bureau; the photograph is public domain",
  "stimulus": {
   "kind": "none",
   "source_note": "DBQ: documents below are the stimulus."
  },
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which the federal government advanced civil rights from 1941 to 1957.",
+ "prompt": "Evaluate the extent to which the 1970s transformed American politics and society.",
  "documents": [
   {
    "n": 1,
-   "kind": "text",
-   "date": "June 25, 1941",
-   "title": "Fair employment in defense work",
-   "source": "President Franklin D. Roosevelt, Executive Order 8802, June 25, 1941. Paraphrased.",
-   "sourcing": "A presidential order issued after A. Philip Randolph threatened a march on Washington over exclusion from defense jobs.",
-   "text": "The order banned discrimination in defense industries and in the federal government because of race, creed, color, or national origin. It created a Fair Employment Practice Committee to hear complaints and investigate discrimination in war work."
+   "kind": "table",
+   "date": "1970-1980",
+   "title": "Prices and jobs in the 1970s",
+   "source": "Table: inflation and unemployment, annual averages, U.S. Bureau of Labor Statistics.",
+   "sourcing": "The table gives yearly averages, so it shows the trend across the decade rather than the figures for any single month.",
+   "text": "Inflation (change in consumer prices) and unemployment, annual averages (U.S. Bureau of Labor Statistics): 1970, inflation 5.7 percent, unemployment 4.9 percent; 1974, inflation 11.0 percent, unemployment 5.6 percent; 1975, inflation 9.1 percent, unemployment 8.5 percent; 1979, inflation 11.3 percent, unemployment 5.8 percent; 1980, inflation 13.5 percent, unemployment 7.1 percent."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "February 1942",
-   "title": "The Double V",
-   "source": "The Pittsburgh Courier, Double V campaign, February 1942. Paraphrased.",
-   "sourcing": "A leading Black newspaper's campaign, speaking to Black readers during the war and pressing the government for change.",
-   "text": "The Courier called for a double victory: victory over fascism abroad and victory over racism at home. Black Americans would serve loyally in the war, and in return the nation should live up to its ideals and end discrimination at home."
+   "date": "January 22, 1973",
+   "title": "The Court decides Roe",
+   "source": "Paraphrase of Roe v. Wade, 410 U.S. 113 (1973).",
+   "sourcing": "The Court spoke as the final interpreter of the Constitution, so its ruling set the law for every state at once.",
+   "text": "Paraphrase of Roe v. Wade, decided January 22, 1973. The Supreme Court held that the Constitution protects a woman's right to choose an abortion, striking down abortion bans in many states at once. The decision rested on a right to privacy the Court had found in Griswold v. Connecticut in 1965."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "July 26, 1948",
-   "title": "Equality in the armed forces",
-   "source": "President Harry S. Truman, Executive Order 9981, July 26, 1948. Paraphrased.",
-   "sourcing": "A presidential order issued after Congress refused to pass the civil rights laws Truman's committee had recommended.",
-   "text": "The order declared that there should be equality of treatment and opportunity for all persons in the armed forces, without regard to race, color, religion, or national origin. It said the policy should take effect as rapidly as possible, and it created a committee to study service rules and recommend changes."
+   "date": "1972-1977",
+   "title": "Stop taking our privileges",
+   "source": "Paraphrase of Phyllis Schlafly's STOP ERA campaign against the Equal Rights Amendment, 1972-1977.",
+   "sourcing": "Schlafly wrote as the leader of a campaign against the amendment, so her words argue a case rather than describing both sides.",
+   "text": "Paraphrase of Phyllis Schlafly's STOP ERA campaign against the Equal Rights Amendment. Schlafly, a conservative lawyer and activist from Illinois, argued that the amendment would harm women and the family: it could lead to women being drafted into military combat, to the loss of protections for women in divorce, and to the end of the traditional family. Her campaign organized housewives and church groups in the states that had not yet ratified."
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "May 17, 1954",
-   "title": "Separate schools are unequal",
-   "source": "Chief Justice Earl Warren, Brown v. Board of Education, May 17, 1954. Paraphrased.",
-   "sourcing": "A unanimous Supreme Court opinion, written by the chief justice, deciding five combined school cases.",
-   "text": "The Court ruled that separating children in public schools by race was unconstitutional. It found that segregation harmed Black children and that separate educational facilities were inherently unequal, overruling the separate-but-equal rule of Plessy v. Ferguson."
+   "kind": "image",
+   "date": "September 17, 1979",
+   "title": "An 'I Love America' rally",
+   "source": "Photograph: Reverend Jerry Falwell speaking at an 'I Love America' rally, Ohio Statehouse, Columbus, Ohio, September 17, 1979, by David E. Lucas (Columbus Metropolitan Library, via DPLA).",
+   "sourcing": "The photograph was taken at a public rally on capitol steps, so it shows the movement presenting religion and patriotism together in public.",
+   "figure": "u8/falwell-i-love-america-1979.jpg"
   },
   {
    "n": 5,
-   "kind": "text",
-   "date": "May 31, 1955",
-   "title": "Desegregation with all deliberate speed",
-   "source": "Chief Justice Earl Warren, Brown II, May 31, 1955. Paraphrased.",
-   "sourcing": "A follow-up Supreme Court ruling, issued a year after Brown, telling lower courts how to carry out desegregation.",
-   "text": "The Court told school districts to make a prompt and reasonable start toward desegregation and to proceed with all deliberate speed. It gave the lower federal courts the job of judging whether each district was moving fast enough, but it set no date for finishing."
+   "kind": "table",
+   "date": "1960-1980",
+   "title": "Seats move south and west",
+   "source": "Table: House of Representatives seats after each census, U.S. Census Bureau.",
+   "sourcing": "The table counts seats after each census, so it shows where population moved over twenty years.",
+   "text": "House of Representatives seats after each census (U.S. Census Bureau): South, 106 in 1960, 108 in 1970, 116 in 1980; California, 38, 43, 45; Florida, 12, 15, 19; Texas, 23, 24, 27; New York, 41, 39, 34; Pennsylvania, 27, 25, 23."
   },
   {
    "n": 6,
-   "kind": "image",
-   "date": "September 1957",
-   "title": "Federal troops at Central High",
-   "source": "Photograph: Operation Arkansas, Little Rock Nine, September 1957. U.S. Army photograph, public domain, via Wikimedia Commons.",
-   "sourcing": "A U.S. Army photograph of the federal troops sent to enforce a court order against a governor's defiance.",
-   "figure": "u8/pr25e-test1-q46.jpg",
-   "text": "The photograph shows a student of the Little Rock Nine arriving at Central High School in Little Rock, Arkansas, escorted by soldiers of the 101st Airborne Division. Governor Orval Faubus had used the Arkansas National Guard to block the nine Black students, and President Eisenhower federalized the Guard and sent about 1,000 paratroopers."
+   "kind": "text",
+   "date": "July 15, 1979",
+   "title": "A crisis of confidence",
+   "source": "Paraphrase of President Jimmy Carter's televised address on energy, July 15, 1979.",
+   "sourcing": "Carter spoke to the nation on television after days of seclusion at Camp David, so his address is a presidential appeal to the public, not a policy paper.",
+   "text": "Paraphrase of President Jimmy Carter's televised address, July 15, 1979. Carter told Americans the country faced a 'crisis of confidence' that went deeper than the energy shortage. He set a goal of 20 percent of the nation's energy from solar power by the year 2000 and called every act of conservation an act of patriotism."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "September 9, 1957",
-   "title": "A first civil rights law",
-   "source": "Civil Rights Act of 1957, Pub. L. 85-315, signed September 9, 1957. Paraphrased.",
-   "sourcing": "The first federal civil rights law since Reconstruction, passed after Southern opposition in the Senate watered it down.",
-   "text": "The act was a voting rights law. It created a Civil Rights Commission to investigate discrimination in voting and a Civil Rights Division in the Justice Department to prosecute interference with the right to vote. It gave the government new tools, but its enforcement was weak."
+   "date": "1972 and 1976",
+   "title": "The Court changes its mind",
+   "source": "Paraphrase of Furman v. Georgia, 1972, and Gregg v. Georgia, 1976.",
+   "sourcing": "The two decisions come from the same Court four years apart, so together they show the Court reconsidering its own ruling.",
+   "text": "Paraphrase of Furman v. Georgia, 1972, and Gregg v. Georgia, 1976. In Furman, the Supreme Court held that the death penalty as then used was unconstitutional, and executions halted across the country. In Gregg, the Court held that the death penalty could be used again under new state laws with guided procedures, and executions resumed."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the federal government advanced civil rights from 1941 to 1957, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of the federal government's advance does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the 1970s transformed American politics and society, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point.",
+   "workedExample": "The 1970s transformed American politics and society deeply, turning the liberal confidence of the 1960s toward a conservatism of limits shaped by inflation, cultural backlash, and distrust of government. The transformation stayed partial because major liberal laws and institutions survived, and the decade's changes produced a contested new politics rather than a complete reversal."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as Jim Crow segregation, World War II and the Double V campaign, or the Cold War pressure on American democracy.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the postwar boom and the liberalism of the 1960s, the Vietnam War and Watergate, or the rights movements of the 1960s.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The postwar boom and the liberalism of the 1960s had expanded federal responsibility for prosperity, civil rights, and social welfare. Vietnam and Watergate then damaged trust in government, while the rights movements of the 1960s provoked organized opposition that carried older arguments over family, religion, and race into a new conservative coalition."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant content from at least three documents, such as the fair employment order, Executive Order 9981, or the Brown decision.",
-   "notEarned": "Naming documents without describing their content does not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific examples from at least three documents that support the argument.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, inflation reaching 11.0 percent in 1974 and unemployment 8.5 percent in 1975, shows stagflation breaking postwar economic expectations. Document 2, Roe protecting a woman's choice and striking down many state abortion bans, shows courts transforming intimate life nationally. Document 3, Schlafly organizing housewives and church groups against the Equal Rights Amendment, shows conservative mobilization answering feminist change."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about how far the federal government advanced civil rights.",
-   "notEarned": "Using fewer than six documents, or quoting documents without connecting them to the argument, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for using the content of at least six documents to support the argument.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "Document 1, inflation at 13.5 percent by 1980, shows economic distress persisting. Document 2, Roe's privacy-based abortion ruling, shows social change imposed by courts. Document 3, STOP ERA's warnings about drafting women, shows backlash organized. Document 4, Falwell speaking at an 'I Love America' rally on statehouse steps, shows religion and patriotism joined publicly. Document 5, the South gaining House seats while New York fell from 41 to 34, shows power shifting Sunbeltward. Document 7, Gregg allowing executions again after Furman halted them, shows the Court reversing."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as Jackie Robinson's debut in 1947, the Montgomery Bus Boycott, or the NAACP's Sweatt and McLaurin cases of 1950.",
-   "notEarned": "A general statement about civil rights with no specific example does not earn the point."
+   "criterion": "Evidence (outside evidence): earns the point for describing at least one specific piece of evidence beyond the documents that supports the argument.",
+   "notEarned": "Repeating a document's content as outside evidence does not earn the point.",
+   "workedExample": "Ronald Reagan's election in 1980 crowned the decade's political transformation. Reagan defeated incumbent Jimmy Carter while promising tax cuts, deregulation, and a stronger military, carrying states that reflected the Sunbelt shift in Document 5. The election supports the argument because the conservative answer organized through the ERA fight, evangelical rallies, and inflation politics captured the presidency, turning 1970s backlash into governing power."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation for at least two documents, such as the Courier writing to Black readers during the war or the Brown II Court leaving enforcement to lower courts.",
-   "notEarned": "Describing what a document says without explaining why its source matters does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the point of view, purpose, historical situation, or audience of at least one document shapes what it says.",
+   "notEarned": "Naming a document's author without explaining how that shapes the document does not earn the point.",
+   "workedExample": "Because Schlafly led the STOP ERA campaign rather than describing both sides, Document 3's warnings about women in combat and lost divorce protections are useful for showing the conservative case at full strength, though they cannot prove how far the country agreed with her. Because Carter spoke on television in 1979 after seclusion at Camp David, Document 6 is a public appeal diagnosing a crisis of confidence rather than a policy paper, making it useful for the mood of lost faith that conservative politics answered."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the thesis by branch of government, explaining why the courts moved faster than Congress, or weighing federal advances against the limits that left most segregation standing.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining both the change and its limits, or qualifying the argument with evidence that cuts the other way.",
+   "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point.",
+   "workedExample": "The decade remade politics without erasing what came before. Document 2 shows Roe nationalizing abortion rights in 1973, and Document 3 shows the ERA stopped by organized opposition, so liberal change and conservative victory occurred in the same years. Document 7 shows executions halted in 1972 and resumed under guided procedures in 1976. The 1970s therefore shifted the direction of American politics toward limits and punishment while leaving contested liberal precedents in place, making transformation real but incomplete."
   }
  ],
- "modelOutline": "Thesis: The federal government advanced civil rights a long way from 1941 to 1957, moving from a single wartime employment order to a Supreme Court ruling against school segregation, but the advance was uneven and mostly left enforcement to others, so most segregation still stood in 1957.\nContext: Jim Crow ruled the South, the armed forces were segregated, and Black Americans were shut out of defense jobs and voting. World War II and the Cold War made that gap hard to defend, at home and abroad.\nEvidence: Documents 1 and 3 show the executive branch moving first, with fair employment in 1941 and military desegregation in 1948. Documents 4 and 5 show the courts moving furthest, with Brown ending school segregation and Brown II ordering desegregation with all deliberate speed but no deadline. Document 6 shows the president using troops at Little Rock, and Document 7 shows Congress finally acting with a voting rights law. Document 2 shows the pressure from below that pushed the government.\nOutside evidence: Jackie Robinson broke baseball's color line in 1947, the NAACP won Sweatt and McLaurin in 1950, and the Montgomery Bus Boycott held for 381 days before the courts ended bus segregation.\nComplexity: The advance looks different by branch. The courts declared the principle, the presidents acted by order and by troops, and Congress moved last and weakest, so the extent of the advance depends on which branch is measured.",
- "totalPoints": 7
+ "totalPoints": 7,
+ "modelOutline": "Thesis: The 1970s transformed American politics deeply, turning the country from the liberal confidence of the 1960s toward a conservatism of limits, but the change stayed partial, since liberal laws and institutions survived.\nGrouping: Documents 1 and 6 show the decade's hardship (stagflation, Carter's call for sacrifice); Documents 2-4 show the decision that provoked the conservative answer and the answer itself (Roe, STOP ERA, Falwell's rally); Documents 5 and 7 show power shifting (Sunbelt seats, the Court's reversal on the death penalty).\nSourcing: Document 3 is Phyllis Schlafly's STOP ERA campaign, 1972–1977, as leader fighting the Equal Rights Amendment. Arguing a case, not describing both sides, Schlafly proves the conservative answer organized at full strength, not how far the country agreed. Document 6 is President Jimmy Carter's televised address, July 15, 1979, after days secluded at Camp David — a public appeal, not a policy paper. Setting and medium explain his crisis-of-confidence diagnosis: a liberal presidency naming lost faith, the mood the conservative turn answered.\nBackground: The economy that had boomed after the war stalled, with inflation at 11.0 percent in 1974 and 11.3 percent in 1979 and unemployment at 8.5 percent in 1975.\nBackground: The New Right that answered it grew from the fight over Roe and the ERA, which ended three states short, and through evangelical rallies such as Falwell's in 1979.\nBackground: The South gained 10 House seats between 1960 and 1980, and the Court that halted executions in Furman in 1972 allowed them again in Gregg in 1976.\nBackground: The same decade that elected Reagan in 1980 also kept the EPA, the Clean Air Act, and Roe v. Wade in place, so the change remade politics without erasing what came before."
 }

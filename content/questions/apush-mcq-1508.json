@@ -43,7 +43,7 @@
  "stimulus": {
   "kind": "text",
   "text": "“...That there is hereby established in the War Department, to continue during the present war of rebellion, and for one year thereafter, a Bureau of Refugees, Freedmen, and Abandoned Lands, to which shall be committed, as hereinafter provided, the supervision and management of all abandoned lands, and the control of all subjects relating to refugees and freedmen from rebel States. . . . The Secretary of War may direct such issues of provisions, clothing, and fuel as he may deem needful for the immediate and temporary shelter and supply of destitute and suffering refugees and freedmen, and their wives and children. . . .”\n\n—Freedmen’s Bureau Act, March 3, 1865",
-  "source_note": "Freedmen’s Bureau Act, March 3, 1865 (13 Stat. 507). Public domain. Wording verified against the act text in the Congressional Serial Set (govinfo). Ellipses mark omitted text between passages, quoted in their order in the source."
+  "source_note": "Freedmen’s Bureau Act, March 3, 1865 (13 Stat. 507)."
  },
  "stimulus_set": "freedmens-bureau-act",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -51,8 +51,8 @@
  "options": [
   {
    "key": "A",
-   "text": "collect taxes from Southern planters.",
-   "misconception": "Background: the act is about relief and abandoned lands, not about taxing planters."
+   "text": "collect taxes from Southern planters for the war debt.",
+   "misconception": "Turns a relief bureau into a tax-collecting agency."
   },
   {
    "key": "B",
@@ -61,19 +61,19 @@
   {
    "key": "C",
    "text": "run the South’s state governments in place of elected legislatures.",
-   "misconception": "Background: the Bureau worked beside Southern governments; it did not replace them."
+   "misconception": "Mistakes federal aid supervision for replacing Southern governments."
   },
   {
    "key": "D",
-   "text": "pay Confederate war debts.",
-   "misconception": "Background: the act says nothing about Confederate debts, which Congress refused to pay."
+   "text": "pay Confederate war debts owed to bondholders.",
+   "misconception": "Assigns the Bureau debts Congress refused to honor."
   }
  ],
  "rationales": {
-  "A": "Background: the act is about relief and abandoned lands, not about taxing planters.",
+  "A": "The act is about relief and abandoned lands, not about taxing planters.",
   "B": "The act put the Bureau in charge of refugees and freedpeople and let the Secretary of War issue food, clothing, and fuel to the destitute. In practice the Bureau also opened schools and helped freedpeople sign labor contracts.",
-  "C": "Background: the Bureau worked beside Southern governments; it did not replace them.",
-  "D": "Background: the act says nothing about Confederate debts, which Congress refused to pay.",
-  "general": "1. The act creates a Bureau for refugees and freedpeople inside the War Department.\n2. Its first job is relief: food, clothing, fuel, and shelter for people left destitute by war.\n3. Background: the Bureau then grew into schools, courts, and labor contracts, the daily work of freedom.\n4. It was the first large federal agency built to help ordinary people start over.\nRemember: an agency’s first listed job usually tells you what problem it was built to solve."
+  "C": "The Bureau worked beside Southern governments; it did not replace them.",
+  "D": "The act says nothing about Confederate debts, which Congress refused to pay.",
+  "general": "1. The act creates a Bureau for refugees and freedpeople inside the War Department.\n2. Its first job is relief: food, clothing, fuel, and shelter for people left destitute by war.\n3. The Bureau then grew into schools, courts, and labor contracts, the daily work of freedom.\n4. It was the first large federal agency built to help ordinary people start over.\nRemember: an agency’s first listed job usually tells you what problem it was built to solve."
  }
 }

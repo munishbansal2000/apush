@@ -1,83 +1,101 @@
 {
- "id": "apush-saq-0058",
- "lesson": "apush-u2-l4",
- "type": "saq",
- "pool": "practice",
- "unit": 2,
- "topics": [
-  "2.6"
- ],
- "skills": [
-  "3.A",
-  "1.B"
- ],
- "themes": [
-  "PCE",
-  "SOC"
- ],
- "reasoning": "continuity-change",
  "difficulty": 3,
- "stimulus_set": null,
- "stimulus": {
-  "kind": "text",
-  "text": "'All Negro, mulatto and Indian slaves within this dominion\u2026 shall be held to be real estate.' \u2014 Virginia slave code, 1705. The code gathered decades of Virginia's slave laws into one set of statutes, defining enslaved people as property and restricting their movement, assembly, and legal rights.",
-  "source_note": "Virginia slave code (1705), quoted verbatim, public domain."
- },
- "source": "original; stimulus is a verbatim public-domain primary source",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "The Nature of Slavery in British North America"
+    "section": "Topic 2.8 Subject to Debate"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Regional Differences in British North America"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Labor and Tobacco"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "Geography = Destiny?"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 7",
+    "section": "English Interest in America"
    }
   ],
-  "primary_sources": [
-   "Virginia slave code (1705)"
-  ]
+  "primary_sources": []
  },
- "status": "final",
- "saq_slot": 2,
- "totalPoints": 3,
+ "id": "apush-saq-0058",
+ "lesson": "apush-u2-l5",
  "parts": [
   {
+   "modelAnswer": "New England was settled by families who built compact towns around a church and a common. The Chesapeake was settled mostly by single young men who scattered along the rivers on tobacco plantations.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify what the 1705 code declared about enslaved people.",
-   "modelAnswer": "The code declared that enslaved people were real estate \u2014 property held like land, passing to heirs like land. It gathered decades of Virginia's slave laws into one code defining enslaved people as property.",
+   "prompt": "Identify one difference between New England and Chesapeake settlement described in the passage.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying the declaration: enslaved people held as real estate, or property.",
-     "notEarned": "Stating only that the code was about slavery, with no declaration named, does not earn the point."
+     "criterion": "Earns the point for identifying one difference from the passage, such as families versus single men, compact towns versus scattered plantations, or religion versus work as the reason for coming.",
+     "notEarned": "Naming a difference not in the passage, or a vague answer with no difference identified, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Tobacco farming needed large tracts of land, and planters wanted frontage on the rivers so they could load their crop onto ships. That pulled settlers apart along the waterways instead of gathering them into towns.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain how the code changed the legal status of enslaved people in Virginia.",
-   "modelAnswer": "The code fixed in law what earlier statutes had built piece by piece: enslavement for life, hereditary through the mother, with no legal rights of movement, assembly, or appeal. Where earlier laws had hardened slavery case by case, the 1705 code wrote the whole system down at once.",
+   "prompt": "Explain one reason the Chesapeake developed scattered plantations rather than compact towns.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining how the code consolidated lifelong, hereditary slavery as property in law.",
-     "notEarned": "Stating only that the code was harsh, with no legal change explained, does not earn the point."
+     "criterion": "Earns the point for explaining a cause, such as tobacco needing large tracts of land or planters wanting river frontage for shipping their crop.",
+     "notEarned": "Restating that plantations were scattered, with no reason given, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Both were English colonies settled by English migrants who brought English law, language, and customs with them. Both also had elected assemblies, and both pushed Native peoples off their land as they grew.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the code shows that slavery in Virginia had become a system of racial control by 1705.",
-   "modelAnswer": "The code defined enslaved people by race \u2014 'Negro, mulatto and Indian' \u2014 and held them as property for life, making race itself the mark of bondage. It was not a law about individual crimes or debts; it was a law about a whole class of people defined by race.",
+   "prompt": "Explain one similarity between New England and the Chesapeake.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining how the code's racial categories and property definition show a system of racial control.",
-     "notEarned": "Stating only that the code mentioned race, with no explanation of control, does not earn the point."
+     "criterion": "Earns the point for explaining one similarity, such as English origin and law, elected assemblies, or expansion onto Native land.",
+     "notEarned": "Naming a similarity with no explanation, or giving a difference instead of a similarity, does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "comparison",
+ "saq_slot": 1,
+ "skills": [
+  "1.B",
+  "5.A"
+ ],
+ "source": "original; stimulus is an original secondary passage written for this question",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "New England towns and Chesapeake plantations",
+  "text": "Two English colonies took shape in the 1600s, and they looked very different. New England was settled by families who came together for religion, and they built compact towns around a church and a common. The Chesapeake was settled mostly by single young men who came to work — more than three-quarters of the 130,000 English migrants to the Chesapeake in the 1600s were indentured servants — and they scattered along the rivers on tobacco plantations. New England's people lived longer and had more children; Chesapeake settlers died young, and nearly half of the servants did not survive their terms."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "GEO",
+  "SOC"
+ ],
+ "topics": [
+  "2.8"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
 }

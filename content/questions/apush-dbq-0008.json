@@ -7,25 +7,25 @@
  "pool": "practice",
  "difficulty": 4,
  "topics": [
-  "3.5"
+  "3.6"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "SOC"
+  "SOC",
+  "PCE"
  ],
  "reasoning": "continuity-change",
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note).",
+ "source": "original; documents viewed before writing — all pre-1930 public-domain sources or paraphrases of public record.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.5 The American Revolution, A. The War for Independence"
+    "section": "Topic 3.6 The Influence of Revolutionary Ideals, A. The Call for Egalitarianism"
    },
    {
     "book": "5steps-2024",
@@ -33,128 +33,151 @@
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 7",
-    "section": "Fighting the Revolution"
+    "chapter": "Chapter 7"
    }
   ],
   "primary_sources": [
-   "Declaration of Independence (1776)",
-   "Thomas Paine, Common Sense (1776)",
-   "Lord Dunmore's Proclamation (1775)",
+   "Virginia Declaration of Rights (1776)",
    "Abigail Adams to John Adams (1776)",
-   "Treaty of Paris (1783)"
+   "Petition of Paul Cuffe and others (1780)",
+   "Phillis Wheatley (1773)",
+   "Pennsylvania Gradual Abolition Act (1780)",
+   "Virginia Convention declaration (1775)",
+   "The Old Plantation, attributed to John Rose (c. 1780s)"
   ]
  },
- "prompt": "Evaluate the extent to which the Declaration of Independence shaped the conduct of the Revolutionary War, 1776\u20131783.",
+ "stimulus": {
+  "kind": "mixed",
+  "source_note": "Seven documents, 1773-1780s. See documents."
+ },
+ "prompt": "Evaluate the extent to which the ideals of the American Revolution changed American society in the period 1775-1800.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "July 1776",
-   "title": "The Declaration's preamble",
-   "source": "Declaration of Independence, July 4, 1776, preamble, abridged. Public domain.",
-   "sourcing": "The Second Continental Congress stating the colonies' philosophy of government in the document that announced independence.",
-   "text": "\u201cWe hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. \u2014 That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed.\u201d"
+   "date": "June 1776",
+   "title": "Virginia Declaration of Rights, Section 1",
+   "source": "Virginia Declaration of Rights, Section 1, adopted June 12, 1776.",
+   "sourcing": "George Mason's Virginia Declaration, adopted weeks before the Declaration of Independence, stating the natural-rights philosophy the new states claimed.",
+   "text": "“That all men are by nature equally free and independent, and have certain inherent rights, of which, when they enter into a state of society, they cannot, by any compact, deprive or divest their posterity; namely, the enjoyment of life and liberty, with the means of acquiring and possessing property, and pursuing and obtaining happiness and safety.”"
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "January 1776",
-   "title": "Paine's Common Sense",
-   "source": "Thomas Paine, Common Sense (1776), abridged. Public domain.",
-   "sourcing": "Paine's best-selling pamphlet, stating the case for independence in plain language and selling more than 100,000 copies in three months.",
-   "text": "\u201cSociety in every state is a blessing, but government even in its best state is but a necessary evil; in its worst state an intolerable one. Wherefore, security being the true design and end of government, it unanswerably follows that whatever form thereof appears most likely to ensure it to us, with the least expense and greatest benefit, is preferable to all others.\u201d"
+   "date": "March 1776",
+   "title": "Abigail Adams on the ladies",
+   "source": "Abigail Adams to John Adams, March 31, 1776 (abridged).",
+   "sourcing": "A private letter from Abigail Adams to her husband John, then in Congress, asking that the new laws treat wives fairly.",
+   "text": "“I have sometimes been ready to think that the passion for Liberty cannot be Eaquelly Strong in the Breasts of those who have been accustomed to deprive their fellow Creatures of theirs. . . . If perticuliar care and attention is not paid to the Laidies we are determined to foment a Rebelion, and will not hold ourselves bound by any Laws in which we have no voice, or Representation.”"
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "November 1775",
-   "title": "Dunmore's Proclamation",
-   "source": "Lord Dunmore, Proclamation, November 7, 1775, abridged. Public domain.",
-   "sourcing": "The royal governor of Virginia offering freedom to enslaved people of rebels who would bear arms for Britain.",
-   "text": "\u201cAnd I do hereby further declare all indented Servants, Negroes, or others, (appertaining to Rebels,) free that are able and willing to bear Arms, they joining His MAJESTY'S Troops as soon as may be, for the more speedily reducing this Colony to a proper Sense of their Duty, to His MAJESTY'S Crown and Dignity.\u201d"
+   "date": "February 1780",
+   "title": "Paul Cuffe and others petition Massachusetts",
+   "source": "Petition of Paul Cuffe, John Cuffe, and others to the Massachusetts General Court, February 10, 1780 (abridged).",
+   "sourcing": "Free Black men of Dartmouth, Massachusetts, petitioning the legislature after refusing to pay taxes they had no vote in levying.",
+   "text": "“That we being chiefly of the African extract, and by reason of long bondage and hard slavery, we have been deprived of enjoying the profits of our labor. . . . Your petitioners further show, that we apprehend ourselves to be aggrieved, in that, while we are not allowed the privilege of freemen of the State, having no vote or influence in the election of those that tax us, yet many of our colour (as is well known) have cheerfully entered the field of battle in the defence of the common cause.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "March 1776",
-   "title": "Abigail Adams on the ladies",
-   "source": "Abigail Adams to John Adams, March 31, 1776. Public domain.",
-   "sourcing": "Abigail Adams writing to her husband in Congress, asking that the new laws remember women as well as men.",
-   "text": "\u201cI desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands. Remember all Men would be tyrants if they could.\u201d"
+   "date": "1773",
+   "title": "Phillis Wheatley on Black spiritual equality",
+   "source": "Phillis Wheatley, “On Being Brought from Africa to America,” in Poems on Various Subjects, Religious and Moral (London, 1773).",
+   "sourcing": "An enslaved Boston poet, published in London, addressing white Christian readers in the language of their own faith.",
+   "text": "“Some view our sable race with scornful eye, / ‘Their colour is a diabolic die.’ / Remember, Christians, Negroes, black as Cain, / May be refin'd, and join th' angelic train.”"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "January 1777",
-   "title": "Prince Hall petitions Massachusetts",
-   "source": "Paraphrase of the petition of Prince Hall and seven other free Black men of Boston to the Massachusetts legislature, January 1777.",
-   "sourcing": "A paraphrase of a petition by free Black Bostonians, arguing that the Revolution's ideals applied to enslaved people as well as to white colonists.",
-   "text": "In January 1777, Prince Hall and seven other free Black men of Boston petitioned the Massachusetts legislature for the freedom of enslaved people. They argued that the same natural rights the colonies claimed against Britain belonged to Black people too, and that holding them in slavery contradicted the cause the Patriots were fighting for."
+   "date": "March 1780",
+   "title": "Pennsylvania's Gradual Abolition Act",
+   "source": "An Act for the Gradual Abolition of Slavery, Pennsylvania, March 1, 1780 (paraphrased). Public record.",
+   "sourcing": "The Pennsylvania legislature's gradual abolition law, the first of its kind, written to end slavery slowly while protecting owners' property.",
+   "text": "Every child born in Pennsylvania after March 1, 1780, shall be free upon reaching twenty-eight years of age. Any enslaved person not registered by their owner before November 1, 1780, shall be free at once. No enslaved person living in Pennsylvania in 1780 is freed outright by this act."
   },
   {
    "n": 6,
-   "kind": "image",
-   "date": "1820",
-   "title": "Trumbull's surrender at Yorktown",
-   "source": "John Trumbull, Surrender of Lord Cornwallis, 1820. Public domain; image from the shared image pool.",
-   "sourcing": "Trumbull painting the surrender at Yorktown thirty-nine years after the event, showing Cornwallis's deputy presenting his sword.",
-   "figure": "u3/surrender-cornwallis-yorktown.jpg"
+   "kind": "text",
+   "date": "December 1775",
+   "title": "Virginia answers Dunmore's Proclamation",
+   "source": "Virginia Convention declaration, December 14, 1775 (abridged).",
+   "sourcing": "Virginia's Patriot government answering Dunmore's offer of freedom with threats of punishment and an offer of pardon for return.",
+   "text": "“We think it proper to declare, that all slaves who have been, or shall be seduced, by his lordship's proclamation, or other arts, to desert their masters' service, and take up arms against the inhabitants of this colony, shall be liable to such punishment as shall hereafter be directed by the General Convention. . . . we hereby promise pardon to them, they surrendering themselves to Col. William Woodford, or any other commander of our troops, and not appearing in arms after the publication hereof.”"
   },
   {
    "n": 7,
-   "kind": "text",
-   "date": "September 1783",
-   "title": "The Treaty of Paris recognizes independence",
-   "source": "Treaty of Paris, Article 1, September 3, 1783, abridged. Public domain.",
-   "sourcing": "The peace treaty in which Britain recognized the United States as free, sovereign, and independent states.",
-   "text": "\u201cHis Britannic Majesty acknowledges the said United States, viz., New Hampshire, Massachusetts Bay, Rhode Island and Providence Plantations, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina and Georgia, to be free sovereign and independent states, that he treats with them as such, and for himself, his heirs, and successors, relinquishes all claims to the government, propriety, and territorial rights of the same and every part thereof.\u201d"
+   "kind": "image",
+   "date": "c. 1780s",
+   "title": "Enslaved people dancing in South Carolina (The Old Plantation)",
+   "source": "The Old Plantation, attributed to John Rose, South Carolina, c. 1780s.",
+   "sourcing": "A watercolor of enslaved people's community life in South Carolina, painted in the 1780s, when slavery was growing stronger in the South.",
+   "figure": "u3/old-plantation-banjo-1780s.jpg",
+   "text": "The watercolor shows enslaved people in South Carolina dancing to banjo music outside their houses, dressed in bright clothes, with a row of cabins behind them."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Declaration of Independence shaped the conduct of the Revolutionary War, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the ideals of the American Revolution changed American society in 1775-1800, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "Revolutionary ideals changed American society unevenly between 1775 and 1800, because the language of natural rights gave free Black petitioners, enslaved poets, and women a public claim to liberty and pushed northern states toward gradual emancipation, yet the same generation preserved slavery in the South, threatened enslaved people who sought freedom, and left women's legal and political standing largely untouched."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the imperial crisis after 1763, the outbreak of war in 1775, or the Enlightenment ideas the Patriots drew on.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the war for independence, the writing of new state constitutions, or the Enlightenment ideas the Patriots drew on.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The war for independence forced new states to write constitutions and declarations promising natural rights to justify breaking with Britain. Those promises were printed, preached, and petitioned back to legislatures by people the Revolution had not enfranchised. Whether ideals changed society therefore depended on who claimed them, where slavery was economically central, and whether lawmakers were willing to turn universal language into enforceable law."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument, such as the Declaration's preamble on natural rights, Dunmore's offer of freedom, or Prince Hall's petition.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about how revolutionary ideals changed or failed to change American society.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Virginia's declaration that all men are by nature equally free with rights to life, liberty, property, and happiness, supports the claim that revolutionaries supplied a universal standard because a slave state proclaimed equality in its founding law. Document 3's Paul Cuffe petition, protesting taxation without a vote after Black men fought in the common cause, shows free Black men claiming that standard. Document 4's Phillis Wheatley, reminding Christians that Negroes black as Cain may join the angelic train, shows an enslaved poet claiming spiritual equality."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the Declaration's ideals spreading, such as Dunmore and Prince Hall, against documents that show its limits, such as the Treaty of Paris settling only independence.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both change and limits.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Virginia Declaration proclaiming men equally free states the revolutionary promise; Document 2's Abigail Adams threatening rebellion if ladies receive no voice shows women claiming it privately; Document 3's Cuffe petition protesting taxes without representation shows free Black men claiming it publicly; Document 5's Pennsylvania act freeing only post-1780 children at twenty-eight shows emancipation arriving gradually; Document 6's Virginia threats punishing enslaved people who joined Dunmore shows Patriots defending slavery; Document 7's South Carolina watercolor of enslaved dancing outside cabins shows slave society continuing."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the enlistment of Black soldiers in the Continental Army, the gradual emancipation laws of the northern states, or the Loyalist exodus.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as Vermont's 1777 constitution, Rhode Island's 1778 enlistment act, the Northwest Ordinance of 1787, or the cotton gin of 1793.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "Eli Whitney's cotton gin of 1793 made short-staple cotton profitable to clean by machine, and planters responded by expanding cotton cultivation and enslaved labor across the South in the following years. The invention proves revolutionary ideals met a material limit: just as northern states were ending slavery gradually, new technology raised the value of enslaved workers and helped entrench the institution the Declaration's equality should have condemned."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Adams's private letter or Virginia's threatening declaration.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Abigail Adams wrote privately to her husband in Congress, Document 2's warning that women would foment rebellion without representation is useful for showing female demands for inclusion, though it cannot prove lawmakers acted on them. Because Virginia's Convention addressed enslaved people who might flee to Dunmore, Document 6's threats of punishment and pardon for surrender are useful for showing what Patriots feared losing, revealing slavery's defense beneath their liberty language."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Abigail Adams writing a private letter to her husband, or Dunmore issuing a wartime proclamation as a military tactic.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
-  },
-  {
-   "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the Declaration's ideals changed the war and where they were ignored, or weighing the Declaration's ideas against military necessity as forces shaping the war.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by group or region, showing where the ideals changed society and where they left it standing.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The ideals changed society most where excluded people could claim them without overturning the dominant economy, and least where they threatened property and racial power. Northern gradual abolition, Black petitions, and women's arguments all grew from revolutionary language, yet Virginia answered freedom seekers with punishment and southern slavery strengthened, so the same words that loosened bondage in Pennsylvania left it standing — and expanding — in South Carolina."
   }
  ],
- "modelOutline": "Thesis: The Declaration shaped the war's conduct profoundly, but as a challenge rather than a plan \u2014 it gave the war a meaning that forced every group it touched to ask whether its promises applied to them, and the answers changed how the war was fought, even while the promises themselves went unfulfilled.\nContext: When the Declaration was adopted in July 1776, the war was already a year old, and Congress had spent that year seeking reconciliation. The preamble's claim that all men are created equal was written to justify independence to the world, but once published it belonged to everyone who read it, including the people the Patriots themselves held in slavery.\nEvidence: Document 1 states the promise: natural rights and government by consent. Document 2 shows the promise reaching ordinary readers: Paine's pamphlet sold more than 100,000 copies in three months. Document 3 shows the promise turned against the Patriots: Dunmore offered freedom to the rebels' enslaved people, forcing the Patriots to answer what their liberty meant. Document 4 shows the promise claimed by women: Abigail Adams asked Congress to remember the ladies when it made new laws.\nDocument 5 shows the promise claimed by Black Bostonians: Prince Hall petitioned for freedom on the Revolution's own principles. Document 6 shows the war's end: a surrender that won independence. Document 7 shows what the peace settled: independence, and nothing about slavery or women's rights.\nEvidence of limits: The war was still fought for independence first, and the ideals did not stop the Patriots from holding enslaved people or excluding women from politics. The Declaration shaped the questions the war raised, not the answers the new nation gave.\nBeyond the documents: Black soldiers fought in the Continental Army from the war's first battles, some winning freedom for their service; the northern states began gradual emancipation during and after the war; and tens of thousands of Loyalists left the country, showing the Revolution's promises had losers as well as winners.\nSourcing: Abigail Adams wrote a private letter to her husband, so her plea shows what women asked for, not what Congress granted; Dunmore's proclamation was a military tactic, not a statement of principle, so its challenge to the Patriots was real even though its author did not believe in it.\nComplexity: The Declaration shaped the war by making its meaning contested \u2014 it gave enslaved people, women, and Loyalists a language to claim or resist, and the war's conduct changed around those claims even as the new nation left most of them unanswered.",
- "totalPoints": 7
+ "modelOutline": "Thesis: The Revolution's ideals changed American society unevenly — they gave women, free Black people, and enslaved people a language to claim rights with, and they moved northern states toward emancipation, but they left slavery standing in the South and women's legal standing nearly untouched.\nContext: The war was fought for independence from Britain, and the new states wrote constitutions promising natural rights. Those promises were published to the world, so anyone who read them could ask whether they applied to them.\nEvidence of change: Document 1 states the promise in Virginia's own words. Document 3 shows free Black men claiming it, and Document 4 shows an enslaved poet claiming it. Document 5 shows the promise becoming law, in gradual form, in Pennsylvania.\nEvidence of limits: Document 2 shows a woman claiming the promise in a private letter to her husband. Document 6 shows Virginia's Patriots threatening punishment for enslaved people who sought freedom, and offering pardon only for return. Document 7 shows enslaved community life continuing in the South.\nBeyond the documents: Vermont banned slavery in its 1777 constitution, and Rhode Island let enslaved men win freedom by enlisting in 1778. The Northwest Ordinance of 1787 banned slavery in the territory, while the cotton gin of 1793 made southern slavery more profitable.\nSourcing: Adams wrote a private letter to her husband, so her plea shows what women asked for, not what Congress granted. Virginia's Convention wrote to frighten enslaved people back, so its threats show what the Patriots feared, not what they believed.\nComplexity: The ideals changed society most where they were claimed by the people they left out, and least where they threatened property and power — the same words that ended slavery in the North left it standing in the South.",
+ "totalPoints": 7,
+ "figures": [
+  {
+   "id": "fig-apush-dbq-0009",
+   "file": "u3/old-plantation-banjo-1780s.jpg",
+   "caption": "The Old Plantation, attributed to John Rose, South Carolina, c. 1780s",
+   "alt": "Watercolor of enslaved people in South Carolina dancing to banjo music outside their houses, with a row of cabins behind them",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Slave_dance_to_banjo,_1780s.jpg"
+  }
+ ]
 }

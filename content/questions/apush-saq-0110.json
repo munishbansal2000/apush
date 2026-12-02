@@ -3,47 +3,44 @@
  "type": "saq",
  "unit": 4,
  "topics": [
-  "4.5"
+  "4.9"
  ],
- "lesson": "apush-u4-l3",
+ "lesson": "apush-u4-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 1,
+ "saq_slot": 2,
  "totalPoints": 3,
  "skills": [
-  "1.B",
-  "5.B"
+  "2.A",
+  "3.A"
  ],
  "themes": [
-  "WXT",
-  "GEO"
+  "ARC",
+  "NAT"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, D. Regional Specialization"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, A. The Market Revolution"
+    "section": "Topic 4.10 The Second Great Awakening, Transcendentalism"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 8",
-    "section": "Market Revolution"
+    "section": "Religious and Social Movements"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Ralph Waldo Emerson, \"The American Scholar,\" 1837"
+  ]
  },
  "stimulus": {
   "kind": "text",
-  "text": "Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.5 D: The market revolution affected the North and the South in different ways. The North developed banking, manufacturing, and shipping industries, while the South focused on increasing its cotton production. Both regions were growing economically in the first decades of the nineteenth century, and the growth of each region reinforced the growth of the other. Cotton was bought and sold in New York City and processed into cloth in New England. Northern banks lent money to plantation owners, and Northern insurance companies insured their slaves.",
-  "source_note": "Secondary text: paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.5 D. Paraphrased, not quoted."
+  "text": "Ralph Waldo Emerson, \"The American Scholar,\" an address delivered at Cambridge, Massachusetts, August 31, 1837: \"Our day of dependence, our long apprenticeship to the learning of other lands, draws to a close. The millions that around us are rushing into life cannot always be fed on the sere remains of foreign harvests. Events, actions arise, that must be sung, that will sing themselves.\"",
+  "source_note": "Ralph Waldo Emerson, \"The American Scholar\" (1837). Oliver Wendell Holmes later called the address America's intellectual Declaration of Independence."
  },
  "stimulus_set": null,
  "source": "original; stimulus as described in the stimulus source note",
@@ -51,39 +48,39 @@
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly explain ONE way the growth of cotton production in the South shaped the economy of the North in the period 1800-1848.",
-   "modelAnswer": "Southern cotton fed New England textile mills, so mill towns like Lowell grew around spinning that cotton into cloth. Northern merchants in New York bought and sold the crop, and Northern banks lent money to the planters who grew it.",
+   "prompt": "Briefly identify Emerson's main claim in this passage.",
+   "modelAnswer": "Emerson claims that America's long dependence on European learning is ending. Americans must now think and write for themselves instead of feeding on foreign books.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one way Southern cotton shaped the Northern economy, such as feeding New England mills, enriching New York merchants, or giving work to Northern banks and shippers.",
-     "notEarned": "Naming cotton with no Northern effect explained does not earn the point."
+     "criterion": "Earns the point for identifying the claim that American dependence on European learning was ending.",
+     "notEarned": "Restating the quotation without stating the claim does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain a SECOND way the growth of cotton production in the South shaped the economy of the North in the same period.",
-   "modelAnswer": "The cotton trade gave work to Northern shipping and insurance. Northern ships carried the fiber to Britain and to New England, and Northern insurance companies insured enslaved workers, so the trade spread beyond the mills into finance and transport.",
+   "prompt": "Briefly explain ONE way the address reflects cultural nationalism after the War of 1812.",
+   "modelAnswer": "After the War of 1812, Americans wanted a culture to match their political independence. Emerson's call for an intellectual Declaration of Independence turns that national pride into a demand for American thought and literature.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining a second, different way Southern cotton shaped the Northern economy, such as shipping, insurance, or finance.",
-     "notEarned": "Repeating the answer to part (a) with no new Northern effect does not earn the point."
+     "criterion": "Earns the point for connecting the address to post-1812 nationalism, such as the wish for a distinct American culture or literature.",
+     "notEarned": "Naming nationalism without linking it to the address does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE way the growth of cotton production deepened the differences between the North and the South in the same period.",
-   "modelAnswer": "Cotton made the South more committed to enslaved labor, since more acres of cotton meant more enslaved workers. The North, meanwhile, moved toward free wage labor in its mills, so the two regions built their wealth on opposite kinds of labor.",
+   "prompt": "Briefly explain ONE limitation of the address as evidence about American culture in the 1830s.",
+   "modelAnswer": "Emerson spoke to the Phi Beta Kappa Society at Harvard, an audience of educated men. His call speaks for a small, elite, male circle and says little about the popular culture of farmers, workers, or enslaved people.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one way cotton growth deepened North-South differences, such as the South's deepening reliance on enslaved labor against the North's wage labor.",
-     "notEarned": "Naming a difference with no link to cotton growth does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as the elite Harvard audience, the male and educated circle, or the silence on popular culture.",
+     "notEarned": "Saying the address is limited without naming the limit does not earn the point."
     }
    ]
   }

@@ -43,7 +43,7 @@
  "source": "original; stimulus is a data table from the U.S. Census Bureau, Historical Poverty Tables, Table 2",
  "stimulus": {
   "kind": "table",
-  "source_note": "Data table from the U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2.",
+  "source_note": "Official poverty rate in the United States, 1959–1973. Source: U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2.",
   "text": "| Year | 1959 | 1964 | 1965 | 1966 | 1969 | 1973 |\n| Poverty rate | 22.4% | 19.0% | 17.3% | 14.7% | 12.1% | 11.1% |\n\nOfficial poverty rate, all people. Source: U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2."
  },
  "stimulus_set": "poverty-rate-table",
@@ -52,17 +52,17 @@
   {
    "key": "A",
    "text": "It rose from 11.1 percent to 22.4 percent",
-   "misconception": "The table runs the other way: 22.4 percent in 1959 falls to 11.1 percent in 1973."
+   "misconception": "Reverses fall table shows descending."
   },
   {
    "key": "B",
    "text": "It stayed at 19.0 percent for the whole period",
-   "misconception": "The rate is 19.0 percent only in 1964; it changes in every other year shown."
+   "misconception": "Freezes rate table keeps changing."
   },
   {
    "key": "C",
    "text": "It fell only after 1969, when Johnson left office",
-   "misconception": "The rate falls in every year shown, including 1964 to 1969, while Johnson was president."
+   "misconception": "Delays fall years already descending."
   },
   {
    "key": "D",

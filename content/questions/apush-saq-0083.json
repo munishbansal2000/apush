@@ -1,103 +1,105 @@
 {
  "id": "apush-saq-0083",
+ "lesson": "apush-u3-l4",
  "type": "saq",
- "unit": 3,
- "lesson": "apush-u3-l3",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 3,
  "topics": [
-  "3.6"
+  "3.9"
  ],
  "skills": [
   "2.A",
   "3.A"
  ],
  "themes": [
-  "SOC",
-  "ARC"
+  "PCE",
+  "GEO"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
+ "difficulty": 3,
  "stimulus_set": null,
- "source": "original; stimulus viewed before writing \u2014 Scipio Moorhead (attributed), frontispiece to Phillis Wheatley's Poems on Various Subjects (1773), public domain.",
+ "source": "original; stimulus viewed before writing — The Capitol in 1800, from Glenn Brown, History of the United States Capitol, plate 38, Library of Congress, public domain.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.6 The Influence of Revolutionary Ideals, A. The Call for Egalitarianism"
+    "section": "Topic 3.9 The Constitution, A. The Structure of Government Under the Constitution"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 10"
+    "chapter": "Chapter 11",
+    "section": "The Constitutional Convention"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 7"
+    "chapter": "Chapter 7",
+    "section": "A New Constitution"
    }
   ],
   "primary_sources": [
-   "Phillis Wheatley, Poems on Various Subjects, Religious and Moral (1773), frontispiece"
+   "Glenn Brown, History of the United States Capitol, plate 38 (Library of Congress)"
   ]
  },
+ "status": "final",
  "saq_slot": 3,
  "stimulus": {
   "type": "image",
-  "text": "The engraving is the frontispiece to Phillis Wheatley's Poems on Various Subjects, Religious and Moral, published in London in 1773. It shows Wheatley in profile, seated at a desk with a quill in her hand, an inkwell, and a book. Around the oval portrait runs the caption: \u201cPhillis Wheatley, Negro Servant to Mr. John Wheatley, of Boston.\u201d The engraving is attributed to Scipio Moorhead, an enslaved artist in Boston.",
-  "source": "Scipio Moorhead (attributed), frontispiece to Phillis Wheatley's Poems on Various Subjects, Religious and Moral (London, 1773). Public domain.",
+  "text": "The drawing, titled “The Capitol in 1800,” shows the north wing of the United States Capitol in Washington, taken from an advanced proof of plate 38 in Glenn Brown’s History of the United States Capitol. The building stands nearly alone on open ground, with a small cluster of low buildings at the left and two tiny figures for scale.",
+  "source": "The Capitol in 1800, from an advanced proof of plate 38, History of the United States Capitol by Glenn Brown. Library of Congress. Public domain.",
   "rights": "Public domain.",
-  "source_note": "Scipio Moorhead (attributed), frontispiece, 1773. Public domain."
+  "source_note": "The Capitol in 1800, from Glenn Brown, History of the United States Capitol, plate 38, Library of Congress."
  },
  "parts": [
   {
    "part": "a",
-   "prompt": "Identify ONE detail in the portrait that presents Wheatley as a writer.",
-   "modelAnswer": "One detail is the quill in her hand, poised over paper at a desk with an inkwell beside her. The book on the desk and her seated pose at work present her as an author at her writing, not as a servant at labor.",
+   "points": 1,
+   "prompt": "Identify ONE detail in the drawing that shows the building is the home of Congress.",
+   "modelAnswer": "One detail is the title itself, “The Capitol in 1800,” since the Capitol is the building where Congress meets. The large stone building standing nearly alone on open ground is the Capitol, the seat of Congress.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one detail showing Wheatley as a writer, such as the quill, the inkwell, the book, or her pose writing at a desk.",
-     "notEarned": "Naming a detail that does not show writing, such as her dress alone, does not earn the point."
+     "criterion": "Names one detail showing the building is the home of Congress, such as the title “The Capitol” or the size and form of the building.",
+     "notEarned": "Describing the building without connecting a detail to Congress does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "b",
-   "prompt": "Explain ONE way the portrait's caption shows Wheatley's standing in 1773.",
-   "modelAnswer": "The caption names her as the Negro servant of John Wheatley of Boston, giving her owner's name and her status as a servant. Even as her book is published, she is introduced as someone else's property, which shows readers were asked to see her as both a celebrated author and an enslaved woman.",
+   "points": 1,
+   "prompt": "Explain ONE way the drawing reflects the Constitution's design for Congress.",
+   "modelAnswer": "The drawing shows one building for Congress, matching the Constitution's design of a single Congress holding all legislative power. Article I vests that power in one Congress of two houses, the Senate and the House.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the caption shows her standing, such as naming her as a servant of John Wheatley, tying her identity to her owner, or presenting an enslaved author to white readers.",
-     "notEarned": "Describing the portrait without explaining what the caption shows about her standing does not earn the point."
+     "criterion": "Explains one way the drawing reflects the Constitution's design for Congress, such as the single building for one Congress or the Capitol as the seat of the legislative branch.",
+     "notEarned": "Saying only that Congress meets in the Capitol, without linking the drawing to the Constitution's design, does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "c",
-   "prompt": "Explain ONE limit of the portrait as evidence about the lives of enslaved people in the 1770s.",
-   "modelAnswer": "Wheatley was exceptional: literate, published, and celebrated, while most enslaved people were kept from reading and writing entirely. The portrait was made to sell her book to white readers, so it presents her as proof of Black capacity rather than showing the labor and violence of enslavement itself.",
+   "points": 1,
+   "prompt": "Explain ONE limit of the drawing as evidence about Congress in 1800.",
+   "modelAnswer": "The drawing shows only the outside of one wing, not Congress at work, so it cannot show what the Senate or the House debated or decided. It is also a later rendering from Glenn Brown's history, not a view made in 1800, so it shows the building as the historian reconstructed it.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit of the portrait as evidence, such as Wheatley's exceptional status, its purpose of selling her book, or its silence about the labor and violence of enslavement.",
-     "notEarned": "Saying only that one portrait cannot show everything, with no specific limit, does not earn the point."
+     "criterion": "Explains one limit of the drawing as evidence, such as that it shows only the building's outside, that it shows no session of Congress, or that it is a later rendering rather than a view made in 1800.",
+     "notEarned": "Saying only that one drawing cannot show everything, with no specific limit, does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   }
  ],
  "totalPoints": 3,
  "figures": [
   {
-   "id": "fig-apush-saq-0083",
-   "file": "u3/wheatley-frontispiece-1773.jpg",
-   "caption": "Scipio Moorhead (attributed), Phillis Wheatley, frontispiece, 1773",
-   "alt": "Engraved oval portrait of Phillis Wheatley in profile, seated at a desk writing with a quill, inkwell and book before her",
+   "id": "fig-apush-saq-0091",
+   "file": "u3/capitol-in-1800-glenn-brown.jpg",
+   "caption": "The Capitol in 1800, from Glenn Brown’s History of the United States Capitol",
+   "alt": "Drawing of the north wing of the United States Capitol in 1800, a plain stone building standing nearly alone on open ground with a few low buildings at the left",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Phillis_Wheatley_frontispiece.jpg"
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Capitol_in_1800_taken_from_advanced_proof_of_plate_38_History_of_the_United_States_Capitol_by_Glenn_Brown_LCCN2014649261.jpg"
   }
  ]
 }

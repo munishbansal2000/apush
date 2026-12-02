@@ -21,9 +21,9 @@
  "stimulus": {
   "kind": "image",
   "text": "The painting, attributed to Frederick Kemmelmeyer and made after 1795, shows George Washington on a white horse reviewing the Western Army at Fort Cumberland, Maryland. Washington points toward long ranks of soldiers in blue coats, with a cannon at the left and mountains behind them.",
-  "source_note": "Washington Reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795, Metropolitan Museum of Art 63.201.2. Public domain."
+  "source_note": "Washington Reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795, Metropolitan Museum of Art 63.201.2."
  },
- "source": "original; stimulus viewed before writing \u2014 Washington Reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795, Metropolitan Museum of Art. Public domain.",
+ "source": "original; stimulus viewed before writing — Washington Reviewing the Western Army at Fort Cumberland, Maryland, attributed to Frederick Kemmelmeyer, after 1795, Metropolitan Museum of Art. Public domain.",
  "grounding": {
   "books": [
    {
@@ -52,12 +52,12 @@
   {
    "key": "A",
    "text": "Signing a treaty with the British at Fort Cumberland in Maryland.",
-   "misconception": "No treaty is being signed; Washington is on horseback before troops."
+   "misconception": "Recasts troop review as treaty signing."
   },
   {
    "key": "B",
    "text": "Meeting French officers to discuss an alliance.",
-   "misconception": "The painting shows American soldiers in ranks, not French officers."
+   "misconception": "Imagines alliance talks amid Western Army ranks."
   },
   {
    "key": "C",
@@ -66,16 +66,16 @@
   {
    "key": "D",
    "text": "Fleeing the capital ahead of an advancing enemy army.",
-   "misconception": "Washington is leading and reviewing troops, not fleeing."
+   "misconception": "Reverses presidential command into panicked flight."
   }
  ],
  "answerKey": "C",
  "rationales": {
-  "C": "The painting shows Washington on horseback before ranked troops at Fort Cumberland, reviewing the Western Army. Background: he reviewed the army there in 1794, then returned to Philadelphia while it marched on to western Pennsylvania.",
+  "C": "The painting shows Washington on horseback before ranked troops at Fort Cumberland, reviewing the Western Army. He reviewed the army there in 1794, then returned to Philadelphia while it marched on to western Pennsylvania.",
   "A": "No treaty is being signed; Washington is on horseback before troops.",
   "B": "The painting shows American soldiers in ranks, not French officers.",
   "D": "Washington is leading and reviewing troops, not fleeing.",
-  "general": "1. The painting shows Washington on a white horse, pointing toward long ranks of soldiers with a cannon nearby.\n2. The caption places the scene at Fort Cumberland, Maryland, as Washington reviewed the Western Army.\n3. Background: that army was marching to western Pennsylvania in 1794 to put down the Whiskey Rebellion.\n4. So the painting shows a president leading troops in the field, not signing a treaty or fleeing.\nRemember: a commander on horseback before ranked troops is reviewing an army, not negotiating."
+  "general": "1. The painting shows Washington on a white horse, pointing toward long ranks of soldiers with a cannon nearby.\n2. The caption places the scene at Fort Cumberland, Maryland, as Washington reviewed the Western Army.\n3. That army was marching to western Pennsylvania in 1794 to put down the Whiskey Rebellion.\n4. So the painting shows a president leading troops in the field, not signing a treaty or fleeing.\nRemember: a commander on horseback before ranked troops is reviewing an army, not negotiating."
  },
  "figures": [
   {

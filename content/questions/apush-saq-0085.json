@@ -1,94 +1,105 @@
 {
  "id": "apush-saq-0085",
+ "lesson": "apush-u3-l5",
  "type": "saq",
- "unit": 3,
- "lesson": "apush-u3-l4",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 3,
  "topics": [
-  "3.7"
+  "3.10"
  ],
  "skills": [
-  "3.A",
-  "2.C"
+  "2.A",
+  "3.B"
  ],
  "themes": [
-  "PCE",
-  "SOC"
+  "WXT",
+  "PCE"
  ],
- "reasoning": "continuity-change",
- "stimulus_set": null,
- "source": "original; stimulus viewed before writing \u2014 Northwest Ordinance, Articles V and VI (July 13, 1787), public domain.",
+ "reasoning": "causation",
+ "difficulty": 3,
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.7 The Articles of Confederation, C. Organizing the Northwest Territory"
+    "section": "Topic 3.10 Shaping the New Republic, F. Policy Debates in the New Nation"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 11"
+    "chapter": "Chapter 11",
+    "section": "Establishment of New Political Systems (1787-1800)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "Northwest Ordinance of 1787"
+    "section": "Unit 3: Conflict and American Independence (1754-1800)"
    }
   ],
   "primary_sources": [
-   "Northwest Ordinance, Articles V and VI (July 13, 1787)"
+   "Famous Whiskey Insurrection in Pennsylvania (19th-century engraving, Devens)"
   ]
  },
- "saq_slot": 2,
- "totalPoints": 3,
+ "status": "final",
+ "saq_slot": 3,
+ "stimulus_set": null,
+ "source": "original; stimulus viewed before writing — Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens). Public domain.",
  "stimulus": {
-  "type": "text",
-  "text": "\u201cArticle V. And whenever any of the said States shall have sixty thousand free inhabitants therein, such State shall be admitted by its delegates, into the Congress of the United States, on an equal footing with the original States, in all respects whatever. . . .\nArticle VI. There shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes, whereof the party shall have been duly convicted: Provided, always, That any person escaping into the same, from whom labor or service is lawfully claimed in any one of the original States, such fugitive may be lawfully reclaimed, and conveyed to the person claiming his or her labor or service as aforesaid.\u201d\n\u2014 Northwest Ordinance, July 13, 1787 (abridged)",
-  "source": "Northwest Ordinance, Articles V and VI, July 13, 1787. Public domain.",
+  "type": "image",
+  "text": "The engraving, titled “Famous Whiskey Insurrection in Pennsylvania,” shows a large crowd in a street carrying a tarred-and-feathered effigy on poles. Banners in the crowd read “NO TAX” and “DOWN WITH TAX,” and a sign at the left reads “LIQUOR STORE.” The image is a 19th-century engraving, a later depiction of the events of 1794.",
+  "source": "Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens). Public domain.",
   "rights": "Public domain.",
-  "source_note": "Northwest Ordinance, Articles V and VI, July 13, 1787. Public domain."
+  "source_note": "Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens)."
  },
  "parts": [
   {
    "part": "a",
-   "prompt": "Identify ONE way the Northwest Ordinance treated the new states as equals of the original states.",
-   "modelAnswer": "One way is that Article V admits a new state into Congress on an equal footing with the original states, in all respects whatever. A territory that reached sixty thousand free inhabitants could join the Union as a full equal, not as a colony.",
+   "points": 1,
+   "prompt": "Identify ONE detail in the image that shows protest against a tax.",
+   "modelAnswer": "One detail is the banner reading “NO TAX” carried in the crowd. Another is the banner reading “DOWN WITH TAX,” and the crowd also carries a tarred-and-feathered effigy on poles.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one equal treatment, such as admission on an equal footing at sixty thousand free inhabitants or the promise of a republican state government.",
-     "notEarned": "Describing the territorial government without naming an equal treatment does not earn the point."
+     "criterion": "Names one detail showing protest against a tax, such as the “NO TAX” or “DOWN WITH TAX” banner or the effigy carried through the street.",
+     "notEarned": "Describing the crowd without naming a detail tied to the tax does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "b",
-   "prompt": "Explain ONE way Article VI limited slavery in the Northwest Territory.",
-   "modelAnswer": "Article VI banned slavery and involuntary servitude in the territory, except as punishment for a crime of which a person had been duly convicted. That drew a legal line against slavery north of the Ohio River.",
+   "points": 1,
+   "prompt": "Explain ONE way the image reflects the grievances of western Pennsylvania farmers.",
+   "modelAnswer": "The image shows a crowd carrying an effigy and banners against the tax, which reflects how fiercely the farmers opposed Hamilton’s excise on whiskey. Whiskey was how they turned grain into cash, so the tax struck at their livelihood and they answered with public protest and threats against tax collectors.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit Article VI set, such as banning slavery and involuntary servitude in the territory except as punishment for crime.",
-     "notEarned": "Saying only that the ordinance dealt with slavery, without explaining the ban, does not earn the point."
+     "criterion": "Explains one way the image reflects the farmers’ grievances, such as the anger at the whiskey excise, the use of public protest and effigies, or the threat to their livelihood.",
+     "notEarned": "Saying only that the farmers were angry, without linking the image to their grievance, does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "c",
-   "prompt": "Explain ONE limit of the ordinance as evidence about the spread of slavery in the United States.",
-   "modelAnswer": "One limit is that the ban applied only north of the Ohio River, while slavery continued and grew south of it. The fugitive proviso also let enslavers reclaim people who escaped into the territory, so the ordinance drew a boundary around slavery rather than ending it.",
+   "points": 1,
+   "prompt": "Explain ONE limit of the image as evidence about the Whiskey Rebellion.",
+   "modelAnswer": "The image is a 19th-century engraving made long after 1794, not a view drawn during the rebellion. It shows the protest as a dramatic street scene, but it cannot show what the farmers actually did or what Washington’s government actually faced, so it tells us more about how later Americans pictured the rebellion than about the events themselves.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit, such as the ban covering only the Northwest Territory, slavery continuing in the South, or the fugitive proviso.",
-     "notEarned": "Restating the ban without explaining what it leaves out does not earn the point."
+     "criterion": "Explains one limit of the image as evidence, such as that it is a later depiction rather than a view made in 1794, or that it shows a dramatic scene rather than what actually happened.",
+     "notEarned": "Saying only that one image cannot show everything, with no specific limit, does not earn the point."
     }
-   ],
-   "points": 1
+   ]
+  }
+ ],
+ "totalPoints": 3,
+ "figures": [
+  {
+   "id": "fig-apush-saq-0094",
+   "file": "u3/whiskey-insurrection-devens.jpg",
+   "caption": "Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens)",
+   "alt": "Engraving of a large crowd carrying a tarred-and-feathered effigy on poles, with banners reading NO TAX and DOWN WITH TAX and a liquor store sign at the left",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Famous_Whiskey_Insurrection_in_Pennsylvania.jpg"
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "apush-dbq-0050",
  "type": "dbq",
- "unit": 5,
+ "unit": 6,
  "topics": [
-  "5.11"
+  "6.5"
  ],
- "lesson": "apush-u5-l5",
+ "lesson": "apush-u6-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,151 +14,152 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
+  "WXT",
   "SOC"
  ],
  "reasoning": "causation",
- "grounding": {
-  "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.11 Failure of Reconstruction"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 16",
-    "section": "Era of Reconstruction (1865–1877)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
-   }
-  ],
-  "primary_sources": [
-   "Labor contract, Freedmen’s Bureau records for Mississippi (National Archives Microfilm M1907, roll 47)",
-   "Civil Rights Act of March 1, 1875, Section 1, 18 Stat. 335",
-   "United States v. Reese, 92 U.S. 214 (1876)",
-   "Minority report, Senate Report 693 (1880)",
-   "Civil Rights Cases, 109 U.S. 3 (1883)",
-   "Booker T. Washington, Up From Slavery (1901)",
-   "W. E. B. Du Bois, The Souls of Black Folk (1903)"
-  ]
- },
- "source": "original; documents are public-domain primary sources and real data (see each document’s sourcing note)",
- "stimulus": null,
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which the promises of Reconstruction were kept for African Americans between 1865 and 1903.",
- "totalPoints": 7,
+ "prompt": "Evaluate the extent to which technological innovation transformed the United States between 1865 and 1898.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1867",
-   "title": "Sharecropping contract: half the crop, after the debts are settled",
-   "source": "Labor contract, Records of the Field Offices for the State of Mississippi, Bureau of Refugees, Freedmen, and Abandoned Lands, 1865–1872 (National Archives Microfilm M1907, roll 47). Public domain.",
-   "sourcing": "A Freedmen’s Bureau labor contract from Mississippi, written between a landowner and freed workers.",
-   "text": "“…the Parties of the second Part are entitled to receive one half of all crops they may cultivate after a full and entire settlement of all claims the Party of the first Part may have against them arising under this Contract… they further agree that said portion of all crops … shall not be used or removed from the Plantation until all their indebtedness to the Party of the first Part is fully and satisfactorily settled.”"
+   "date": "1876",
+   "title": "Bell's telephone patent",
+   "source": "U.S. Patent No. 174,465, granted to Alexander Graham Bell, March 7, 1876.",
+   "sourcing": "The patent's claim language, written by Bell himself to define what he had invented; shows how the invention was legally described.",
+   "text": "\"The method of, and apparatus for, transmitting vocal or other sounds telegraphically, as herein described, by causing electrical undulations, similar in form to the vibrations of the air accompanying the said vocal or other sounds, substantially as set forth.\""
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "March 1, 1875",
-   "title": "Civil Rights Act: equal enjoyment of public places",
-   "source": "Civil Rights Act of March 1, 1875, Section 1, 18 Stat. 335. Public domain.",
-   "sourcing": "Congress, in its last great Reconstruction law, promising equal access to inns, trains, and theaters.",
-   "text": "“That all persons within the jurisdiction of the United States shall be entitled to the full and equal enjoyment of the accommodations, advantages, facilities, and privileges of inns, public conveyances on land or water, theaters, and other places of public amusement; subject only to the conditions and limitations established by law, and applicable alike to citizens of every race and color, regardless of any previous condition of servitude.”"
+   "date": "1889",
+   "title": "Carnegie on the duty of wealth",
+   "source": "Andrew Carnegie, \"Wealth,\" North American Review, June 1889.",
+   "sourcing": "A steel magnate's own argument for what great fortunes were for; shows how the men who made the new wealth justified it.",
+   "text": "\"Individualism will continue, but the millionaire will be but a trustee for the poor; intrusted for a season with a great part of the increased wealth of the community, but administering it for the community far better than it could or would have done for itself.\""
   },
   {
    "n": 3,
-   "kind": "text",
-   "date": "1876",
-   "title": "Reese: the amendment does not confer the vote",
-   "source": "United States v. Reese, 92 U.S. 214 (1876), majority opinion of Chief Justice Morrison Waite. Public domain.",
-   "sourcing": "Chief Justice Waite, in the first Supreme Court decision on the Fifteenth Amendment.",
-   "text": "“The Fifteenth Amendment does not confer the right of suffrage upon any one. It prevents the States, or the United States, however, from giving preference, in this particular, to one citizen of the United States over another on account of race, color, or previous condition of servitude.”"
+   "kind": "image",
+   "date": "1870s",
+   "title": "A Bessemer converter at work",
+   "source": "Nineteenth-century engraving of a Bessemer converter in operation.",
+   "sourcing": "A contemporary image of the new steelmaking process; shows the scale and heat of the work, and the workers beside the vessel.",
+   "figure": "u6/original-u6-tech-07.jpg"
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "1880",
-   "title": "Senate report: the flight to Kansas",
-   "source": "Minority report, Senate Select Committee investigating the Negro Exodus, Senate Report 693, 46th Congress, 2nd Session (1880). Public domain.",
-   "sourcing": "The minority of a Senate committee, reporting on why Black Southerners were fleeing to Kansas.",
-   "text": "“In the spring of 1879, thousands of colored people, unable longer to endure the intolerable hardships, injustice, and suffering inflicted upon them by a class of Democrats in the South, had, in utter despair, fled panic-stricken from their homes and sought protection among strangers in a strange land. Homeless, penniless, and in rags, these poor people were thronging the wharves of Saint Louis, crowding the steamers on the Mississippi River, and in pitiable destitution throwing themselves upon the charity of Kansas.”"
+   "kind": "table",
+   "date": "1865-1900",
+   "title": "Miles of railroad in operation",
+   "source": "Emory R. Johnson, American Railway Transportation (1908), using Interstate Commerce Commission figures.",
+   "sourcing": "Official railroad figures across the period; shows the scale and the pace of the network's growth.",
+   "text": "| Year | Miles of railroad |\n| 1865 | 35,085 |\n| 1870 | 52,922 |\n| 1880 | 93,296 |\n| 1890 | 163,597 |\n| 1900 | 193,346 |"
   },
   {
    "n": 5,
-   "kind": "text",
-   "date": "1883",
-   "title": "Civil Rights Cases: “a mere citizen”",
-   "source": "Civil Rights Cases, 109 U.S. 3 (1883), majority opinion of Justice Joseph P. Bradley. Public domain.",
-   "sourcing": "Justice Bradley, for an 8–1 Court, striking down the Civil Rights Act of 1875.",
-   "text": "“When a man has emerged from slavery, and, by the aid of beneficent legislation, has shaken off the inseparable concomitants of that state, there must be some stage in the progress of his elevation when he takes the rank of a mere citizen, and ceases to be the special favorite of the laws, and when his rights as a citizen, or a man, are to be protected in the ordinary modes by which other men’s rights are protected.”"
+   "kind": "table",
+   "date": "1870-1900",
+   "title": "United States steel production",
+   "source": "Encyclopaedia Britannica, 11th edition (1911), Table IX, Production of Steel.",
+   "sourcing": "Production figures across the period; shows how fast steel output grew once the Bessemer process spread.",
+   "text": "| Year | Steel produced, thousands of long tons |\n| 1870 | 69 |\n| 1880 | 1,247 |\n| 1890 | 4,277 |\n| 1900 | 10,188 |"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1901",
-   "title": "Washington remembers the day of freedom",
-   "source": "Booker T. Washington, Up From Slavery: An Autobiography (1901), Chapter 1. Public domain.",
-   "sourcing": "Booker T. Washington, remembering as an adult the day his family learned they were free.",
-   "text": "“…some man who seemed to be a stranger (a United States officer, I presume) made a little speech and then read a rather long paper—the Emancipation Proclamation, I think. After the reading we were told that we were all free, and could go when and where we pleased. My mother, who was standing by my side, leaned over and kissed her children, while tears of joy ran down her cheeks. She explained to us what it all meant, that this was the day for which she had been so long praying, but fearing that she would never live to see.”"
+   "date": "1883",
+   "title": "The railroads adopt standard time",
+   "source": "Paraphrase of the General Time Convention's decision, October-November 1883, as reported by the Library of Congress. The facts are from the Library of Congress, \"Today in History — November 18.\"",
+   "sourcing": "A paraphrase of the railroads' own decision; shows a private industry setting a standard the whole nation then followed.",
+   "text": "On November 18, 1883, at noon, the railroads of the United States and Canada set their clocks to a new system of four standard time zones: Eastern, Central, Mountain, and Pacific. Before that day, railroads had run on more than fifty different local times, and no two towns agreed on the hour. Within days, American cities adopted the railroad zones as their own local time."
   },
   {
    "n": 7,
-   "kind": "text",
-   "date": "1903",
-   "title": "Du Bois: the problem of the color-line",
-   "source": "W. E. B. Du Bois, The Souls of Black Folk (1903), Chapter 2, “Of the Dawn of Freedom.” Public domain.",
-   "sourcing": "W. E. B. Du Bois, opening his chapter on the aftermath of Reconstruction.",
-   "text": "“The problem of the twentieth century is the problem of the color-line,—the relation of the darker to the lighter races of men in Asia and Africa, in America and the islands of the sea. It was a phase of this problem that caused the Civil War; and however much they who marched South and North in 1861 may have fixed on the technical points, of union and local autonomy as a shibboleth, all nevertheless knew, as we know, that the question of Negro slavery was the real cause of the conflict.”"
+   "kind": "image",
+   "date": "1883",
+   "title": "Lashing the stays of the Brooklyn Bridge",
+   "source": "Frank Leslie's Illustrated Newspaper, April 28, 1883.",
+   "sourcing": "A newspaper engraving of the bridge's construction; shows the dangerous work, high above the river, that steel made possible.",
+   "figure": "u6/original-u6-tech-09.jpg"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which Reconstruction failed by 1877, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which technological innovation transformed the United States between 1865 and 1898, with a line of reasoning.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
+   "workedExample": "Between 1865 and 1898 technological innovation transformed the United States profoundly by connecting the continent through railroads, telephones, and standard time, multiplying steel production, and remaking cities and work. That transformation was uneven because the same innovations concentrated wealth in corporations, endangered industrial workers, and reached farms and Native reservations more as price pressure and dispossession than as shared prosperity."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as emancipation during the Civil War, the Reconstruction Acts, or the debate over who would control Reconstruction.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of corporations, or the settlement of the West.",
+   "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
+   "workedExample": "The Civil War ended with a vast public domain, a federal habit of subsidizing railroads, and eastern industry hungry for western grain, beef, coal, and minerals to process and ship. Corporations with access to capital and patents could therefore build national networks quickly, while farmers and workers encountered new technology mainly as machinery to buy, freight rates to pay, and factory discipline to endure."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 4, railroad mileage growing from 35,085 miles in 1865 to 163,597 in 1890, supports the claim that innovation knitted the continent together because the network more than quadrupled within a generation. Document 5, steel production rising from sixty-nine thousand tons in 1870 to over four million tons in 1890, shows Bessemer steel transforming production scale. Document 6, railroads adopting four standard time zones on November 18, 1883, replacing over fifty local times, shows technology reorganizing daily life itself as cities adopted railroad time within days."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "The documents together show connection, production, and human cost expanding together. Document 1, Bell's patent for transmitting vocal sounds through electrical undulations, legalizes instant voice communication, Document 4 charts railroad growth, and Document 6 imposes standard time on a continent of local hours. Document 3, the Bessemer engraving showing scale, heat, and workers beside the vessel, and Document 5, steel output multiplying sixtyfold by 1890, reveal industrial power, while Document 7, workers lashing Brooklyn Bridge stays, shows steel making skylines through dangerous labor."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Panic of 1873, the Mississippi Plan of 1875, the Exodus of 1879, sharecropping, or the Civil Rights Cases of 1883.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the transcontinental railroad, the telephone's spread, or farm mechanization, to support the argument.",
+   "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
+   "workedExample": "Thomas Edison's Pearl Street central station began supplying electric light to Lower Manhattan customers on September 4, 1882, wiring offices and homes to a generating plant rather than individual lamps or gasworks. That system supports the transformation argument because electricity became a networked utility that changed work hours, street life, and factory power, extending innovation beyond transport and steel into the built environment Americans inhabited nightly."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Earns the point for explaining how at least one document's point of view, purpose, historical situation, or audience matters to the argument.",
+   "notEarned": "Identifying a document's author without explaining why that matters does not earn the point.",
+   "workedExample": "Because Andrew Carnegie wrote Document 2 as a steel magnate justifying great fortunes, his claim that the millionaire acts as trustee administering wealth better than the community could is useful for proving concentration's ideology from inside, not for proving concentrated wealth actually served the public. Because Document 4 compiles Interstate Commerce Commission railroad figures, its mileage growth proves connection's scale and pace precisely while saying nothing about who gained or paid, which is why transformation appears profound and uneven at once."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of the claim, showing how the same development pulled in opposite directions, or weighing change against continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D",
+   "criterion": "Earns the point for a complex argument, such as showing that transformation was uneven, that new technology helped some Americans and hurt others, or that change and continuity ran together.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
+   "workedExample": "The same innovations that shrank distance also concentrated power, because railroads in Document 4 and steel in Document 5 lowered transport and building costs while creating corporations large enough for Carnegie in Document 2 to defend as public trustees. Brooklyn Bridge workers in Document 7 gained a monumental crossing through hazardous labor, and farmers faced lower prices from expanded supply, so technological progress redistributed risk and reward rather than lifting all Americans equally."
   }
  ],
- "modelOutline": "Thesis: the promises of Reconstruction were kept only to a small extent, because freedom and citizenship were written into law but never secured in daily life, though Black institutions and the amendments themselves endured.\nGrouping 1 — the economic promise broken: the sharecropping contract (Doc 1) shows freed workers bound by debt instead of given land.\nGrouping 2 — the legal promise narrowed: the Civil Rights Act (Doc 2) promises equal public life, but Reese (Doc 3) and the Civil Rights Cases (Doc 5) take the promise apart in the courts.\nGrouping 3 — the human answer: the Exodus report (Doc 4) shows families fleeing, while Washington (Doc 6) remembers freedom’s joy and Du Bois (Doc 7) names the color-line that remained.\nOutside evidence: the Freedmen’s Bureau schools and Howard and Fisk Universities; the Compromise of 1877; the Mississippi Plan of 1875; Plessy v. Ferguson (1896).\nComplexity: the same era that failed to keep its promises still left Black churches, schools, and colleges standing, and the amendments waiting to be enforced again."
+ "modelOutline": "Thesis: Between 1865 and 1898 technological innovation transformed the United States profoundly but unevenly, knitting the continent together, remaking cities and work, and concentrating wealth, while leaving many farmers, workers, and Native peoples worse off.\nContext: The Civil War ended with a vast public domain, a railroad-building habit, and eastern industry hungry for grain, beef, and minerals.\nEvidence: Documents 1, 4, and 6 show connection: Bell's patent, the railroad network growing from 35,085 to 193,346 miles, and standard time adopted by the railroads in 1883. Documents 3 and 5 show production: the Bessemer converter and steel output rising from 69 thousand to over 10 million tons. Document 7 shows the human cost and the new skyline: men lashing the Brooklyn Bridge's steel stays high above the river.\nSourcing: Document 2 is Carnegie, a steel magnate, defending great wealth's duty in 1889. Because he justified his own fortune, it proves concentration's ideology from inside, not whether concentrated wealth actually served the public as claimed. Document 4 is the official record of railroad miles in operation, 1865 to 1900, rising from 35,085 to 193,346 miles. Those figures prove connection's scale and pace precisely, but say nothing about who gained or who paid — why the transformation they measure was profound and uneven at once.\nOutside evidence: the telephone reaching almost 50,000 users by 1880, the Pearl Street power station of 1882, farm machines doubling grain output while prices fell, and the transcontinental railroad completed in 1869.\nComplexity: the same innovations that lowered prices and shrank distance also concentrated power, as Carnegie's own defense of great wealth in Document 2 shows, and the transformation reached cities and factories far faster than farms and reservations.",
+ "totalPoints": 7,
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Steel and the Bessemer Process"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "The Second Industrial Revolution"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "The Age of Invention and Economic Growth"
+   }
+  ],
+  "primary_sources": [
+   "U.S. Patent No. 174,465 (Bell, 1876)",
+   "Andrew Carnegie, \"Wealth,\" North American Review, June 1889"
+  ]
+ },
+ "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document's sourcing note)"
 }

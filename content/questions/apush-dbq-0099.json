@@ -1,186 +1,162 @@
 {
-  "id": "apush-dbq-0099",
-  "type": "dbq",
-  "unit": 8,
-  "topics": [
-    "8.13"
+ "id": "apush-dbq-0099",
+ "type": "dbq",
+ "unit": 7,
+ "topics": [
+  "7.10"
+ ],
+ "lesson": "apush-u7-l4",
+ "status": "final",
+ "pool": "test",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "PCE",
+  "NAT"
+ ],
+ "reasoning": "continuity-change",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "Topic 7.10 The New Deal"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 23",
+    "section": "Great Depression and the New Deal (1929-1939)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 11",
+    "section": "New Deal and WWII (1934-1945)"
+   }
   ],
-  "lesson": "apush-u8-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "PCE",
-    "GEO"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Topic 8.13 The environment and natural resources from 1968 to 1980"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The Environmental Movement"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The Dangers of Nuclear Energy and Three Mile Island"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 27",
-        "section": "The Expansion of Rights Movements"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 28",
-        "section": "The Presidency of Richard Nixon"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 28",
-        "section": "Jimmy Carter"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 12"
-      }
-    ],
-    "primary_sources": [
-      "Rachel Carson, Silent Spring, September 27, 1962 (paraphrased)",
-      "Aerial photograph of the Santa Barbara oil spill, 1969 (U.S. Geological Survey)",
-      "Photograph of the first Earth Day flag ceremony, Washington, D.C., April 22, 1970 (National Park Service)",
-      "Richard Nixon, message proposing the Environmental Protection Agency, July 9, 1970 (paraphrased)",
-      "U.S. Energy Information Administration, average gasoline prices, 1973-1980",
-      "Jimmy Carter, televised energy address, July 15, 1979 (paraphrased)",
-      "Nevada Assembly Bill 413, June 2, 1979 (paraphrased)"
-    ]
+  "primary_sources": []
+ },
+ "stimulus_set": null,
+ "source": "original; documents drawn from public-domain sources, paraphrases, and book-grounded data",
+ "prompt": "Evaluate the extent to which the New Deal changed the relationship between the federal government and American citizens from 1933 to 1939.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "1933",
+   "title": "Relief as a duty",
+   "source": "Account of Franklin Roosevelt's view of government relief, 1933.",
+   "text": "President Roosevelt argued that relief for the unemployed must be extended by the government, not as a matter of charity, but as a matter of social duty. The government, he said, owed help to citizens who could not help themselves.",
+   "sourcing": "An account of Roosevelt's view, written long after the events. A summary of his position, not his own words."
   },
-  "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the table is from the U.S. Energy Information Administration; the photographs are public domain",
-  "stimulus": {
-    "kind": "none",
-    "source_note": "DBQ: documents below are the stimulus."
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1933",
+   "title": "Saving the banks",
+   "source": "Account of the bank holiday and the Banking Act of 1933.",
+   "text": "When Roosevelt took office in March 1933, banks were failing as frightened depositors withdrew their money. He closed all banks for four days so the government could inspect them, and the Banking Act of 1933 then created the Federal Deposit Insurance Corporation, which insured individual deposits.",
+   "sourcing": "An account of the bank holiday, written long after the events. A summary of the policy, not a voice from 1933."
   },
-  "stimulus_set": null,
-  "prompt": "Evaluate the extent to which the environmental movement changed American politics from 1962 to 1980.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "September 27, 1962",
-      "title": "A silent spring",
-      "source": "Paraphrase of Rachel Carson, Silent Spring (Houghton Mifflin, 1962).",
-      "sourcing": "Carson wrote as a scientist warning the public, so her book argues from evidence about wildlife rather than from politics.",
-      "text": "Paraphrase of Rachel Carson's Silent Spring, published September 27, 1962. Carson, a marine biologist, warned that the pesticide DDT and other chemicals were poisoning the natural world. She described how DDT built up in the bodies of animals, thinned the shells of birds' eggs, and spread through food chains from insects to fish to birds."
-    },
-    {
-      "n": 2,
-      "kind": "image",
-      "date": "1969",
-      "title": "Oil on the water",
-      "source": "Photograph: aerial view of oil rising near Union Oil Platform A, Santa Barbara Channel, 1969, public domain (U.S. Geological Survey).",
-      "sourcing": "The aerial photograph shows the spill from above, so it records the scale of the disaster rather than its effects on shore.",
-      "figure": "u8/santa-barbara-oil-spill-1969.jpg"
-    },
-    {
-      "n": 3,
-      "kind": "image",
-      "date": "April 22, 1970",
-      "title": "The first Earth Day",
-      "source": "Photograph: protesters at the Earth Day flag ceremony, Washington Monument, Washington, D.C., April 22, 1970, public domain (U.S. National Park Service).",
-      "sourcing": "The photograph was taken at a public ceremony, so it shows the movement presenting itself to the nation rather than working behind closed doors.",
-      "figure": "u8/earth-day-1970.jpg"
-    },
-    {
-      "n": 4,
-      "kind": "text",
-      "date": "July 9, 1970",
-      "title": "A new agency",
-      "source": "Paraphrase of President Richard Nixon's message to Congress proposing the Environmental Protection Agency, July 9, 1970.",
-      "sourcing": "Nixon wrote as a president answering public pressure, so his proposal claims the issue for his administration.",
-      "text": "Paraphrase of President Richard Nixon's message to Congress, July 9, 1970. Nixon proposed bringing the government's scattered environmental programs together into a single new agency, the Environmental Protection Agency, so that the fight against pollution would have one home in the federal government."
-    },
-    {
-      "n": 5,
-      "kind": "table",
-      "date": "1973-1980",
-      "title": "The price of gasoline",
-      "source": "Table: average retail price of regular gasoline, U.S. Energy Information Administration.",
-      "sourcing": "The table gives yearly averages, so it shows the trend across the decade rather than the price on any single day.",
-      "text": "Average price of regular gasoline, cents per gallon (U.S. Energy Information Administration): 1973, 39 cents; 1974, 53 cents; 1979, 86 cents; 1980, 119 cents."
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "July 15, 1979",
-      "title": "A crisis of confidence",
-      "source": "Paraphrase of President Jimmy Carter's televised address on energy, July 15, 1979.",
-      "sourcing": "Carter spoke to the nation on television after days of seclusion at Camp David, so his address is a presidential appeal to the public, not a policy paper.",
-      "text": "Paraphrase of President Jimmy Carter's televised address, July 15, 1979. Carter told Americans the country faced a 'crisis of confidence' that went deeper than the energy shortage. He set a goal of 20 percent of the nation's energy from solar power by the year 2000 and called every act of conservation an act of patriotism."
-    },
-    {
-      "n": 7,
-      "kind": "text",
-      "date": "June 2, 1979",
-      "title": "The Sagebrush claim",
-      "source": "Paraphrase of Nevada Assembly Bill 413, enacted June 2, 1979.",
-      "sourcing": "The law is a state claim against the federal government, so it states Nevada's position in the strongest possible terms.",
-      "text": "Paraphrase of Nevada Assembly Bill 413, June 2, 1979. The Nevada legislature claimed title to the 48 million acres of federal land inside the state, about 79 percent of Nevada, arguing that the land had been meant to pass to the state."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the environmental movement changed American politics from 1962 to 1980, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the postwar growth of federal power, the rights movements of the 1960s, or the energy crises of the 1970s.",
-      "notEarned": "A sentence of background with no link to the argument does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (first point): earns the point for describing specific examples from at least three documents that support the argument.",
-      "notEarned": "Quoting documents without describing what they show does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (second point): earns the point for using the content of at least six documents to support the argument.",
-      "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (outside evidence): earns the point for describing at least one specific piece of evidence beyond the documents that supports the argument.",
-      "notEarned": "Repeating a document's content as outside evidence does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining how the point of view, purpose, historical situation, or audience of at least one document shapes what it says.",
-      "notEarned": "Naming a document's author without explaining how that shapes the document does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining both the change and its limits, or qualifying the argument with evidence that cuts the other way.",
-      "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point."
-    }
-  ],
-  "totalPoints": 7,
-  "modelOutline": "Thesis: The environmental movement changed American politics deeply from 1962 to 1980, but the change stayed partial.\nGrouping: Documents 1-3 show the movement's rise (Carson, the Santa Barbara spill, Earth Day); Documents 4-6 show politics answering it (the EPA, gasoline prices, Carter's address); Document 7 shows the backlash (the Sagebrush claim).\nBackground: The Clean Air Act of 1970 set national air standards, the Clean Water Act of 1972 set federal limits on water pollution, and the Endangered Species Act of 1973 protected species and habitats.\nBackground: The Love Canal emergency of August 1978 then pushed Congress toward the Superfund law of December 1980.\nBackground: The same decade that created the EPA also produced the Sagebrush Rebellion and a president who called saving energy a patriotic duty yet lost re-election, so the movement remade the government's job while leaving its politics divided."
+  {
+   "n": 3,
+   "kind": "table",
+   "date": "1935",
+   "title": "The Social Security Act",
+   "source": "Provisions of the Social Security Act of 1935.",
+   "text": "| Part of the act | What it provided |\n| Retirement pension | A pension for workers over 65, funded by workers and employers; first payments January 1942 |\n| Unemployment insurance | Insurance for workers who lost jobs, funded by a payroll tax on employers and run by the states |\n| Aid | Aid for dependent children, the blind, and people with disabilities |\n| Left out at first | Farm workers and domestic workers |",
+   "sourcing": "A table listing what the act covered and who it left out. Numbers and categories, not an argument."
+  },
+  {
+   "n": 4,
+   "kind": "text",
+   "date": "1935",
+   "title": "The Liberty League answers",
+   "source": "Account of the American Liberty League's opposition to the New Deal, 1934–1935.",
+   "text": "The American Liberty League, founded in 1934 and led by Du Pont businessmen and former Democratic presidential candidate Al Smith, denounced the New Deal as an American form of bolshevism. The League was outraged by the Revenue Act of 1935, which sharply raised taxes on incomes over 50,000 dollars.",
+   "sourcing": "An account of the League's position, written long after the events. A summary of its charges, not the League's own words."
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "1936",
+   "title": "The Court strikes back",
+   "source": "Account of Supreme Court decisions striking down New Deal laws, 1935–1936.",
+   "text": "In 1935 the Supreme Court struck down the National Industrial Recovery Act in Schechter Poultry Corp. v. United States, holding that Congress could not hand its lawmaking power to the executive branch. In 1936 the Court struck down the Agricultural Adjustment Act in United States v. Butler.",
+   "sourcing": "An account of the decisions, written long after the events. A summary of the rulings, not the opinions themselves."
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "1935",
+   "title": "Pressure from the left",
+   "source": "Account of left-wing pressure for a more far-reaching New Deal, 1935.",
+   "text": "Critics on the left said the New Deal did not go far enough. Dr. Francis Townsend proposed a 200-dollar monthly pension for Americans over 60, and Senator Huey Long built thousands of Share Our Wealth clubs around a plan to cap large fortunes and guarantee every family a minimum income.",
+   "sourcing": "An account of the left's pressure, written long after the events. A summary of the plans, not the critics' own words."
+  },
+  {
+   "n": 7,
+   "kind": "table",
+   "date": "1929-1939",
+   "title": "Unemployment, 1929-1939",
+   "source": "Table from the U.S. Bureau of Labor Statistics historical unemployment series.",
+   "text": "| Year | Unemployment rate |\n| 1929 | 3.2 percent |\n| 1933 | 24.9 percent |\n| 1935 | 20.1 percent |\n| 1937 | 14.3 percent |\n| 1938 | 19.0 percent |\n| 1939 | 17.2 percent |",
+   "sourcing": "A table of official figures, counting unemployment rather than arguing a case. Numbers that show the New Deal easing, but not ending, the Depression."
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the New Deal changed the relationship between the federal government and American citizens from 1933 to 1939, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The New Deal changed the relationship between the federal government and American citizens to a great extent from 1933 to 1939, establishing an expectation that Washington would protect ordinary people against bank failure, unemployment, and old-age poverty. The change was incomplete because the Court struck down major laws, some workers were excluded, and the Depression itself persisted, yet the new duty survived its limits."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the limited government of the 1920s, the Progressive era's earlier reforms, or the Panics of 1893 and 1907.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The 1920s had run on limited government, with tax cuts under Coolidge and Hoover's refusal of direct federal relief even as the economy collapsed after 1929. Earlier panics in 1893 and 1907 had already shown that industrial capitalism could fail catastrophically, but the scale of unemployment by 1933 made the older doctrine of federal restraint untenable for millions."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
+   "notEarned": "Naming documents without describing their content does not earn the point.",
+   "workedExample": "Document 1, Roosevelt treating relief as a social duty owed to citizens who could not help themselves, shows the federal obligation redefined. Document 2, the bank holiday and deposit insurance through the FDIC, shows Washington guaranteeing savings directly. Document 3, Social Security pensions, unemployment insurance, and aid for dependent children, shows protection organized across a lifetime of risks."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
+   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1, relief as social duty, shows obligation claimed. Document 2, FDIC insurance after the bank holiday, shows deposits protected. Document 3, Social Security pensions and unemployment insurance, shows security institutionalized. Document 4, the Liberty League denouncing the New Deal as bolshevism, shows business opposition. Document 5, the Court striking down the NIRA and AAA, shows constitutional limits. Document 6, Townsend's 200-dollar pension and Long's Share Our Wealth clubs, shows citizens demanding more. Document 7, unemployment at 17.2 percent in 1939, shows recovery incomplete."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the court-packing plan, the Wagner Act, the election of 1936, or the Indian Reorganization Act.",
+   "notEarned": "A vague reference to the New Deal with no specific example does not earn the point.",
+   "workedExample": "The Wagner Act of 1935 recast the citizen's relationship to Washington at work. The National Labor Relations Act protected workers' right to organize unions and bargain collectively, and created the National Labor Relations Board to enforce those rights against employers. The act supports the argument because Washington now sided structurally with workers in industrial disputes, changing citizens' relationship to government from relief recipients to rights-holders backed by federal law."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a later account written long after the events, or the Liberty League’s appeal written to rally business opposition.",
+   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point.",
+   "workedExample": "Because Document 1 is a later account summarizing Roosevelt's view rather than his own 1933 words, its statement that relief was a social duty is useful for the position attributed to him, though a summary written long after cannot show how he persuaded contemporaries. Because Document 7 counts official unemployment rather than arguing a case, its decline from 24.9 percent in 1933 to 17.2 percent in 1939 is useful for measuring partial recovery, while leaving open how much New Deal policy caused the fall."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the change by showing its limits, or weighing how far the change lasted.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was real but uneven in coverage and result. Document 3 built pensions and unemployment insurance, yet it left farm workers and domestic workers out at first, so the federal floor had racial and occupational gaps. Document 7 shows unemployment still at 17.2 percent in 1939 after peaking at 24.9 percent. Citizens therefore gained a durable expectation of federal protection before they gained full inclusion or full recovery, making the relationship transformed and unfinished together."
+  }
+ ],
+ "modelOutline": "Thesis: The New Deal changed the relationship between the government and its citizens to a great extent: by 1939 Americans expected the federal government to protect them against hard times, a duty no president before 1933 had accepted.\nContext: The 1920s ran on limited government, with Coolidge cutting taxes and Hoover refusing direct federal relief, while earlier panics in 1893 and 1907 had already shown the economy could collapse.\nEvidence: Documents 1-3 show the new duty taking shape: Roosevelt called relief a social duty, the FDIC insured bank deposits, and the Social Security Act built pensions and unemployment insurance.\nEvidence: Documents 4-5 show the limits and the pushback: the Liberty League denounced the New Deal as bolshevism, and the Supreme Court struck down the NIRA and the AAA.\nEvidence: Documents 6-7 show pressure and results: critics on the left demanded more, while unemployment fell from 24.9 percent in 1933 to 17.2 percent in 1939 but never below 14 percent.\nBeyond the documents: the court-packing plan of 1937 showed Roosevelt fighting the Court, and the election of 1936, won 523 to 8, showed voters endorsing the new relationship.\nSourcing: Document 1, a later account summarizing Roosevelt's view that relief was a social duty, not his own 1933 words, proves the new expectation attributed to his presidency without showing how he persuaded contemporaries. Document 7, a Bureau of Labor Statistics table counting official unemployment, falling from 24.9 percent in 1933 to 17.2 percent in 1939, measures a partial recovery rather than arguing that New Deal policy caused the fall. Together they support a great change in expectation alongside limits the numbers alone cannot explain.\nComplexity: The change was real but uneven: farm and domestic workers were left out of Social Security at first, and the Depression itself did not end until wartime production, yet the expectation of a federal floor survived.",
+ "totalPoints": 7
 }

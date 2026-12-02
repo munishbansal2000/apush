@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "map",
-  "source_note": "Presidential election results by county, 1860 (Tilden76, Wikimedia Commons, File:PresidentialCounty1860Colorbrewer.gif; data: Minnesota Population Center, National Historical Geographic Information System v2.0, 2011). Viewed before writing. The file page confirms: “No vote was taken in South Carolina because presidential electors were chosen by the state legislature.” License: attribution — free use with credit to the holder.",
+  "source_note": "Presidential election results by county, 1860 (Tilden76, Wikimedia Commons; data: Minnesota Population Center, National Historical Geographic Information System v2.0, 2011). No vote was taken in South Carolina because presidential electors were chosen by the state legislature. License: attribution — free use with credit to the holder.",
   "text": "A map of the presidential election of 1860, by county. Red shades mark counties won by Abraham Lincoln, green shades counties won by John C. Breckinridge, blue shades counties won by Stephen A. Douglas, and yellow shades counties won by John Bell. Purple shades mark counties where fusion tickets won. Hatched counties mark ties. Darker shades mean a larger share of the vote. Gray marks counties where no vote was recorded. The territories in the West cast no electoral votes."
  },
  "figures": [
@@ -59,22 +59,22 @@
  "options": [
   {
    "key": "A",
-   "text": "Abraham Lincoln",
-   "misconception": "The map shades the North red for Lincoln; the Deep South is green."
+   "text": "Abraham Lincoln, the Republican",
+   "misconception": "Gives Lincoln the green counties his party never won."
   },
   {
    "key": "B",
-   "text": "Stephen A. Douglas",
-   "misconception": "The map shades Douglas's counties blue, scattered in the North and Missouri, not the Deep South."
+   "text": "Stephen A. Douglas, the Northern Democrat of Illinois",
+   "misconception": "Puts the blue patches down in cotton country."
   },
   {
    "key": "C",
-   "text": "John Bell",
-   "misconception": "The map shades Bell's counties yellow in Virginia, Kentucky, and Tennessee, not the Deep South."
+   "text": "John Bell, the Constitutional Unionist",
+   "misconception": "Shifts the yellow border bloc southward."
   },
   {
    "key": "D",
-   "text": "John C. Breckinridge"
+   "text": "John C. Breckinridge, the Southern Democrat"
   }
  ],
  "rationales": {
@@ -82,6 +82,6 @@
   "B": "The map shades Douglas's counties blue, scattered in the North and Missouri, not the Deep South.",
   "C": "The map shades Bell's counties yellow in Virginia, Kentucky, and Tennessee, not the Deep South.",
   "D": "The Deep South is shaded green, and the map's key gives green to Breckinridge.",
-  "general": "1. Find the Deep South on the map: the states along the Gulf.\n2. Their color is green.\n3. The key says green is Breckinridge.\n4. Color plus key is the whole answer.\n5. Background: Breckinridge also won Maryland and Delaware, the border slave states in green.\nRemember: a map question is a key question — read the key first, then the map."
+  "general": "1. Find the Deep South on the map: the states along the Gulf.\n2. Their color is green.\n3. The key says green is Breckinridge.\n4. Color plus key is the whole answer.\n5. Breckinridge also won Maryland and Delaware, the border slave states in green.\nRemember: a map question is a key question — read the key first, then the map."
  }
 }

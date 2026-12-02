@@ -2,97 +2,93 @@
  "id": "apush-saq-0071",
  "type": "saq",
  "unit": 3,
- "lesson": "apush-u3-l1",
+ "lesson": "apush-u3-l3",
  "status": "final",
  "pool": "practice",
- "saq_slot": 3,
  "difficulty": 3,
+ "topics": [
+  "3.5"
+ ],
  "skills": [
-  "1.A",
-  "2.B"
+  "2.A",
+  "3.A"
  ],
  "themes": [
-  "GEO",
-  "WOR"
+  "WOR",
+  "SOC"
  ],
- "reasoning": "comparison",
+ "reasoning": "causation",
  "stimulus_set": null,
- "source": "original; stimulus describes Shepherd's Historical Atlas map (public domain)",
+ "source": "original; stimulus is a verbatim public-domain quotation.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "The Treaty of Paris (1763)"
+    "section": "Topic 3.5 The American Revolution, A. The War for Independence"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 9",
-    "section": "Defeat of New France"
+    "chapter": "Chapter 10"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "The Seven Years' War (1754–1763)"
+    "section": "Fighting the Revolution"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Lord Dunmore's Proclamation (1775)"
+  ]
  },
+ "saq_slot": 2,
  "stimulus": {
-  "kind": "map",
-  "text": "Shepherd's Historical Atlas map of North America in 1763-1775 shows British territory in pink along the Atlantic coast, Canada, and Florida; French territory reduced to the green islands of Miquelon and St. Pierre; Spanish Louisiana in orange west of the Mississippi; and the Proclamation Line of 1763 drawn in red along the Appalachians.",
-  "source_note": "William R. Shepherd, Historical Atlas (1911), \"The British Colonies in North America, 1763-1775.\" Public domain."
+  "type": "text",
+  "text": "“And I do hereby further declare all indented Servants, Negroes, or others, (appertaining to Rebels,) free that are able and willing to bear Arms, they joining His MAJESTY'S Troops as soon as may be, for the more speedily reducing this Colony to a proper Sense of their Duty, to His MAJESTY'S Crown and Dignity.”\n—Lord Dunmore, royal governor of Virginia, Proclamation, November 7, 1775 (abridged)",
+  "source": "Lord Dunmore's Proclamation, November 7, 1775. Public domain.",
+  "rights": "Public domain.",
+  "source_note": "Lord Dunmore's Proclamation, November 7, 1775 (abridged)."
  },
  "parts": [
   {
    "part": "a",
-   "modelAnswer": "The map shows Canada and all the lands east of the Mississippi colored as British territory, where before the war they had belonged to France. France is reduced on the map to the two small green islands of Miquelon and St. Pierre off Newfoundland, with its former mainland empire gone.",
+   "prompt": "Identify ONE group of people to whom Dunmore's offer of freedom applied.",
+   "modelAnswer": "Dunmore's offer applied to enslaved people and indentured servants belonging to rebels, that is, to Patriots, who were able and willing to bear arms for the king. The offer did not cover enslaved people owned by Loyalists, nor did it cover anyone unwilling to fight. It was a narrow, conditional offer: freedom in exchange for military service against the rebellion.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific territorial change visible on the map, such as Britain gaining Canada, the lands east of the Mississippi, or Florida, or France's reduction to Miquelon and St. Pierre."
+     "criterion": "Names one group the offer applied to, such as enslaved people belonging to rebels, indentured servants of rebels, or enslaved people able and willing to bear arms for Britain.",
+     "notEarned": "Saying all enslaved people, with no limit to rebels' enslaved people willing to bear arms, does not earn the point."
     }
    ],
-   "prompt": "Identify ONE territorial change shown on the map that resulted from the Treaty of Paris of 1763.",
    "points": 1
   },
   {
    "part": "b",
-   "modelAnswer": "With France removed from the continent, the colonies no longer faced a rival empire on their frontier, which encouraged settlers to look west toward the lands Britain had gained. At the same time, the map's red Proclamation Line shows London trying to hold those settlers back, creating a new source of friction between the colonies and the imperial government.",
+   "prompt": "Explain ONE reason Dunmore issued the proclamation.",
+   "modelAnswer": "Dunmore issued the proclamation as a weapon of war: he was short of soldiers, and by offering freedom to the rebels' enslaved workers he could gain men for the king's army while striking at the Patriot economy. Enslaved laborers grew the food and did the work the Patriot armies depended on, so drawing them away weakened the rebellion twice over. The offer was a military tactic, not an act of principle against slavery.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific effect on the colonies, such as the removal of the French threat, encouragement of westward settlement, or friction over the Proclamation Line."
+     "criterion": "Explains one reason Dunmore issued the proclamation, such as gaining soldiers for Britain, weakening the Patriot economy by drawing away enslaved laborers, or turning the rebels' labor force against them.",
+     "notEarned": "Claiming Dunmore acted from opposition to slavery, with no military reason such as gaining soldiers, does not earn the point."
     }
    ],
-   "prompt": "Explain ONE way in which the territorial changes shown on the map affected the British colonies.",
    "points": 1
   },
   {
    "part": "c",
-   "modelAnswer": "The map was drawn in 1911, nearly 150 years after the events it depicts, so it reflects a historian's summary rather than a contemporary view. It also shows territory as solid blocks of color, which hides the reality on the ground: Native nations still controlled much of the interior, and British authority in the newly gained lands was thin and contested.",
+   "prompt": "Explain ONE effect of the proclamation on the Patriot cause.",
+   "modelAnswer": "The proclamation forced the question of slavery into the open in the middle of a war fought for liberty: the king was offering freedom to the enslaved, so Patriots had to explain why their liberty did not extend to the people they held. It also alarmed slaveholders, who feared their enslaved workers would flee to British lines, and it pushed some Virginians toward the Patriot cause out of fear of losing their property. The war for liberty now carried a contradiction its own leaders could not ignore.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Identifies a specific limitation, such as the map's 1911 date, its simplification of territorial control, or its omission of Native nations' actual control of the interior."
+     "criterion": "Explains one effect on the Patriot cause, such as forcing Patriots to confront the contradiction between liberty and slavery, driving enslaved people toward British lines, or alarming slaveholders into supporting the rebellion.",
+     "notEarned": "Stating only that enslaved people were freed, with no effect on the Patriot cause such as alarming slaveholders or exposing the liberty-slavery contradiction, does not earn the point."
     }
    ],
-   "prompt": "Explain ONE limitation of the map as a source for understanding the situation in North America in 1763.",
    "points": 1
   }
  ],
- "totalPoints": 3,
- "topics": [
-  "3.2"
- ],
- "figures": [
-  {
-   "id": "fig-apush-saq-0071",
-   "file": "u3/barrons-2027-ch05-02.png",
-   "caption": "British North America, 1763-1775, Shepherd's Historical Atlas",
-   "alt": "Shepherd map of British North America, 1763-1775, showing the Thirteen Colonies in pink, Canada to the north, Florida to the south, Spanish Louisiana in orange, French Miquelon and St. Pierre in green, and the Proclamation Line of 1763 in red",
-   "license": "Public domain",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/British_colonies_1763-76_shepherd1923.PNG"
-  }
- ]
+ "totalPoints": 3
 }

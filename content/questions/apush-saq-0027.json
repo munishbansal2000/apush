@@ -1,1 +1,100 @@
-{"difficulty":3,"figures":[{"alt":"An engraving of Bartolome de las Casas, a Dominican friar, seated at a writing desk with a quill, books behind him, and a caption naming him Bishop of Chiapas.","caption":"Bartolome de las Casas at his writing desk; engraving portrait, 1791.","file":"u1/original-u1-lascasas-portrait-01.jpg","id":"fig-apush-saq-0027","license":"public domain","source_url":"https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_de_las_Casas.jpg"}],"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 3","section":"Topic 1.6 Cultural Interactions Between Europeans, Native Americans, and Africans"},{"book":"barrons-2027","chapter":"Chapter 3","section":"Debates Around Perceptions of American Indians"},{"book":"princeton-25e","chapter":"Chapter 6","section":"The Early Colonial Era: Spain Colonizes the New World"}],"primary_sources":[]},"id":"apush-saq-0027","lesson":"apush-u1-l5","parts":[{"modelAnswer":"The portrait shows Bartolome de las Casas, a Dominican friar, seated at his desk writing, with books behind him. The caption names him Bishop of Chiapas and apostle of the Indies.","part":"a","points":1,"prompt":"Identify the man shown in the portrait and what he is doing.","scoring":[{"criterion":"Earns the point for identifying Las Casas and one accurate detail of the portrait, such as writing at his desk or the caption naming him.","notEarned":"Naming Las Casas without any detail from the portrait does not earn the point.","points":1}]},{"modelAnswer":"The portrait was engraved in 1791, more than two centuries after Las Casas died in 1566, so no artist could have drawn him from life. It shows how later generations imagined him, not what he looked like.","part":"b","points":1,"prompt":"Explain one limitation of this portrait as evidence about Las Casas.","scoring":[{"criterion":"Earns the point for explaining one accurate limitation, such as the 1791 date, the gap after his death, or the imagined likeness.","notEarned":"Naming the date alone, with no explanation of why it limits the portrait, does not earn the point.","points":1}]},{"modelAnswer":"Las Casas argued that Native peoples had natural rights and must not be enslaved, and his account of Spanish cruelty reached a wide European audience. His arguments forced the Crown to call the Valladolid debate of 1550-1551, where the justice of conquest was formally judged.","part":"c","points":1,"prompt":"Explain how Las Casas's writings shaped European debate about Native peoples.","scoring":[{"criterion":"Earns the point for explaining one accurate effect of Las Casas's writings, such as the Valladolid debate, the New Laws, or the spread of his account in Europe.","notEarned":"Naming Las Casas's writings without explaining their effect does not earn the point.","points":1}]}],"pool":"practice","reasoning":"causation","saq_slot":3,"skills":["1.A","2.C"],"source":"original","status": "final","stimulus":{"kind":"image","source_note":"Engraving portrait of Bartolome de las Casas, 1791, public domain, Wikimedia Commons.","text":"This engraving shows Bartolome de las Casas, a Dominican friar, seated at a writing desk with a quill in his hand, books on a shelf behind him, and a draped curtain beside him. The caption below names him as Bishop of Chiapas and apostle of the Indies. The portrait was engraved in 1791, more than two centuries after Las Casas died in 1566."},"stimulus_set":null,"themes":["SOC"],"topics":["1.6"],"totalPoints":3,"type":"saq","unit":1}
+{
+ "difficulty": 3,
+ "figures": [
+  {
+   "alt": "Engraving of figures working in rows in a cleared field, some carrying baskets while others dig with hoes",
+   "caption": "Theodor de Bry, engraving, 1591, after Jacques Le Moyne de Morgues",
+   "file": "u1/original-u1-native-01.jpg",
+   "id": "fig-apush-saq-0030",
+   "license": "public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Florida%20Indians%20planting%20seeds%20of%20beans%20or%20maize%20LCCN2001695741.jpg?width=1200"
+  }
+ ],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "Topic 1.6 Cultural Interactions Between Europeans, Native Americans, and Africans"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 6",
+    "section": "The Europeans Arrive"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "Native Americans in Pre-Columbian North America"
+   }
+  ],
+  "primary_sources": []
+ },
+ "id": "apush-saq-0027",
+ "lesson": "apush-u1-l5",
+ "parts": [
+  {
+   "modelAnswer": "The image shows Florida Indians planting seeds of beans and maize in rows across a cleared field. Women carry baskets of seed while men dig the soil with hoes.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify the activity shown in the image.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for identifying the activity shown, such as planting maize and beans in rows.",
+     "notEarned": "Naming farming in general, with no detail from the image, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "The image shows organized farming: Native peoples planted maize and beans in prepared fields using hoes, with men and women sharing the work. Agriculture supported settled communities long before Europeans arrived.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain what the image shows about Native agriculture at the time of contact.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate thing the image shows about Native agriculture, such as organized planting, maize and beans, or shared labor.",
+     "notEarned": "Naming agriculture without explaining what the image shows about it does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "De Bry never visited Florida and worked from another artist's drawings, giving the figures European features and bodies. The image shows what Europeans imagined Native farming looked like, not a scene drawn from life.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one limitation of the image as evidence about Native life.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate limitation, such as de Bry never visiting, the Europeanized figures, or the secondhand drawings.",
+     "notEarned": "Naming de Bry without explaining why he limits the image does not earn the point.",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 3,
+ "skills": [
+  "2.C",
+  "3.B"
+ ],
+ "source": "original",
+ "status": "final",
+ "stimulus": {
+  "kind": "image",
+  "source_note": "Theodor de Bry, engraving published 1591 after drawings by Jacques Le Moyne de Morgues, Library of Congress.",
+  "text": "An engraving by Theodor de Bry, published in 1591 after drawings by Jacques Le Moyne de Morgues. Figures work in rows across a cleared field: some carry baskets, others dig the soil with hoes. De Bry never visited Florida; he worked from Le Moyne's drawings."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "SOC"
+ ],
+ "topics": [
+  "1.6"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 1
+}

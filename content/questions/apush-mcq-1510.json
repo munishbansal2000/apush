@@ -43,7 +43,7 @@
  "stimulus": {
   "kind": "text",
   "text": "“...That there is hereby established in the War Department, to continue during the present war of rebellion, and for one year thereafter, a Bureau of Refugees, Freedmen, and Abandoned Lands, to which shall be committed, as hereinafter provided, the supervision and management of all abandoned lands, and the control of all subjects relating to refugees and freedmen from rebel States. . . . The Secretary of War may direct such issues of provisions, clothing, and fuel as he may deem needful for the immediate and temporary shelter and supply of destitute and suffering refugees and freedmen, and their wives and children. . . .”\n\n—Freedmen’s Bureau Act, March 3, 1865",
-  "source_note": "Freedmen’s Bureau Act, March 3, 1865 (13 Stat. 507). Public domain. Wording verified against the act text in the Congressional Serial Set (govinfo). Ellipses mark omitted text between passages, quoted in their order in the source."
+  "source_note": "Freedmen’s Bureau Act, March 3, 1865 (13 Stat. 507)."
  },
  "stimulus_set": "freedmens-bureau-act",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -51,18 +51,18 @@
  "options": [
   {
    "key": "A",
-   "text": "the Bureau had given every freed family forty acres.",
-   "misconception": "Background: no freed family received forty acres as a rule; Sherman’s order was reversed and Stevens’s land bill died."
+   "text": "the Bureau had given every freed family forty acres of farmland.",
+   "misconception": "Treats the broken forty-acres promise as fulfilled."
   },
   {
    "key": "B",
-   "text": "sharecropping made freedpeople economically independent.",
-   "misconception": "Background: a sharecropper owed the landowner for seed and supplies, so debt kept the worker tied to the land."
+   "text": "sharecropping made freedpeople economically independent of landowners in the Southern states.",
+   "misconception": "Reads debt-bound sharecropping as economic independence."
   },
   {
    "key": "C",
-   "text": "the Black Codes had been repealed by 1866.",
-   "misconception": "Background: the Black Codes were still on the books in 1866, and Congress was fighting them."
+   "text": "the Black Codes had already been repealed by the year 1866.",
+   "misconception": "Assumes codes Congress was fighting had already vanished."
   },
   {
    "key": "D",
@@ -70,10 +70,10 @@
   }
  ],
  "rationales": {
-  "A": "Background: no freed family received forty acres as a rule; Sherman’s order was reversed and Stevens’s land bill died.",
-  "B": "Background: a sharecropper owed the landowner for seed and supplies, so debt kept the worker tied to the land.",
-  "C": "Background: the Black Codes were still on the books in 1866, and Congress was fighting them.",
+  "A": "No freed family received forty acres as a rule; Sherman’s order was reversed and Stevens’s land bill died.",
+  "B": "A sharecropper owed the landowner for seed and supplies, so debt kept the worker tied to the land.",
+  "C": "The Black Codes were still on the books in 1866, and Congress was fighting them.",
   "D": "Freedom gave freedpeople their persons but not the land they worked. With no land of their own, most had to farm someone else’s fields on the owner’s terms, paying rent in crops and sinking into debt.",
-  "general": "1. Sharecropping sounds like a bargain: the owner gives land and seed, the worker gives labor and crops.\n2. Background: the worker owned nothing and bought supplies on credit from the landowner.\n3. A bad harvest meant debt, and debt meant another year on the same land.\n4. So legal freedom without land became economic dependence.\nRemember: freedom to work is not the same as freedom to own the ground you work."
+  "general": "1. Sharecropping sounds like a bargain: the owner gives land and seed, the worker gives labor and crops.\n2. The worker owned nothing and bought supplies on credit from the landowner.\n3. A bad harvest meant debt, and debt meant another year on the same land.\n4. So legal freedom without land became economic dependence.\nRemember: freedom to work is not the same as freedom to own the ground you work."
  }
 }

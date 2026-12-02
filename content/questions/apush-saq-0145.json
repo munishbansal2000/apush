@@ -3,19 +3,19 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.5"
+  "5.10"
  ],
- "lesson": "apush-u5-l3",
+ "lesson": "apush-u5-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.B",
-  "2.B"
+  "5.A",
+  "2.A"
  ],
  "themes": [
   "PCE",
-  "WXT"
+  "SOC"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -23,12 +23,12 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.5 Sectional Conflict: Regional Differences"
+    "section": "Topic 5.10 Reconstruction"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 16",
+    "section": "Era of Reconstruction (1865–1877)"
    },
    {
     "book": "princeton-25e",
@@ -36,54 +36,56 @@
     "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Fourteenth Amendment to the Constitution, Section 1 (ratified 1868)"
+  ]
  },
- "saq_slot": 1,
- "totalPoints": 3,
+ "source": "original; stimulus as noted in stimulus.source_note",
+ "saq_slot": 2,
  "stimulus": {
   "kind": "text",
-  "source_note": "Original summary of the account in Barron’s Premium 2027, Chapter 7, Topic 5.5.",
-  "text": "By the 1850s the North and the South had grown into different economies. The North built factories, railroads, and cities, and its population grew rapidly with immigration. The South grew cotton with enslaved labor, and its free population grew slowly. Each section’s economy shaped how its people saw slavery’s future."
+  "text": "“Section 1. All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.”\n\n—Fourteenth Amendment, Section 1, ratified 1868",
+  "source_note": "Fourteenth Amendment, Section 1, ratified 1868."
  },
  "stimulus_set": null,
- "source": "original; stimulus as noted in stimulus.source_note",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one economic difference between the North and the South in the 1850s.",
-   "modelAnswer": "One difference was the North’s factory and railroad economy against the South’s cotton economy worked by enslaved labor. The North built mills and rail lines, while the South’s wealth rested on cotton grown by enslaved people.",
+   "prompt": "Briefly explain ONE way the federal government attempted to assist African Americans in the South during Reconstruction.",
+   "modelAnswer": "One way was the Freedmen’s Bureau, created by Congress in 1865 to provide food, schools, and labor contracts for formerly enslaved people. The Bureau also ran courts where freedpeople could bring complaints against employers. It gave freed families a federal ally in a South that was writing Black Codes against them.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one economic difference, such as Northern factories and railroads versus Southern cotton worked by enslaved labor.",
-     "notEarned": "Naming a difference with no economic content, or a vague answer, does not earn the point."
+     "criterion": "Earns the point for explaining one federal effort to assist African Americans, such as the Freedmen’s Bureau, with what it did.",
+     "notEarned": "Naming a federal effort with no explanation of its work does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how immigration contributed to the North’s rapid population growth.",
-   "modelAnswer": "Large numbers of Irish and German immigrants arrived in the 1840s and 1850s and settled mainly in Northern cities, where factories and ports offered wage work. Their arrival swelled the North’s population and workforce, widening the population gap with the South.",
+   "prompt": "Briefly explain a SECOND example of a way the federal government attempted to assist African Americans during Reconstruction.",
+   "modelAnswer": "A second way was the Fourteenth Amendment, ratified in 1868, which made freedpeople citizens and guaranteed them equal protection of the laws. The amendment gave the federal government a constitutional weapon against Southern discrimination. Congress then used the Reconstruction Acts to require Black suffrage before a Southern state could return.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how immigration added to Northern population, with at least one specific detail such as Irish and German arrivals settling in Northern cities.",
-     "notEarned": "Naming immigration with no explanation of how it grew the North’s population does not earn the point."
+     "criterion": "Earns the point for explaining a second, different federal effort, such as the Fourteenth Amendment or the Reconstruction Acts.",
+     "notEarned": "Repeating the answer to part (a), or naming an effort with no explanation, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the South’s cotton economy shaped Southern attitudes toward slavery.",
-   "modelAnswer": "Cotton made slavery the foundation of Southern wealth, so white Southerners defended it as a positive good rather than a necessary evil. Because their economy depended on enslaved labor, they saw any attack on slavery as an attack on their way of life.",
+   "prompt": "Briefly explain ONE way white Southerners resisted the federal government’s attempts to assist African Americans during Reconstruction.",
+   "modelAnswer": "White Southerners resisted through the Black Codes of 1865 and 1866, which restricted Black movement and labor and barred freedpeople from renting farmland. They also used terror groups like the Ku Klux Klan, founded in 1866, to murder Black and white Republicans and keep Black men from voting. Both the laws and the violence aimed to keep freedpeople subordinate despite federal help.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one way the cotton economy shaped Southern attitudes, such as the shift to defending slavery as a positive good.",
-     "notEarned": "Naming cotton with no link to Southern attitudes toward slavery does not earn the point."
+     "criterion": "Earns the point for explaining one form of white Southern resistance, such as the Black Codes or Klan violence.",
+     "notEarned": "Saying Southerners resisted, with no specific example, does not earn the point."
     }
    ]
   }

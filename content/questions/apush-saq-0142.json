@@ -3,19 +3,19 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.4"
+  "5.9"
  ],
- "lesson": "apush-u5-l2",
+ "lesson": "apush-u5-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.B",
-  "3.A"
+  "2.B",
+  "3.B"
  ],
  "themes": [
   "PCE",
-  "SOC"
+  "WOR"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -23,12 +23,12 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.4 The Compromise of 1850"
+    "section": "Topic 5.9 Government Policies During the Civil War"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 15",
+    "section": "Union Divided: The Civil War (1861–1865)"
    },
    {
     "book": "princeton-25e",
@@ -37,55 +37,56 @@
    }
   ],
   "primary_sources": [
-   "David Potter, The Impending Crisis, 1848–1861 (1976)"
+   "James McPherson, Battle Cry of Freedom (1988), paraphrased",
+   "Abraham Lincoln, Emancipation Proclamation (January 1, 1863)"
   ]
  },
+ "source": "original; stimulus as noted in stimulus.source_note",
  "saq_slot": 1,
- "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Historian David Potter describes the 1850s as the decade when the slavery question stopped being a subject for debate and became a test of loyalty, with each section demanding the other prove its good faith. (Paraphrase of David Potter, The Impending Crisis, 1848–1861, 1976.)",
-  "text": "Historian David Potter describes the 1850s as the decade when the slavery question stopped being a subject for debate and became a test of loyalty, with each section demanding the other prove its good faith."
+  "source_note": "After historian James McPherson's argument in Battle Cry of Freedom (1988) that the Emancipation Proclamation changed the war's purpose and kept Europe out.",
+  "text": "The Emancipation Proclamation did more than free enslaved people in rebel territory. It changed what the war was about: the Union now fought against slavery as well as for the Union. That change made it politically impossible for Britain or France to aid the Confederacy, and it opened the Union army to Black soldiers."
  },
  "stimulus_set": null,
- "source": "original; stimulus as noted in stimulus.source_note",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one issue over slavery in the territories that deepened sectional hostility in the period 1848–1850.",
-   "modelAnswer": "One issue was whether slavery could spread into the lands taken from Mexico. The Wilmot Proviso tried to ban slavery there in 1846, and the fight over it split Congress by section rather than by party.",
+   "prompt": "Identify and briefly explain ONE way the Emancipation Proclamation changed the purpose of the Civil War.",
+   "modelAnswer": "One change was that the war became a fight against slavery as well as a fight to restore the Union. Before the proclamation, Lincoln had said his only goal was to save the Union, but the proclamation tied Union victory to freedom. That new purpose gave the war a moral cause that the whole world could see.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one issue over slavery in the territories in the period, such as the Wilmot Proviso or California's admission.",
-     "notEarned": "Naming an issue from outside the period, or a vague answer with no issue identified, does not earn the point."
+     "criterion": "Earns the point for identifying and explaining one change in the war’s purpose, such as the war becoming a fight against slavery as well as for the Union.",
+     "notEarned": "Naming the proclamation with no explanation of how the purpose changed does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how one measure of the Compromise of 1850 tried to settle that issue.",
-   "modelAnswer": "The Compromise of 1850 admitted California as a free state, which pleased the North, and it passed a stronger Fugitive Slave Act, which pleased the South. The package tried to settle the territorial question by giving each section something it wanted, instead of deciding the slavery question by a single rule.",
+   "prompt": "Briefly explain ONE reason Lincoln waited until after the Battle of Antietam to issue the preliminary Emancipation Proclamation.",
+   "modelAnswer": "Lincoln waited for a Union victory so emancipation would look like the act of a winning government, not a desperate plea. Antietam in September 1862 turned back Lee’s invasion of Maryland and gave him that victory. He issued the preliminary proclamation five days later, on September 22, 1862.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how one Compromise measure tried to settle the issue, such as California's admission or the Fugitive Slave Act.",
-     "notEarned": "Naming a measure with no explanation of how it tried to settle the issue does not earn the point."
+     "criterion": "Earns the point for explaining one reason Lincoln waited, such as needing a victory so emancipation would not look desperate.",
+     "notEarned": "Naming Antietam with no explanation of why a victory mattered does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the Fugitive Slave Act showed the Compromise had not settled the sectional conflict.",
-   "modelAnswer": "The Fugitive Slave Act showed the settlement had failed because it forced Northerners to help return accused runaways, and many Northerners who had ignored slavery now resisted the law. Rescues in Boston and Syracuse, and personal liberty laws in Northern states, proved the compromise had bought quiet in Congress but not peace in the country.",
+   "prompt": "Briefly explain ONE limitation of the Emancipation Proclamation as a measure to end slavery.",
+   "modelAnswer": "One limitation was that it freed enslaved people only in states and parts of states in rebellion, so slavery continued in the loyal border states. It also freed no one where Union armies had not yet arrived, since Confederate leaders ignored it. Only the Thirteenth Amendment in December 1865 ended slavery everywhere in the country.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one way the Fugitive Slave Act showed the conflict unsettled, such as Northern resistance, rescues, or personal liberty laws.",
-     "notEarned": "Restating that the act was unpopular, with no explanation of how it showed the conflict unsettled, does not earn the point."
+     "criterion": "Earns the point for explaining one limitation, such as its reach to rebel territory only or its dependence on Union victory.",
+     "notEarned": "Saying the proclamation was limited, with no specific limit explained, does not earn the point."
     }
    ]
   }

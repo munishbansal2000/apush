@@ -1,101 +1,90 @@
 {
  "id": "apush-saq-0172",
+ "lesson": "apush-u6-l5",
  "type": "saq",
+ "pool": "practice",
  "unit": 6,
  "topics": [
-  "6.2"
+  "6.11"
  ],
- "lesson": "apush-u6-l1",
- "status": "final",
- "pool": "practice",
- "difficulty": 3,
- "saq_slot": 3,
- "totalPoints": 3,
  "skills": [
-  "1.B",
-  "5.A"
+  "2.A",
+  "3.A"
  ],
  "themes": [
-  "GEO",
-  "MIG"
+  "SOC",
+  "PCE"
  ],
- "reasoning": "continuity-change",
- "stimulus": {
-  "kind": "image",
-  "source_note": "Photograph by Solomon Butcher, 1886. Public domain. Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chrisman_sisters_by_Solomon_Butcher.jpg",
-  "text": "The photograph shows four sisters standing before their sod house on the Nebraska Plains in 1886, with two saddled horses and open grassland around them. The house is built of blocks of cut prairie sod, with grass still growing from its roof."
+ "reasoning": "causation",
+ "difficulty": 3,
+ "source": "original; stimulus written from the grounding books or verified against its source (see source_note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Gender, Voluntary Organizations, and Social Reform"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "Gilded Age Politics"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "National Politics"
+   }
+  ]
  },
+ "status": "final",
  "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "In the 1880s and 1890s, middle-class women in towns and cities across the country formed clubs that studied poverty, working conditions, and pollution, and pressed local governments to act. In 1890 the clubs joined in a national body, the General Federation of Women’s Clubs. Clubwomen defended their public work as an extension of their work as mothers, a pairing they called maternalism. Many of the same women threw their energy into temperance: the Women’s Christian Temperance Union, founded in 1874 and led after 1879 by Frances Willard, grew into a mass organization. Its members went on to join the Populist movement of the 1890s, and women kept pressing for the vote, forming the National American Woman Suffrage Association in 1890 from two older suffrage groups.",
+  "source_note": "Women's clubs, temperance, and suffrage in the Gilded Age"
+ },
+ "saq_slot": 1,
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one challenge of farming on the Great Plains that is visible in the photograph.",
-   "modelAnswer": "The house itself shows the challenge: with almost no trees on the Plains, the sisters built their home from blocks of cut sod. Settlers had to cut through thick prairie sod to reach soil they could farm.",
+   "prompt": "Identify one way women’s clubs changed women’s public role in the Gilded Age.",
+   "modelAnswer": "Women’s clubs moved women from private charity into public investigation and advocacy, as clubwomen studied poverty and pollution and pressed local governments to act. The clubs gave women an organized voice in civic life outside the home.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one visible challenge, such as the lack of timber shown by the sod house, the treeless open prairie, or the isolation of the farm.",
-     "notEarned": "Describing the photograph without identifying a farming challenge, or naming a challenge that is not visible in it, does not earn the point."
+     "criterion": "Earns the point for identifying one club-driven change in women’s public role, such as investigating social problems, pressing government to act, or joining in a national federation.",
+     "notEarned": "Naming women’s clubs without stating a change in their public role does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain one way American settlement rapidly transformed the West in the 25 years following the Civil War.",
-   "modelAnswer": "The Homestead Act of 1862 offered 160 acres to settlers, and the transcontinental railroad, completed in 1869, carried families west and their wheat east. Millions of settlers poured onto the Plains, and eight new western states joined the Union by 1890.",
+   "prompt": "Explain how the idea of maternalism helped women justify reform work outside the home.",
+   "modelAnswer": "Maternalism framed reform as mothering on a larger scale, so clubwomen could claim that protecting children and homes required work in streets, factories, and city halls. The same duty that kept women at home now sent them into public life with a respectable reason.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one transformation, such as homesteading, railroad building, the growth of farming or ranching, or the admission of new states.",
-     "notEarned": "Naming a transformation with no explanation, or describing a change from another period, does not earn the point."
+     "criterion": "Earns the point for explaining one link between maternalism and public action, such as reform presented as an extension of motherhood or home protection used to justify work outside the home.",
+     "notEarned": "Restating the term maternalism without linking it to public action does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain one way Native Americans attempted to resist American settlement in the West in the 25 years following the Civil War.",
-   "modelAnswer": "The Sioux and their Cheyenne allies destroyed Custer's command at the Battle of the Little Bighorn in 1876, the most famous Native victory of the Indian wars. Later, the Ghost Dance movement offered spiritual resistance, promising the return of the buffalo and the disappearance of white settlers.",
+   "prompt": "Evaluate the extent to which women’s reform organizations changed American politics in the Gilded Age.",
+   "modelAnswer": "They changed politics a great deal at the local and movement level: temperance women built a mass organization, entered Populist politics, and kept the suffrage cause alive. But the change was limited, because women still could not vote in most states and held no national office.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one form of resistance, such as armed resistance at Little Bighorn, the Ghost Dance movement, or another specific resistance.",
-     "notEarned": "Naming a resistance with no explanation, or describing cooperation rather than resistance, does not earn the point."
+     "criterion": "Earns the point for a judgment about the extent of change that weighs both women’s political gains and a limit on them, such as the lack of the vote or of office.",
+     "notEarned": "Describing women’s clubs without judging how far the political change reached does not earn the point."
     }
    ]
-  }
- ],
- "grounding": {
-  "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.2 Westward Expansion: Economic Development"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 17",
-    "section": "Challenges for Western Farmers"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 17",
-    "section": "The End of Native American Independence"
-   }
-  ],
-  "primary_sources": []
- },
- "source": "original; stimulus verified against its source (see source_note)",
- "figures": [
-  {
-   "id": "fig-apush-saq-0172",
-   "file": "u6/5s24-ch17-mcq-01.jpg",
-   "caption": "The Chrisman sisters beside their sod house in Nebraska, photographed by Solomon Butcher, 1886",
-   "alt": "Four young women in long dresses stand in tall prairie grass before a low house built of sod blocks, with two saddled horses at either side and open grassland behind",
-   "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Chrisman_sisters_by_Solomon_Butcher.jpg"
   }
  ]
 }

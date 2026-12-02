@@ -1,84 +1,84 @@
 {
  "id": "apush-leq-0056",
+ "lesson": "apush-u6-l4",
  "type": "leq",
- "unit": 6,
- "lesson": "apush-u6-l1",
- "status": "final",
  "pool": "practice",
- "difficulty": 4,
+ "unit": 6,
  "topics": [
-  "6.2"
+  "6.8"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "WXT"
+  "MIG",
+  "SOC"
  ],
  "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus": null,
  "stimulus_set": null,
- "source": "original; no stimulus (LEQ is stimulus-free)",
+ "source": "original",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 8",
-    "section": "Topic 6.2 Westward Expansion: Economic Development"
+    "section": "Topic 6.8 Immigration and Migration in the Gilded Age"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 17",
-    "section": "Government Encouragement of Western Settlement"
+    "chapter": "Chapter 18",
+    "section": "The New Immigration"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 10",
-    "section": "The Railroads and Developments in the West"
+    "section": "Factories and City Life"
    }
-  ],
-  "primary_sources": []
+  ]
  },
- "prompt": "Evaluate the extent to which the federal government encouraged the economic development of the American West in the period 1865-1898.",
+ "status": "final",
+ "prompt": "Evaluate the extent to which immigration changed the United States in the period from 1865 to 1898.",
  "rubric": [
   {
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which immigration changed the United States between 1865 and 1898.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
    "points": 1,
-   "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the federal government encouraged the economic development of the West between 1865 and 1898, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of encouragement does not earn the point."
+   "skill": "6.A"
   },
   {
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as the Civil War’s end, the growth of factories and railroads, or the flood of immigrants into industrial work.",
+   "notEarned": "A context that is only background on one example, or one set outside the period, does not earn the point.",
    "points": 1,
-   "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Civil War's end, the nation's industrial growth, or the long history of federal land policy from the Northwest Ordinance to the Homestead Act.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "skill": "4.B"
   },
   {
+   "criterion": "Earns the point for supporting the argument with specific evidence about at least one immigrant group, such as the Chinese, the Irish, the Germans, or the new immigrants from southern and eastern Europe.",
+   "notEarned": "General claims about immigrants without specific groups or examples do not earn the point.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant evidence, such as the Homestead Act, the Pacific Railway Acts, the Morrill Land-Grant Act, or the Dawes Act.",
-   "notEarned": "A general statement with no specific evidence does not earn the point."
+   "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for supporting the argument with specific evidence about a second part of the story, such as the growth of cities, the Chinese Exclusion Act, or the settlement house movement.",
+   "notEarned": "Repeating the same example, or adding examples without connecting them to the argument, does not earn the point.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Evidence (second point): earns the point for using additional specific evidence to support a different part of the argument, such as mining law and the Comstock Lode, railroad regulation, or the opening of Oklahoma in 1889.",
-   "notEarned": "Repeating the same example, or giving evidence with no link to the claim, does not earn the point."
+   "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for using historical reasoning to explain how the evidence connects, such as showing a chain from a panic to nativist demands to a restriction law.",
+   "notEarned": "Listing evidence without explaining the links between the pieces does not earn the point.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Analysis and reasoning (first point): earns the point for explaining how the evidence supports the argument, such as showing how land grants financed railroads that then carried settlement, or how allotment opened Native land to settlers.",
-   "notEarned": "Listing evidence without explaining how it supports the claim does not earn the point."
+   "skill": "6.C"
   },
   {
+   "criterion": "Earns the point for a complex argument, such as showing that immigration changed some parts of American life while leaving others unchanged, or that the same arrivals were welcomed as workers and feared as strangers.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Analysis and reasoning (second point): earns the point for demonstrating a complex understanding, such as qualifying the extent of encouragement, weighing the government's help to settlers and companies against its harm to Native peoples, or tracing change across the period.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D"
   }
  ],
- "modelOutline": "Thesis: Between 1865 and 1898 the federal government was the West's greatest developer, using land grants and laws to build farms, railroads, mines, and markets, though the same encouragement enriched corporations and dispossessed Native peoples.\nContext: The Civil War left the government holding a vast public domain and a railroad-building habit, while eastern industry hungered for western grain, beef, and minerals.\nEvidence: The Homestead Act of 1862 and its follow-ups, the Timber Culture and Desert Land Acts, gave settlers land; the Pacific Railway Acts gave railroad companies more than 175 million acres and government bonds; the Morrill Land-Grant Act funded agricultural colleges; mining law left the Comstock and other strikes to private enterprise; the Dawes Act of 1887 divided reservations and sold the surplus to settlers; the Interstate Commerce Act of 1887 answered the corporate power the earlier laws had built.\nComplexity: Encouragement was not neutral. Settlers got 160 acres and a hard life, railroads got empires, and Native peoples lost the buffalo, the land, and finally the reservations themselves, while farmers answered with the Grange, the Alliances, and the Populist Party.",
+ "modelOutline": "Thesis: Between 1865 and 1898 immigration changed the United States profoundly but unevenly, supplying the labor that built industrial America, remaking the cities into crowded immigrant worlds, and forcing a national debate over who counted as American, while exclusion laws and nativist resistance limited how far that change could go.\nContext: The Civil War ended with factories, railroads, and mines growing fast, and with the 1880s bringing the largest immigration wave yet, mostly from southern and eastern Europe, on top of older Irish, German, and Chinese arrivals.\nEvidence: The new immigrants crowded into the tenements of New York, Chicago, and other industrial cities, where three-fourths of New Yorkers lived in tenements by 1890, and they built ethnic neighborhoods with their own churches, newspapers, and shops. Chinese workers had helped build the transcontinental railroad, and up to 12,000 of them made up most of its workforce.\nEvidence continued: The backlash was just as real: the Workingmen’s Party blamed Chinese laborers for low wages after the Panic of 1873, Congress passed the Chinese Exclusion Act of 1882, the first federal ban on one nationality, and the Immigration Restriction League demanded a literacy test in 1894. Settlement houses answered differently: Jane Addams opened Hull House in Chicago in 1889 to teach English, run a kindergarten, and aid immigrant families.\nComplexity: the same immigration that filled the factories also filled the tenements and fed the nativism that tried to shut the door, so immigration both built industrial America and divided it over what America should be.",
  "totalPoints": 6
 }

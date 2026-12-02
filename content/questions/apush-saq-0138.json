@@ -3,21 +3,19 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.2"
+  "5.7"
  ],
- "lesson": "apush-u5-l1",
+ "lesson": "apush-u5-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 3,
- "totalPoints": 3,
  "skills": [
-  "3.A",
-  "4.A"
+  "1.A",
+  "2.B"
  ],
  "themes": [
-  "MIG",
-  "GEO"
+  "PCE",
+  "NAT"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -25,7 +23,7 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.2 Manifest Destiny"
+    "section": "Topic 5.7 Election of 1860 and Secession"
    },
    {
     "book": "5steps-2024",
@@ -38,52 +36,56 @@
     "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Abraham Lincoln, First Inaugural Address (March 4, 1861)"
+  ]
  },
+ "source": "original; stimulus as noted in stimulus.source_note",
+ "saq_slot": 2,
  "stimulus": {
-  "kind": "table",
-  "source_note": "Population figures: United States Census, via the California Department of Finance.",
-  "text": "| Year | Population of California |\n| 1850 | 92,597 |\n| 1860 | 379,994 |\n| 1870 | 560,247 |"
+  "kind": "text",
+  "source_note": "Abraham Lincoln, First Inaugural Address, March 4, 1861. Passages appear in this order; '. . .' marks omitted text.",
+  "text": "I hold that in contemplation of universal law, and of the Constitution, the Union of these states is perpetual. . . . no state, upon its own mere motion, can lawfully get out of the Union. . . . The power confided to me will be used to hold, occupy, and possess the property and places belonging to the government, and to collect the duties and imposts; but beyond what may be necessary for these objects, there will be no invasion—no using of force against or among the people anywhere."
  },
  "stimulus_set": null,
- "source": "original; stimulus is a table of United States Census population figures for California",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify the change in California's population between 1850 and 1860 shown in the table.",
-   "modelAnswer": "California's population rose from 92,597 in 1850 to 379,994 in 1860, an increase of about 287,000 people. The population more than quadrupled in a single decade.",
+   "prompt": "Identify Lincoln's position on whether a state could lawfully leave the Union.",
+   "modelAnswer": "Lincoln held that no state could lawfully leave the Union on its own. He called the Union perpetual and said that secession ordinances were legally void. A state could not simply vote itself out.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying the increase from 92,597 in 1850 to 379,994 in 1860, with the size of the change stated.",
-     "notEarned": "Naming a population figure with no change identified, or a change with no figures, does not earn the point."
+     "criterion": "Earns the point for identifying Lincoln's position that no state could lawfully leave the Union on its own, such as calling the Union perpetual or secession ordinances void.",
+     "notEarned": "Quoting the passage with no position identified does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one cause of the population change shown in the table.",
-   "modelAnswer": "The discovery of gold at Sutter's Mill in January 1848 drew about 80,000 migrants to California in 1849, and more than 300,000 had arrived by 1855. The gold rush turned a remote Mexican province into a booming American state almost overnight.",
+   "prompt": "Explain what Lincoln promised he would do as president regarding federal property.",
+   "modelAnswer": "Lincoln promised to hold, occupy, and possess the property and places belonging to the federal government, and to collect duties and imposts. He named no invasion beyond what those objects required. The pledge pointed directly at forts like Sumter, which the Confederacy claimed.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that the gold discovery and the rush of migrants caused the population growth.",
-     "notEarned": "Naming the gold rush with no link to the population change does not earn the point."
+     "criterion": "Earns the point for explaining Lincoln's promise to hold federal property and collect duties, such as naming Fort Sumter as the property at issue.",
+     "notEarned": "Restating that Lincoln would enforce the laws, with no mention of federal property, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one effect of the population growth shown in the table on the United States.",
-   "modelAnswer": "California's rapid growth led to its admission as a free state in 1850, which upset the balance between free and slave states. The Compromise of 1850 was Congress's answer to the crisis that California's sudden statehood created.",
+   "prompt": "Explain why Lincoln's promises in this address did not prevent the outbreak of war.",
+   "modelAnswer": "The address could not prevent war because seven states had already seceded and formed a government at Montgomery before Lincoln took office. His pledge to hold federal forts collided with the Confederacy's demand that the forts be surrendered. When Lincoln sent food to Fort Sumter in April, Confederate guns fired on it, and the war began.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one effect of California's growth, such as admission as a free state or the Compromise of 1850.",
-     "notEarned": "Naming an effect with no link to California's population growth does not earn the point."
+     "criterion": "Earns the point for explaining why the address did not prevent war, such as the seven states already seceded, the clash over the forts, or the firing on Fort Sumter.",
+     "notEarned": "Saying the South ignored Lincoln, with no reason given, does not earn the point."
     }
    ]
   }

@@ -1,89 +1,92 @@
 {
-  "id": "apush-saq-0267",
-  "type": "saq",
-  "unit": 8,
-  "topics": [
-    "8.15"
+ "difficulty": 3,
+ "figures": [],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 11",
+    "section": "The Housing Crisis and the Great Recession"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 30",
+    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001-2016)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 13",
+    "section": "Recent Trends"
+   }
   ],
-  "lesson": "apush-u8-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "2.A",
-    "6.B"
-  ],
-  "themes": [
-    "PCE",
-    "SOC"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Watergate, the Undoing of President Nixon, and the Limits of Presidential Power"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 28",
-        "section": "Decline and Rebirth (1968-1988)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 12"
-      }
-    ]
-  },
-  "source": "original; stimulus paraphrased from President Richard Nixon's address to the nation, August 8, 1974",
-  "saq_slot": 2,
-  "totalPoints": 3,
-  "stimulus": {
-    "kind": "text",
-    "source_note": "Paraphrase of President Richard Nixon's address to the nation, August 8, 1974.",
-    "text": "Paraphrase of President Richard Nixon's address to the nation, August 8, 1974. Nixon said he would resign the presidency effective at noon the next day. He said he no longer had a strong enough political base in Congress to justify continuing in office, and he said the country needed a full-time president and a full-time Congress, particularly at this time, with problems at home and abroad, rather than a presidency consumed by the Watergate matter."
-  },
-  "stimulus_set": null,
-  "parts": [
+  "primary_sources": []
+ },
+ "id": "apush-saq-0267",
+ "lesson": "apush-u9-l5",
+ "parts": [
+  {
+   "modelAnswer": "Unemployment was highest in 2010, when the annual average rate reached 9.6 percent. The rate had risen every year from 4.6 percent in 2007.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify the year in which unemployment was highest in the table.",
+   "scoring": [
     {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify one thing Nixon announced in the address.",
-      "modelAnswer": "Nixon announced that he would resign the presidency. He said the resignation would take effect at noon the next day.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for identifying one announcement from the passage, such as his resignation or its effective time of noon the next day.",
-          "notEarned": "Naming a fact about Nixon that the passage does not state does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain one reason Nixon resigned.",
-      "modelAnswer": "Background: Nixon resigned because of the Watergate scandal, in which a break-in at the Democratic Party headquarters and the cover-up that followed destroyed his support. Background: By August 1974 the House was moving toward impeachment and his support in Congress had collapsed, so he chose to resign rather than face removal.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Background: Earns the point for explaining one reason, such as the Watergate break-in and cover-up, the loss of support in Congress, or the prospect of impeachment and conviction.",
-          "notEarned": "Restating that Nixon resigned, without a reason, does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain one way Nixon's resignation changed the presidency by 1980.",
-      "modelAnswer": "Background: The resignation showed that a president could be forced from office. Background: Later presidents, including Ford and Carter, governed under closer congressional watch.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Background: Earns the point for explaining one change, such as closer congressional oversight, the pardon of Nixon shaping Ford's presidency, or a president being forced from office.",
-          "notEarned": "Restating that Nixon resigned, without a change to the presidency, does not earn the point."
-        }
-      ]
+     "criterion": "Earns the point for identifying 2010 as the year with the highest unemployment rate in the table.",
+     "points": 1,
+     "notEarned": "Naming any other year, or a year with no rate given, does not earn the point."
     }
-  ]
+   ]
+  },
+  {
+   "modelAnswer": "The housing bubble burst in 2007, and borrowers with risky subprime mortgages defaulted as foreclosures spread. Banks holding the bundled loans cut back on lending, businesses laid off workers, and unemployment rose.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly explain ONE cause of the rise in unemployment shown in the table.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one cause of the rise, such as the housing collapse, subprime mortgage defaults, or banks cutting back on lending.",
+     "points": 1,
+     "notEarned": "Naming a cause with no explanation, or describing a government response instead, does not earn the point."
+    }
+   ]
+  },
+  {
+   "modelAnswer": "President Obama signed the American Recovery and Reinvestment Act in 2009, a stimulus of almost 800 billion dollars for infrastructure, schools, and hospitals. The spending aimed to take up the slack left by falling private spending and create jobs.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE government response to the rising unemployment.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one government response, such as the 2009 stimulus, the Troubled Asset Relief Program, or the Dodd-Frank Act.",
+     "points": 1,
+     "notEarned": "Naming a response with no explanation, or describing a cause instead, does not earn the point."
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 3,
+ "skills": [
+  "2.B",
+  "3.B"
+ ],
+ "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
+ "source_notes": "Barron's Premium 2027 Ch. 11, The Housing Crisis and the Great Recession; 5 Steps 2024 Ch. 30; Princeton Review Ch. 13. Unemployment data: BLS Current Population Survey annual averages, series LNU04000000.",
+ "status": "final",
+ "stimulus": {
+  "kind": "table",
+  "source_note": "United States unemployment rate, 2007–2010. Figures: Bureau of Labor Statistics, Current Population Survey, annual averages.",
+  "text": "United States unemployment rate, annual average, from the Bureau of Labor Statistics Current Population Survey.\n\n| Year | Unemployment rate |\n| 2007 | 4.6% |\n| 2008 | 5.8% |\n| 2009 | 9.3% |\n| 2010 | 9.6% |"
+ },
+ "stimulus_set": null,
+ "themes": [
+  "WXT"
+ ],
+ "topics": [
+  "9.6"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 9
 }

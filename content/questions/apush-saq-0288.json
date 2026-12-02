@@ -1,95 +1,91 @@
 {
- "difficulty": 3,
- "figures": [],
- "grounding": {
-  "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "Topic 9.5 Migration and Immigration, 1980 to the Present"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 29",
-    "section": "Prosperity and a New World Order (1988\u20132000)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Changing Demographics"
-   }
-  ],
-  "primary_sources": [
-   "Ronald Reagan, statement on signing the Immigration Reform and Control Act of 1986 (November 6, 1986), paraphrased"
-  ]
- },
  "id": "apush-saq-0288",
- "lesson": "apush-u9-l4",
+ "type": "saq",
+ "unit": 6,
+ "topics": [
+  "6.2"
+ ],
+ "lesson": "apush-u6-l1",
+ "status": "final",
+ "pool": "test",
+ "difficulty": 3,
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "skills": [
+  "1.B",
+  "5.A"
+ ],
+ "themes": [
+  "WXT",
+  "GEO"
+ ],
+ "reasoning": "causation",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Federal land and railroad policy and the destruction of Plains peoples' world",
+  "text": "Between 1865 and 1900 the federal government pushed the settlement of the West with land and steel. The Homestead Act of 1862 offered 160 acres to any settler who would live on the land for five years, and the Pacific Railway Acts gave railroad companies more than 175 million acres to finance the transcontinental lines. The railroads carried settlers west and carried wheat and cattle east, while new machines let fewer farmers grow far more grain.\n\nThe same expansion destroyed the world of the Plains peoples: their buffalo were hunted nearly to extinction, their lands were taken for farms and ranches, and the Dawes Act of 1887 broke what remained of their reservations into individual allotments."
+ },
+ "stimulus_set": null,
  "parts": [
   {
-   "modelAnswer": "The law granted legal status to longtime residents who had lived in the United States for years. It also barred employers from hiring workers without legal papers.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one provision of the 1986 law described in the statement.",
+   "prompt": "Identify one federal policy that encouraged settlement of the West after the Civil War.",
+   "modelAnswer": "The Homestead Act of 1862 offered 160 acres of public land to settlers who would live on and farm it for five years. It drew hundreds of thousands of families onto the Plains.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one provision, such as legalization for longtime residents or penalties for employers who hired workers without papers.",
-     "notEarned": "Naming a provision from a different law, or a vague answer with nothing identified, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for identifying one federal policy from the passage, such as the Homestead Act or the Pacific Railway Acts' land grants.",
+     "notEarned": "Naming a policy that is not in the passage, or a vague answer with no policy identified, does not earn the point."
     }
    ]
   },
   {
-   "modelAnswer": "Reagan wanted a law that both settled the status of longtime residents and discouraged future unauthorized immigration. Pairing legalization with employer penalties let him present the law as both fair and firm.",
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason Reagan supported the law.",
+   "prompt": "Explain one way railroads changed farming on the Great Plains.",
+   "modelAnswer": "Railroads carried settlers west and carried their wheat and cattle east to market, tying Plains farms to national and world prices. They also made the land beside the tracks valuable, so railroad companies sold it and towns grew along the lines.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one reason Reagan supported the law, such as settling longtime residents' status while discouraging future unauthorized immigration.",
-     "notEarned": "Naming a reason with no explanation, or describing an effect instead, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for explaining one change railroads brought to Plains farming, such as carrying crops to market, bringing settlers, or raising land values along the lines.",
+     "notEarned": "Restating that railroads were important, with no specific change to farming explained, does not earn the point."
     }
    ]
   },
   {
-   "modelAnswer": "Unauthorized immigration continued after 1986, because employer penalties were rarely enforced and jobs remained available. The unauthorized population grew from about 3 million in 1986 to more than 12 million by 2007.",
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE way the law fell short of its goals.",
+   "prompt": "Explain one way westward expansion changed the lives of Native peoples.",
+   "modelAnswer": "The buffalo herds that fed and sheltered the Plains peoples were hunted nearly to extinction, and their lands were taken for farms and ranches. The Dawes Act then broke the remaining reservations into individual allotments, leaving Native peoples with far less land.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one shortfall, such as weak enforcement of employer penalties or the continued growth of the unauthorized population.",
-     "notEarned": "Naming a shortfall with no explanation, or describing a provision instead, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for explaining one change, such as the loss of the buffalo, the loss of land, confinement to reservations, or allotment under the Dawes Act.",
+     "notEarned": "Naming a change with no explanation, or describing a change that came from another period, does not earn the point."
     }
    ]
   }
  ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 2,
- "skills": [
-  "2.A",
-  "3.A"
- ],
- "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
- "source_notes": "Barron's Premium 2027 Ch. 11, Topic 9.5; 5 Steps 2024 Ch. 29/30; Princeton Review Ch. 13. Paraphrase of a public-domain primary source: President Ronald Reagan, statement on signing the Immigration Reform and Control Act of 1986, November 6, 1986.",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of a public-domain primary source: President Ronald Reagan, statement on signing the Immigration Reform and Control Act of 1986, November 6, 1986.",
-  "text": "Paraphrase of President Ronald Reagan's statement on signing the Immigration Reform and Control Act, November 6, 1986: Reagan called the law the most far-reaching reform of immigration law since 1952. He said it would grant legal status to people who had lived in the United States for years while barring employers from hiring workers without legal papers. He also warned that the law would work only if its enforcement provisions were carried out."
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.2 Westward Expansion: Economic Development"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 17",
+    "section": "Government Encouragement of Western Settlement"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "The Railroads and Developments in the West"
+   }
+  ],
+  "primary_sources": []
  },
- "stimulus_set": null,
- "themes": [
-  "MIG",
-  "PCE"
- ],
- "topics": [
-  "9.5"
- ],
- "totalPoints": 3,
- "type": "saq",
- "unit": 9
+ "source": "original; stimulus verified against its source (see source_note)"
 }

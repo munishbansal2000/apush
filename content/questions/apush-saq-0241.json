@@ -1,88 +1,96 @@
 {
- "id": "apush-saq-0241",
- "type": "saq",
- "unit": 8,
- "topics": [
-  "8.3"
- ],
- "lesson": "apush-u8-l1",
- "status": "final",
- "pool": "practice",
  "difficulty": 3,
- "skills": [
-  "2.A",
-  "1.B"
- ],
- "themes": [
-  "PCE",
-  "NAT"
- ],
- "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.3 The Red Scare"
+    "chapter": "Chapter 11",
+    "section": "Topic 9.1 Contextualizing Period 9"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 25",
-    "section": "The Second Red Scare"
+    "chapter": "Chapter 28",
+    "section": "Decline and Rebirth (1968–1988)"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 29",
+    "section": "Prosperity and a New World Order (1988–2000)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 13",
+    "section": "Chapter 13 Summary"
    }
   ],
-  "primary_sources": [
-   "Harry S. Truman, veto message on the McCarran Internal Security Act, September 22, 1950"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus paraphrased from President Truman's veto message on the McCarran Internal Security Act, September 22, 1950",
- "saq_slot": 2,
- "totalPoints": 3,
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of President Harry S. Truman's veto message on the McCarran Internal Security Act, September 22, 1950. Paraphrased, not quoted, because the source is after 1929.",
-  "text": "President Harry S. Truman, vetoing the McCarran Internal Security Act in 1950, warned that the bill would move the government into controlling what Americans thought and said. He said the act threatened basic freedoms and took a long step toward the kind of government the United States opposed abroad. Congress passed the act over his veto."
- },
- "stimulus_set": null,
+ "id": "apush-saq-0241",
+ "lesson": "apush-u9-l1",
  "parts": [
   {
+   "modelAnswer": "The passage describes a conservative turn after 1980, as Ronald Reagan's election brought tax cuts and deregulation and a smaller federal role in the economy. The movement behind him kept shaping American politics for decades.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify Truman's main objection to the McCarran Internal Security Act.",
-   "modelAnswer": "Truman objected that the act would let the government control what Americans thought and said. He warned that it threatened basic freedoms and moved the country toward the kind of government it opposed abroad.",
+   "prompt": "Identify one change described in the passage that reshaped American politics after 1980.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying Truman's objection, such as government control of thought and speech or the threat to basic freedoms.",
-     "notEarned": "Stating that Truman vetoed the act without giving his reason does not earn the point."
+     "criterion": "Earns the point for identifying one change from the passage, such as the conservative turn, tax cuts, deregulation, or a smaller federal role in the economy.",
+     "notEarned": "Naming a development that is not in the passage, or a vague answer with no change identified, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "With the Soviet Union gone, the United States stood alone as the world's only superpower. It used that position to lead coalitions abroad, as in the Gulf War of 1991, when it expelled Iraq from Kuwait.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain why Congress passed the act over Truman's veto.",
-   "modelAnswer": "Congress passed the act because fear of communism was high after the Soviet atomic test and the Hiss case, and lawmakers wanted to show they were tough on the threat. Voting against the act would have exposed a member to charges of being soft on communism.",
+   "prompt": "Explain one way the end of the Cold War changed the United States' role in the world.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining why Congress overrode the veto, such as public fear of communism or the political cost of looking soft on communism.",
-     "notEarned": "Restating that Congress overrode the veto without explaining why does not earn the point."
+     "criterion": "Earns the point for explaining one change, such as the United States becoming the sole superpower or leading coalitions like the Gulf War.",
+     "notEarned": "Restating that the Cold War ended, with no change to the American role explained, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The United States stayed deeply engaged in the world throughout the period, from the Cold War through the Gulf War and the wars after September 11. Its debates over the size and purpose of the federal government also never ended, running from Reagan's presidency through the present.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one later development that showed Truman's concern about civil liberties was shared by others.",
-   "modelAnswer": "The Senate censured Joseph McCarthy in December 1954 after his attacks on the Army, showing that lawmakers had come to see his methods as a threat to fair treatment. The Supreme Court also overturned Smith Act convictions in Yates v. United States in 1957, limiting the government's power to punish communists for their beliefs.",
+   "prompt": "Explain one continuity in American life across the period 1980 to the present.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one later development, such as the Senate censure of McCarthy in 1954 or the Yates decision of 1957, with the link to civil liberties stated.",
-     "notEarned": "Naming a later event without explaining how it shared Truman's concern does not earn the point."
+     "criterion": "Earns the point for explaining one continuity, such as continued American engagement abroad or the unending debate over the federal government's size and purpose.",
+     "notEarned": "Naming a change instead of a continuity, or giving a continuity with no explanation, does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "continuity-change",
+ "saq_slot": 1,
+ "skills": [
+  "1.B",
+  "5.A"
+ ],
+ "source": "original; stimulus is an original secondary passage written for this question",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "America since 1980: conservatism, the Cold War's end, and globalization",
+  "text": "Between 1980 and the present, the United States passed through three great changes. First came a conservative turn: Ronald Reagan's election in 1980 brought tax cuts, deregulation, and a smaller role for the federal government in the economy, and the movement behind him kept shaping politics for decades.\n\nSecond came the end of the Cold War: the Berlin Wall fell in 1989, and the Soviet Union dissolved in 1991, leaving the United States the world's only superpower. Third came globalization: trade agreements like NAFTA tied the American economy to the world, while new technology and the attacks of September 11, 2001, remade American life at home and abroad."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "PCE",
+  "WOR"
+ ],
+ "topics": [
+  "9.1"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 9
 }

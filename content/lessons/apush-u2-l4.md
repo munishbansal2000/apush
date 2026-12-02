@@ -88,13 +88,13 @@ questions:
   - apush-mcq-0308
   - apush-mcq-0309
   - apush-mcq-0310
-  - apush-saq-0054
-  - apush-saq-0055
-  - apush-saq-0056
-  - apush-saq-0057
-  - apush-saq-0058
-  - apush-leq-0018
-  - apush-leq-0019
+  - apush-saq-0049
+  - apush-saq-0050
+  - apush-saq-0276
+  - apush-saq-0051
+  - apush-saq-0052
+  - apush-leq-0016
+  - apush-leq-0017
 status: final
 ---
 
@@ -114,7 +114,7 @@ In 1619, about twenty Africans arrived in Virginia. Their status was not yet fix
 
 The first case was John Punch's, in 1640. Punch ran away with two white servants; when all three were caught, the white men received four more years of service — and Punch, the Black man, was sentenced to serve for the rest of his natural life. The court drew a line by race, and the line held.
 
-The second case is often dated wrong. Barron's dates the John Casor case to 1640, but that confuses Casor with Punch. Casor's case was decided on March 8, 1655: Anthony Johnson, a free Black planter, sued to keep Casor as his servant for life, and the court ruled for Johnson. A Black man could own, and a Black man could be owned — the law was fixing status one ruling at a time.
+The second case is often dated wrong. The John Casor case is sometimes dated to 1640, but that confuses Casor with Punch. Casor's case was decided on March 8, 1655: Anthony Johnson, a free Black planter, sued to keep Casor as his servant for life, and the court ruled for Johnson. A Black man could own, and a Black man could be owned — the law was fixing status one ruling at a time.
 
 Read the two cases together and the pattern shows. In 1640, running away cost a Black man his freedom for life. In 1655, a court said a Black servant could be held for life. No law yet said all Black people were slaves for life — but the courts were building that law, ruling by ruling, before the assembly ever wrote it down.
 
@@ -131,7 +131,7 @@ Both laws came before Bacon's Rebellion of 1676. That order matters: the colony 
 Look at the painting. It shows enslaved laborers curing tobacco under open sheds in 1670, a planter's house behind them. Its place is unknown, and the palm trees suggest the Caribbean, so it cannot prove what Virginia's sheds looked like. What it can show is the work itself: hand labor, leaf by leaf, under the sheds.
 
 ![Enslaved laborers curing tobacco, painted 1670](u2/tobacco-sheds-1670.jpg)
-Figure 1: Enslaved laborers curing tobacco, painted 1670. The place is unknown, and the palm trees suggest the Caribbean, not Virginia. Public domain.
+Figure 1: Enslaved laborers curing tobacco, painted 1670. The place is unknown, and the palm trees suggest the Caribbean, not Virginia.
 
 ## Bacon's Rebellion
 
@@ -172,13 +172,13 @@ The same faith could argue the other way. George Whitefield, the great revival p
 Look at the engraving of John Rolfe hoeing tobacco, published in 1874. It imagines the 1610s, but it was drawn more than two centuries later, and no one in 1874 had seen Rolfe farm. Like Pyle's Jamestown and Darley's King Philip's War, it is evidence of how later Americans pictured the past — not of the past itself.
 
 ![John Rolfe hoeing tobacco, engraving published 1874](u2/pr25e-ch06-q03.jpg)
-Figure 2: John Rolfe hoeing tobacco, engraving published 1874. A nineteenth-century imagining of the 1610s, not a record of them. Public domain.
+Figure 2: John Rolfe hoeing tobacco, engraving published 1874. A nineteenth-century imagining of the 1610s, not a record of them.
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0054 (Topic 2.6)
+### Worked item 1 — apush-saq-0049 (Topic 2.6)
 
-The stimulus is a short secondary passage: after Bacon's Rebellion in 1676, Virginia's planters turned increasingly to enslaved Africans as their primary labor force. The rebellion had united poor Virginians across race, and planters wanted a workforce that could never unite that way again. At the same time, the supply of English servants was shrinking, and the price of enslaved Africans fell after the Dutch monopoly on the slave trade ended in 1682.
+Read this passage: After Bacon's Rebellion in 1676, Virginia's planters turned increasingly to enslaved Africans as their primary labor force. The rebellion had united poor Virginians across race, and planters wanted a workforce that could never unite that way again. At the same time, the supply of English servants was shrinking, and the price of enslaved Africans fell after the Dutch monopoly on the slave trade ended in 1682.
 
 a. Identify one reason Virginia planters shifted from indentured servants to enslaved Africans after 1676.
 
@@ -194,7 +194,7 @@ Model answer: Virginia's laws made slavery hereditary and permanent: the 1662 la
 
 How to think about it: part a asks for one reason, so name the fear, the shrinking supply, or the falling price. Part b asks how the rebellion contributed, so name the united poor and the planters' answer. Part c asks for a legal change, so name the 1662 rule or the 1705 code.
 
-### Worked item 2 — apush-saq-0056 (Topic 2.6)
+### Worked item 2 — apush-saq-0276 (Topic 2.6)
 
 The stimulus is the painting you have already seen as Figure 1: a 1670 painting showing enslaved African laborers working in tobacco sheds. Workers handle tobacco leaves under open-sided sheds, a planter's house stands in the center background, and a cook fire burns in the foreground. The painting's place and artist are unknown.
 
@@ -212,7 +212,7 @@ Model answer: The painting's place and artist are unknown, and the palm trees su
 
 How to think about it: part a asks what the painting shows, so describe the work you can see. Part b asks what it illustrates, so name who does the work. Part c asks for a limit, so name the unknown place and the palm trees.
 
-### Worked item 3 — apush-saq-0058 (Topic 2.6)
+### Worked item 3 — apush-saq-0052 (Topic 2.6)
 
 The stimulus is the Virginia slave code's own words, from 1705:
 

@@ -1,93 +1,90 @@
 {
  "id": "apush-saq-0247",
  "type": "saq",
- "unit": 8,
- "topics": [
-  "8.6"
- ],
- "lesson": "apush-u8-l2",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 9,
+ "topics": [
+  "9.2"
+ ],
  "skills": [
   "1.B",
-  "3.B"
+  "5.A"
  ],
  "themes": [
-  "PCE",
-  "WOR"
+  "PCE"
  ],
  "reasoning": "causation",
+ "difficulty": 3,
+ "status": "final",
+ "lesson": "apush-u9-l1",
+ "source": "original; stimulus paraphrased from the grounding books or drawn from the shared image pool",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)"
+    "chapter": "Chapter 11",
+    "section": "A. The Ascendancy of the New Right"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 26",
-    "section": "Prosperity and Anxiety: The 1950s"
+    "chapter": "Chapter 29",
+    "section": "Prosperity and a New World Order (1988-2000)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+    "chapter": "Chapter 13",
+    "section": "Reagan, H. W., Clinton, and W. (1980-2001)"
    }
   ],
-  "primary_sources": [
-   "President Harry S. Truman, address to the NAACP, Lincoln Memorial, June 29, 1947 (paraphrased)"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus paraphrased from President Truman's address to the NAACP, June 29, 1947",
- "saq_slot": 2,
- "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of President Harry S. Truman's address to the National Association for the Advancement of Colored People at the Lincoln Memorial, June 29, 1947.",
-  "text": "Paraphrase of President Harry S. Truman's address to the NAACP at the Lincoln Memorial, June 29, 1947. Truman said that the United States could not claim to lead the free world while denying rights to its own citizens at home. He said the federal government had a duty to protect the civil rights of all Americans, and that the nation must act to secure those rights rather than wait."
+  "source_note": "After George H. W. Bush, Republican National Convention acceptance speech, August 1988.",
+  "text": "Bush promised the convention and the country that, as president, he would not raise taxes. He presented the pledge as proof that he would hold the line on government spending and protect taxpayers."
  },
  "stimulus_set": null,
+ "saq_slot": 2,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one claim Truman makes in the passage about the United States and civil rights.",
-   "modelAnswer": "Truman claims that the United States cannot lead the free world while denying rights to its own citizens. He says the federal government has a duty to protect the civil rights of all Americans.",
+   "prompt": "Identify the pledge Bush made in the passage.",
+   "modelAnswer": "Bush pledged that, as president, he would not raise taxes. He offered the promise as proof that he would hold the line on government spending and protect taxpayers from a bigger federal government.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one claim from the passage, such as the United States cannot lead the free world while denying rights at home, or the federal government has a duty to protect civil rights.",
-     "notEarned": "Naming a claim Truman does not make in the passage, such as a promise to end the Cold War, does not earn the point."
+     "criterion": "Earns the point for identifying the pledge not to raise taxes.",
+     "notEarned": "Describing Bush's campaign in general terms without naming the pledge does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason Truman spoke out on civil rights in 1947.",
-   "modelAnswer": "Truman spoke out because the Cold War made American racism a weakness abroad, since the Soviet Union pointed to segregation as proof that American democracy was false. Speaking for civil rights let Truman answer that charge and defend American leadership.",
+   "prompt": "Explain one reason Bush broke the pledge in 1990.",
+   "modelAnswer": "The federal deficit was ballooning, and a bipartisan budget agreement paired spending cuts with new revenue to bring it down. Bush signed the deal, choosing deficit reduction over keeping his campaign promise.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason, such as Cold War pressure and the need for credibility abroad, the findings of his Committee on Civil Rights, or pressure from Black voters and civil rights groups.",
-     "notEarned": "Restating Truman's claim without explaining why he spoke out in 1947 does not earn the point."
+     "criterion": "Earns the point for explaining a reason, such as the growing federal deficit or the bipartisan 1990 budget agreement.",
+     "notEarned": "Naming a reason with no explanation does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one action Truman took to carry out the view expressed in the passage.",
-   "modelAnswer": "Truman issued Executive Order 9981 on July 26, 1948, ordering equality of treatment and opportunity in the armed forces. He acted by executive order after Congress refused to pass the civil rights laws his committee had recommended.",
+   "prompt": "Explain one political consequence of breaking the pledge.",
+   "modelAnswer": "Breaking the pledge convinced many conservatives that Bush could not be trusted to hold the line on taxes and spending. It split his own coalition and became a central charge against him in his 1992 defeat.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one action, such as Executive Order 9981 desegregating the armed forces, Executive Order 9980 on fair employment in the federal workforce, or his February 1948 civil rights message to Congress.",
-     "notEarned": "Naming an action by another president, or naming Truman's speech itself as the action, does not earn the point."
+     "criterion": "Earns the point for explaining a consequence, such as losing conservative trust, splitting the Republican coalition, or contributing to his 1992 defeat.",
+     "notEarned": "Naming a consequence with no explanation does not earn the point."
     }
    ]
   }
- ]
+ ],
+ "totalPoints": 3
 }

@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Data: United States decennial censuses, 1840–1870.",
+  "source_note": "Total population and enslaved people, 1840–1870. Data: United States decennial censuses.",
   "text": "| Census | Total population | Enslaved people |\n|---|---|---|\n| 1840 | 17.1 million | 2.5 million |\n| 1850 | 23.2 million | 3.2 million |\n| 1860 | 31.4 million | 4.0 million |\n| 1870 | 38.6 million | — (slavery abolished in 1865) |\n\nSource: United States decennial censuses, 1840–1870."
  },
  "stimulus_set": "census-population-1840-1870",
@@ -50,7 +50,7 @@
   {
    "key": "A",
    "text": "The enslaved population fell sharply between 1840 and 1860 as slavery died out on its own across the whole South.",
-   "misconception": "The enslaved population rose from 2.5 million to 4.0 million; it grew, it did not fall."
+   "misconception": "Reverses a rising enslaved column into a sharp fall."
   },
   {
    "key": "B",
@@ -59,17 +59,17 @@
   {
    "key": "C",
    "text": "The total population of the United States shrank during the Civil War decade, from 1860 to 1870, instead of growing.",
-   "misconception": "The total rose from 31.4 million in 1860 to 38.6 million in 1870, so it kept growing."
+   "misconception": "Reverses wartime population growth into shrinkage."
   },
   {
    "key": "D",
    "text": "Slavery had already been abolished before the census of 1860 was taken, so no one was counted as enslaved at all.",
-   "misconception": "The table still counts 4.0 million enslaved people in 1860; abolition came in 1865."
+   "misconception": "Backdates abolition past a census still counting millions enslaved."
   }
  ],
  "rationales": {
   "A": "The enslaved column rises in every row from 1840 to 1860, so it did not fall.",
-  "B": "Read the two columns together. The enslaved population rose from 2.5 million to 4.0 million, and the total population rose from 17.1 million to 31.4 million, a bigger jump. Background: the books note that cotton made enslaved labor more valuable even as the enslaved population kept growing.",
+  "B": "Read the two columns together. The enslaved population rose from 2.5 million to 4.0 million, and the total population rose from 17.1 million to 31.4 million, a bigger jump. Cotton made enslaved labor more valuable even as the enslaved population kept growing.",
   "C": "The 1870 total of 38.6 million is larger than the 1860 total, so the population grew through the war decade.",
   "D": "The 1860 row still lists 4.0 million enslaved people, and the table marks abolition in 1865.",
   "general": "1. Read the enslaved column first. It rises from 2.5 million in 1840 to 4.0 million in 1860.\n2. Read the total column next. It rises from 17.1 million to 31.4 million over the same years, a bigger jump.\n3. Compare the two. The enslaved population grew, and the whole nation grew even faster.\n4. Check the last row. In 1870 the total is 38.6 million and the enslaved column is empty, because slavery was abolished in 1865.\nRemember: in a table with two columns, read each one on its own before you compare them."

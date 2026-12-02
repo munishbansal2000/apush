@@ -1,11 +1,11 @@
 {
  "id": "apush-dbq-0033",
  "type": "dbq",
- "unit": 4,
+ "unit": 5,
  "topics": [
-  "4.12"
+  "5.3"
  ],
- "lesson": "apush-u4-l5",
+ "lesson": "apush-u5-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,158 +14,157 @@
   "6.B"
  ],
  "themes": [
-  "SOC",
-  "ARC"
+  "PCE",
+  "NAT"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.12 African Americans in the Early Republic, A. Slave Rebellions"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.12 African Americans in the Early Republic, B. The Cultures of African-American Communities"
+    "chapter": "Chapter 7",
+    "section": "Topic 5.3 The Mexican-American War"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "An Age of Reform"
+    "chapter": "Chapter 14",
+    "section": "Union Expanded and Challenged (1835–1860)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "The Abolition Movement"
+    "chapter": "Chapter 9",
+    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
   "primary_sources": [
-   "David Walker, Appeal to the Coloured Citizens of the World, 1829",
-   "Nat Turner, The Confessions of Nat Turner, 1831",
-   "Freedom's Journal, “To Our Patrons,” March 16, 1827",
-   "Henry Highland Garnet, “An Address to the Slaves of the United States,” 1843",
-   "Frederick Douglass, Narrative of the Life of Frederick Douglass, 1845",
-   "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave, 1845"
+   "James K. Polk, Special Message to Congress, May 11, 1846",
+   "Wilmot Proviso, August 8, 1846",
+   "David Wilmot, speech, February 8, 1847",
+   "John C. Calhoun, Senate resolutions, February 19, 1847",
+   "Free-Soil Party platform, August 9, 1848",
+   "Constitution of the State of California, Article I, Section 18, 1849",
+   "Reynolds's Political Map of the United States, 1856"
   ]
  },
- "stimulus": {
-  "kind": "mixed",
-  "source_note": "Seven documents, 1800-1845. See documents."
- },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which African Americans shaped the struggle against slavery in the United States in the period 1800–1848.",
+ "source": "original; documents are public-domain primary sources (see each document's sourcing note)",
+ "prompt": "Evaluate the extent to which the Mexican-American War changed the debate over slavery in the United States in the period 1846–1856.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1800",
-   "title": "Gabriel’s rising",
-   "source": "Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.12 A. Slave Rebellions: Gabriel’s Rebellion.",
-   "sourcing": "A course-book account of a planned rising by an enslaved Richmond blacksmith, written long after the event.",
-   "text": "In 1800, Gabriel, an enslaved blacksmith in Richmond, Virginia, planned a rising with as many as a thousand men, hoping to win freedom and a republican government. A heavy rainstorm delayed the march, two enslaved men warned their owners, and the militia stopped the rising before it began. Gabriel and 25 others were hanged."
+   "date": "May 11, 1846",
+   "title": "Polk asks Congress for war",
+   "source": "James K. Polk, Special Message to Congress, May 11, 1846.",
+   "sourcing": "Polk, the Democratic president, asking Congress to declare war on Mexico two days before it did so.",
+   "text": "Mexico has passed the boundary of the United States, has invaded our territory and shed American blood upon the American soil. She has proclaimed that hostilities have commenced, and that the two nations are now at war. As war exists, and, notwithstanding all our efforts to avoid it, exists by the act of Mexico herself, we are called upon by every consideration of duty and patriotism to vindicate with decision the honor, the rights, and the interests of our country."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1816",
-   "title": "A church of their own",
-   "source": "Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.12 B. The Cultures of African-American Communities: the African Methodist Episcopal Church.",
-   "sourcing": "A course-book account of free Black Philadelphians founding their own denomination.",
-   "text": "In 1816, Richard Allen and other Black Methodist ministers in Philadelphia formed the African Methodist Episcopal Church, the first independent Black denomination in the United States. Allen, who had bought his own freedom from slavery, became its first bishop. Black Methodists had left white-led churches after Black worshippers were pulled from their knees at prayer."
+   "date": "August 8, 1846",
+   "title": "The Wilmot Proviso",
+   "source": "Wilmot Proviso, amendment offered by David Wilmot (D-PA) to an appropriations bill, August 8, 1846.",
+   "sourcing": "Wilmot, a Democratic congressman from Pennsylvania, offering his amendment during the war itself.",
+   "text": "Provided, That, as an express and fundamental condition to the acquisition of any territory from the Republic of Mexico by the United States, by virtue of any treaty which may be negotiated between them, and to the use by the Executive of the moneys herein appropriated, neither slavery nor involuntary servitude shall ever exist in any part of said territory, except for crime, whereof the party shall first be duly convicted."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1827",
-   "title": "Pleading their own cause",
-   "source": "Freedom's Journal, first issue, March 16, 1827. Public domain.",
-   "sourcing": "The first issue of the first Black-owned newspaper, written by its own editors to their readers.",
-   "text": "\"We wish to plead our own cause. Too long have others spoken for us. Too long has the publick been deceived by misrepresentations, in things which concern us dearly.\""
+   "date": "February 8, 1847",
+   "title": "Wilmot defends his Proviso",
+   "source": "David Wilmot, speech in the House of Representatives, February 8, 1847 (Congressional Globe, 29th Congress, 2nd session, Appendix, p. 315).",
+   "sourcing": "Wilmot, defending his Proviso on the House floor six months after offering it, speaking to Northerners and Southerners alike.",
+   "text": "But, sir, the issue now presented is not whether slavery shall exist unmolested where it now is, but whether it shall be carried to new and distant regions, now free, where the footprint of a slave cannot be found. This, sir, is the issue. Upon it I take my stand, and from it I cannot be frightened or driven by idle charges of abolitionism. I ask not that slavery be abolished, I demand that this government preserve the integrity of free territory against the aggressions of slavery — against its wrongful usurpations. . . . Now, sir, we are told that California is ours, that New Mexico is ours — won by the valor of our arms. They are free. Shall they remain free? Shall these fair provinces be the inheritance and homes of the white labor of freemen or the black labor of slaves? This, sir, is the issue."
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1829",
-   "title": "Walker’s Appeal",
-   "source": "David Walker, Appeal to the Coloured Citizens of the World (Boston, September 28, 1829). Public domain.",
-   "sourcing": "A free Black Bostonian writing to his fellow Black Americans, urging them to stay and resist.",
-   "text": "\"Let no man of us budge one step, and let slave-holders come to beat us from our country. America is more our country, than it is the whites—we have enriched it with our blood and tears.\""
+   "date": "February 19, 1847",
+   "title": "Calhoun's resolutions on the territories",
+   "source": "John C. Calhoun, resolutions offered in the Senate, February 19, 1847.",
+   "sourcing": "Calhoun, the South Carolina senator and defender of slavery, answering the Wilmot Proviso with a constitutional claim about the territories.",
+   "text": "Resolved, That the territories of the United States belong to the several States composing this Union, and are held by them as their joint and common property. Resolved, That Congress, as the joint agent and representative of the States of this Union, has no right to make any law, or do any act whatever, that shall directly, or by its effects, make any discrimination between the States of this Union, by which any of them shall be deprived of its full and equal right in any territory of the United States, acquired or to be acquired."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1831",
-   "title": "Turner’s vision",
-   "source": "Nat Turner, speaking to Thomas R. Gray, The Confessions of Nat Turner (Baltimore, 1831). Public domain.",
-   "sourcing": "Turner’s words as recorded by the white lawyer who questioned him in jail; Gray shaped the published text.",
-   "text": "\"And about this time I had a vision—and I saw white spirits and black spirits engaged in battle, and the sun was darkened—the thunder rolled in the heavens, and blood flowed in streams—and I heard a voice saying, “Such is your luck, such you are called to see, and let it come rough or smooth, you must surely bear it.”\""
+   "date": "August 9, 1848",
+   "title": "The Free-Soil platform at Buffalo",
+   "source": "Free-Soil Party platform, adopted at Buffalo, New York, August 9, 1848.",
+   "sourcing": "The platform of the new Free-Soil Party, written by former Democrats, Liberty men, and Conscience Whigs who had bolted their parties over slavery's expansion.",
+   "text": "Resolved, That we inscribe on our banner, “Free Soil, Free Speech, Free Labor, and Free Men,” and under it we will fight on, and fight ever, until a triumphant victory shall reward our exertions. Resolved, That in the judgment of this Convention, Congress has no more power to make a Slave than to make a King; no more power to institute or establish Slavery than to institute or establish a Monarchy."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1843",
-   "title": "Garnet’s call",
-   "source": "Henry Highland Garnet, “An Address to the Slaves of the United States,” National Negro Convention, Buffalo, New York, August 1843. Public domain.",
-   "sourcing": "A Black minister addressing enslaved people through a convention that refused to endorse his call.",
-   "text": "\"Brethren, arise, arise! Strike for your lives and liberties. Now is the day and the hour. . . . Rather die freemen than live to be slaves. Remember that you are FOUR MILLIONS!\""
+   "date": "1849",
+   "title": "California's constitution bans slavery",
+   "source": "Constitution of the State of California, Article I, Section 18, adopted 1849.",
+   "sourcing": "The constitution written by California's own convention at Monterey in 1849, as the territory rushed toward statehood.",
+   "text": "Neither slavery, nor involuntary servitude, unless for the punishment of crimes, shall ever be tolerated in this State."
   },
   {
    "n": 7,
-   "kind": "text",
-   "date": "1845",
-   "title": "A slave made a man",
-   "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845), Chapter X. Public domain.",
-   "sourcing": "Douglass tells how he fought back against the slave-breaker Edward Covey.",
-   "text": "In 1845, Frederick Douglass published his Narrative, telling how he fought the slave-breaker Edward Covey in August 1833: \"You have seen how a man was made a slave; you shall see how a slave was made a man.\""
+   "kind": "image",
+   "date": "1856",
+   "title": "Reynolds's Political Map of the United States",
+   "source": "Reynolds's Political Map of the United States, published by Wm. C. Reynolds, New York, 1856.",
+   "sourcing": "A Republican campaign map for the 1856 election, with portraits of Frémont and Dayton at the top, designed to show the comparative area of the free and slave states.",
+   "figure": "u5/pr25e-ch09-q02.jpg"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which African Americans shaped the struggle against slavery, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of Black shaping does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the development in question occurred, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1846 and 1856 the Mexican-American War changed the debate over slavery to a great extent by shifting the central question from slavery where it existed to slavery in newly acquired western lands. That shift broke the old compromises and created new parties and constitutional claims, although Northern and Southern disagreement over slavery itself long predated the war."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the growth of slavery with the cotton market, the Second Great Awakening, or the rise of white abolitionism.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the annexation of Texas, Manifest Destiny, or the sectional balance before the war.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Texas annexation in 1845 and the Oregon settlement with Britain in 1846 had already raised the question of whether new states would be free or slave, while the Senate stood nearly balanced between sections. Polk's war promised still more territory in California and the Southwest, so every battle report forced Congress to decide in advance what kind of labor the conquered land would hold."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 2, David Wilmot's proviso barring slavery from any territory acquired from Mexico, supports the claim that war created a new slavery question because the ban was attached to war funding during the fighting itself. Document 3, Wilmot insisting the issue was whether slavery would be 'carried to new and distant regions, now free,' defines that new question directly. Document 4, John C. Calhoun's resolutions claiming territories as the states' joint property Congress could not discriminate in, supplies the Southern constitutional answer."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "The full sequence shows one war producing incompatible settlements. Document 1, Polk claiming Mexico 'shed American blood upon the American soil,' launches the conquest, Document 2 tries to keep its fruits free, and Document 3 frames California and New Mexico as homes for white free labor or slave labor. Document 4 denies Congress power to exclude slavery, Document 5, the Free-Soil platform vowing 'Free Soil, Free Speech, Free Labor, and Free Men,' builds a party on exclusion, and Document 6 shows California banning slavery in its own constitution."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the 1830 National Negro Convention, Maria Stewart’s lectures, or the domestic slave trade.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Compromise of 1850, the Kansas-Nebraska Act of 1854, or the Dred Scott decision of 1857.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Compromise of 1850 admitted California as a free state while organizing Utah and New Mexico without a congressional ban on slavery, leaving the question to local decision under popular sovereignty. That bargain supports the transformation argument because Congress could no longer settle new lands by a simple line; it had to trade a free California against a stronger Fugitive Slave Act, postponing rather than resolving the war's question."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document’s author without explaining how it shapes the argument does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Because David Wilmot spoke in Document 3 as a Pennsylvania Democrat defending his own amendment before a divided House, his insistence that he asked not to abolish slavery where it stood proves the debate had narrowed to expansion, making his free-labor appeal useful for Northern motives beyond abolitionism. Because Document 7 is a Republican campaign map designed to show the comparative area of free and slave states, it proves parties turned territorial arithmetic into electoral persuasion, not neutral geography."
   },
   {
    "points": 1,
-   "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where Black action changed the struggle and where slavery’s power limited it, or who acted and who was left out.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why the change was limited, or showing how the same development pulled in opposite directions.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The war changed the question more than it changed the sides, because Calhoun's joint-property theory in Document 4 and Wilmot's free-territory stand in Document 3 both claimed the Constitution for opposite outcomes. California settled its own status in Document 6 while Congress deadlocked, so the new lands gave an old sectional disagreement a map, a deadline, and eventually a new party system without reconciling the underlying conflict."
   }
  ],
- "modelOutline": "Thesis: African Americans shaped the struggle against slavery to a great extent between 1800 and 1848, leading it from inside slavery and from free Black communities, yet they did not end slavery, and their struggle met violent answers at every turn.\nContext: The cotton market drove the dramatic growth of slavery, while the Second Great Awakening and white abolitionism gave the struggle new language.\nEvidence for shaping: Gabriel and Turner rose against slavery; Allen built a church of his own; Russwurm and Cornish founded a Black press; Walker called Black Americans to resist at home; Garnet called the enslaved to rise; Douglass fought the slave-breaker Covey and told his own story in print.\nEvidence for limits: Gabriel’s rising was stopped and Turner’s put down, both ending in hangings; Southern states tightened their laws; Garnet’s own convention refused his call.\nComplexity: Black Americans shaped the struggle by acting as well as by arguing, and the harshest answers to their actions prove how much those actions were feared.",
+ "modelOutline": "Thesis: The Mexican-American War transformed the slavery debate from a question about slavery where it already existed into a question about slavery in new lands, and that shift broke the old party system — though the argument itself, North against South, was older than the war.\nContext: By 1846 Texas was annexed, Oregon was settled with Britain, and Polk's war with Mexico was about to add California and the Southwest.\nEvidence: Documents 1-3 show the war producing the slavery question — Polk's war message, Wilmot's ban, and Wilmot's defense of it. Documents 4-6 show the answers splitting apart — Calhoun's claim that Congress could not ban slavery in common territory, the Free-Soil Party's new banner, and California banning slavery in its own constitution. Document 7 shows the result on a map: a Republican campaign poster weighing free against slave land.\nBeyond the documents: The Compromise of 1850 admitted California free and left the rest of the Cession to popular sovereignty, and the Kansas-Nebraska Act of 1854 repealed the Missouri Compromise line outright.\nSourcing: Document 3, Pennsylvania Democrat David Wilmot defending his Proviso in the House (February 1847), insisted he sought not abolition where slavery stood but new lands free for white labor, proving the debate narrowed to expansion, with Northern motives beyond abolitionism. Document 7, Reynolds's 1856 Republican campaign map with Frémont-Dayton portraits, designed to show comparative free and slave area, proves parties turned territorial arithmetic into electoral persuasion, not neutral geography. Together they show the war giving an older argument new lands, a new party, and a map.\nComplexity: The war changed the question more than the sides — the sections had disagreed before, but the new lands gave the disagreement a map, a party, and a deadline.",
  "totalPoints": 7
 }

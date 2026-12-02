@@ -1,88 +1,92 @@
 {
-  "id": "apush-leq-0075",
-  "type": "leq",
-  "unit": 7,
-  "topics": [
-    "7.12"
-  ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "SOC",
-    "WXT"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.12 World War II: Mobilization"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": []
+ "id": "apush-leq-0075",
+ "type": "leq",
+ "unit": 8,
+ "topics": [
+  "8.7"
+ ],
+ "lesson": "apush-u8-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "WOR",
+  "PCE"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.7 America as a World Power"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.2 The Cold War from 1945 to 1980"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 25",
+    "section": "Cold War (1945-1960)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+   }
+  ]
+ },
+ "source": "original; prompt written for this question",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "No stimulus; LEQ prompt only."
+ },
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which the United States' rise as a world power changed American foreign policy from 1945 to 1961. In your response, analyze the causes of the changes you describe.",
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the United States' rise as a world power changed American foreign policy from 1945 to 1961, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point."
   },
-  "stimulus_set": null,
-  "stimulus": {
-    "kind": "none",
-    "source_note": "No stimulus; LEQ prompt only."
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the United States emerging from World War II as the world's strongest economy, or the wartime alliance with the Soviet Union breaking down into rivalry.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
   },
-  "source": "original; prompt written for this question",
-  "prompt": "Evaluate the extent to which mobilization for World War II changed the role of women in American society from 1941 to 1945.",
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which mobilization for World War II changed the role of women in American society from 1941 to 1945, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the suffrage movement and the 19th Amendment, the Depression's push of women out of jobs for male breadwinners, or the Progressive era's reform campaigns.",
-      "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of women's wartime roles, such as the Women's Army Corps and WAVES, Rosie the Riveter and the six million new women workers, or the rise in employed women from about 12 million to more than 19 million.",
-      "notEarned": "General statements about women working, with no specific example, do not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of limits or reversals, such as lower pay than men for the same work, most mothers of young children staying home, or the post-1945 push of women out of factory jobs for returning veterans.",
-      "notEarned": "Repeating a first-point example, or naming a limit with no specific detail, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how women's roles changed and what stayed the same, linking the wartime work to the change rather than listing jobs.",
-      "notEarned": "Listing examples with no explanation of what changed and what continued does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the change by group or time, showing that Black women moved from domestic service to factory work while most married women stayed home, or weighing how far the wartime change lasted.",
-      "notEarned": "A second example with no qualification or weighing does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: Mobilization for World War II changed women's roles to a considerable extent, proving women could do industrial and military work and drawing millions into the paid workforce, but the change was bounded: the war ended with women pushed back toward the home, and pay and opportunity stayed unequal.\nContext: Women won the vote with the 19th Amendment in 1920 after decades of organizing, yet custom still held that a woman's place was the home, and the Depression pushed women out of jobs so men could be breadwinners.\nEvidence for change in World War II: about six million women entered the workforce, the number of employed women rose from about 12 million to more than 19 million, and more than 300,000 served in uniform in the WAC, the WAVES, and as nurses.\nEvidence for limits: women in war plants were often paid less than men, most mothers of young children stayed home, and after the war women were urged to give up jobs to returning veterans.\nContinuity and change: the war proved women's capacity and widened what was acceptable work, yet the domestic ideal returned after the war, so the lasting change was in expectations and experience more than in permanent jobs.\nComplexity: The change differed by group: Black women moved from domestic service into better-paid factory work, a lasting gain, while married white women were the most likely to leave work after the war, so the war changed the most for those with the fewest options before.",
-  "totalPoints": 6
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of the new foreign policy, such as the Truman Doctrine, the Marshall Plan, or NATO.",
+   "notEarned": "General statements about the Cold War with no specific example do not earn the point."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of how the policy was carried out, such as the Korean War, massive retaliation, the covert operations in Iran and Guatemala, or the Suez Crisis.",
+   "notEarned": "Repeating the same first-point example, or naming an event with no specific detail, does not earn the point."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Analysis and reasoning (causation): earns the point for explaining the causes of the changes, linking Soviet expansion, the fear of communism, and American economic strength to the new policies.",
+   "notEarned": "Listing policies and events with no explanation of what caused the change does not earn the point."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by showing what changed and what stayed the same, or weighing the success of containment against its costs and limits.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point."
+  }
+ ],
+ "modelOutline": "Thesis: The rise of the United States as a world power changed American foreign policy deeply, turning a country that had often avoided lasting commitments abroad into the leader of a permanent anti-Communist system, because Soviet expansion and American economic strength together made the old policy of staying out impossible, though the habit of avoiding open war kept the new policy limited.\nContext: The United States came out of World War II as the world's strongest economy, while its wartime alliance with the Soviet Union broke down into rivalry over Eastern Europe, and Europe lay in ruins.\nEvidence of change: The Truman Doctrine of 1947 pledged aid to free peoples resisting communism. The Marshall Plan sent about 13 billion dollars to rebuild Western Europe. NATO, formed in 1949, was the first peacetime military alliance the United States joined.\nEvidence of carrying it out: The Korean War of 1950 to 1953 was fought under the United Nations to hold South Korea. Eisenhower's New Look relied on massive retaliation and brinkmanship. The CIA removed governments in Iran in 1953 and Guatemala in 1954, and the United States opposed its own allies at Suez in 1956.\nCauses: Soviet control of Eastern Europe and the Communist victory in China in 1949 made communism look like an expanding threat. American wealth made a global policy affordable, and the fear that hunger and ruin would drive Europeans to communism gave economic aid its urgency.\nComplexity: The change was real but bounded. The United States built alliances and a nuclear arsenal, yet it fought Korea as a limited war, used secret action instead of open invasion in Iran and Guatemala, and held back at Suez and in Hungary, so world power meant leadership with limits, not command of every outcome.",
+ "totalPoints": 6
 }

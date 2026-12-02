@@ -24,12 +24,12 @@
  "options": [
   {
    "key": "A",
-   "misconception": "Too much revenue would enlarge a surplus, not end it. Background: revenue fell after the boom ended.",
+   "misconception": "Blames surplus loss on revenue glut receipts actually fell.",
    "text": "The technology boom produced far too much federal revenue for the government to spend"
   },
   {
    "key": "B",
-   "misconception": "Background: Congress cut taxes in 2001 and 2003, and military spending rose with the wars in Afghanistan and Iraq.",
+   "misconception": "Hikes taxes opposite policy enacted.",
    "text": "Congress raised taxes sharply while cutting military spending"
   },
   {
@@ -38,17 +38,17 @@
   },
   {
    "key": "D",
-   "misconception": "The national debt was never repaid. Background: it stood at about 6 trillion dollars in 2002.",
+   "misconception": "Zeroes federal obligations Treasury still carried trillions.",
    "text": "The federal government repaid the entire national debt by 2002"
   }
  ],
  "pool": "practice",
  "rationales": {
-  "A": "Too much revenue would enlarge a surplus, not end it. Background: revenue fell after the boom ended.",
-  "B": "Background: Congress cut taxes in 2001 and 2003, and military spending rose with the wars in Afghanistan and Iraq.",
+  "A": "Too much revenue would enlarge a surplus, not end it. Revenue fell after the boom ended.",
+  "B": "Congress cut taxes in 2001 and 2003, and military spending rose with the wars in Afghanistan and Iraq.",
   "C": "The table shows a 236 billion dollar surplus in 2000 turning into a 158 billion dollar deficit by 2002, as revenue fell and war spending rose.",
-  "D": "Background: the national debt stood at about 6 trillion dollars in 2002. It was never repaid.",
-  "general": "1. Compare the two ends of the table: a 236 billion dollar surplus in 2000, a 158 billion dollar deficit in 2002.\n2. A swing that large needs changes on both sides of the ledger.\n3. Background: Congress cut taxes in 2001 and 2003, which reduced revenue, while the wars in Afghanistan and Iraq raised military spending.\n4. Background: the technology boom also ended, so the fast revenue growth of the late 1990s stopped.\nRemember: when a balance flips fast, look for a cause on each side of the balance."
+  "D": "The national debt stood at about 6 trillion dollars in 2002. It was never repaid.",
+  "general": "1. Compare the two ends of the table: a 236 billion dollar surplus in 2000, a 158 billion dollar deficit in 2002.\n2. A swing that large needs changes on both sides of the ledger.\n3. Congress cut taxes in 2001 and 2003, which reduced revenue, while the wars in Afghanistan and Iraq raised military spending.\n4. The technology boom also ended, so the fast revenue growth of the late 1990s stopped.\nRemember: when a balance flips fast, look for a cause on each side of the balance."
  },
  "reasoning": "causation",
  "skills": [
@@ -61,8 +61,8 @@
  "stem": "Which of the following most directly explains why the surpluses disappeared after 2001?",
  "stimulus": {
   "kind": "table",
-  "source_note": "Data: Office of Management and Budget, Historical Tables, Table 1.1.",
-  "text": "Data table: Federal budget surplus or deficit, selected fiscal years, from the Office of Management and Budget Historical Tables.\n\n| Fiscal year | Surplus (+) or deficit (-) |\n| 1992 | -$290 billion |\n| 1997 | -$22 billion |\n| 1998 | +$69 billion |\n| 2000 | +$236 billion |\n| 2002 | -$158 billion |"
+  "source_note": "Federal budget surplus or deficit, selected fiscal years, 1992–2002. Figures: Office of Management and Budget, Historical Tables, Table 1.1.",
+  "text": "Federal budget surplus or deficit, selected fiscal years, from the Office of Management and Budget Historical Tables.\n\n| Fiscal year | Surplus (+) or deficit (-) |\n| 1992 | -$290 billion |\n| 1997 | -$22 billion |\n| 1998 | +$69 billion |\n| 2000 | +$236 billion |\n| 2002 | -$158 billion |"
  },
  "stimulus_set": "surplus-1990s",
  "themes": [

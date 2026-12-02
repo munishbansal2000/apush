@@ -1,90 +1,90 @@
 {
-  "difficulty": 3,
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Topic 6.6 The Rise of Industrial Capitalism"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "Big Business"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
-      }
-    ]
-  },
-  "id": "apush-saq-0179",
-  "lesson": "apush-u6-l3",
-  "parts": [
+ "id": "apush-saq-0179",
+ "lesson": "apush-u6-l5",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 6,
+ "topics": [
+  "6.14"
+ ],
+ "skills": [
+  "2.A",
+  "3.A"
+ ],
+ "themes": [
+  "WXT",
+  "PCE"
+ ],
+ "reasoning": "continuity-change",
+ "difficulty": 3,
+ "source": "original; stimulus verified against its source (see source_note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.14 Subject to Debate"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "America Transformed into the Industrial Giant of the World (1870–1910)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
+   }
+  ]
+ },
+ "status": "final",
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "Between 1865 and 1898, the United States changed more in a generation than in any earlier period. Railroad track grew from about 35,000 miles to more than 190,000, steel output rose from almost nothing to about 10 million tons a year, and cities filled with millions of newcomers from Europe and from American farms. Yet much stayed the same. The same two parties fought the same close elections, the tariff remained the great dividing issue, and the federal government still left most economic life to private business. Even the new movements of the age, from labor unions to the Populists, asked an old question: who would gain from the nation’s growth?",
+  "source_note": "Industrialization and continuity, 1865–1898"
+ },
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one change in the American economy between 1865 and 1898.",
+   "modelAnswer": "Railroad mileage grew from about 35,000 miles in 1865 to more than 190,000 by 1900. Steel output rose from almost nothing to about 10 million tons a year. The passage names both as measures of a changed economy.",
+   "scoring": [
     {
-      "modelAnswer": "Businesses formed trusts, joining rival firms under one board of trustees, as Rockefeller did with Standard Oil in 1882. They also formed holding companies, which owned enough stock in other firms to control them.",
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify one way businesses combined into larger firms in the late nineteenth century.",
-      "scoring": [
-        {
-          "criterion": "Earns the point for identifying one way businesses combined, such as a trust or a holding company.",
-          "notEarned": "Naming a business form without tying it to combining firms does not earn the point.",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "modelAnswer": "A holding company bought enough stock in other companies to control them, so one firm could direct many companies without merging them into a single firm. After the Trust was dissolved in 1892, Standard Oil reorganized as Standard Oil of New Jersey in 1899 and used it to hold its oil companies together.",
-      "part": "b",
-      "points": 1,
-      "prompt": "Briefly explain how a holding company let one firm control other companies.",
-      "scoring": [
-        {
-          "criterion": "Earns the point for explaining how a holding company worked, such as owning controlling stock in other firms.",
-          "notEarned": "Naming a holding company without explaining how it controlled other firms does not earn the point.",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "modelAnswer": "Reformers and the public feared that trusts and combinations had grown too powerful, controlling whole industries and influencing government. The Sherman Act answered that fear by declaring illegal every combination in restraint of trade among the states.",
-      "part": "c",
-      "points": 1,
-      "prompt": "Briefly explain one reason the federal government passed the Sherman Antitrust Act in 1890.",
-      "scoring": [
-        {
-          "criterion": "Earns the point for explaining one reason for the Sherman Act, such as public fear of the trusts’ power or the desire to protect competition.",
-          "notEarned": "Naming the Sherman Act without explaining why it was passed does not earn the point.",
-          "points": 1
-        }
-      ]
+     "points": 1,
+     "criterion": "Earns the point for identifying one economic change named in the passage, such as railroad growth, steel growth, or city growth from newcomers.",
+     "notEarned": "Naming a political fact, such as the tariff debate, does not earn the point."
     }
-  ],
-  "pool": "practice",
-  "reasoning": "causation",
-  "saq_slot": 1,
-  "skills": [
-    "1.B",
-    "5.A"
-  ],
-  "source": "original; stimulus written for this question from the grounding books",
-  "status": "final",
-  "stimulus": {
-    "kind": "text",
-    "source_note": "Original secondary passage, written for this question from Barron’s Premium 2027 Chapter 8 (Topic 6.6), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.",
-    "text": "Original secondary passage, written for this question from the grounding books:\n\nAfter the Civil War, American businesses grew so large that the old ways of running them no longer worked. In the oil business, John D. Rockefeller joined many rival refineries under one board of trustees, forming the Standard Oil Trust in 1882. When trusts were attacked in the courts, businesses found a new form: the holding company, which owned enough stock in other companies to control them. In 1889, New Jersey became the first state to let a company incorporated there own stock in other corporations. After the Ohio courts dissolved the Standard Oil Trust in 1892, Standard Oil reorganized as a holding company, Standard Oil of New Jersey, in 1899. By the 1890s, Rockefeller’s company refined about nine-tenths of the oil used in the United States."
+   ]
   },
-  "stimulus_set": null,
-  "themes": [
-    "WXT",
-    "PCE"
-  ],
-  "topics": [
-    "6.6"
-  ],
-  "totalPoints": 3,
-  "type": "saq",
-  "unit": 6
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain how one continuity in American politics shaped the period.",
+   "modelAnswer": "The two major parties stayed evenly matched and fought close elections over the tariff. Because neither party could win a lasting majority, both avoided bold action on labor, race, and business power. The passage says the tariff remained the great dividing issue while the government left economic life to private business.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining how a political continuity, such as close two-party elections or the tariff debate, limited government action.",
+     "notEarned": "Saying only that the parties stayed the same, without explaining how that shaped the period, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Evaluate the extent to which industrialization changed American life in this period.",
+   "modelAnswer": "Industrialization changed American life greatly but not completely. It built a national market, filled cities, and created new wealth, yet the two-party system, the tariff debate, and private control of business stayed in place. Change remade the economy while politics and power changed far more slowly.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for a judgment about the extent of change that weighs both what industrialization changed and what stayed the same.",
+     "notEarned": "Describing economic growth without judging how far American life changed does not earn the point."
+    }
+   ]
+  }
+ ]
 }

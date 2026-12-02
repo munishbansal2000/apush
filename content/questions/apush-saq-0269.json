@@ -1,65 +1,71 @@
 {
  "difficulty": 3,
+ "figures": [],
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 11",
-    "section": "Topic 9.2 Reagan, Conservatism, and Partisan Divisions"
+    "section": "Changes in the Welfare System"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 11",
+    "section": "The Democratic Party From Johnson to Clinton"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 28",
-    "section": "Decline and Rebirth (1968\u20131988)"
+    "chapter": "Chapter 29",
+    "section": "Prosperity and a New World Order (1988-2000)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 13",
-    "section": "The Conservative Resurgence"
+    "section": "The Clinton Presidency (1993-2001)"
    }
   ],
   "primary_sources": [
-   "Ronald Reagan, First Inaugural Address, January 20, 1981 (paraphrased)"
+   "Clinton, statement on signing the Personal Responsibility and Work Opportunity Reconciliation Act, August 22, 1996 (paraphrased)"
   ]
  },
  "id": "apush-saq-0269",
- "lesson": "apush-u9-l1",
+ "lesson": "apush-u9-l5",
  "parts": [
   {
-   "modelAnswer": "Reagan argues that the federal government has grown too large and too intrusive in daily life. In his view, Washington is part of the nation's trouble rather than the cure for it.",
+   "modelAnswer": "The law replaced open-ended federal aid with time-limited help tied to work requirements. It also gave states block grants to run their own welfare programs.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one idea in the passage about the role of the federal government.",
+   "prompt": "Identify one change the 1996 law made to welfare.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one idea from the passage, such as the government being too large, too costly, too intrusive, or part of the problem.",
-     "notEarned": "Naming an idea that is not in the passage, or a vague answer with no idea identified, does not earn the point.",
+     "criterion": "Earns the point for identifying one change the law made, such as time-limited aid tied to work or block grants to the states.",
+     "notEarned": "Naming a change with no link to the statement, or describing the old system only, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Reagan cut taxes in 1981 and pushed deregulation across banking, industry, and energy, shrinking Washington's hand in the economy. He also tried to shift welfare programs to the states, matching his promise to return power downward.",
+   "modelAnswer": "The Republican victory in the 1994 elections put welfare reform at the center of national politics through the Contract with America. Clinton, seeking reelection, adopted the issue and moved his party toward the center.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain one way Reagan's policies as president reflected the ideas in the passage.",
+   "prompt": "Briefly explain one cause of the welfare reform law of 1996.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one policy that reflects the passage, such as the 1981 tax cuts, deregulation, or shifting programs to the states.",
-     "notEarned": "Naming a Reagan policy with no link to the passage's ideas, or a policy from another president, does not earn the point.",
+     "criterion": "Earns the point for explaining one cause of the law, such as the 1994 Republican victory, the Contract with America, or Clinton's move toward the center.",
+     "notEarned": "Naming a cause with no explanation, or describing an effect of the law instead, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Reagan did not shrink the federal government as a whole: military spending rose sharply, and the federal deficit grew to record size. Popular programs like Social Security and Medicare also survived, because voters would not give them up.",
+   "modelAnswer": "The law showed that a Democratic president could adopt a conservative priority, which confirmed the rightward shift of the party. It also left the parties still divided, since critics said the law cut help for the poor while supporters said it moved people into work.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one limit of the conservative turn described in the passage.",
+   "prompt": "Briefly explain one effect of the 1996 law on American politics.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one limit, such as rising military spending and deficits, or the survival of popular programs like Social Security and Medicare.",
-     "notEarned": "Naming a success of the conservative turn instead of a limit, or a limit with no explanation, does not earn the point.",
+     "criterion": "Earns the point for explaining one political effect of the law, such as confirming the Democratic Party's rightward shift or deepening the debate over welfare.",
+     "notEarned": "Naming an effect with no explanation, or describing a cause of the law instead, does not earn the point.",
      "points": 1
     }
    ]
@@ -70,22 +76,22 @@
  "saq_slot": 2,
  "skills": [
   "2.B",
-  "1.B"
+  "3.B"
  ],
- "source": "original; stimulus is a paraphrase of Reagan's First Inaugural Address, January 20, 1981",
+ "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
+ "source_notes": "Barron's Premium 2027 Ch. 11, Changes in the Welfare System and The Democratic Party From Johnson to Clinton; 5 Steps 2024 Ch. 29; Princeton Review Ch. 13.",
  "status": "final",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of President Ronald Reagan's First Inaugural Address, January 20, 1981. Wording is the author's paraphrase, not a quotation.",
-  "text": "Paraphrase of President Ronald Reagan's First Inaugural Address, January 20, 1981: Reagan argued that the nation's troubles came from a federal government that had grown too large, too costly, and too intrusive in daily life. He promised to restrain that government, cut its taxes and regulations, and return power to the states and to the people."
+  "source_note": "President Bill Clinton's statement on signing the Personal Responsibility and Work Opportunity Reconciliation Act, August 22, 1996.",
+  "text": "Paraphrase of President Bill Clinton's statement on signing the welfare reform law, August 1996: The president said the law would end welfare as it had been known. It replaced open-ended federal aid with time-limited help tied to work, and it gave the states block grants to run their own programs. He argued that the old system had trapped families in dependence, and that work requirements would move people from welfare to jobs."
  },
  "stimulus_set": null,
  "themes": [
-  "PCE",
-  "NAT"
+  "PCE"
  ],
  "topics": [
-  "9.1"
+  "9.7"
  ],
  "totalPoints": 3,
  "type": "saq",

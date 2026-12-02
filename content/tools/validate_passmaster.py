@@ -29,6 +29,9 @@ RANGES = {  # (type, unit) -> (lo, hi) for id numbers
     ("leq",5):(45,55),("leq",6):(56,66),("leq",7):(67,77),("leq",8):(78,88),
     ("leq",9):(89,100),
 }
+FRQ_BLOCKS = {  # type -> (practice_total, total); FIX-E renumber 2026-12-01
+    "saq": (270, 300), "dbq": (90, 100), "leq": (90, 100),
+}
 QUOTAS = {  # unit -> {type: total}
     1:{"mcq":150,"saq":33,"dbq":0,"leq":11}, 2:{"mcq":210,"saq":33,"dbq":0,"leq":11},
     3:{"mcq":415,"saq":34,"dbq":17,"leq":11}, 4:{"mcq":415,"saq":33,"dbq":17,"leq":11},
@@ -192,9 +195,18 @@ def check_common(f, q):
     typ, num = m.group(1), int(m.group(2))
     if typ != q.get("type"): err(f"{f}: id infix {typ} != type {q.get('type')}")
     if f != f"{q.get('id')}.json": err(f"{f}: filename does not match id")
-    lo, hi = RANGES.get((typ, q.get("unit")), (None, None))
-    if lo is None: err(f"{f}: no id range for {typ} unit {q.get('unit')}")
-    elif not (lo <= num <= hi): err(f"{f}: id {num} outside range {lo}-{hi} for {typ} U{q.get('unit')}")
+    if typ == "mcq":
+        lo, hi = RANGES.get((typ, q.get("unit")), (None, None))
+        if lo is None: err(f"{f}: no id range for {typ} unit {q.get('unit')}")
+        elif not (lo <= num <= hi): err(f"{f}: id {num} outside range {lo}-{hi} for {typ} U{q.get('unit')}")
+    else:
+        # FIX-E renumber (2026-12-01): FRQ ids are pool-blocked, not unit-blocked —
+        # practice ids 1..P contiguous, test ids P+1..T, so browsable lists have
+        # no phantom gaps. Unit correctness is checked via topics/lesson below.
+        p_total, t_total = FRQ_BLOCKS[typ]
+        if not (1 <= num <= t_total): err(f"{f}: id {num} outside 1-{t_total} for {typ}")
+        elif q.get("pool") == "practice" and num > p_total: err(f"{f}: practice id {num} in test block for {typ}")
+        elif q.get("pool") == "test" and num <= p_total: err(f"{f}: test id {num} in practice block for {typ}")
     if not (1 <= q.get("unit", 0) <= 9): err(f"{f}: unit out of range")
     topics = q.get("topics") or []
     if topics:

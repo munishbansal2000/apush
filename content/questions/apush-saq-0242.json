@@ -1,88 +1,93 @@
 {
- "id": "apush-saq-0242",
- "type": "saq",
- "unit": 8,
- "topics": [
-  "8.4"
- ],
- "lesson": "apush-u8-l2",
- "status": "final",
- "pool": "practice",
  "difficulty": 3,
- "skills": [
-  "1.B",
-  "4.A"
- ],
- "themes": [
-  "SOC",
-  "WXT"
- ],
- "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Poverty Amid Affluence"
+    "chapter": "Chapter 11",
+    "section": "Topic 9.2 Reagan, Conservatism, and Partisan Divisions"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 27",
-    "section": "The Great Society"
+    "chapter": "Chapter 28",
+    "section": "Decline and Rebirth (1968–1988)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 13",
+    "section": "The Conservative Resurgence"
    }
   ],
   "primary_sources": [
-   "Michael Harrington, The Other America (1962)"
+   "Ronald Reagan, First Inaugural Address, January 20, 1981 (paraphrased)"
   ]
  },
- "source": "original; stimulus paraphrased from Michael Harrington, The Other America (1962), as summarized in Barron's Premium 2027, Chapter 10",
- "saq_slot": 1,
- "totalPoints": 3,
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of Michael Harrington, The Other America (1962), as summarized in Barron's Premium 2027, Chapter 10, Poverty Amid Affluence.",
-  "text": "The writer Michael Harrington argued in The Other America (1962) that 40 to 50 million Americans lived in poverty in the early 1960s, many in decaying city slums and many in isolated rural towns. He wrote that machines and automation, which raised output for the nation, took jobs from farm workers and factory workers and left them poor."
- },
- "stimulus_set": null,
+ "id": "apush-saq-0242",
+ "lesson": "apush-u9-l1",
  "parts": [
   {
+   "modelAnswer": "Reagan argues that the federal government has grown too large and too intrusive in daily life. In his view, Washington is part of the nation's trouble rather than the cure for it.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one group Harrington says lived in poverty.",
-   "modelAnswer": "Harrington says many poor Americans lived in decaying city slums, where old neighborhoods had fallen into disrepair. He also names poor Americans in isolated rural towns, far from the jobs and services of the cities.",
+   "prompt": "Identify one idea in the passage about the role of the federal government.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying one group Harrington names, such as the poor in decaying city slums or in isolated rural towns.",
-     "notEarned": "Naming a group Harrington does not name, such as suburban homeowners, does not earn the point."
+     "criterion": "Earns the point for identifying one idea from the passage, such as the government being too large, too costly, too intrusive, or part of the problem.",
+     "notEarned": "Naming an idea that is not in the passage, or a vague answer with no idea identified, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Reagan cut taxes in 1981 and pushed deregulation across banking, industry, and energy, shrinking Washington's hand in the economy. He also tried to shift welfare programs to the states, matching his promise to return power downward.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain how Harrington's account challenged the image of postwar affluence.",
-   "modelAnswer": "Harrington challenged the affluent image by counting 40 to 50 million poor Americans beside a growing middle class. His number showed that prosperity had not reached everyone, since automation took jobs even as national output rose.",
+   "prompt": "Explain one way Reagan's policies as president reflected the ideas in the passage.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining how Harrington challenged the affluent image, such as the 40 to 50 million poor or automation taking jobs amid rising output.",
-     "notEarned": "Restating the affluent image without explaining Harrington's challenge to it does not earn the point."
+     "criterion": "Earns the point for explaining one policy that reflects the passage, such as the 1981 tax cuts, deregulation, or shifting programs to the states.",
+     "notEarned": "Naming a Reagan policy with no link to the passage's ideas, or a policy from another president, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Reagan did not shrink the federal government as a whole: military spending rose sharply, and the federal deficit grew to record size. Popular programs like Social Security and Medicare also survived, because voters would not give them up.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the federal government responded to the poverty Harrington described.",
-   "modelAnswer": "The federal government answered with the Great Society, creating the Office of Economic Opportunity to oversee antipoverty programs. It also created Medicare and Medicaid in 1965, giving health care to older and poor Americans.",
+   "prompt": "Explain one limit of the conservative turn described in the passage.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one federal response, such as the Office of Economic Opportunity, Medicare, or Medicaid.",
-     "notEarned": "Naming a program without explaining how it responded to poverty does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as rising military spending and deficits, or the survival of popular programs like Social Security and Medicare.",
+     "notEarned": "Naming a success of the conservative turn instead of a limit, or a limit with no explanation, does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 2,
+ "skills": [
+  "2.B",
+  "1.B"
+ ],
+ "source": "original; stimulus is a paraphrase of Reagan's First Inaugural Address, January 20, 1981",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "After President Ronald Reagan's First Inaugural Address, January 20, 1981.",
+  "text": "Reagan argued that the nation's troubles came from a federal government that had grown too large, too costly, and too intrusive in daily life. He promised to restrain that government, cut its taxes and regulations, and return power to the states and to the people."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "PCE",
+  "NAT"
+ ],
+ "topics": [
+  "9.1"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 9
 }

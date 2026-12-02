@@ -1,95 +1,96 @@
 {
  "id": "apush-saq-0096",
- "lesson": "apush-u3-l5",
  "type": "saq",
- "pool": "practice",
- "unit": 3,
+ "unit": 4,
  "topics": [
-  "3.11"
+  "4.3"
  ],
+ "lesson": "apush-u4-l2",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "saq_slot": 1,
+ "totalPoints": 3,
  "skills": [
-  "2.A",
-  "3.B"
+  "1.B",
+  "5.B"
  ],
  "themes": [
-  "SOC",
-  "NAT"
+  "WXT",
+  "PCE"
  ],
- "reasoning": "continuity-change",
- "difficulty": 3,
- "source": "original; stimulus quoted verbatim from Phillis Wheatley, “On Being Brought from Africa to America” (1773). Public domain.",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.6 The Influence of Revolutionary Ideals"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.3 Politics and Regional Interests, A. The Persistence of Regional Priorities"
    },
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.11 Developing an American Identity"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.3 Politics and Regional Interests, B. The American System and Sectionalism"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "The Rise of Manufacturing"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 7",
-    "section": "Unit 3: Conflict and American Independence (1754-1800)"
+    "chapter": "Chapter 8",
+    "section": "Monroe's Presidency"
    }
   ],
-  "primary_sources": [
-   "Phillis Wheatley, “On Being Brought from Africa to America” (1773)"
-  ]
+  "primary_sources": []
  },
- "status": "final",
- "saq_slot": 2,
- "stimulus_set": null,
  "stimulus": {
-  "type": "text",
-  "text": "Phillis Wheatley, “On Being Brought from Africa to America,” 1773:\n\n“’Twas mercy brought me from my Pagan land,\nTaught my benighted soul to understand\nThat there’s a God, that there’s a Saviour too:\nOnce I redemption neither sought nor knew.\nSome view our sable race with scornful eye,\n‘Their colour is a diabolic die.’\nRemember, Christians, Negroes, black as Cain,\nMay be refin’d, and join th’ angelic train.”",
-  "source": "Phillis Wheatley, “On Being Brought from Africa to America” (1773). Public domain.",
-  "rights": "Public domain.",
-  "source_note": "Phillis Wheatley, “On Being Brought from Africa to America” (1773). Public domain."
+  "kind": "text",
+  "text": "In the early nineteenth century, what each region earned a living from mattered more in politics than what the nation as a whole needed. Factories and wage work were starting in the North, while the South’s wealth came increasingly from cotton grown by enslaved people. Trade tied the regions closer together, yet the split between free labor and slave labor kept widening.",
+  "source_note": "Regional economies and the free-labor/slave-labor divide, early 1800s"
  },
+ "stimulus_set": null,
+ "source": "original; stimulus is a secondary-text paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.3 A",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE idea in the poem about Wheatley’s own identity.",
-   "modelAnswer": "Wheatley presents herself as a Christian convert whose soul was taught to understand God after she was brought from Africa. She describes herself as once not seeking redemption, and now able to join the angelic train.",
+   "prompt": "Briefly explain ONE way the growth of industry in the North shaped national politics in the period 1816-1840.",
+   "modelAnswer": "Northern manufacturers wanted protection from British goods, so they pressed Congress for tariffs like those of 1816, 1824, and 1828. The tariff became a national fight because it helped Northern mills while raising prices for everyone else.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Identifies one idea in the poem about Wheatley’s identity, such as her Christian conversion, her African origin, or her hope of joining the angels.",
-     "notEarned": "Describing the poem’s subject without naming an idea about Wheatley herself does not earn the point."
+     "criterion": "Earns the point for explaining one way Northern industry shaped national politics, such as manufacturers pressing for protective tariffs.",
+     "notEarned": "Naming the tariff with no link to Northern industry does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE way the poem challenges ideas about enslaved Africans.",
-   "modelAnswer": "The poem answers those who call Black skin a diabolic die by saying that Black people, like white Christians, may be refined and join the angels. It claims spiritual equality for Black people at a time when slavery treated them as lesser beings.",
+   "prompt": "Briefly explain a SECOND way regional economic interests shaped national politics in the same period.",
+   "modelAnswer": "Southern planters depended on exporting cotton and importing manufactured goods, so they opposed protective tariffs and backed the claim that a state could judge federal law. Their opposition led to South Carolina’s nullification of the tariff in 1832.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the poem challenges ideas about enslaved Africans, such as claiming their spiritual equality or answering the claim that Black skin marks evil.",
-     "notEarned": "Saying only that Wheatley wrote a poem, with no challenge named, does not earn the point."
+     "criterion": "Earns the point for explaining a second way regional interests shaped national politics, such as Southern planters opposing tariffs or backing nullification.",
+     "notEarned": "Repeating the answer to part (a), or naming nullification with no link to Southern economic interests, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE limit of the poem as evidence about the lives of enslaved people.",
-   "modelAnswer": "The poem speaks of Wheatley’s own faith and learning, not of the daily work, punishment, or family separation that most enslaved people endured. Wheatley lived in a Boston household and learned to read and write, so her experience was unlike that of most enslaved people in the colonies.",
+   "prompt": "Briefly explain ONE way the federal government tried to link the regions, and why that effort had limited success.",
+   "modelAnswer": "Clay’s American System promised roads, canals, tariffs, and a national bank to bind the regions together. It had limited success because the tariff and the Bank split the sections, and federal road-building stalled on constitutional doubts, so New York built the Erie Canal itself.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit of the poem as evidence, such as that it describes one woman’s faith rather than the daily lives of most enslaved people, or that Wheatley’s household life was unusual.",
-     "notEarned": "Saying only that one poem cannot show everything, with no specific limit, does not earn the point."
+     "criterion": "Earns the point for explaining one federal effort to link the regions and why it had limited success, such as the American System splitting the sections or constitutional doubts blocking internal improvements.",
+     "notEarned": "Naming the American System with no effort and no limit explained does not earn the point."
     }
    ]
   }
- ],
- "totalPoints": 3
+ ]
 }

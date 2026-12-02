@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Abraham Lincoln, First Inaugural Address, March 4, 1861. Public domain; quoted as printed in Barron’s, Chapter 7.",
+  "source_note": "Abraham Lincoln, First Inaugural Address, March 4, 1861.",
   "text": "“I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists. I believe I have no lawful right to do so, and I have no inclination to do so.”\n\n—Abraham Lincoln, First Inaugural Address, March 4, 1861"
  },
  "stimulus_set": "lincoln-inaugural-slavery-1861",
@@ -56,24 +56,24 @@
   {
    "key": "B",
    "text": "abolish slavery in every state at once.",
-   "misconception": "Lincoln promises the opposite: he says he will not interfere where slavery exists."
+   "misconception": "Reverses noninterference pledge into immediate universal abolition."
   },
   {
    "key": "C",
    "text": "extend slavery into the western territories.",
-   "misconception": "Lincoln says nothing here about extending slavery. Background: his party opposed its extension."
+   "misconception": "Reverses anti-extension party stance into territorial extension."
   },
   {
    "key": "D",
-   "text": "allow the Southern states to secede in peace.",
-   "misconception": "Lincoln promises not to touch slavery where it exists, not to accept secession."
+   "text": "allow Southern states to secede peacefully, forming a confederacy",
+   "misconception": "Expands slavery noninterference into secession acceptance."
   }
  ],
  "rationales": {
   "A": "Lincoln says plainly he has no purpose to interfere with slavery in the states where it exists.",
   "B": "Lincoln promises the opposite: he says he will not interfere where slavery exists.",
-  "C": "Lincoln says nothing here about extending slavery. Background: his party opposed its extension.",
-  "D": "Lincoln promises not to touch slavery where it exists, not to accept secession.",
+  "C": "Lincoln says nothing here about extending slavery. His party opposed its extension.",
+  "D": "Lincoln promises not to touch slavery where it exists, not to accept secession or a confederacy.",
   "general": "1. Lincoln names the institution directly: slavery, in the states where it exists.\n2. He denies both the purpose and the right to interfere with it there.\n3. He adds that he has no inclination to do so, closing the door twice over.\n4. The promise is narrow on purpose: it covers slavery where it already exists, nothing more.\nRemember: read the promise’s limits: where it exists is the whole of it."
  }
 }

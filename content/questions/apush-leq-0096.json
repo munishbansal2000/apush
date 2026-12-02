@@ -1,66 +1,64 @@
 {
  "difficulty": 4,
- "figures": [],
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "Topic 9.5 Migration and Immigration, 1980 to the Present"
+    "chapter": "Chapter 8",
+    "section": "Topic 6.6 The Rise of Industrial Capitalism"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 29",
-    "section": "Prosperity and a New World Order (1988\u20132000)"
+    "chapter": "Chapter 18",
+    "section": "Big Business"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Changing Demographics"
+    "chapter": "Chapter 10",
+    "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
    }
-  ],
-  "primary_sources": []
+  ]
  },
  "id": "apush-leq-0096",
- "lesson": "apush-u9-l4",
- "modelOutline": "Thesis: Immigration was the main engine of the South and West's rise, since newcomers from Latin America and Asia settled heavily there, but internal migration shared the credit, so immigration caused most, not all, of the shift.\nContext: After 1965, immigration rose sharply and its sources shifted from Europe to Latin America and Asia, while the Sun Belt's defense industries, cheap land, and air conditioning had already been drawing Americans south and west since World War II.\nEvidence of immigration: Legal immigration rose from 4.4 million in the 1970s to more than 10 million in each decade after 2000, with most newcomers from Latin America and Asia settling in California, Texas, Florida, and Arizona; the Hispanic share of the population rose from 6.4 percent in 1980 to 18.7 percent in 2020.\nEvidence of the shift: After the 2020 census, Texas gained two House seats and Florida, North Carolina, Montana, Oregon, and Colorado each gained one, while the Northeast and Midwest lost seats, shifting Electoral College weight south and west.\nEvidence of the other engine: Retirees moved to Florida, workers followed defense and service jobs to the Sun Belt, and California even lost a House seat in 2020 as its growth slowed, showing that internal migration mattered too.\nComplexity: Immigration and internal migration reinforced each other, since newcomers filled Sun Belt jobs and their children added to the region's growth, but the shift began before the immigration wave peaked, so immigration sped up a move already under way.",
- "pool": "practice",
- "prompt": "Evaluate the extent to which immigration caused the shift of political power toward the South and West between 1980 and 2020.",
+ "lesson": "apush-u6-l3",
+ "modelOutline": "Thesis: Between 1865 and 1898 the rise of industrial capitalism transformed the United States profoundly but unevenly, remaking production, markets, and daily life, while concentrating wealth and power in ways that left farmers, small rivals, and workers at a disadvantage.\nContext: The Civil War left a continent to settle, a government willing to grant land and patents, and an economy ready to industrialize.\nEvidence: Railroads grew from about 35,000 miles to more than 193,000, carrying settlers west and beef and grain east, and they became the first big business, run by layers of managers. Carnegie built steel by vertical integration, owning mines, mills, and transport, and Rockefeller built oil by horizontal integration, buying rival refiners until Standard Oil controlled about nine-tenths of American refining.\nEvidence continued: Factories turned out goods in huge numbers, cutting the cost of each one, and department stores and mail-order catalogs carried those goods to shoppers and farm families across the country. Exports rose from about $400 million in 1870 to about $1,400 million in 1900 as firms sought buyers abroad.\nComplexity: the same changes that lowered prices and shrank distance squeezed small farmers, exposed workers to dangerous machines, and let trusts bend government, so the transformation was real but uneven.",
+ "pool": "test",
+ "prompt": "Evaluate the extent to which the rise of industrial capitalism transformed the United States in the period from 1865 to 1898.",
  "reasoning": "causation",
  "rubric": [
   {
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim does not earn the point.",
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which the rise of industrial capitalism transformed the United States between 1865 and 1898.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no causal claim, does not earn the point.",
    "points": 1,
    "skill": "6.A"
   },
   {
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as the Civil War’s end, the settlement of the West, or the growth of the railroads.",
+   "notEarned": "A context that is only background on one example, or one set outside the period, does not earn the point.",
    "points": 1,
    "skill": "4.B"
   },
   {
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples supporting one side of the argument.",
-   "notEarned": "General statements with no specific example do not earn the point.",
+   "criterion": "Earns the point for supporting the argument with specific evidence about at least one part of industrial capitalism, such as railroads, steel, oil, or the corporation.",
+   "notEarned": "General claims about industry without specific examples do not earn the point.",
    "points": 1,
    "skill": "6.B"
   },
   {
-   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples supporting the other side of the argument or the limits of the first.",
-   "notEarned": "Repeating the same example, or naming a limit with no specific detail, does not earn the point.",
+   "criterion": "Earns the point for supporting the argument with specific evidence about a second part of the transformation, such as mass production, marketing, or the concentration of wealth.",
+   "notEarned": "Repeating the same example, or adding examples without connecting them to the argument, does not earn the point.",
    "points": 1,
    "skill": "6.B"
   },
   {
-   "criterion": "Analysis and reasoning: earns the point for using historical reasoning to explain relationships among pieces of evidence, linking examples to the thesis rather than listing them.",
-   "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point.",
+   "criterion": "Earns the point for using historical reasoning to explain how the evidence connects, such as showing a chain from cheaper steel to more track to larger markets.",
+   "notEarned": "Listing evidence without explaining the links between the pieces does not earn the point.",
    "points": 1,
    "skill": "6.C"
   },
   {
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as corroborating, qualifying, or modifying the thesis with diverse evidence.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "criterion": "Earns the point for a complex argument, such as showing that industrial capitalism transformed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
+   "notEarned": "A one-sided argument that ignores counter-evidence does not earn the point.",
    "points": 1,
    "skill": "6.D"
   }
@@ -69,23 +67,18 @@
   "6.A",
   "6.B"
  ],
- "source": "original; prompt written for this question",
- "source_notes": "Barron's Premium 2027 Ch. 11, Topic 9.5; 5 Steps 2024 Ch. 29/30; Princeton Review Ch. 13.",
+ "source": "original",
  "status": "final",
- "stimulus": {
-  "kind": "none",
-  "source_note": "No stimulus; LEQ prompt only."
- },
+ "stimulus": null,
  "stimulus_set": null,
  "themes": [
-  "MIG",
-  "GEO",
-  "PCE"
+  "WXT",
+  "SOC"
  ],
  "topics": [
-  "9.5"
+  "6.6"
  ],
  "totalPoints": 6,
  "type": "leq",
- "unit": 9
+ "unit": 6
 }

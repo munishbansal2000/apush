@@ -3,14 +3,14 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.4"
+  "5.9"
  ],
- "lesson": "apush-u5-l2",
+ "lesson": "apush-u5-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.B",
+  "3.B",
   "2.B"
  ],
  "themes": [
@@ -23,12 +23,12 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.4 The Compromise of 1850"
+    "section": "Topic 5.9 Government Policies During the Civil War"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 15",
+    "section": "Union Divided: The Civil War (1861–1865)"
    },
    {
     "book": "princeton-25e",
@@ -37,55 +37,55 @@
    }
   ],
   "primary_sources": [
-   "Henry Clay, resolutions offered in the Senate, January 29, 1850"
+   "Abraham Lincoln, Emancipation Proclamation (January 1, 1863)"
   ]
  },
+ "source": "original; stimulus as noted in stimulus.source_note",
  "saq_slot": 2,
- "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Henry Clay, resolutions offered in the Senate, January 29, 1850 (Congressional Globe, 31st Congress, 1st session). Public domain.",
-  "text": "5. Resolved, That it is inexpedient to abolish slavery in the District of Columbia whilst that institution continues to exist in the State of Maryland, without the consent of that State, without the consent of the people of the District, and without just compensation to the owners of slaves within the District.\n\n6. But, resolved, That it is expedient to prohibit, within the District, the slave trade in slaves brought into it from States or places beyond the limits of the District, either to be sold therein as merchandise, or to be transported to other markets without the District of Columbia."
+  "source_note": "Abraham Lincoln, Emancipation Proclamation, January 1, 1863.",
+  "text": "“And I hereby enjoin upon the people so declared to be free to abstain from all violence, unless in necessary self-defence; and I recommend to them that, in all cases when allowed, they labor faithfully for reasonable wages.”\n\n—Abraham Lincoln, Emancipation Proclamation, January 1, 1863"
  },
  "stimulus_set": null,
- "source": "original; stimulus as noted in stimulus.source_note",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one thing about slavery in the District of Columbia that Clay's resolutions would leave unchanged.",
-   "modelAnswer": "The resolutions would leave slavery itself in place in the District of Columbia. Clay calls it inexpedient to abolish slavery there while Maryland still permits it, so enslaved people in the capital would remain enslaved.",
+   "prompt": "Identify and briefly explain ONE thing Lincoln asks freed people to do in this passage.",
+   "modelAnswer": "Lincoln asks freed people to abstain from violence except in self-defence and to labor faithfully for reasonable wages. He is telling them to accept freedom peacefully and to work for pay rather than to rise against their former owners. The passage shows him urging order at the very moment he declares them free.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one thing left unchanged, such as slavery itself in the District.",
-     "notEarned": "Naming something the resolutions would change, or a vague answer, does not earn the point."
+     "criterion": "Earns the point for identifying and explaining one thing Lincoln asks, such as abstaining from violence or laboring faithfully for wages.",
+     "notEarned": "Quoting the passage with no explanation of what Lincoln asks does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how Clay's resolutions on the District tried to satisfy both Northerners and Southerners.",
-   "modelAnswer": "The resolutions offered the North a ban on bringing enslaved people into the District to sell them, while assuring the South that slavery already in the District would not be abolished. Each section got part of what it wanted on the capital question, without either side winning outright.",
+   "prompt": "Briefly explain ONE reason Lincoln included this appeal to freed people in the proclamation.",
+   "modelAnswer": "Lincoln included the appeal because he feared white Northerners and border-state Unionists would see emancipation as an invitation to slave rebellion. By urging freed people to work peacefully for wages, he presented emancipation as orderly and safe. The appeal also answered critics who claimed he meant to incite violence in the South.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how the resolutions balanced Northern and Southern wishes on the District, with at least one specific detail from the resolutions.",
-     "notEarned": "Restating that the resolutions compromised, with no explanation of what each side got, does not earn the point."
+     "criterion": "Earns the point for explaining one reason for the appeal, such as reassuring whites that emancipation would be peaceful.",
+     "notEarned": "Saying Lincoln wanted peace, with no reason tied to his audience or critics, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one reason the District of Columbia was a symbolic battleground in the slavery debate.",
-   "modelAnswer": "The District was the nation's capital, so slave pens and auctions there put slavery on display beside the Capitol. Abolitionists called it a disgrace to buy and sell people in the shadow of the Capitol, while Southerners saw any attack on slavery in the District as an attack on slavery itself.",
+   "prompt": "Briefly explain ONE way the Emancipation Proclamation changed the Union’s war aims.",
+   "modelAnswer": "The proclamation added ending slavery to the Union’s war aims, which had been only to restore the Union. It also opened the Union army to Black soldiers, so freed people could fight for their own freedom. From 1863 on, a Union victory meant freedom as well as reunion.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason the District mattered symbolically, such as its status as the national capital or the visibility of its slave trade.",
-     "notEarned": "Naming the District without explaining why it mattered symbolically does not earn the point."
+     "criterion": "Earns the point for explaining one change in Union war aims, such as adding emancipation or opening the army to Black soldiers.",
+     "notEarned": "Saying the aims changed, with no specific change explained, does not earn the point."
     }
    ]
   }

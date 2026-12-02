@@ -46,8 +46,8 @@
  },
  "stimulus": {
   "kind": "mixed",
-  "text": "The painting is John Gast's American Progress (1872). A woman in white leads settlers, railroads, and telegraph wire westward, while Native American families and buffalo herds move away ahead of her. The table below gives the United States at the two ends of Period 5:\n\n|  | 1844 | 1877 |\n|---|---|---|\n| States in the Union | 26 | 38 |\n| Slavery | Legal in 13 states, with nearly 3 million people enslaved | Abolished by the Thirteenth Amendment (1865) |\n| Crossing the continent | No railroad or telegraph spanned the continent | A transcontinental railroad had run since 1869, and telegraph wires crossed the country |\n| The West | Mostly Native American homelands and Mexican territory | Settled by miners, farmers, and railroads, with Native peoples pushed onto reservations |\n\nSource: figures from the United States census and the course books; the painting is John Gast, American Progress, 1872 (public domain).",
-  "source_note": "Painting: John Gast, American Progress, 1872, Wikimedia Commons (public domain). Table: original summary from census figures and the course books (Barron's Premium 2027, Chapter 7; 5 Steps 2024, Chapters 14-16)."
+  "text": "The painting is John Gast's American Progress (1872). A woman in white leads settlers, railroads, and telegraph wire westward, while Native American families and buffalo herds move away ahead of her. The table below gives the United States at the two ends of Period 5:\n\n|  | 1844 | 1877 |\n|---|---|---|\n| States in the Union | 26 | 38 |\n| Slavery | Legal in 13 states, with nearly 3 million people enslaved | Abolished by the Thirteenth Amendment (1865) |\n| Crossing the continent | No railroad or telegraph spanned the continent | A transcontinental railroad had run since 1869, and telegraph wires crossed the country |\n| The West | Mostly Native American homelands and Mexican territory | Settled by miners, farmers, and railroads, with Native peoples pushed onto reservations |\n\nSource: figures from the United States census; the painting is John Gast, American Progress, 1872.",
+  "source_note": "Painting: John Gast, American Progress, 1872 (Wikimedia Commons). The United States in 1844 and 1877. Figures: United States Census."
  },
  "stimulus_set": "america-1844-1877",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -55,18 +55,18 @@
  "options": [
   {
    "key": "A",
-   "text": "The railroad never reached the Pacific coast.",
-   "misconception": "Background: the transcontinental railroad was completed in 1869, and the table says so."
+   "text": "The railroad never reached the Pacific coast or California ports.",
+   "misconception": "Denies a completed transcontinental railroad its Pacific reach."
   },
   {
    "key": "B",
    "text": "No new states joined the Union after 1844, and the map of the country stayed the same.",
-   "misconception": "The table shows 26 states in 1844 and 38 in 1877."
+   "misconception": "Freezes the state count across a generation of growth."
   },
   {
    "key": "C",
-   "text": "Slavery spread into every new Western state.",
-   "misconception": "Background: slavery was abolished in 1865, and the table says so."
+   "text": "Slavery spread into every new Western state admitted to the Union.",
+   "misconception": "Spreads abolished slavery into every new Western state."
   },
   {
    "key": "D",
@@ -74,9 +74,9 @@
   }
  ],
  "rationales": {
-  "A": "Background: the railroad reached the Pacific in 1869, and the painting shows trains crossing the plains.",
+  "A": "The railroad reached the Pacific in 1869, and the painting shows trains crossing the plains.",
   "B": "The table counts twelve new states between 1844 and 1877.",
-  "C": "Background: the Thirteenth Amendment ended slavery in 1865, before the painting was made.",
+  "C": "The Thirteenth Amendment ended slavery in 1865, before the painting was made.",
   "D": "On the left of the painting, Native families and buffalo herds move away ahead of the settlers and the trains.",
   "general": "1. Look at the left side of the painting, not only at the woman in white.\n2. Native families on horseback and on foot move away, and buffalo herds run ahead of them.\n3. The table confirms it: by 1877 Native peoples had been pushed onto reservations.\n4. The painting celebrates the advance and shows its cost in the same frame.\nRemember: a painting that celebrates something can still show who paid for it, so look at the edges."
  },

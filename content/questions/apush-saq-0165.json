@@ -1,93 +1,100 @@
 {
- "id": "apush-saq-0165",
- "type": "saq",
- "unit": 5,
- "topics": [
-  "5.11"
+ "difficulty": 4,
+ "figures": [
+  {
+   "alt": "Large brick building with a long line of uniformed figures in formation in front and a crowd of onlookers in the foreground",
+   "caption": "Photograph, Chicago, 1894",
+   "file": "u6/original-u6-labor-pullman-arcade.jpg",
+   "id": "fig-apush-saq-0184",
+   "license": "Public domain: photograph published 1894.",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pullman_strikers_outside_Arcade_Building.jpg"
+  }
  ],
- "lesson": "apush-u5-l5",
- "status": "final",
- "pool": "practice",
- "difficulty": 3,
- "skills": [
-  "3.B",
-  "2.A"
- ],
- "themes": [
-  "MIG",
-  "SOC"
- ],
- "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.11 Failure of Reconstruction"
+    "chapter": "Chapter 8",
+    "section": "Topic 6.7 Labor in the Gilded Age"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 16",
-    "section": "Era of Reconstruction (1865–1877)"
+    "chapter": "Chapter 18",
+    "section": "The Emergence of Labor Unions"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
    }
-  ],
-  "primary_sources": [
-   "Benjamin “Pap” Singleton, “Ho for Kansas!” handbill, Nashville, Tennessee, March 18, 1878"
   ]
  },
- "source": "original; stimulus as noted in stimulus.source_note",
- "saq_slot": 2,
- "stimulus": {
-  "kind": "text",
-  "text": "“Ho for Kansas! Brethren, Friends, & Fellow Citizens: I feel thankful to inform you that the Real Estate and Homestead Association, will leave here the 15th of April, 1878, In pursuit of Homes in the Southwestern Lands of America, at Transportation Rates, cheaper than ever was known before. … Beware of Speculators and Adventurers, as it is a dangerous thing to fall in their hands.”\n\n—“Ho for Kansas!” handbill, Benjamin “Pap” Singleton’s Real Estate and Homestead Association, Nashville, Tennessee, March 18, 1878",
-  "source_note": "Benjamin “Pap” Singleton, “Ho for Kansas!” handbill, Nashville, Tennessee, March 18, 1878 (Library of Congress, LC-DIG-ds-17729). Public domain. Wording verified against the Library of Congress copy as reproduced by the American Battlefield Trust and the National Park Service. Ellipses mark omissions inside the passage."
- },
- "stimulus_set": null,
- "totalPoints": 3,
+ "id": "apush-saq-0165",
+ "lesson": "apush-u6-l3",
  "parts": [
   {
+   "modelAnswer": "The photograph shows Illinois National Guard troops in formation outside the Arcade Building in Pullman. Armed troops were deployed to the company town during the strike.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE thing the handbill promises to people who join the migration.",
-   "modelAnswer": "The handbill promises homes in the southwestern lands of America, reached at transportation rates cheaper than ever known before. It offers land of their own, not wages on someone else’s farm. The promise of a home is the heart of the appeal.",
+   "prompt": "Identify one thing the photograph shows about the government’s response to the Pullman strike.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying one promise in the handbill, such as homes, land, or cheap transportation to Kansas.",
-     "notEarned": "Naming a promise not in the handbill does not earn the point."
+     "criterion": "Earns the point for identifying one visible sign of the government response, such as armed troops deployed at Pullman.",
+     "notEarned": "Describing the building without noting the troops does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The American Railway Union’s boycott stopped trains carrying Pullman cars, which halted interstate commerce and the mail. President Cleveland sent federal troops to keep the trains and the mail moving.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE reason Black Southerners chose to leave the South for Kansas in the late 1870s.",
-   "modelAnswer": "Black Southerners left because the end of Reconstruction had left them exposed to violence and to laws that stripped their rights. With federal troops gone and Redeemer governments in power, staying meant living under terror and debt. Kansas promised land and a government that would let them live as citizens.",
+   "prompt": "Briefly explain why the federal government sent troops during the Pullman strike.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one reason Black Southerners left the South, such as violence, loss of federal protection, disenfranchisement, or sharecropping debt.",
-     "notEarned": "Saying they left with no reason given does not earn the point."
+     "criterion": "Earns the point for explaining why troops were sent, such as to protect interstate commerce and the mail.",
+     "notEarned": "Naming the Pullman strike without explaining why troops were sent does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The strike’s defeat and his jailing for defying an injunction convinced Debs that unions alone could not win against business and government. He turned to socialism and later helped found the Socialist Party of America.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE limitation of the handbill as evidence for what life in Kansas was actually like for the migrants.",
-   "modelAnswer": "One limitation is that the handbill is an advertisement, written to recruit migrants, so it promises the best and hides the worst. It says nothing about the hard winters, the scarce farmland, or the poverty that met the migrants in Kansas. A sales pitch shows what the organizer wanted people to believe, not what they found when they arrived.",
+   "prompt": "Briefly explain one way the Pullman strike changed Eugene Debs’s views.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one limitation of the handbill as evidence, such as its purpose as an advertisement or what it leaves out about Kansas.",
-     "notEarned": "Saying the handbill is old, with no link to its limits as evidence, does not earn the point."
+     "criterion": "Earns the point for explaining one change in Debs’s views, such as his turn to socialism after the strike’s defeat.",
+     "notEarned": "Naming Debs as the strike’s leader without explaining how his views changed does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 3,
+ "skills": [
+  "3.A",
+  "1.B"
+ ],
+ "source": "original; stimulus verified against its source (see source_note)",
+ "status": "final",
+ "stimulus": {
+  "kind": "image",
+  "source_note": "Troops in formation in Chicago during the Pullman strike, photograph, 1894 (Wikimedia Commons).",
+  "text": "A photograph taken in Chicago in 1894. A large brick building fills the frame, with a long line of uniformed figures standing in formation in front of it, a band at the left, and a crowd of onlookers in the foreground."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "WOR",
+  "PCE"
+ ],
+ "topics": [
+  "6.7"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 6
 }

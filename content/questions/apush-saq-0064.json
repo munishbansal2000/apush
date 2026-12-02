@@ -1,1 +1,93 @@
-{"difficulty":3,"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 4","section":"Topic 2.8 Subject to Debate"},{"book":"barrons-2027","chapter":"Chapter 4","section":"Regional Differences in British North America"},{"book":"barrons-2027","chapter":"Chapter 4","section":"Labor and Tobacco"},{"book":"princeton-25e","chapter":"Chapter 6","section":"Geography = Destiny?"},{"book":"5steps-2024","chapter":"Chapter 7","section":"English Interest in America"}],"primary_sources":[]},"id":"apush-saq-0064","lesson":"apush-u2-l5","parts":[{"modelAnswer":"New England was settled by families who built compact towns around a church and a common. The Chesapeake was settled mostly by single young men who scattered along the rivers on tobacco plantations.","part":"a","points":1,"prompt":"Identify one difference between New England and Chesapeake settlement described in the passage.","scoring":[{"criterion":"Earns the point for identifying one difference from the passage, such as families versus single men, compact towns versus scattered plantations, or religion versus work as the reason for coming.","notEarned":"Naming a difference not in the passage, or a vague answer with no difference identified, does not earn the point.","points":1}]},{"modelAnswer":"Tobacco farming needed large tracts of land, and planters wanted frontage on the rivers so they could load their crop onto ships. That pulled settlers apart along the waterways instead of gathering them into towns.","part":"b","points":1,"prompt":"Explain one reason the Chesapeake developed scattered plantations rather than compact towns.","scoring":[{"criterion":"Earns the point for explaining a cause, such as tobacco needing large tracts of land or planters wanting river frontage for shipping their crop.","notEarned":"Restating that plantations were scattered, with no reason given, does not earn the point.","points":1}]},{"modelAnswer":"Both were English colonies settled by English migrants who brought English law, language, and customs with them. Both also had elected assemblies, and both pushed Native peoples off their land as they grew.","part":"c","points":1,"prompt":"Explain one similarity between New England and the Chesapeake.","scoring":[{"criterion":"Earns the point for explaining one similarity, such as English origin and law, elected assemblies, or expansion onto Native land.","notEarned":"Naming a similarity with no explanation, or giving a difference instead of a similarity, does not earn the point.","points":1}]}],"pool":"practice","reasoning":"comparison","saq_slot":1,"skills":["1.B","5.A"],"source":"original; stimulus is an original secondary passage written for this question","status": "final","stimulus":{"kind":"text","source_note":"Original secondary passage written for this question; facts from the grounding books.","text":"Two English colonies took shape in the 1600s, and they looked very different. New England was settled by families who came together for religion, and they built compact towns around a church and a common. The Chesapeake was settled mostly by single young men who came to work — more than three-quarters of the 130,000 English migrants to the Chesapeake in the 1600s were indentured servants — and they scattered along the rivers on tobacco plantations. New England's people lived longer and had more children; Chesapeake settlers died young, and nearly half of the servants did not survive their terms."},"stimulus_set":null,"themes":["GEO","SOC"],"topics":["2.8"],"totalPoints":3,"type":"saq","unit":2}
+{
+ "id": "apush-saq-0064",
+ "type": "saq",
+ "unit": 3,
+ "lesson": "apush-u3-l1",
+ "status": "final",
+ "pool": "practice",
+ "saq_slot": 2,
+ "difficulty": 3,
+ "skills": [
+  "1.A",
+  "4.B"
+ ],
+ "themes": [
+  "PCE",
+  "GEO"
+ ],
+ "reasoning": "causation",
+ "stimulus_set": null,
+ "source": "original; stimulus is a verbatim excerpt from the Royal Proclamation of 1763 (public domain)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 5",
+    "section": "The Proclamation Act (1763)"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 9",
+    "section": "Defeat of New France"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 7",
+    "section": "The Seven Years' War (1754–1763)"
+   }
+  ],
+  "primary_sources": []
+ },
+ "stimulus": {
+  "type": "text",
+  "text": "And We do further declare it to be Our Royal Will and Pleasure, for the present as aforesaid, to reserve under our Sovereignty, Protection, and Dominion, for the use of the said Indians, all the Lands and Territories not included within the Limits of Our said Three new Governments, or within the Limits of the Territory granted to the Hudson's Bay Company,\n\nas also all the Lands and Territories lying to the Westward of the Sources of the Rivers which fall into the Sea from the West and North West as aforesaid. And We do hereby strictly forbid, on Pain of Our Displeasure, all our loving Subjects from making any Purchases or Settlements whatever, or taking Possession of any of the Lands above reserved, without Our especial Leave and Licence for that Purpose first obtained.",
+  "source": "Royal Proclamation of 1763, October 7, 1763 (Library and Archives Canada / Avalon Project, Yale Law School).",
+  "rights": "Public domain (British Crown document, 1763).",
+  "source_note": "Royal Proclamation of October 7, 1763 (Library and Archives Canada / Avalon Project, Yale Law School). Trimmed with a paragraph break."
+ },
+ "parts": [
+  {
+   "part": "a",
+   "modelAnswer": "Britain issued the Proclamation to prevent another costly war with Native peoples after Pontiac's Rebellion showed how expensive frontier conflict could be. By reserving the western lands and forbidding settlement beyond the Appalachians, London hoped to keep settlers and Native nations apart and avoid the expense of another frontier war.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Names a specific British motive, such as avoiding another Native war after Pontiac's Rebellion, controlling settlement, or preserving the fur trade.",
+     "notEarned": "Saying only that the king wanted to help Native peoples, with no British motive such as avoiding another costly frontier war, does not earn the point."
+    }
+   ],
+   "prompt": "Identify ONE reason why the British government issued the Proclamation of 1763.",
+   "points": 1
+  },
+  {
+   "part": "b",
+   "modelAnswer": "The Proclamation angered colonists who had fought the war and expected to settle the western lands they had helped win. By drawing a line and forbidding settlement without royal leave, London asserted a new authority over colonial expansion — and colonists who ignored the line learned that British policy could stand directly against their interests.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific effect on the British-colonial relationship, such as colonial resentment, disregard of the line, or a new assertion of imperial authority.",
+     "notEarned": "Stating only that colonists were unhappy, with no specific effect such as resentment at being barred from western lands, does not earn the point."
+    }
+   ],
+   "prompt": "Explain ONE way in which the Proclamation of 1763 affected the relationship between Britain and its American colonies.",
+   "points": 1
+  },
+  {
+   "part": "c",
+   "modelAnswer": "In the short term the Proclamation recognized Native peoples' claim to the western lands by reserving them for Native use and forbidding colonial settlement. In practice, however, the line was weakly enforced and settlers kept pushing west, so the protection it promised proved temporary and Native nations soon faced the same pressure from an expanding settler population.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific effect on Native peoples, such as the formal reservation of western lands, the promise of protection, or the line's weak enforcement and continued settler pressure.",
+     "notEarned": "Claiming the Proclamation gave Native peoples independence from Britain, when it kept their lands under British sovereignty, does not earn the point."
+    }
+   ],
+   "prompt": "Explain ONE way in which the Proclamation of 1763 affected Native peoples in North America.",
+   "points": 1
+  }
+ ],
+ "totalPoints": 3,
+ "topics": [
+  "3.2"
+ ]
+}

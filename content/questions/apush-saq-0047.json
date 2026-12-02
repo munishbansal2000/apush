@@ -1,101 +1,101 @@
 {
- "id": "apush-saq-0047",
- "lesson": "apush-u2-l3",
- "type": "saq",
- "pool": "practice",
- "unit": 2,
- "topics": [
-  "2.4"
+ "difficulty": 2,
+ "figures": [
+  {
+   "alt": "Illustration of a figure carried between two others, a figure seated on a cannon, and a figure digging in the background beside tents and huts",
+   "caption": "Jan Beary, illustration, 1898",
+   "file": "u2/sickness-at-jamestown-1898.jpg",
+   "id": "fig-apush-saq-0052",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sickness_at_Jamestown_pp41_historyofvirgini00smith_0047_1898.jpg"
+  }
  ],
- "skills": [
-  "1.B",
-  "4.B"
- ],
- "themes": [
-  "WXT",
-  "PCE"
- ],
- "reasoning": "causation",
- "difficulty": 3,
- "saq_slot": 1,
- "stimulus_set": "navigation-acts-saq",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Original secondary passage, written from Barron's 2027 Chapter 4 and 5 Steps 2024 Chapter 8.",
-  "text": "By the early 1700s, Britain's colonies were growing rich inside a system built to control them. Parliament's Navigation Acts forced colonial trade onto English ships and through English ports, and the colonies bought their finished goods from England. Yet the same laws were barely enforced: customs officers were few, smuggling was open, and colonial assemblies grew used to managing their own affairs. The empire claimed control on paper; in practice, the colonies ran much of their own trade."
- },
- "source": "original; stimulus is an original secondary passage, written from the books",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "Navigation Acts and Mercantilism"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Lax Enforcement of Mercantilist Policies"
+    "section": "Topic 2.5 Interactions Between American Indians and Europeans"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 8",
-    "section": "Part of an Empire"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 8",
-    "section": "Salutary Neglect"
+    "chapter": "Chapter 7",
+    "section": "Jamestown and the Chesapeake Colonies"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "THE AGE OF SALUTARY NEGLECT (1650-1750)"
+    "section": "The English Arrive"
    }
   ],
   "primary_sources": []
  },
- "status": "final",
+ "id": "apush-saq-0047",
+ "lesson": "apush-u2-l3",
  "parts": [
   {
+   "modelAnswer": "The image shows sickness and death: a settler is carried, limp, between two men while another man digs a grave nearby. Jamestown's first years were deadly, with disease and hunger killing most of the early settlers.",
    "part": "a",
-   "prompt": "Identify one rule the Navigation Acts imposed on colonial trade.",
-   "modelAnswer": "The acts forced colonial trade onto English ships and through English ports. Certain goods, like tobacco, could be shipped only to England.",
    "points": 1,
+   "prompt": "Identify one hardship of Jamestown's early years that the image shows.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one rule, such as English ships, English ports, or the enumerated list of goods shipped only to England.",
-     "notEarned": "Naming a rule the acts did not impose, or restating the passage with no rule, does not earn the point.",
+     "criterion": "Earns the point for naming one hardship the image shows, such as sickness, death, or the burial of settlers.",
+     "notEarned": "Naming only that Jamestown was hard to live in, with no hardship from the image, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Because the settlers were too sick and hungry to feed themselves, they depended on Powhatan corn to survive — and that dependence shaped everything that followed. When the Powhatan could not or would not supply enough food, the English raided their villages, and the relationship turned from trade to war.",
    "part": "b",
-   "prompt": "Explain one way the Navigation Acts served Britain's mercantilist goals.",
-   "modelAnswer": "The acts channeled colonial trade so its profits stayed with England, keeping the favorable balance mercantilism demanded. By forcing trade through English ports, they cut out rival nations and kept the shipping business English.",
    "points": 1,
+   "prompt": "Explain one way the hardships shown in the image shaped relations between the settlers and the Powhatan peoples.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one way the acts served mercantilism, such as keeping trade profits in England, cutting out rivals, or keeping shipping English.",
-     "notEarned": "Stating only that the acts controlled trade, with no link to mercantilist goals, does not earn the point.",
+     "criterion": "Earns the point for explaining one accurate way hardship shaped relations, such as dependence on Powhatan corn, raids for food, or the turn from trade to war.",
+     "notEarned": "Stating only that the settlers and the Powhatan fought, with no link to the hardships shown, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "By the 1640s the relationship had changed from dependence to domination: after the wars of 1622 and 1644, the Powhatan peoples were broken and confined to small reserves. The English no longer needed Powhatan corn because tobacco made the colony self-supporting, so the Powhatan went from trading partners to a defeated people.",
    "part": "c",
-   "prompt": "Explain one reason Britain's loose enforcement mattered for the colonies' development.",
-   "modelAnswer": "Loose enforcement let colonial merchants smuggle and trade freely, so they grew rich and used to managing their own affairs. That habit of self-government shaped how the colonies later responded when Britain tried to enforce its laws.",
    "points": 1,
+   "prompt": "Explain one way relations between the English and the Powhatan had changed by the 1640s.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one consequence of loose enforcement, such as merchants growing rich through smuggling or assemblies growing used to self-government.",
-     "notEarned": "Stating only that enforcement was loose, with no consequence for the colonies, does not earn the point.",
+     "criterion": "Earns the point for explaining one accurate change by the 1640s, such as the defeat of the Powhatan, their confinement to reserves, or the colony's shift to tobacco and self-sufficiency.",
+     "notEarned": "Stating only that relations got worse, with no specific change by the 1640s, does not earn the point.",
      "points": 1
     }
    ]
   }
  ],
- "totalPoints": 3
+ "pool": "practice",
+ "reasoning": "continuity-change",
+ "saq_slot": 3,
+ "skills": [
+  "3.A",
+  "1.B"
+ ],
+ "source": "original; stimulus image from the shared pool, Jan Beary, Sickness at Jamestown (1898), public domain",
+ "status": "final",
+ "stimulus": {
+  "kind": "image",
+  "source_note": "Jan Beary, illustration of a camp scene with a carried figure, a cannon, and tents, 1898.",
+  "text": "An illustration by Jan Beary, published in 1898. One figure is carried between two others, another figure sits on a cannon, and a figure digs in the ground in the background beside tents and rough huts."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "SOC",
+  "WXT"
+ ],
+ "topics": [
+  "2.5"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
 }

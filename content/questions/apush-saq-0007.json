@@ -8,77 +8,84 @@
   "1.2"
  ],
  "skills": [
-  "1.B",
-  "5.B"
+  "1.A",
+  "3.A"
  ],
  "themes": [
   "GEO",
-  "WXT"
+  "ARC"
  ],
  "reasoning": "causation",
  "difficulty": 3,
  "stimulus_set": null,
  "stimulus": {
-  "kind": "text",
-  "text": "Secondary passage written for this question. Maize was first grown in Mesoamerica, in what is now Mexico, thousands of years before Europeans arrived. Over time, maize farming spread north into the American Southwest and then into the river valleys of the Southeast and Midwest, and east into the Northeast woodlands. As maize spread, new towns and chiefdoms grew where farming could feed them. Trade networks carried maize seed, copper, shells, and stone across long distances, linking peoples who lived far apart.",
-  "source_note": "Original secondary passage written for this question, summarizing the grounding books and the Unit 1 lesson script."
+  "kind": "image",
+  "text": "The photograph, taken on October 16, 1907, shows the Great Cahokia Mound, also called Monks Mound, rising above a cultivated field near present-day St. Louis, Missouri. The mound was built by the Mississippian people around 1100, long before European contact.",
+  "source_note": "Great Cahokia Mound (Monks Mound), photograph, October 16, 1907 (Library of Congress)."
  },
- "source": "original; secondary passage written for this question from the grounding books",
+ "source": "original; stimulus photograph, Library of Congress, October 16, 1907, public domain",
  "status": "final",
- "saq_slot": 1,
+ "saq_slot": 3,
  "totalPoints": 3,
  "grounding": {
   "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 3",
-    "section": "Topic 1.2 Native American Societies Before European Contact"
-   },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 6",
     "section": "Native America"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Library of Congress photograph of the Great Cahokia Mound, October 16, 1907"
+  ]
  },
+ "figures": [
+  {
+   "id": "fig-apush-saq-0008",
+   "file": "u1/anim-cahokia-mound-1907.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Illinois,_Cahokia_Mound,_October_16,_1907_LCCN97505973.jpg",
+   "license": "Public domain",
+   "caption": "Great Cahokia Mound (Monks Mound), photographed October 16, 1907, rising above a cultivated field",
+   "alt": "A large grassy mound with terraces and trees rises above rows of crops in a flat field"
+  }
+ ],
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one way the spread of maize changed Native societies in North America.",
-   "modelAnswer": "As maize farming spread north and east, new towns and chiefdoms grew in places where farming could feed dense populations. Farming gave a steady surplus, and a surplus could feed more people in one place, so towns grew where the crop grew well.",
+   "prompt": "Identify what the mound in the photograph shows about Cahokia.",
+   "modelAnswer": "The mound shows that Cahokia's people could organize the labor to raise a huge earthen structure, the mark of a large and organized society. Raising tons of earth basketful by basketful took many workers over many years, and only a society that could feed and direct them could finish such a mound.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming one change from the passage, such as new towns or chiefdoms growing where maize farming spread.",
-     "notEarned": "Naming a change the passage does not describe, such as the spread of writing, does not earn the point."
+     "criterion": "Earns the point for naming what the mound shows, such as organized labor, a large society, or monumental building.",
+     "notEarned": "Naming a claim the mound does not show, such as the city's name, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how trade networks connected Native societies before European contact.",
-   "modelAnswer": "Trade carried maize seed, copper, shells, and stone across long distances, so peoples who lived far apart exchanged goods and ideas. Goods from far away only reach a town through exchange, so the copper and shells in Cahokia prove its traders linked distant peoples.",
+   "prompt": "Explain how maize farming made building on this scale possible.",
+   "modelAnswer": "Maize farming in the river valleys produced food surpluses, and those surpluses fed the workers and supported the chiefs who directed the building. Without a surplus, everyone would have to farm for their own meals, so no workers or chiefs could be spared for building.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that trade moved goods across long distances and linked distant peoples.",
-     "notEarned": "Stating only that trade existed, with no goods or distances named, does not earn the point."
+     "criterion": "Earns the point for explaining that maize surpluses fed workers and supported the leadership that directed the building.",
+     "notEarned": "Stating only that Cahokia farmed maize, with no link to surpluses or labor, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one similarity between the Mississippian chiefdoms and the societies of Mesoamerica.",
-   "modelAnswer": "Both built on maize farming: Mesoamerican peoples first grew maize and built cities like Tenochtitlan, and Mississippian chiefdoms used the same crop to feed towns like Cahokia. The same crop fed both, so both could support dense towns and the leaders and builders who ran them.",
+   "prompt": "Explain one limitation of using this 1907 photograph as evidence about life at Cahokia around 1100.",
+   "modelAnswer": "The photograph was taken eight centuries after Cahokia's height, so it shows the mound as it survived into modern times, not the city, the people, or the building work itself. The camera can only record what was still standing in 1907, so the photograph proves the mound endured, not how Cahokia looked or worked around 1100.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming a similarity with specifics for both groups, such as maize farming feeding large towns or cities.",
-     "notEarned": "Naming a similarity for one group only, with no detail on the other, does not earn the point."
+     "criterion": "Earns the point for explaining one limitation, such as the late date or that the photograph shows only the surviving mound.",
+     "notEarned": "Stating only that the photograph is old, with no limitation explained, does not earn the point."
     }
    ]
   }

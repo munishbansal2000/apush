@@ -73,11 +73,11 @@ questions:
 - apush-mcq-2122
 - apush-mcq-2123
 - apush-mcq-2124
-- apush-saq-0207
-- apush-saq-0208
-- apush-saq-0209
-- apush-dbq-0071
-- apush-leq-0069
+- apush-saq-0291
+- apush-saq-0187
+- apush-saq-0188
+- apush-dbq-0063
+- apush-leq-0063
 - apush-mcq-2125
 - apush-mcq-2126
 - apush-mcq-2127
@@ -108,10 +108,10 @@ questions:
 - apush-mcq-2152
 - apush-mcq-2153
 - apush-mcq-2154
-- apush-saq-0210
-- apush-saq-0211
-- apush-dbq-0072
-- apush-leq-0070
+- apush-saq-0189
+- apush-saq-0190
+- apush-dbq-0064
+- apush-leq-0064
 - apush-mcq-2155
 - apush-mcq-2156
 - apush-mcq-2157
@@ -140,10 +140,10 @@ questions:
 - apush-mcq-2180
 - apush-mcq-2181
 - apush-mcq-2182
-- apush-saq-0212
-- apush-saq-0213
-- apush-dbq-0073
-- apush-leq-0071
+- apush-saq-0191
+- apush-saq-0192
+- apush-dbq-0065
+- apush-leq-0065
 status: final
 ---
 By 1900, Americans could see that industrial growth had made the country rich and unequal at once. This lesson answers a question that ran through the next twenty years: could the government fix what the market had broken, and could it do so without breaking the country's freedoms? Reformers tried at home, and then a world war tested their answers.
@@ -183,7 +183,7 @@ The United States raised its army by draft. The Selective Service Act of May 191
 Look at the poster "True Sons of Freedom," published in 1918 to recruit Black soldiers. It shows Black American troops charging under the American flag, with Abraham Lincoln watching above them and the words "Liberty And Freedom Shall Not Perish." The poster promised Black men a place in the nation's fight. About 367,000 Black Americans served, most in labor and supply units, while facing segregation in the army itself.
 
 ![Black American soldiers charging under the American flag, with Abraham Lincoln above](u7/true-sons-of-freedom-1918.jpg)
-Figure 1: Charles Gustrine, "True Sons of Freedom," 1918. Public domain (Library of Congress).
+Figure 1: Charles Gustrine, "True Sons of Freedom," 1918. (Library of Congress).
 
 Wilson's war aims shaped the peace. His **Fourteen Points**, announced in January 1918, promised open diplomacy, freedom of the seas, self-determination for peoples, and a **League of Nations** to keep the peace. But the Treaty of Versailles, signed in June 1919, blamed Germany for the war, took its colonies, and demanded reparations. Wilson brought the treaty home, and the Senate refused it.
 
@@ -206,24 +206,24 @@ The war also advanced women's suffrage. Women had marched for the vote in Washin
 Look at the poster "Destroy This Mad Brute," from 1917. A German soldier drawn as a gorilla in a spiked helmet marked "Militarism" carries off a woman while his club, marked "Kultur," drips blood, and ruined cities stand behind him. The poster was meant to make enlistment feel urgent and to make the enemy seem less than human. It shows how the government asked Americans to see the war: not as a distant quarrel, but as a rescue.
 
 ![A German soldier drawn as a gorilla in a spiked helmet, carrying off a woman](u7/destroy-mad-brute-1917.jpg)
-Figure 2: Harry R. Hopps, "Destroy This Mad Brute," 1917. Public domain (Library of Congress).
+Figure 2: Harry R. Hopps, "Destroy This Mad Brute," 1917. (Library of Congress).
 
 Look at the second poster, "Food is Ammunition," also from 1917. A basket of vegetables and fruit sits below soldiers on horseback under an American flag. The message was that saving food was a form of fighting. The war asked ordinary families to change what they ate, and it asked them to lend their savings, their sons, and their silence.
 
 ![A basket of vegetables and fruit below soldiers on horseback under an American flag](u7/food-is-ammunition-1917.jpg)
-Figure 3: John E. Sheridan, "Food is Ammunition," 1917. Public domain (U.S. Food Administration).
+Figure 3: John E. Sheridan, "Food is Ammunition," 1917. (U.S. Food Administration).
 
 The government sold the war through the Committee on Public Information, its propaganda office under George Creel. Its speakers, the Four-Minute Men, gave short pro-war talks in movie theaters, so the message reached Americans even between films.
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0208 (Topic 7.4)
+### Worked item 1 — apush-saq-0187 (Topic 7.4)
 
 The stimulus is a verbatim excerpt, abridged, from Theodore Roosevelt's speech "The Man with the Muck-Rake," April 14, 1906.
 
 > The men with the muck-rakes are often indispensable to the well-being of society; but only if they know when to stop raking the muck, and to look upward... — Theodore Roosevelt, 'The Man with the Muck-Rake,' April 14, 1906 (abridged)
 
-Source: Verbatim excerpt (abridged) from Theodore Roosevelt, 'The Man with the Muck-Rake,' April 14, 1906, public domain.
+Source: Verbatim excerpt (abridged) from Theodore Roosevelt, 'The Man with the Muck-Rake,' April 14, 1906.
 
 a. Identify the group Roosevelt calls 'the men with the muck-rakes.'
 
@@ -239,7 +239,7 @@ Model answer: Muckraking built public pressure that moved lawmakers to act. Upto
 
 How to think about it: part a asks who Roosevelt means, so name the group and give examples. Part b asks for his attitude, so hold both halves of the speech together: useful, but only if they know when to stop. Part c asks for one influence on reform, so trace one exposé to one law.
 
-### Worked item 2 — apush-saq-0211 (Topic 7.5)
+### Worked item 2 — apush-saq-0190 (Topic 7.5)
 
 The stimulus is verbatim excerpts from President Woodrow Wilson's War Message to Congress, April 2, 1917.
 
@@ -251,7 +251,7 @@ The stimulus is verbatim excerpts from President Woodrow Wilson's War Message to
 >
 > "With a profound sense of the solemn and even tragical character of the step I am taking and of the grave responsibilities which it involves, but in unhesitating obedience to what I deem my constitutional duty, I advise that the Congress declare the recent course of the Imperial German Government to be in fact nothing less than war against the Government and people of the United States..."
 
-Source: Verbatim excerpts from Woodrow Wilson, War Message to Congress, April 2, 1917 (public domain).
+Source: Verbatim excerpts from Woodrow Wilson, War Message to Congress, April 2, 1917.
 
 a. Identify one reason Wilson gives for asking Congress to declare war on Germany.
 
@@ -267,7 +267,7 @@ Model answer: One additional factor was the Zimmermann telegram, in which German
 
 How to think about it: part a asks for one reason Wilson gives, so take it from his own words about submarine warfare. Part b asks how that warfare changed the relationship, so trace the broken pledges to the break in relations. Part c asks for one additional factor, so name the Zimmermann telegram.
 
-### Worked item 3 — apush-saq-0213 (Topic 7.6)
+### Worked item 3 — apush-saq-0192 (Topic 7.6)
 
 The stimulus is a verbatim excerpt from Section 3 of the Espionage Act, June 15, 1917.
 
@@ -275,7 +275,7 @@ The stimulus is a verbatim excerpt from Section 3 of the Espionage Act, June 15,
 >
 > "Whoever, when the United States is at war, shall willfully cause or attempt to cause insubordination, disloyalty, mutiny, or refusal of duty, in the military or naval forces of the United States, or shall willfully obstruct the recruiting or enlistment service of the United States, to the injury of the service of the United States, shall be punished by a fine of not more than $10,000 or imprisonment for not more than twenty years, or both."
 
-Source: Verbatim excerpt from the Espionage Act, June 15, 1917, Section 3 (public domain).
+Source: Verbatim excerpt from the Espionage Act, June 15, 1917, Section 3.
 
 a. Identify one action the Espionage Act made a crime.
 

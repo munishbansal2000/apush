@@ -1,89 +1,93 @@
 {
  "id": "apush-saq-0187",
- "lesson": "apush-u6-l4",
  "type": "saq",
- "pool": "practice",
- "unit": 6,
+ "unit": 7,
  "topics": [
-  "6.9"
+  "7.4"
  ],
+ "lesson": "apush-u7-l2",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
  "skills": [
-  "3.A"
+  "2.A",
+  "1.B"
  ],
  "themes": [
-  "MIG",
+  "PCE",
   "SOC"
  ],
- "reasoning": "comparison",
- "difficulty": 3,
- "source": "original; stimulus verified against its source (see source_note)",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.9 Responses to Immigration in the Gilded Age"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.4 The Progressives — Muckrakers and the Birth of Investigative Journalism"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 18",
-    "section": "The New Immigration"
+    "chapter": "Chapter 20",
+    "section": "Roots of Progressivism"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "Factories and City Life"
+    "chapter": "Chapter 11",
+    "section": "The Progressive Era and World War I (1900-1920)"
    }
+  ],
+  "primary_sources": [
+   "Theodore Roosevelt, 'The Man with the Muck-Rake' (1906)"
   ]
  },
- "status": "final",
- "stimulus_set": null,
+ "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9",
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage, written for this question from Barron’s Premium 2027 Chapter 8 (Topic 6.9), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.",
-  "text": "Original secondary passage, written for this question from the grounding books:\n\nThe new immigration of the 1880s brought millions of people from southern and eastern Europe into American cities, and Americans answered in sharply different ways. Nativists such as Henry Cabot Lodge warned that the newcomers were alien in language and custom and unfit for citizenship, and the Immigration Restriction League, founded in 1894, demanded a literacy test for immigrants. At the same time, Social Darwinists such as William Graham Sumner argued that inequality was natural and that helping the poor would only weaken society, while settlement workers such as Jane Addams opened houses like Hull House in Chicago to teach English, run kindergartens, and aid immigrant families."
+  "source_note": "Theodore Roosevelt, 'The Man with the Muck-Rake,' April 14, 1906, abridged.",
+  "text": "The men with the muck-rakes are often indispensable to the well-being of society; but only if they know when to stop raking the muck, and to look upward... — Theodore Roosevelt, 'The Man with the Muck-Rake,' April 14, 1906 (abridged)"
  },
- "saq_slot": 1,
+ "stimulus_set": null,
+ "saq_slot": 2,
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one argument nativists made against the new immigrants.",
-   "modelAnswer": "Nativists argued that the new immigrants from southern and eastern Europe were alien in language and custom and unfit for American citizenship. They demanded a literacy test to keep such immigrants out.",
+   "prompt": "Identify the group Roosevelt calls 'the men with the muck-rakes.'",
+   "modelAnswer": "The 'men with the muck-rakes' were the muckrakers, the investigative journalists who exposed corruption and unsafe business practices in popular magazines. Roosevelt gave them the name in this 1906 speech, borrowing the image from Bunyan's Pilgrim's Progress. Writers like Upton Sinclair, Ida Tarbell, and Lincoln Steffens were the best-known examples.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one nativist argument, such as alien language and custom, unfitness for citizenship, or the need for a literacy test.",
-     "notEarned": "Naming the Immigration Restriction League without stating its argument does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Identifies the muckrakers as investigative journalists who exposed corruption or unsafe business practices.",
+     "notEarned": "Names a reform group without connecting it to investigative journalism or exposure."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain one way Social Darwinism justified inequality in the Gilded Age.",
-   "modelAnswer": "Sumner argued that inequality came from a natural law of competition in which the fittest survived. Helping the poor would only interfere with nature, so the rich owed the poor nothing and government aid would weaken society.",
+   "prompt": "Explain Roosevelt's attitude toward the muckrakers.",
+   "modelAnswer": "Roosevelt thought muckrakers were often indispensable because their exposés forced the country to face corruption and unsafe products. But he warned them to know when to stop raking the muck and look upward, meaning criticism should serve reform rather than become endless attack. He valued their work while warning that constant scandal-mongering could do more harm than good.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one Social Darwinist justification, such as survival of the fittest as a law of nature or aid to the poor weakening society.",
-     "notEarned": "Naming Social Darwinism without explaining how it justified inequality does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains that Roosevelt valued muckrakers' exposés but warned them against endless, indiscriminate attack.",
+     "notEarned": "Says only that Roosevelt liked or disliked muckrakers, without explaining the qualified attitude in the passage."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain one way the settlement house movement responded to immigrants differently from the nativists.",
-   "modelAnswer": "Instead of shutting immigrants out, settlement workers such as Jane Addams at Hull House taught English, ran kindergartens, and offered childcare and employment help. They tried to bring immigrant families into American city life rather than keeping them out of the country.",
+   "prompt": "Explain one way muckraking influenced Progressive reform.",
+   "modelAnswer": "Muckraking built public pressure that moved lawmakers to act. Upton Sinclair's The Jungle disgusted readers with its account of Chicago's packing plants, and the outcry helped Congress pass the Meat Inspection Act and the Pure Food and Drug Act in 1906. Without the exposés, the public would have had little reason to demand the laws.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one settlement house response that differs from nativism, such as teaching English, running kindergartens, or aiding immigrant families.",
-     "notEarned": "Naming Hull House without explaining how its work differed from nativism does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains how a specific exposé built public pressure that led to a specific reform, such as the meat and food acts.",
+     "notEarned": "Names a muckraker or a law without explaining how the exposé led to the reform."
     }
    ]
   }
- ],
- "totalPoints": 3
+ ]
 }

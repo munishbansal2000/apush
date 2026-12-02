@@ -3,29 +3,27 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.1"
+  "5.6"
  ],
- "lesson": "apush-u5-l1",
+ "lesson": "apush-u5-l3",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 1,
- "totalPoints": 3,
  "skills": [
   "1.B",
-  "6.B"
+  "2.B"
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "SOC"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.1 Contextualizing Period 5"
+    "section": "Topic 5.6 Failure to compromise"
    },
    {
     "book": "5steps-2024",
@@ -40,50 +38,52 @@
   ],
   "primary_sources": []
  },
+ "source": "original; stimulus as noted in stimulus.source_note",
+ "saq_slot": 1,
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
-  "text": "Between 1844 and 1877, the United States changed in ways that still shape the country. First, the nation spread across the continent: Texas was annexed, the Oregon boundary was settled, and a war with Mexico brought California and the Southwest under the American flag. Each new piece of land raised the same question: would slavery be allowed there?\n\nSecond, the question tore the nation apart. Compromises in 1820 and 1850 had papered over the slavery question for a time, but the Kansas-Nebraska Act, the Dred Scott decision, and John Brown’s raid hardened positions on both sides until Lincoln’s election in 1860 brought secession and civil war.\n\nThird, the war ended slavery and remade the Constitution: the 13th Amendment abolished slavery, and the 14th and 15th Amendments promised citizenship and the vote to Black men. Yet by 1877, federal troops had left the South, and much of what Reconstruction promised remained undone."
+  "source_note": "The failure of compromise over slavery in the 1850s",
+  "text": "By the late 1850s, every attempt to settle the slavery question had left the sections angrier than before. The Missouri Compromise had drawn a line, the Compromise of 1850 had patched the Union together, and the Kansas-Nebraska Act had let the settlers vote — yet each settlement became a new quarrel. In Kansas, settlers fought with rifles as well as ballots, and in Washington, a senator was beaten at his desk for a speech about Kansas."
  },
  "stimulus_set": null,
- "source": "original; stimulus is an original secondary passage written for this question",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one way the United States expanded its territory between 1844 and 1848, as described in the passage.",
-   "modelAnswer": "The United States annexed Texas in 1845 and took California and the Southwest from Mexico in the war that followed. The Oregon boundary was also settled with Britain in 1846.",
+   "prompt": "Identify one development in the period 1854–1859 that deepened sectional hostility between the North and the South.",
+   "modelAnswer": "One development was “Bleeding Kansas,” where proslavery and antislavery settlers fought for control of the territory after a rigged election. The violence showed Northerners that slavery would spread by fraud and force, not by fair votes.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one territorial gain from the passage, such as annexing Texas, taking California and the Southwest from Mexico, or settling the Oregon boundary.",
-     "notEarned": "Naming an expansion from outside the period, or a vague answer with no gain identified, does not earn the point."
+     "criterion": "Earns the point for identifying one development that deepened sectional hostility, such as Bleeding Kansas, the Sumner beating, or the Dred Scott decision.",
+     "notEarned": "Naming a development from outside the period, or naming one with no link to sectional hostility, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how the expansion described in the passage caused sectional conflict over slavery.",
-   "modelAnswer": "Each new territory raised the question of whether slavery would be allowed there, and Northerners and Southerners gave opposite answers. The Kansas-Nebraska Act, the Dred Scott decision, and John Brown’s raid then hardened those positions until the sections could no longer compromise.",
+   "prompt": "Explain how the Kansas-Nebraska Act deepened sectional hostility.",
+   "modelAnswer": "The act repealed the Missouri Compromise line and let settlers vote on slavery, which reopened a question Northerners thought settled. It also drove settlers of both sides into Kansas to decide the vote, turning the territory into a battleground.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how new land raised the slavery question and hardened sectional positions, with at least one specific development named.",
-     "notEarned": "Restating that expansion caused conflict, with no mechanism or specific development explained, does not earn the point."
+     "criterion": "Earns the point for explaining how the act deepened hostility, such as repealing the Missouri line or driving rival settlers into Kansas.",
+     "notEarned": "Restating that the act deepened hostility with no explanation does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one continuity in American life across the period 1844–1877, despite the changes described in the passage.",
-   "modelAnswer": "Even after slavery was abolished, white supremacy continued: Black Codes and terror groups worked to keep Black Americans subordinate, and the Compromise of 1877 withdrew federal protection. The nation’s racial hierarchy outlived the institution of slavery itself.",
+   "prompt": "Explain one reason the Dred Scott decision deepened sectional hostility.",
+   "modelAnswer": "The Court ruled that Congress could not bar slavery from the territories, which told Northerners that slavery could spread anywhere by law. It also ruled that Black people could not be citizens, which convinced many Northerners that the Court favored the slaveholders.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one continuity, such as white supremacy persisting through Black Codes, terror, or the withdrawal of federal protection.",
-     "notEarned": "Naming a change instead of a continuity, or giving a continuity with no explanation, does not earn the point."
+     "criterion": "Earns the point for explaining one reason the decision deepened hostility, such as barring Congress from the territories or denying Black citizenship.",
+     "notEarned": "Naming the decision with no explanation of its effect does not earn the point."
     }
    ]
   }

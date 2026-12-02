@@ -39,8 +39,8 @@
  },
  "stimulus": {
   "kind": "text",
-  "text": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23: In 1935 the Supreme Court struck down the National Industrial Recovery Act in Schechter Poultry Corp. v. United States, holding that Congress could not hand its lawmaking power to the executive branch. In 1936 the Court struck down the Agricultural Adjustment Act in United States v. Butler. In 1937 President Roosevelt proposed a bill to let him appoint an additional justice for every sitting justice over 70 who would not retire, up to six new justices. Congress rejected the plan, but the Court grew friendlier to the New Deal, and Roosevelt later appointed eight new justices as older ones retired.",
-  "source_note": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23."
+  "text": "In 1935 the Supreme Court struck down the National Industrial Recovery Act in Schechter Poultry Corp. v. United States, holding that Congress could not hand its lawmaking power to the executive branch. In 1936 the Court struck down the Agricultural Adjustment Act in United States v. Butler. In 1937 President Roosevelt proposed a bill to let him appoint an additional justice for every sitting justice over 70 who would not retire, up to six new justices. Congress rejected the plan, but the Court grew friendlier to the New Deal, and Roosevelt later appointed eight new justices as older ones retired.",
+  "source_note": "The Supreme Court, the New Deal, and the court-packing fight, 1935–1937"
  },
  "stimulus_set": "court-new-deal-1935-1937",
  "source": "original; stimulus paraphrased from Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23",
@@ -48,8 +48,8 @@
  "options": [
   {
    "key": "A",
-   "text": "The NIRA had failed to raise farm prices at all",
-   "misconception": "Farm prices were the AAA's concern, not the NIRA's, and the Court ruled on constitutional grounds, not on farm results."
+   "text": "The NIRA had failed to raise farm prices at all in 1935",
+   "misconception": "Judges industrial codes by farm-price results."
   },
   {
    "key": "B",
@@ -57,21 +57,21 @@
   },
   {
    "key": "C",
-   "text": "The NIRA had banned all labor unions outright",
-   "misconception": "The NIRA protected unions and collective bargaining; it did not ban them."
+   "text": "The NIRA had banned all labor unions outright by law in factories",
+   "misconception": "Strikes down codes for banning unions they protected."
   },
   {
    "key": "D",
    "text": "The NIRA had raised taxes far too high",
-   "misconception": "Taxes were not the issue in Schechter; the issue was whether an agency could write laws."
+   "misconception": "Judges delegated lawmaking by tax levels."
   }
  ],
  "answerKey": "B",
  "rationales": {
-  "A": "Background from the books: farm prices belonged to the AAA, which the Court struck down separately in Butler; Schechter was about the NIRA's codes.",
-  "B": "Background from the books: the Court held the NIRA unconstitutional because its codes delegated legislative power to the executive branch.",
-  "C": "Background from the books: the NIRA protected unions, so a ban on unions cannot be the reason it was struck down.",
-  "D": "Background from the books: Schechter turned on the separation of powers, not on the level of taxes.",
+  "A": "Farm prices belonged to the AAA, which the Court struck down separately in Butler; Schechter was about the NIRA's codes.",
+  "B": "The Court held the NIRA unconstitutional because its codes delegated legislative power to the executive branch.",
+  "C": "The NIRA protected unions, so a ban on unions cannot be the reason it was struck down.",
+  "D": "Schechter turned on the separation of powers, not on the level of taxes.",
   "general": "1. The passage says the Court struck down the NIRA in Schechter in 1935.\n2. Its reason was constitutional: Congress could not hand lawmaking to the executive branch.\n3. The NIRA's codes set wages and prices, which is lawmaking in practice.\n4. So the Court voided the act for how it was made, not for what it tried to do.\nRemember: courts strike down laws for constitutional reasons, so look for the power question first."
  }
 }

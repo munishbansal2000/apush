@@ -1,17 +1,17 @@
 {
  "id": "apush-saq-0130",
  "type": "saq",
- "unit": 4,
+ "unit": 5,
  "topics": [
-  "4.13"
+  "5.4"
  ],
- "lesson": "apush-u4-l5",
+ "lesson": "apush-u5-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
   "2.A",
-  "3.A"
+  "3.B"
  ],
  "themes": [
   "SOC",
@@ -22,65 +22,80 @@
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.13 The Society of the South in the Early Republic, A. Slavery and the Southern “Way of Life”"
+    "chapter": "Chapter 7",
+    "section": "Topic 5.4 The Compromise of 1850"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "An Age of Reform"
+    "chapter": "Chapter 14",
+    "section": "Union Expanded and Challenged (1835–1860)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 9",
+    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
   "primary_sources": [
-   "Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832, 1832"
+   "Harriet Beecher Stowe, Uncle Tom's Cabin, vol. 1 (1852)"
   ]
  },
- "saq_slot": 2,
+ "saq_slot": 3,
  "totalPoints": 3,
  "stimulus": {
-  "kind": "text",
-  "text": "Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832 (1832), written after Nat Turner's rebellion and the Virginia debate over ending slavery:\n\n“Any question must be determined by its circumstances, and if, as really is the case, we cannot get rid of slavery without producing a greater injury to both the masters and slaves, there is no rule of conscience or revealed law of God which can condemn us.”",
-  "source_note": "Quotation verbatim from Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832 (1832), as printed on natturnerproject.org. Public domain."
+  "kind": "image",
+  "source_note": "Harriet Beecher Stowe, Uncle Tom's Cabin; or, Life Among the Lowly, vol. 1, title page (Boston: John P. Jewett & Company, 1852).",
+  "text": "The title page of the first book edition of a novel published in Boston in 1852. Lettering reads “UNCLE TOM'S CABIN; OR, LIFE AMONG THE LOWLY. BY HARRIET BEECHER STOWE.” Below the title, an engraving shows a woman in a log cabin doorway with children and a man carrying an axe nearby. Further lettering reads “VOL. I.” and “TENTH THOUSAND.”"
  },
  "stimulus_set": null,
- "source": "original; stimulus verbatim from Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832 (1832), public domain",
+ "source": "original; stimulus as noted in stimulus.source_note",
+ "figures": [
+  {
+   "id": "fig-apush-saq-0144",
+   "file": "u5/5s24-ch14-mcq-07.jpg",
+   "caption": "Title page of Uncle Tom's Cabin, vol. 1, Boston, 1852",
+   "alt": "Title page reading Uncle Tom's Cabin; or, Life Among the Lowly, by Harriet Beecher Stowe, with an engraving of a woman at a log cabin door with children nearby, marked Vol. I, Tenth Thousand, Boston, 1852",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Harriet_Beecher_Stowe%2C_Uncle_Tom%27s_Cabin%2C_vol._1%2C_1852%2C_title_page.jpg",
+   "license": "Public domain"
+  }
+ ],
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly identify ONE claim Dew makes in the passage about ending slavery.",
-   "modelAnswer": "Dew claims that ending slavery would cause greater injury to both masters and slaves. He says no rule of conscience or law of God condemns slaveholders.",
+   "prompt": "Identify one feature of the title page that shows the book was selling well.",
+   "modelAnswer": "The title page marks the copy “TENTH THOUSAND,” meaning ten thousand copies had already been printed. A book reaching its tenth thousand in its first edition was selling fast by the standards of 1852.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming one claim the passage makes, such as ending slavery causing greater injury, or no law of God condemning slaveholders.",
-     "notEarned": "Naming a claim the passage does not make does not earn the point."
+     "criterion": "Earns the point for identifying one feature showing strong sales, such as the “TENTH THOUSAND” printing.",
+     "notEarned": "Describing the title or the engraving without linking it to sales does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE way Dew's argument differs from the older view of slavery as a necessary evil.",
-   "modelAnswer": "The older view admitted slavery was wrong but said it could not be ended safely. Dew goes further, saying slavery is not condemned by God and causes no wrong that needs excusing.",
+   "prompt": "Explain how Uncle Tom's Cabin changed Northern attitudes toward slavery after the Fugitive Slave Act.",
+   "modelAnswer": "Stowe's novel gave Northern readers vivid scenes of enslaved families torn apart, making slavery feel human and cruel to people who had never seen a plantation. After the Fugitive Slave Act forced the slavery question into Northern streets, the novel turned many indifferent Northerners into opponents of slavery.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one difference, such as Dew denying any wrong while the older view admitted one, or Dew defending slavery rather than excusing it.",
-     "notEarned": "Restating Dew's claim without comparing it to the older view does not earn the point."
+     "criterion": "Earns the point for explaining how the novel changed Northern attitudes, such as by making slavery vivid and human for Northern readers.",
+     "notEarned": "Restating that the novel was popular, with no explanation of how it changed attitudes, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE limitation of the passage as evidence about how enslaved people viewed slavery.",
-   "modelAnswer": "Dew was a slaveholding professor defending slavery, so he speaks for owners, not for enslaved people. The passage shows the owners' argument, not what enslaved people themselves thought.",
+   "prompt": "Explain one Southern response to Uncle Tom's Cabin.",
+   "modelAnswer": "Southerners answered Stowe with proslavery novels such as Aunt Phillis's Cabin, which pictured kind masters and contented enslaved people. Others tried to ban Uncle Tom's Cabin in the South, treating the novel as a political attack rather than harmless fiction.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limit, such as Dew speaking as a slaveholding defender rather than as an enslaved person.",
-     "notEarned": "Saying the passage is one-sided without naming whose view it leaves out does not earn the point."
+     "criterion": "Earns the point for explaining one Southern response, such as a proslavery reply novel or an effort to ban the book.",
+     "notEarned": "Naming a response with no explanation of what it was or why Southerners made it does not earn the point."
     }
    ]
   }

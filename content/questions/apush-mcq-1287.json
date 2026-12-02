@@ -43,7 +43,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "John C. Calhoun, speech on the slavery question, read in the Senate by Senator James M. Mason, March 4, 1850 (Congressional Globe, 31st Congress, 1st session). Public domain.",
+  "source_note": "John C. Calhoun, speech on the slavery question, read in the Senate by Senator James M. Mason, March 4, 1850 (Congressional Globe, 31st Congress, 1st session).",
   "text": "I have, Senators, believed from the first that the agitation of the subject of slavery would, if not prevented by some timely and effective measure, end in disunion.\n\n. . .\n\nYou have thus had forced upon you the greatest and the gravest question that can ever come under your consideration: How can the Union be preserved?\n\n. . .\n\nTo this question there can be but one answer, — that the immediate cause is the almost universal discontent which pervades all the States composing the Southern section of the Union.\n\n. . .\n\nIt is a great mistake to suppose that disunion can be effected by a single blow. The cords which bind these States together in one common Union are far too numerous and powerful for that. Disunion must be the work of time.\n\n. . .\n\nI return to the question with which I commenced, How can the Union be saved? There is but one way by which it can with any certainty; and that is, by a full and final settlement, on the principle of justice, of all the questions at issue between the two sections."
  },
  "stimulus_set": "calhoun-march-fourth-1850",
@@ -52,28 +52,28 @@
  "options": [
   {
    "key": "A",
-   "text": "The Southern states' almost universal discontent over slavery agitation."
+   "text": "Southern discontent, almost universal, over slavery agitation."
   },
   {
    "key": "B",
-   "text": "California's request to enter the Union as a free state.",
-   "misconception": "California's admission is part of the crisis, but Calhoun names Southern discontent — not the admission itself — as the immediate cause."
+   "text": "California's request to enter as a free state.",
+   "misconception": "Mistakes a trigger of the crisis for its named cause."
   },
   {
    "key": "C",
-   "text": "The election of a president who opposed the compromise.",
-   "misconception": "Background from the books: President Taylor opposed Clay's package, but Calhoun's speech blames the agitation of slavery, not any president, for endangering the Union."
+   "text": "Election of a president opposing the compromise measures.",
+   "misconception": "Blames Taylor where Calhoun blames slavery agitation."
   },
   {
    "key": "D",
-   "text": "Foreign interference in American affairs.",
-   "misconception": "Foreign interference appears nowhere in the speech; Calhoun blames the slavery agitation at home."
+   "text": "Foreign interference in American affairs by European governments.",
+   "misconception": "Imports a foreign culprit Calhoun never mentions."
   }
  ],
  "rationales": {
   "A": "Calhoun names the cause directly: “the immediate cause is the almost universal discontent which pervades all the States composing the Southern section of the Union.”",
   "B": "California's admission is part of the crisis, but Calhoun names Southern discontent — not the admission itself — as the immediate cause.",
-  "C": "Background from the books: President Taylor opposed Clay's package, but Calhoun's speech blames the agitation of slavery, not any president, for endangering the Union.",
+  "C": "President Taylor opposed Clay's package, but Calhoun's speech blames the agitation of slavery, not any president, for endangering the Union.",
   "D": "Foreign interference appears nowhere in the speech; Calhoun blames the slavery agitation at home.",
   "general": "1. Find the question Calhoun asks first: what has endangered the Union?\n2. Take his answer as he gives it: the immediate cause is Southern discontent, spread across the whole section.\n3. Trace that discontent to its root: the agitation of the slavery question, which he has warned about from the first.\nRemember: when a speaker names an “immediate cause,” he is telling you what to fix first."
  }

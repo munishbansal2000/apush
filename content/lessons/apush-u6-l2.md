@@ -76,10 +76,10 @@ questions:
 - apush-mcq-2018
 - apush-mcq-2019
 - apush-mcq-2020
-- apush-saq-0175
-- apush-saq-0176
-- apush-dbq-0055
-- apush-leq-0058
+- apush-saq-0157
+- apush-saq-0158
+- apush-dbq-0049
+- apush-leq-0053
 - apush-mcq-1710
 - apush-mcq-1711
 - apush-mcq-1712
@@ -110,10 +110,10 @@ questions:
 - apush-mcq-1737
 - apush-mcq-1738
 - apush-mcq-1739
-- apush-saq-0177
-- apush-saq-0178
-- apush-dbq-0056
-- apush-leq-0059
+- apush-saq-0159
+- apush-saq-0160
+- apush-dbq-0050
+- apush-leq-0054
 status: final
 ---
 
@@ -126,7 +126,7 @@ Henry W. Grady, editor of the Atlanta Constitution, spoke to the New England Soc
 Boosters had real things to point to. Birmingham, Alabama, grew around iron and steel works. Textile mills spread across the Carolina Piedmont, and tobacco factories rose in North Carolina. Southern cities grew fast, and Northern money helped build them. Look at the cartoon: a muscular Black worker labeled "Free Labor" stands with hammer and plow before the Atlanta Exposition fairground, where a crowd passes a statue of Lincoln toward a skyline marked "Prosperity." The artist's message is Grady's own: free labor, not slavery, would build the South.
 
 ![A Black worker labeled Free Labor before the Atlanta Exposition fairground](u6/original-u6-newsouth-05.jpg)
-Figure 1: Udo J. Keppler, "The New South — The Triumph of Free Labor," Puck, October 23, 1895. Public domain (Library of Congress).
+Figure 1: Udo J. Keppler, "The New South — The Triumph of Free Labor," Puck, October 23, 1895. (Library of Congress).
 
 Grady spoke to Northern investors as much as to Southerners. His promise was that the South was safe for capital now, that the old quarrel was over, and that mills and railroads would do what armies could not. The crowd that heard him believed the pitch. The question is whether the pitch was true.
 
@@ -156,7 +156,7 @@ He accepted being "as separate as the fingers" in things purely social while urg
 While the South debated its future, new machines remade the whole economy. The **Bessemer process**, adopted in the 1870s, blew air through molten iron to burn out impurities and make steel cheap. Look at the engraving: a converter vessel throws off a shower of white-hot sparks, with a ladle and tools lying in the foreground. Cheap steel meant rails that lasted, bridges that spanned rivers, and buildings that rose higher than brick could reach.
 
 ![A Bessemer converter at work in a steel mill](u6/original-u6-tech-07.jpg)
-Figure 3: A Bessemer converter at work, nineteenth-century engraving. Public domain.
+Figure 3: A Bessemer converter at work, nineteenth-century engraving.
 
 Andrew Carnegie built his fortune on that steel. He bought iron mines, coal fields, railroads, and mills, so his company controlled every step from raw material to finished rail. Oil followed the same path: Edwin Drake drilled the first oil well at Titusville, Pennsylvania, in 1859, and kerosene lit American homes more brightly and cheaply than candles or whale oil. John D. Rockefeller's Standard Oil soon controlled the refining of that oil.
 
@@ -200,13 +200,13 @@ You should be able to explain how Carnegie and the Social Darwinists defended gr
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0175 (Topic 6.4)
+### Worked item 1 — apush-saq-0157 (Topic 6.4)
 
 The stimulus is a paraphrase of the argument in C. Vann Woodward, Origins of the New South, 1877–1913 (1951).
 
 > Historian C. Vann Woodward argued that the “New South” was less new than its promoters claimed. Industry did grow in the South, he wrote, but the region stayed poor and mostly rural, and it still depended on Northern capital. Meanwhile, he argued, Southern politics were rebuilt on white supremacy, so the new order kept much of the old order’s shape.
 
-Source: Paraphrase of the argument in C. Vann Woodward, Origins of the New South, 1877–1913 (1951).
+Source: After C. Vann Woodward, Origins of the New South, 1877–1913 (1951).
 
 a. Briefly describe Woodward’s argument about the “New South.”
 
@@ -222,15 +222,15 @@ Model answer: The growth of Southern textile mills qualifies his argument becaus
 
 How to think about it: part a asks for Woodward's argument in your own words, so say the New South kept much of the old order's shape. Part b asks for supporting evidence, so name sharecropping or white supremacy. Part c asks for evidence against it, so name real industry like the textile mills.
 
-### Worked item 2 — apush-saq-0177 (Topic 6.5)
+### Worked item 2 — apush-saq-0159 (Topic 6.5)
 
-The stimulus is an original secondary passage written for this question, from Barron's Premium 2027, Chapter 8, 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.
+The passage below describes the beginnings of the American oil industry.
 
-Original secondary passage, written for this question from the grounding books:
+Read the passage:
 
 > In the 1850s, George Bissell showed that oil from the ground could be refined into kerosene, a lamp fuel brighter and cheaper than candles or whale oil. In 1859, Edwin Drake drilled the first oil well at Titusville, Pennsylvania, and the oil business was born. Refined oil lit American homes, and it also lubricated the machines of the new factories and railroads. By the 1870s, oil had become one of the nation's great industries, and the men who controlled its refining, above all John D. Rockefeller's Standard Oil, were among the richest in the country.
 
-Source: Original secondary passage, written for this question from Barron's Premium 2027 Ch 8 (Coal and Oil), 5 Steps to a 5 2024 Ch 18, and Princeton Review Ch 10.
+Source: Summary account of the early oil industry.
 
 a. Identify one way petroleum was used in the United States in the late nineteenth century.
 
@@ -246,7 +246,7 @@ Model answer: Railroads carried crude oil and refined kerosene to markets across
 
 How to think about it: part a asks for one use of petroleum, so name kerosene lamps or machine lubrication. Part b asks how kerosene changed daily life, so think about light after dark. Part c asks how oil connected to railroads, so think about what the railroads carried and lubricated.
 
-### Worked item 3 — apush-saq-0178 (Topic 6.5)
+### Worked item 3 — apush-saq-0160 (Topic 6.5)
 
 The stimulus is an excerpt from Andrew Carnegie, 'Wealth,' North American Review, June 1889.
 
@@ -254,7 +254,7 @@ The stimulus is an excerpt from Andrew Carnegie, 'Wealth,' North American Review
 >
 > — Andrew Carnegie, "Wealth," North American Review, June 1889
 
-Source: Andrew Carnegie, "Wealth," North American Review, June 1889. Public domain. Text verified against the North American Review text (Wikisource) and the Fordham Internet History Sourcebooks transcription.
+Source: Andrew Carnegie, “Wealth,” North American Review, June 1889.
 
 a. Identify Carnegie's main claim about what wealthy people should do with their fortunes.
 

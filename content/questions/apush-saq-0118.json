@@ -3,19 +3,18 @@
  "type": "saq",
  "unit": 4,
  "topics": [
-  "4.8"
+  "4.13"
  ],
- "lesson": "apush-u4-l4",
+ "lesson": "apush-u4-l5",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 3,
- "saq_slot": 2,
- "totalPoints": 3,
  "skills": [
-  "3.A",
-  "2.B"
+  "2.A",
+  "3.A"
  ],
  "themes": [
+  "SOC",
   "PCE"
  ],
  "reasoning": "causation",
@@ -24,62 +23,64 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
+    "section": "Topic 4.13 The Society of the South in the Early Republic, A. Slavery and the Southern “Way of Life”"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "The Bank War"
+    "section": "An Age of Reform"
    }
   ],
   "primary_sources": [
-   "Andrew Jackson, veto message, July 10, 1832"
+   "Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832, 1832"
   ]
  },
+ "saq_slot": 2,
+ "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "text": "\"It is to be regretted that the rich and powerful too often bend the acts of government to their selfish purposes. Distinctions in society will always exist under every just government. ... [W]hen the laws undertake to add to these natural and just advantages artificial distinctions, to grant titles, gratuities, and exclusive privileges, to make the rich richer and the potent more powerful, the humble members of society — the farmers, mechanics, and laborers — who have neither the time nor the means of securing like favors to themselves, have a right to complain of the injustice of their government.\" — Andrew Jackson, veto message, July 10, 1832",
-  "source_note": "Andrew Jackson, veto message returning the Bank bill to the Senate, July 10, 1832. Public domain; wording verified against the Library of Congress text."
+  "text": "Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832 (1832), written after Nat Turner's rebellion and the Virginia debate over ending slavery:\n\n“Any question must be determined by its circumstances, and if, as really is the case, we cannot get rid of slavery without producing a greater injury to both the masters and slaves, there is no rule of conscience or revealed law of God which can condemn us.”",
+  "source_note": "Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832 (1832), as printed on natturnerproject.org."
  },
  "stimulus_set": null,
- "source": "original; stimulus as described in the stimulus source note",
+ "source": "original; stimulus verbatim from Thomas R. Dew, Review of the Debate in the Virginia Legislature of 1831 and 1832 (1832), public domain",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly identify Jackson's claim about who benefits from the Bank.",
-   "modelAnswer": "Jackson claimed the Bank's privileges benefited the rich and powerful, who bent government acts to their selfish purposes. Ordinary farmers, mechanics, and laborers were left without like favors.",
+   "prompt": "Briefly identify ONE claim Dew makes in the passage about ending slavery.",
+   "modelAnswer": "Dew claims that ending slavery would cause greater injury to both masters and slaves. He says no rule of conscience or law of God condemns slaveholders.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying Jackson's claim, such as the Bank serving the rich and powerful at the expense of ordinary people.",
-     "notEarned": "Naming the Bank or the veto without stating who Jackson says benefits does not earn the point."
+     "criterion": "Earns the point for naming one claim the passage makes, such as ending slavery causing greater injury, or no law of God condemning slaveholders.",
+     "notEarned": "Naming a claim the passage does not make does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason Jackson vetoed the Bank's recharter in 1832.",
-   "modelAnswer": "Jackson believed the Bank granted exclusive privileges that made the rich richer and the potent more powerful. He saw the recharter as a departure from equal protection under the law.",
+   "prompt": "Briefly explain ONE way Dew's argument differs from the older view of slavery as a necessary evil.",
+   "modelAnswer": "The older view admitted slavery was wrong but said it could not be ended safely. Dew goes further, saying slavery is not condemned by God and causes no wrong that needs excusing.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason for the veto, such as the Bank's privileges for the rich, its concentration of power, or its breach of equal protection.",
-     "notEarned": "Saying Jackson disliked the Bank without giving a reason does not earn the point."
+     "criterion": "Earns the point for explaining one difference, such as Dew denying any wrong while the older view admitted one, or Dew defending slavery rather than excusing it.",
+     "notEarned": "Restating Dew's claim without comparing it to the older view does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE way the veto message shows Jackson's view of the presidency.",
-   "modelAnswer": "Jackson used the veto as a popular weapon, speaking directly to ordinary voters against Congress and the Bank. He also claimed each branch must judge the Constitution for itself, rather than deferring to the Supreme Court.",
+   "prompt": "Briefly explain ONE limitation of the passage as evidence about how enslaved people viewed slavery.",
+   "modelAnswer": "Dew was a slaveholding professor defending slavery, so he speaks for owners, not for enslaved people. The passage shows the owners' argument, not what enslaved people themselves thought.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one feature of Jackson's view of the presidency, such as the veto as a popular tool or the president's independent judgment of the Constitution.",
-     "notEarned": "Describing the Bank's powers without addressing Jackson's view of the presidency does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as Dew speaking as a slaveholding defender rather than as an enslaved person.",
+     "notEarned": "Saying the passage is one-sided without naming whose view it leaves out does not earn the point."
     }
    ]
   }

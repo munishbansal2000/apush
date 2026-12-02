@@ -1,108 +1,95 @@
 {
- "id": "apush-saq-0262",
- "type": "saq",
- "unit": 8,
- "topics": [
-  "8.13"
- ],
- "lesson": "apush-u8-l5",
- "status": "final",
- "pool": "practice",
  "difficulty": 3,
- "skills": [
-  "2.A",
-  "3.B"
- ],
- "themes": [
-  "SOC",
-  "PCE"
- ],
- "reasoning": "causation",
+ "figures": [],
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.13 The environment and natural resources from 1968 to 1980"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "The Environmental Movement"
+    "chapter": "Chapter 11",
+    "section": "Topic 9.5 Migration and Immigration, 1980 to the Present"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 27",
-    "section": "The Expansion of Rights Movements"
+    "chapter": "Chapter 30",
+    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001–2016)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "The New Left, Feminism, and the Counterculture"
+    "chapter": "Chapter 13",
+    "section": "Changing Demographics"
    }
   ],
   "primary_sources": [
-   "Photograph of the first Earth Day flag ceremony, Washington, D.C., April 22, 1970 (National Park Service)"
+   "California Proposition 187 (1994), paraphrased"
   ]
  },
- "source": "original; stimulus photograph viewed before writing",
- "saq_slot": 1,
- "totalPoints": 3,
- "stimulus": {
-  "kind": "image",
-  "source_note": "Photograph: protesters at the Earth Day flag ceremony, Washington Monument, Washington, D.C., April 22, 1970, public domain (U.S. National Park Service photograph, via Wikimedia Commons).",
-  "text": "The photograph shows the first Earth Day, April 22, 1970, at the Washington Monument in Washington, D.C. Seen from above, a large crowd gathers around an American flag on a paved plaza. One protester holds a sign reading 'END THE RAPE OF AMERICA,' and several photographers film the crowd."
- },
- "stimulus_set": null,
- "figures": [
-  {
-   "id": "fig-apush-saq-0262",
-   "file": "u8/earth-day-1970.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Demonstrations._Protestors_at_the_National_Capital_Region_Earth_Day_flag_ceremony_in_Washington_DC._(1bfd12be1a48429fae160d14b10aade5).jpg",
-   "license": "Public domain (U.S. National Park Service photograph)",
-   "caption": "Protesters at the Earth Day flag ceremony, Washington Monument, April 22, 1970",
-   "alt": "Overhead color view of a large crowd gathered around an American flag on a paved plaza, with one protester holding a sign reading END THE RAPE OF AMERICA"
-  }
- ],
+ "id": "apush-saq-0262",
+ "lesson": "apush-u9-l4",
  "parts": [
   {
+   "modelAnswer": "Proposition 187 barred people without legal status from public schools and publicly funded health care in California. It also required public employees to check immigration status and report suspected violations.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one feature of the first Earth Day shown in the image.",
-   "modelAnswer": "The image shows a large crowd gathered around an American flag on a paved plaza. One protester holds a sign reading 'END THE RAPE OF AMERICA,' showing a public protest about the abuse of the land.",
+   "prompt": "Identify one thing Proposition 187 did.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying one feature shown in the image, such as the large crowd, the American flag, or the protest sign.",
-     "notEarned": "Naming a feature the image does not show, such as a speech or a cleanup, does not earn the point."
+     "criterion": "Earns the point for identifying one thing Proposition 187 did, such as barring public schooling or health care or requiring status checks by public employees.",
+     "notEarned": "Naming something the measure did not do, or a vague answer with nothing identified, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Supporters argued that unauthorized immigration strained California's schools and public services. They said denying services would discourage new arrivals and cut public costs.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason the environmental movement grew in the late 1960s and early 1970s.",
-   "modelAnswer": "Background: The movement grew because visible disasters made pollution feel urgent: Rachel Carson's Silent Spring in 1962 warned that DDT poisoned wildlife, and the Santa Barbara oil spill in 1969 coated 35 miles of coastline. Background: Those warnings and disasters turned pollution from a hidden problem into a public cause.",
+   "prompt": "Briefly explain ONE reason supporters backed Proposition 187.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Background: Earns the point for explaining one reason, such as Carson's Silent Spring warning about DDT, the Santa Barbara oil spill, the movement's roots in the antiwar and New Left movements, or the teach-in model that mobilized campuses.",
-     "notEarned": "Restating that the movement grew, without a reason, does not earn the point."
+     "criterion": "Earns the point for explaining one reason supporters backed the measure, such as strain on public services or discouraging new unauthorized immigration.",
+     "notEarned": "Naming a reason with no explanation, or describing an effect instead, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "A federal judge ruled most of the measure unconstitutional in 1997, so it was never fully put into effect. The fight over the measure also mobilized Latino voters in California, pushing many toward the Democratic Party.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the first Earth Day changed American politics.",
-   "modelAnswer": "Background: Earth Day changed American politics by showing politicians that voters cared about pollution: about 20 million Americans took part on April 22, 1970. Background: Within months, President Nixon created the Environmental Protection Agency, and Congress passed the Clean Air Act.",
+   "prompt": "Briefly explain ONE effect of Proposition 187.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Background: Earns the point for explaining one political change, such as the creation of the EPA in 1970, the Clean Air Act of 1970, the Clean Water Act of 1972, or the growth of environmental regulation as a federal responsibility.",
-     "notEarned": "Restating that Earth Day was large, without a political change, does not earn the point."
+     "criterion": "Earns the point for explaining one effect, such as the 1997 court ruling blocking the measure or the mobilization of Latino voters in California.",
+     "notEarned": "Naming an effect with no explanation, or describing a provision instead, does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 2,
+ "skills": [
+  "2.A",
+  "3.B"
+ ],
+ "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
+ "source_notes": "Barron's Premium 2027 Ch. 11, Topic 9.5; 5 Steps 2024 Ch. 29/30; Princeton Review Ch. 13. Paraphrase of a primary source: California Proposition 187, approved by voters November 8, 1994 (59 percent to 41 percent).",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "California Proposition 187, approved by voters November 8, 1994 (59 percent to 41 percent).",
+  "text": "Paraphrase of California Proposition 187, a ballot measure approved by California voters in November 1994: The measure barred people without legal immigration status from public schools, publicly funded health care, and other public services in California. It required teachers, health workers, and other public employees to check the immigration status of the people they served and report suspected violations. Supporters said the measure would discourage unauthorized immigration and cut public costs."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "MIG",
+  "PCE"
+ ],
+ "topics": [
+  "9.5"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 9
 }

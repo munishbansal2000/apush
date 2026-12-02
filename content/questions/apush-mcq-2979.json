@@ -27,13 +27,13 @@
  "options": [
   {
    "key": "A",
-   "text": "The United States never took part in the climate talks",
-   "misconception": "The United States took part in the talks and signed the protocol."
+   "text": "The United States never took part in the climate talks in Kyoto",
+   "misconception": "Denies American participation and signing at Kyoto."
   },
   {
    "key": "B",
    "text": "The United Nations rejected the protocol",
-   "misconception": "The protocol came out of United Nations climate talks. The United Nations did not reject it."
+   "misconception": "Rejects protocol UN talks produced."
   },
   {
    "key": "C",
@@ -42,16 +42,16 @@
   {
    "key": "D",
    "text": "The protocol applied only to countries in Asia",
-   "misconception": "The protocol set limits for industrialized countries generally."
+   "misconception": "Narrows industrialized-country limits to Asia alone."
   }
  ],
  "pool": "test",
  "rationales": {
-  "A": "The United States took part in the talks and signed the protocol. It did not stay out.",
+  "A": "The United States took part in the Kyoto talks and signed the protocol. It did not stay out.",
   "B": "The protocol came out of United Nations climate talks. The United Nations did not reject it.",
   "C": "The account says the United States signed the protocol but never ratified it, so the limits never bound the United States.",
   "D": "The protocol set limits for industrialized countries, not only for Asian countries.",
-  "general": "1. Ask what makes an international agreement bind the United States. Signing alone does not do it.\n2. The account says the United States signed Kyoto but never ratified it.\n3. Background: a treaty needs the Senate's consent to bind the United States, and that consent never came.\n4. The protocol still bound the countries that did ratify it.\nRemember: for the United States, signing a treaty is a promise to consider it, and ratification is what makes it binding."
+  "general": "1. Ask what makes an international agreement bind the United States. Signing alone does not do it.\n2. The account says the United States signed Kyoto but never ratified it.\n3. A treaty needs the Senate's consent to bind the United States, and that consent never came.\n4. The protocol still bound the countries that did ratify it.\nRemember: for the United States, signing a treaty is a promise to consider it, and ratification is what makes it binding."
  },
  "reasoning": "causation",
  "skills": [
@@ -63,8 +63,8 @@
  "stem": "A student says the United States rejected the Kyoto Protocol outright. Which fact best corrects that claim?",
  "stimulus": {
   "kind": "text",
-  "source_note": "Secondary account paraphrased from the grounding books (Barron's Premium 2027 Ch. 11, Topic 9.6; 5 Steps 2024 Ch. 31).",
-  "text": "Paraphrase of a secondary account: In 1997, the Kyoto Protocol set binding limits on greenhouse gas emissions for industrialized countries. The United States signed the protocol but never ratified it, so the limits never bound the United States.\n\nIn 2015, the United States helped negotiate the Paris Agreement, which called for broad cuts in carbon dioxide, and 195 parties signed it. In 2017, President Trump announced that the United States would leave the Paris Agreement, with the withdrawal taking effect in 2020. President Biden rejoined the agreement on his first day in office in 2021. In 2025, President Trump again began the process of withdrawing the United States from the agreement."
+  "source_note": "The United States and climate agreements: Kyoto to Paris",
+  "text": "In 1997, the Kyoto Protocol set binding limits on greenhouse gas emissions for industrialized countries. The United States signed the protocol but never ratified it, so the limits never bound the United States.\n\nIn 2015, the United States helped negotiate the Paris Agreement, which called for broad cuts in carbon dioxide, and 195 parties signed it. In 2017, President Trump announced that the United States would leave the Paris Agreement, with the withdrawal taking effect in 2020. President Biden rejoined the agreement on his first day in office in 2021. In 2025, President Trump again began the process of withdrawing the United States from the agreement."
  },
  "stimulus_set": "climate-paris",
  "themes": [

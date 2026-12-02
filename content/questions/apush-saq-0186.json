@@ -1,93 +1,93 @@
 {
  "id": "apush-saq-0186",
- "lesson": "apush-u6-l4",
  "type": "saq",
- "pool": "practice",
- "unit": 6,
+ "unit": 7,
  "topics": [
-  "6.8"
+  "7.3"
  ],
+ "lesson": "apush-u7-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
  "skills": [
-  "3.A",
-  "2.B"
+  "3.B",
+  "4.A"
  ],
  "themes": [
-  "MIG",
-  "PCE"
+  "PCE",
+  "WOR"
  ],
  "reasoning": "causation",
- "difficulty": 3,
- "stimulus_set": null,
- "stimulus": {
-  "kind": "text",
-  "source_note": "Lee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903. Public domain; text checked against the Re-imagining Migration and Gilder Lehrman excerpts.",
-  "text": "“When I got to San Francisco, which was before the passage of the Exclusion act, I was half starved. . . . A man got me work as a house servant in an American family, and my start was the same as that of almost all the Chinese in this country. . . . The reason why so many Chinese go into the laundry business in this country is because it requires little capital and is one of the few opportunities that are open. . . . More than half the Chinese in this country would become citizens if allowed to do so, and would be patriotic Americans. But how can they make this country their home as matters now are!”\n\nLee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903, recalling his arrival in San Francisco before the Exclusion Act."
- },
- "source": "original; stimulus is a public-domain primary source (see source_note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.8 Immigration and Migration in the Gilded Age"
+    "chapter": "Chapter 9",
+    "section": "The Sinking of the Maine"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 18",
-    "section": "The New Immigration"
+    "chapter": "Chapter 19",
+    "section": "The Spanish-American War"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "Factories and City Life"
+    "chapter": "Chapter 11",
+    "section": "Unit 7: The Early 20th Century (1890-1945)"
    }
   ],
   "primary_sources": [
-   "Lee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903"
+   "Enrique Dupuy de Lôme, letter to José Canalejas, February 1898"
   ]
  },
- "status": "final",
+ "source": "original; stimulus is a translated excerpt from the de Lôme letter, February 1898, public domain",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Enrique Dupuy de Lôme, Spanish minister to the United States, private letter to José Canalejas, February 1898, translated from the Spanish; stolen by Cuban revolutionaries and published in the New York Journal, February 9, 1898.",
+  "text": "\"Besides the natural and inevitable coarseness with which he repeats all that the press and public opinion of Spain has said of Weyler, it shows once more what McKinley is: weak and catering to the rabble, and, besides, a low politician, who desires to leave a door open to me and to stand well with the jingoes of his party.\" — Enrique Dupuy de Lôme, letter to José Canalejas, February 1898 (translated excerpt)"
+ },
+ "stimulus_set": null,
  "saq_slot": 2,
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one job Lee Chew held in the United States.",
-   "modelAnswer": "Lee Chew first worked as a house servant in an American family in San Francisco, and he later opened a laundry business with a partner. Both jobs were among the few open to Chinese immigrants.",
+   "prompt": "Identify what de Lôme says about President McKinley.",
+   "modelAnswer": "De Lôme says McKinley is weak, a man who caters to the rabble and acts as a low politician. He says McKinley wants to leave a door open for himself and stay on good terms with the jingoes, the Americans who wanted war and expansion. In short, he calls the president insincere and easily pushed around.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one job Lee Chew held, such as house servant or laundryman.",
-     "notEarned": "Naming a job Chinese immigrants held in general, without tying it to Lee Chew, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Names what de Lôme says about McKinley, such as calling him weak, a caterer to the rabble, or a low politician who courts the jingoes.",
+     "notEarned": "A vague statement that de Lôme insulted McKinley without saying what the insult was."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain one reason Lee Chew gives for why so many Chinese immigrants worked in laundries.",
-   "modelAnswer": "Lee Chew says the laundry business required little capital and was one of the few opportunities open to Chinese immigrants. With most doors closed to them, Chinese workers took the work they could start cheaply.",
+   "prompt": "Explain how the publication of the letter affected American public opinion toward Spain.",
+   "modelAnswer": "The publication of the letter outraged the American public because it showed a Spanish diplomat privately mocking the president. Hearst's New York Journal printed it under a headline calling it the worst insult in the country's history. The insult made Spain look arrogant and hostile, and it added to the anger already stirred by reports of Spanish cruelty in Cuba.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one reason Lee Chew gives, such as little capital needed or few opportunities open.",
-     "notEarned": "Naming the laundry business without explaining Lee Chew’s reason does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains how the letter's publication hardened opinion against Spain, such as by publicizing a private insult to the president that made Spain look hostile and arrogant.",
+     "notEarned": "States that Americans were angry without explaining how the letter caused that anger."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain one way the Exclusion Act affected Chinese immigrants’ ability to make America their home, as Lee Chew describes it.",
-   "modelAnswer": "Lee Chew says more than half the Chinese in the country would become citizens if allowed, but the law barred them from citizenship. Because they could not become citizens, he asks how they can call America home at all.",
+   "prompt": "Explain how one other event in February 1898 also pushed the United States toward war with Spain.",
+   "modelAnswer": "The other event was the explosion of the battleship Maine in Havana harbor on February 15, 1898, which killed 266 sailors. The yellow press blamed Spain for the explosion even though the cause was never proven. The sinking gave the public a second shock in the same month and made war feel unavoidable.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one effect of exclusion on making a home, such as the bar on citizenship.",
-     "notEarned": "Naming the Exclusion Act without explaining how it kept Chinese immigrants from making a home does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains how the Maine explosion pushed the country toward war, such as by killing 266 sailors and letting the press blame Spain, which made war politically unavoidable.",
+     "notEarned": "Names the Maine without explaining how it pushed the United States toward war."
     }
    ]
   }
- ],
- "totalPoints": 3
+ ]
 }

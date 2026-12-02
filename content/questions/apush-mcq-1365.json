@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Chief Justice Roger B. Taney, majority opinion in Dred Scott v. Sandford, 60 U.S. 393 (1857), decided March 6, 1857. Public domain. Wording verified against the full opinion (UMKC Famous Trials; SAGE). The two passages appear in this order in the opinion; the omission between them is marked.",
+  "source_note": "Chief Justice Roger B. Taney, majority opinion in Dred Scott v. Sandford, 60 U.S. 393 (1857), decided March 6, 1857.",
   "text": "They had for more than a century before been regarded as beings of an inferior order, and altogether unfit to associate with the white race, either in social or political relations; and so far inferior, that they had no rights which the white man was bound to respect; and that the negro might justly and lawfully be reduced to slavery for his benefit. . . . the right of property in a slave is distinctly and expressly affirmed in the Constitution."
  },
  "stimulus_set": "dred-scott-1857",
@@ -51,12 +51,12 @@
   {
    "key": "A",
    "text": "the Fugitive Slave Act passed in 1850.",
-   "misconception": "Background from the books: the Fugitive Slave Act stayed law until the Civil War; Dred Scott left it untouched."
+   "misconception": "Repeals rendition law Taney's decision never disturbed."
   },
   {
    "key": "B",
    "text": "the property rights that slaveholders claimed under the Constitution.",
-   "misconception": "Taney strengthened slaveholders’ rights; he did not undercut them."
+   "misconception": "Undercuts slaveholder property rights Taney expressly strengthened."
   },
   {
    "key": "C",
@@ -65,14 +65,14 @@
   {
    "key": "D",
    "text": "states' power to ban slavery themselves.",
-   "misconception": "Background from the books: the decision said nothing about what states could do inside their own borders; Northern states kept their bans on slavery."
+   "misconception": "Strips states' internal slavery bans Dred Scott never addressed."
   }
  ],
  "rationales": {
-  "A": "Background from the books: the Fugitive Slave Act stayed law until the Civil War; Dred Scott left it untouched.",
+  "A": "The Fugitive Slave Act stayed law until the Civil War; Dred Scott left it untouched.",
   "B": "Taney strengthened slaveholders’ rights; he did not undercut them.",
   "C": "Taney ruled Congress had no power to bar slavery from any territory, so the Missouri Compromise's line at 36°30′ — a congressional ban — was unconstitutional.",
-  "D": "Background from the books: the decision said nothing about what states could do inside their own borders; Northern states kept their bans on slavery.",
+  "D": "The decision said nothing about what states could do inside their own borders; Northern states kept their bans on slavery.",
   "general": "1. Name what the passage affirms: slave property is protected by the Constitution.\n2. Follow Taney's logic: if the Constitution protects slave property, Congress cannot ban it from a territory.\n3. See what falls: the Missouri Compromise line at 36°30′, which barred slavery north of it, was unconstitutional.\n4. Note what survives: the ruling said nothing about states banning slavery within their own borders.\nRemember: when a court says Congress lacks a power, every law built on that power falls with it."
  }
 }

@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "General Winfield Scott, letter to General George B. McClellan, May 3, 1861. Public domain; quoted as printed in 5 Steps to a 5, Chapter 15. Bracketed words are the book’s editorial note.",
+  "source_note": "General Winfield Scott, letter to General George B. McClellan, May 3, 1861. Bracketed words are editorial.",
   "text": "“We rely greatly on the sure operation of a complete blockade of the Atlantic and Gulf ports soon to commence. In connection with such a blockade we propose a powerful movement down the Mississippi to the ocean, with a cordon of posts at proper points, and the capture of Forts Jackson and Saint Philip [at New Orleans]; the object being to clear out and keep open this great line of communication in connection with the strict blockade of the seaboard, so as to envelop the insurgent states and bring them to terms with less bloodshed than by any other plan.”\n\n—General Winfield Scott, letter to General George B. McClellan, May 3, 1861"
  },
  "stimulus_set": "scott-letter-1861",
@@ -51,8 +51,8 @@
  "options": [
   {
    "key": "A",
-   "text": "the South would surrender without any fighting.",
-   "misconception": "Scott plans a blockade and a river campaign; he expects pressure, not a bloodless surrender."
+   "text": "the South would surrender at once without any fighting in 1861.",
+   "misconception": "Reads 'less bloodshed' as no bloodshed at all."
   },
   {
    "key": "B",
@@ -61,19 +61,19 @@
   {
    "key": "C",
    "text": "the war would be over by Christmas of 1861.",
-   "misconception": "Background: Scott was unusual precisely because he did not promise a quick war."
+   "misconception": "Gives Scott the quick-war promise he refused."
   },
   {
    "key": "D",
-   "text": "the navy alone could win the war.",
-   "misconception": "Scott pairs the blockade with an army movement down the Mississippi, not the navy alone."
+   "text": "the navy alone, without armies, could win the war by blockade",
+   "misconception": "Drops the Mississippi army from Scott's paired plan."
   }
  ],
  "rationales": {
   "A": "Scott plans a blockade and a river campaign; he expects pressure, not a bloodless surrender.",
-  "B": "Background from the books: Scott was the one senior officer who warned the war would be long and hard.",
-  "C": "Background: Scott was unusual precisely because he did not promise a quick war.",
+  "B": "Scott was the one senior officer who warned the war would be long and hard.",
+  "C": "Scott was unusual precisely because he did not promise a quick war.",
   "D": "Scott pairs the blockade with an army movement down the Mississippi, not the navy alone.",
-  "general": "1. “Less bloodshed” is a comparison: Scott is weighing his plan against the alternative.\n2. The alternative was a head-on invasion, army against army, which would cost many lives.\n3. His plan instead squeezes the South’s trade and food until it gives in.\n4. Background from the books: Scott alone among senior officers warned the war would be long and hard.\nRemember: less bloodshed is a claim about method: squeeze, don’t storm."
+  "general": "1. “Less bloodshed” is a comparison: Scott is weighing his plan against the alternative.\n2. The alternative was a head-on invasion, army against army, which would cost many lives.\n3. His plan instead squeezes the South’s trade and food until it gives in.\n4. Scott alone among senior officers warned the war would be long and hard.\nRemember: less bloodshed is a claim about method: squeeze, don’t storm."
  }
 }

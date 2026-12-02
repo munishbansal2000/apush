@@ -1,20 +1,20 @@
 {
  "id": "apush-saq-0132",
  "type": "saq",
- "unit": 4,
+ "unit": 5,
  "topics": [
-  "4.14"
+  "5.5"
  ],
- "lesson": "apush-u4-l5",
+ "lesson": "apush-u5-l3",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "2.B",
+  "1.A",
   "3.B"
  ],
  "themes": [
-  "PCE",
+  "MIG",
   "SOC"
  ],
  "reasoning": "causation",
@@ -22,72 +22,80 @@
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.3 Politics and Regional Interests"
+    "chapter": "Chapter 7",
+    "section": "Topic 5.5 Sectional Conflict: Regional Differences"
    },
    {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.14 Subject to Debate"
+    "book": "5steps-2024",
+    "chapter": "Chapter 14",
+    "section": "Union Expanded and Challenged (1835–1860)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "Chapter 8 Summary"
+    "chapter": "Chapter 9",
+    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": [
-   "John Quincy Adams, diary, January 10, 1820"
-  ]
+  "primary_sources": []
  },
- "saq_slot": 2,
+ "saq_slot": 3,
  "totalPoints": 3,
  "stimulus": {
-  "kind": "text",
-  "text": "John Quincy Adams, diary, January 10, 1820, writing as Secretary of State during the Missouri crisis:\n\n“I take it for granted that the present question is a mere preamble—a title-page to a great tragic volume. ... The President thinks this question will be winked away by a compromise. But so do not I. Much am I mistaken if it is not destined to survive his political and individual life and mine.”\n\nBackground: The Missouri Compromise, admitting Missouri as a slave state and Maine as a free state, was completed in Congress in March 1820.",
-  "source_note": "Quotation verbatim from John Quincy Adams, diary, January 10, 1820, Memoirs of John Quincy Adams, vol. 5, public domain."
+  "kind": "image",
+  "source_note": "Lithograph published in New York, 1854 (Sarony & Co.). Library of Congress.",
+  "text": "A lithograph published in New York in 1854. A young man in a wide-brimmed hat stands draped in a flag, with a plaque bearing lettering below him and an eagle above; lettering in the title appears with the image."
  },
  "stimulus_set": null,
- "source": "original; stimulus verbatim from John Quincy Adams, diary, January 10, 1820, public domain",
+ "source": "original; stimulus as noted in stimulus.source_note",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly identify ONE claim Adams makes in the passage about the Missouri question.",
-   "modelAnswer": "Adams claims the Missouri question is only a preamble, a title page to a great tragic volume. He says it will outlive both President Monroe and himself.",
+   "prompt": "Identify one feature of the cartoon that presents the Know-Nothing as a true American.",
+   "modelAnswer": "The young man is wrapped in the American flag and titled “Uncle Sam’s Youngest Son,” with the word “CITIZEN” stamped below him. The flag and the title present him as a native-born American, the truest kind of citizen.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming one claim the passage makes, such as the Missouri question being only a preamble, or its outliving Monroe and Adams.",
-     "notEarned": "Naming a claim the passage does not make does not earn the point."
+     "criterion": "Earns the point for identifying one feature, such as the flag, the title, or the word “CITIZEN,” that presents the figure as a true American.",
+     "notEarned": "Describing the cartoon with no feature tied to American identity does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason Adams doubted the compromise would settle the question.",
-   "modelAnswer": "Adams doubted the compromise because it settled only Missouri, while the underlying fight over slavery's spread would return with each new territory. A bargain over one state could not end a conflict rooted in the whole country.",
+   "prompt": "Explain why Irish and German immigration in the 1840s and 1850s provoked a nativist reaction.",
+   "modelAnswer": "Millions of Irish and German immigrants arrived in those decades, settling in Northern cities and keeping their Catholic faith and languages. Native-born Protestants feared the newcomers’ numbers and customs, and they organized to limit immigrant rights and political power.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason for Adams's doubt, such as the compromise settling one state while the slavery question remained, or the fight returning with new territories.",
-     "notEarned": "Restating Adams's claim without explaining why he doubted the compromise does not earn the point."
+     "criterion": "Earns the point for explaining why the immigration wave provoked nativism, with at least one specific detail such as the newcomers’ numbers, Catholic faith, or city settlement.",
+     "notEarned": "Naming immigration with no explanation of the nativist reaction does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE limitation of the passage as evidence about how most Americans viewed the Missouri crisis.",
-   "modelAnswer": "Adams was one man, the Secretary of State, writing privately in his diary. His passage shows his own fear, not what most Americans, North or South, thought about the crisis.",
+   "prompt": "Explain one political consequence of the Know-Nothing movement in the 1850s.",
+   "modelAnswer": "The Know-Nothing Party, formally the American Party, won elections in several states, especially in the Northeast, in the 1850s. Its rise showed that nativism could win votes, and many Know-Nothings later joined the new Republican Party.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limit, such as Adams writing as one elite official in a private diary rather than speaking for most Americans.",
-     "notEarned": "Saying the passage is one-sided without naming whose view it leaves out does not earn the point."
+     "criterion": "Earns the point for explaining one political consequence, such as Know-Nothing electoral wins or members joining the Republican Party.",
+     "notEarned": "Naming the party with no consequence does not earn the point."
     }
    ]
+  }
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-saq-0147",
+   "file": "u5/5s24-ch14-mcq-05.jpg",
+   "caption": "Lithograph, New York, 1854",
+   "alt": "Young man in a wide-brimmed hat draped in a flag, with a lettered plaque below and an eagle above",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Uncle_Sam%27s_youngest_son%2C_Citizen_Know_Nothing_-_Sarony_%26_Co.%2C_lith.%2C_117_Fulton_St.%2C_N.Y._LCCN2003689281.jpg",
+   "license": "Public domain"
   }
  ]
 }

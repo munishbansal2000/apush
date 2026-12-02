@@ -1,91 +1,96 @@
 {
-  "id": "apush-saq-0231",
-  "type": "saq",
-  "unit": 7,
-  "topics": [
-    "7.14"
+ "id": "apush-saq-0231",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.11"
+ ],
+ "lesson": "apush-u8-l4",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "1.B",
+  "3.A"
+ ],
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The American Indian Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Political Activism in the Latino Community"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Expansion of Rights Movements"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "The Civil Rights Movement"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "2.B",
-    "3.B"
-  ],
-  "themes": [
-    "WOR",
-    "PCE"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.14 Postwar Diplomacy"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": []
-  },
-  "stimulus": {
-    "kind": "text",
-    "text": "Secondary text: Historians describe the Yalta Conference of February 1945 as the high point of wartime cooperation and the seed of the Cold War. At Yalta the three leaders agreed to divide Germany into occupation zones, promised free elections in the nations freed from German rule, and agreed to create the United Nations. Within months, Soviet-backed governments held power in Eastern Europe, and the free elections never came. The United States, which had refused to join the League of Nations after World War I, became a founding member of the United Nations in 1945.",
-    "source_note": "Original secondary text summarizing Barron's Chapter 9 (Yalta Conference) and Princeton Chapter 11 (Yalta and the United Nations)."
-  },
-  "stimulus_set": null,
-  "source": "original; stimulus is original secondary text grounded in Barron's Chapter 9 and Princeton Chapter 11",
-  "saq_slot": 1,
-  "totalPoints": 3,
-  "parts": [
+  "primary_sources": []
+ },
+ "source": "original; stimulus is an original secondary passage written for this question, facts from the grounding books",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "New movements after the civil rights movement",
+  "text": "The successes of the Black civil rights movement of the 1960s inspired other Americans to press their own claims. In California, farmworkers led by Cesar Chavez used strikes and a nationwide boycott of grapes to win union contracts in 1970.\n\nOn Alcatraz Island, Native activists occupied a closed federal prison from 1969 to 1971, demanding that the government honor its treaties. Women organized the National Organization for Women in 1966 and pressed the government to enforce the ban on sex discrimination in jobs. Each group borrowed tactics from the civil rights movement, such as marches, boycotts, and direct action, and each aimed them at a different injustice."
+ },
+ "stimulus_set": null,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one group described in the passage that pressed its own claims after the Black civil rights movement.",
+   "modelAnswer": "The passage describes farmworkers led by Cesar Chavez, who used strikes and a grape boycott to win union contracts in 1970. They are one group that pressed its own claims after the Black civil rights movement.",
+   "scoring": [
     {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify ONE decision made at the Yalta Conference.",
-      "modelAnswer": "At Yalta the leaders agreed to divide Germany into four occupation zones, one run by each of the four Allied powers. The division was meant to keep Germany from threatening Europe again.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Names a decision made at Yalta, such as the four occupation zones, the promise of free elections, or the creation of the United Nations.",
-          "notEarned": "Naming a fact about the war with no decision made at Yalta."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain ONE reason the United States supported creating the United Nations in 1945.",
-      "modelAnswer": "The United States had learned from the 1930s that staying out of world affairs did not keep it safe, since isolation had not prevented Pearl Harbor or the war. The United Nations offered a way to settle disputes without war while the American veto protected the United States from being forced into action it opposed.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a reason for American support, such as the lesson of the 1930s, the veto protecting American freedom of action, or the wish to settle disputes without war.",
-          "notEarned": "Stating that the United States joined the United Nations, with no reason it did so."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain ONE way the American approach to the postwar world in 1945 differed from its approach after World War I.",
-      "modelAnswer": "After World War I the Senate rejected the League of Nations and the United States stayed out of the new world organization. In 1945 the Senate approved the United Nations Charter by a wide margin, and the United States became a founding member with a permanent seat on the Security Council.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a difference between 1919 and 1945, such as rejecting the League versus joining the United Nations, with a specific contrast.",
-          "notEarned": "Naming one year alone, or describing the United Nations with no contrast to 1919."
-        }
-      ]
+     "points": 1,
+     "criterion": "Earns the point for identifying one group from the passage, such as the farmworkers led by Cesar Chavez, the Native activists on Alcatraz Island, or the women who organized the National Organization for Women.",
+     "notEarned": "Naming a group without showing it from the passage does not earn the point."
     }
-  ]
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason the farmworkers' grape boycott helped win union contracts in 1970.",
+   "modelAnswer": "The boycott worked because shoppers across the country stopped buying California table grapes, which cost the growers sales they could not afford to lose. Background: The strikers alone could not shut down the harvest, but the boycott gave them allies among consumers, and the growers signed contracts in July 1970.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one reason the boycott helped, such as shoppers refusing to buy grapes costing growers sales, the boycott spreading the dispute beyond the fields, or public support pressuring growers to settle.",
+     "notEarned": "Restating that the boycott happened, without a reason it helped win contracts, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way the Native activists' goals on Alcatraz differed from the goals of the Black civil rights movement of the early 1960s.",
+   "modelAnswer": "The Native activists demanded that the government honor its treaties with Indian peoples, which was a claim about tribal sovereignty and past promises. Background: They also claimed the return of land taken from them. Background: The early Black civil rights movement instead sought integration into American life and an end to segregation in public places and voting.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Background: Earns the point for explaining one difference in goals, such as Native activists seeking treaty rights and tribal self-government while the early Black movement sought integration and an end to segregation, or Native activists claiming land while the early Black movement claimed access to public places and the vote.",
+     "notEarned": "Saying only that the groups were different, without a difference in goals, does not earn the point."
+    }
+   ]
+  }
+ ]
 }

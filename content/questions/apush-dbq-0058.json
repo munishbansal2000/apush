@@ -1,159 +1,170 @@
 {
-  "difficulty": 4,
-  "documents": [
-    {
-      "date": "1877",
-      "kind": "text",
-      "n": 1,
-      "source": "U.S. Supreme Court, Munn v. Illinois, 94 U.S. 113 (1877). Public domain.",
-      "sourcing": "The Court’s own words upholding state regulation of grain warehouses; shows the legal basis for regulating business.",
-      "text": "“When private property is devoted to a public use, it is subject to public regulation.”",
-      "title": "Munn v. Illinois"
-    },
-    {
-      "date": "1890",
-      "kind": "text",
-      "n": 2,
-      "source": "Sherman Antitrust Act, Section 1, approved July 2, 1890. Public domain.",
-      "sourcing": "The law itself; shows the federal response to combinations in restraint of trade.",
-      "text": "“Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.”",
-      "title": "Sherman Antitrust Act, Section 1"
-    },
-    {
-      "date": "1889",
-      "figure": "u6/original-u6-tech-12.jpg",
-      "kind": "image",
-      "n": 3,
-      "source": "Joseph Keppler, “The Bosses of the Senate,” Puck, January 23, 1889. Public domain, Library of Congress.",
-      "sourcing": "A cartoon of trusts looming over the Senate; shows the claim that business power reached into government itself.",
-      "title": "The Bosses of the Senate"
-    },
-    {
-      "date": "1895",
-      "kind": "text",
-      "n": 4,
-      "source": "Paraphrase of United States v. E. C. Knight Company (1895), from Princeton Review, Chapter 10, and the Court’s opinion. The facts are from the Court’s decision.",
-      "sourcing": "A paraphrase of the Court’s ruling; shows how judges narrowed the antitrust law.",
-      "text": "In 1895 the Supreme Court ruled that the American Sugar Refining Company’s acquisition of the E. C. Knight Company and three other Philadelphia refineries — giving it control of about 98 percent of the sugar refining in the United States — had not violated the Sherman Antitrust Act. The Court held that manufacturing was local activity, not interstate commerce, so the act did not reach it.",
-      "title": "The Court limits the Sherman Act"
-    },
-    {
-      "date": "1865-1890",
-      "kind": "table",
-      "n": 5,
-      "source": "Emory R. Johnson, American Railway Transportation (1908), using Interstate Commerce Commission figures. Public domain.",
-      "sourcing": "Official railroad figures across the period; shows the scale of the industry government tried to regulate.",
-      "text": "| Year | Miles of railroad |\n| 1865 | 35,085 |\n| 1870 | 52,922 |\n| 1880 | 93,296 |\n| 1890 | 163,597 |",
-      "title": "Miles of railroad in operation"
-    },
-    {
-      "date": "1890",
-      "kind": "text",
-      "n": 6,
-      "source": "Senator John Sherman, speech in the Senate, March 21, 1890 (Congressional Record, vol. 21, p. 2457). Public domain.",
-      "sourcing": "The bill's author on the Senate floor; shows why Congress believed the trusts had to be checked.",
-      "text": "“If we will not endure a king as a political power we should not endure a king over the production, transportation, and sale of any of the necessaries of life.”",
-      "title": "Senator Sherman defends his bill"
-    },
-    {
-      "date": "1880",
-      "figure": "u6/original-u6-tech-22.jpg",
-      "kind": "image",
-      "n": 7,
-      "source": "John D. Rockefeller, photographed by Napoleon Sarony, 1880. Public domain.",
-      "sourcing": "A portrait of the founder of Standard Oil; shows the man whose company the government tried, and largely failed, to check.",
-      "title": "John D. Rockefeller"
-    }
+ "id": "apush-dbq-0058",
+ "lesson": "apush-u6-l5",
+ "type": "dbq",
+ "pool": "practice",
+ "unit": 6,
+ "topics": [
+  "6.11"
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "reasoning": "continuity-change",
+ "difficulty": 4,
+ "source": "original; documents are public-domain primary sources or data from cited histories (see each document’s sourcing note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.11 Reform in the Gilded Age"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Challenges to the Dominant Corporate Ethic"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "The Silver Issue and the Populist Movement"
+   }
   ],
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Topic 6.6 The Rise of Industrial Capitalism"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "Big Business"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
-      }
-    ],
-    "primary_sources": [
-      "U.S. Supreme Court, Munn v. Illinois (1877)",
-      "Sherman Antitrust Act, Section 1 (1890)",
-      "Senator John Sherman, speech in the Senate, March 21, 1890"
-    ]
+  "primary_sources": [
+   "Thomas Nast, “The Brains,” Harper’s Weekly, October 21, 1871",
+   "Henry George, Progress and Poverty (1879)",
+   "Joseph Keppler, “The Bosses of the Senate,” Puck, January 23, 1889",
+   "“The Hayseed,” Farmers’ Alliance song, 1890",
+   "Sherman Antitrust Act, Section 1, July 2, 1890",
+   "People’s Party, Omaha Platform, July 4, 1892",
+   "Stereograph, “More Money! Less Misery! Good Roads!” Coxey’s Army approaching Washington, 1894, Library of Congress"
+  ]
+ },
+ "status": "final",
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which farmers and workers challenged the power of corporations and political machines in the period 1865–1898.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "image",
+   "date": "1871",
+   "title": "Nast on Boss Tweed",
+   "source": "Thomas Nast, “The Brains,” Harper’s Weekly, October 21, 1871.",
+   "sourcing": "A magazine cartoonist mocking the boss of New York’s Tammany Hall for readers across the country.",
+   "figure": "u6/5s24-ch03-mcq-20.jpg"
   },
-  "id": "apush-dbq-0058",
-  "lesson": "apush-u6-l3",
-  "modelOutline": "Thesis: Between 1865 and 1898 government action limited the power of big business only slightly, because the laws were broad but the courts and the regulators were weak, and the great combinations stayed whole until the next century.\nContext: After the Civil War the government promoted growth with land grants and patents, and most leaders believed in laissez-faire, leaving business to the market.\nEvidence: Documents 1 and 2 show the tools government had: Munn upheld state regulation of property devoted to a public use, and the Sherman Act banned combinations in restraint of trade.\nEvidence continued: Documents 3 and 7 show the limits: trusts loomed over the Senate in Keppler’s cartoon, and Rockefeller’s Standard Oil kept growing. Document 4 shows the courts narrowing the law, as the Knight ruling put manufacturing beyond the Sherman Act. Document 5 shows the scale government faced, with railroads growing to about 164,000 miles by 1890, and Document 6 shows why Congress acted: Sherman warned Americans should not endure a king over the production and sale of necessities.\nOutside evidence: the Interstate Commerce Act of 1887 and its weak commission, and the Wabash decision of 1886 limiting state railroad regulation.\nComplexity: government action was real but uneven, winning the principle of regulation in Munn and the words of the Sherman Act while losing the practice to narrow court readings and business influence.",
-  "pool": "practice",
-  "prompt": "Evaluate the extent to which government action limited the power of big business in the United States between 1865 and 1898.",
-  "reasoning": "causation",
-  "rubric": [
-    {
-      "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which big business transformed the American economy between 1865 and 1898, with a line of reasoning.",
-      "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
-      "points": 1,
-      "skill": "6.A"
-    },
-    {
-      "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of corporations, or the settlement of the West.",
-      "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
-      "points": 1,
-      "skill": "4.B"
-    },
-    {
-      "criterion": "Earns the point for using the content of at least three documents to support the argument.",
-      "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
-      "points": 1,
-      "skill": "6.B"
-    },
-    {
-      "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
-      "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
-      "points": 1,
-      "skill": "6.B"
-    },
-    {
-      "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the transcontinental railroad, the Bessemer process, or the Interstate Commerce Act, to support the argument.",
-      "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
-      "points": 1,
-      "skill": "6.B"
-    },
-    {
-      "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
-      "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
-      "points": 1,
-      "skill": "3.B"
-    },
-    {
-      "criterion": "Earns the point for a complex argument, such as showing that big business transformed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
-      "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
-      "points": 1,
-      "skill": "6.D"
-    }
-  ],
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
-  "status": "final",
-  "stimulus_set": null,
-  "themes": [
-    "WXT",
-    "SOC"
-  ],
-  "topics": [
-    "6.6"
-  ],
-  "totalPoints": 7,
-  "type": "dbq",
-  "unit": 6
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1879",
+   "title": "George on Land and Labor",
+   "source": "Henry George, Progress and Poverty (1879), Book VII, Chapter 5.",
+   "sourcing": "A journalist and economist arguing that private property in land, not machines or population, caused poverty amid progress.",
+   "text": "“It is not that laborers have increased faster than capital; it is not that population is pressing against subsistence; it is not that machinery has made “work scarce;” it is not that there is any real antagonism between labor and capital—it is simply that land is becoming more valuable; that the terms on which labor can obtain access to the natural opportunities which alone enable it to produce, are becoming harder and harder.”"
+  },
+  {
+   "n": 3,
+   "kind": "image",
+   "date": "1889",
+   "title": "The Bosses of the Senate",
+   "source": "Joseph Keppler, “The Bosses of the Senate,” Puck, January 23, 1889.",
+   "sourcing": "A satirical magazine cartoon drawn to show readers that trusts, not voters, ruled the Senate.",
+   "figure": "u6/u6-bosses-of-senate.jpg"
+  },
+  {
+   "n": 4,
+   "kind": "text",
+   "date": "1890",
+   "title": "The Hayseed Song",
+   "source": "“The Hayseed,” Farmers’ Alliance song, sung in Kansas in 1890.",
+   "sourcing": "A campaign song sung by Alliance farmers, turning their grievances into a call to vote.",
+   "text": "“I was once a tool of oppression,\nAnd as green as a sucker could be,\nAnd monopolies banded together\nTo beat a poor hayseed like me.\nThe railroads and old party bosses\nTogether did sweetly agree;\nAnd they thought there would be little trouble\nIn working a hayseed like me.\nBut now I’ve roused up a little\nAnd their greed and corruption I see,\nAnd the ticket we vote next November\nWill be made of hayseeds like me.”"
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "1890",
+   "title": "The Sherman Act Outlaws Trusts",
+   "source": "Sherman Antitrust Act, Section 1, July 2, 1890.",
+   "sourcing": "A federal law written as the first national answer to combinations in restraint of trade.",
+   "text": "“Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.”"
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "1892",
+   "title": "The Omaha Platform on Government Power",
+   "source": "People’s Party, Omaha Platform, July 4, 1892, Preamble.",
+   "sourcing": "A new third party’s founding statement, written to rally farmers and workers behind a stronger government.",
+   "text": "“We believe that the power of government—in other words, of the people—should be expanded (as in the case of the postal service) as rapidly and as far as the good sense of an intelligent people and the teachings of experience shall justify, to the end that oppression, injustice, and poverty shall eventually cease in the land.”"
+  },
+  {
+   "n": 7,
+   "kind": "image",
+   "date": "1894",
+   "title": "Coxey’s Army Approaching Washington",
+   "source": "Stereograph, “More Money! Less Misery! Good Roads!” Coxey’s Army approaching Washington, 1894, Library of Congress.",
+   "sourcing": "A commercial stereograph sold to the public, showing unemployed men marching toward Washington with banners demanding public-works jobs and an end to interest on bonds.",
+   "figure": "u6/original-u6-coxeys-army-approaching-washington.jpg"
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of change or challenge, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1865 and 1898, farmers and workers challenged the power of corporations and political machines loudly and in new forms, building a critical press, a protest literature, a third party, and a march on Washington, yet the challenge changed the national argument more than the balance of power, since the trusts, the machines, and the courts largely held their ground."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as industrialization, urbanization, and the growth of corporations and cities in the Gilded Age.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Railroads and corporations grew into national powers after the Civil War, while farmers faced falling crop prices and heavy mortgages and workers faced long hours and low pay. The two old parties, tied to business money and city machines, offered neither group much help, pushing both toward organizations of their own."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1 supports the claim that the challenge began in the press, because Thomas Nast's 1871 cartoon gave Boss Tweed a money bag for a head, charging that Tammany Hall ruled by cash. Document 3 shows the same attack widening, with Joseph Keppler picturing giant trusts towering over the Senate in 1889. Document 4 shows farmers organizing for themselves, as the Alliance song 'The Hayseed' vowed that next November's ticket would 'be made of hayseeds like me.'"
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "The challenge reached print, law, and the streets. Document 1 shows Nast mocking Tweed's money-headed machine, Document 2 shows Henry George blaming poverty on rising land values rather than on workers or machines, and Document 4 shows Alliance farmers singing that monopolies and party bosses had 'sweetly agreed' against them. Document 5 outlawed combinations in restraint of trade, Document 6 demanded that government power be expanded until 'oppression, injustice, and poverty shall eventually cease,' and Document 7 shows Coxey's unemployed marching on Washington in 1894."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Grange, the Knights of Labor, the Interstate Commerce Act of 1887, or the Haymarket affair of 1886.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Grange organized farmers from 1867 and won Granger laws in several states during the 1870s regulating railroad and grain-elevator rates, laws the Supreme Court upheld in 1877. That early success supports the argument that the farmers' challenge was organized and effective at the state level a full generation before the Populist Party."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Document 3 is Joseph Keppler's 1889 cartoon in Puck, a satirical magazine, showing trusts as giants looming over the Senate. Because Keppler drew mockery to sell magazines, the cartoon proves that attacking corporate power had become popular entertainment for middle-class readers, not that any senator took a bribe. Document 4 is 'The Hayseed,' a song sung by Farmers' Alliance members in Kansas in 1890. Because the farmers themselves sang it at their own gatherings, the song proves grievance turning into organization, as the singer who was once 'a tool of oppression' now promises a ticket 'made of hayseeds like me.'"
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, showing that the same reform both challenged and left the old order standing, or explaining why one reform succeeded while another stalled.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The challenge was real and broad, yet it stalled where it mattered most. The Sherman Act the protesters won was soon read by the courts against unions rather than trusts, William Jennings Bryan lost the election of 1896, and the People's Party faded after its one strong showing, so farmers and workers changed what Americans debated while leaving corporate and machine power largely intact."
+  }
+ ],
+ "modelOutline": "Thesis: Between 1865 and 1898 farmers and workers challenged corporate and machine power loudly and in new forms, building a press, a literature, a party, and a march on Washington, yet the challenge changed the argument more than the balance of power, since the trusts, the machines, and the courts largely held their ground.\nContext: Railroads and corporations grew into national powers after the Civil War, while farmers faced falling prices and mortgages and workers faced long hours and low pay, and the two old parties offered neither group much help.\nEvidence: Documents 1 and 3 show the press attacking machine and trust power, Nast’s money-headed Tweed and Keppler’s trusts towering over the Senate. Documents 2 and 4 show the ideas behind the challenge, George blaming land values and the Hayseed blaming monopolies and bosses.\nEvidence continued: Documents 5 and 6 show the challenge reaching law and politics, the Sherman Act outlawing combinations and the Omaha Platform demanding a stronger government. Document 7 shows the challenge in the streets, Coxey’s unemployed marching on Washington.\nBeyond the documents: The Grange organized farmers from 1867 and won Granger laws in the 1870s, the Interstate Commerce Act of 1887 created a commission to regulate railroads, and William Jennings Bryan carried the free-silver cause in 1896.\nSourcing: Document 3, Joseph Keppler's 1889 Puck cartoon showing trusts as bosses of the Senate, was satire showing readers trusts, not voters, ruled, proving attacking corporate power had become popular argument, not that any senator took a bribe. Document 4, 'The Hayseed,' sung by Farmers' Alliance members in Kansas in 1890 at their own gatherings, promised the ticket would be 'made of hayseeds like me,' proving grievance turning into organization. Together they show a loud challenge changing the argument before the balance of power.\nComplexity: The challenge was real and broad, yet it stalled where it mattered most, since the Sherman Act was soon read narrowly against unions, Bryan lost in 1896, and the Populist Party faded after its one strong election.",
+ "totalPoints": 7
 }

@@ -74,12 +74,12 @@ questions:
   - apush-mcq-1276
   - apush-mcq-1277
   - apush-mcq-1278
-  - apush-saq-0139
-  - apush-saq-0140
-  - apush-saq-0141
-  - apush-dbq-0037
-  - apush-dbq-0038
-  - apush-leq-0045
+  - apush-saq-0284
+  - apush-saq-0126
+  - apush-saq-0127
+  - apush-dbq-0033
+  - apush-dbq-0034
+  - apush-leq-0041
   - apush-mcq-1279
   - apush-mcq-1280
   - apush-mcq-1281
@@ -114,11 +114,11 @@ questions:
   - apush-mcq-1310
   - apush-mcq-1311
   - apush-mcq-1312
-  - apush-saq-0142
-  - apush-saq-0143
-  - apush-saq-0144
-  - apush-dbq-0039
-  - apush-leq-0046
+  - apush-saq-0128
+  - apush-saq-0129
+  - apush-saq-0130
+  - apush-dbq-0035
+  - apush-leq-0042
 status: final
 ---
 
@@ -173,7 +173,7 @@ The **Fugitive Slave Act** was the bitterest part. Federal commissioners decided
 Look at the map. Elliott's 1856 map calls itself "the area of freedom and slavery, and the territories whose destiny is yet to be decided." Frémont and Dayton look down. The Missouri Compromise line runs across the middle; the tables below compare the free and slave states from the census of 1850. Six years on, the question was still open.
 
 ![Map of the United States, the area of freedom and slavery, G. W. Elliott, 1856](u5/5s24-ch14-mcq-01.jpg)
-Figure 1: Elliott's 1856 map of freedom and slavery, with the Missouri Compromise line and Frémont and Dayton above. Public domain.
+Figure 1: Elliott's 1856 map of freedom and slavery, with the Missouri Compromise line and Frémont and Dayton above.
 
 ## The book that changed the North
 
@@ -182,15 +182,15 @@ The Fugitive Slave Act brought slavery into Northern streets, and a novel gave i
 Look at the title page. It reads "Uncle Tom's Cabin; or, Life Among the Lowly," with an engraving of a woman at a cabin door with children nearby. The words "Tenth Thousand" mark a book already selling fast in its first edition. The picture put a family, not an argument, in front of the reader.
 
 ![Title page of Uncle Tom's Cabin, vol. 1, Boston, 1852](u5/5s24-ch14-mcq-07.jpg)
-Figure 2: Title page of Uncle Tom's Cabin, vol. 1, Boston, 1852, marked "Tenth Thousand." Public domain.
+Figure 2: Title page of Uncle Tom's Cabin, vol. 1, Boston, 1852, marked "Tenth Thousand."
 
 The novel turned many indifferent Northerners against slavery. Southerners answered with proslavery novels like Aunt Phillis's Cabin, picturing kind masters and contented enslaved people, and tried to ban Stowe's book. The two sides were no longer arguing only about territories. They were arguing about what slavery was.
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0139 (Topic 5.3)
+### Worked item 1 — apush-saq-0284 (Topic 5.3)
 
-The stimulus is a short secondary passage. It says the war ended in 1848 with the Treaty of Guadalupe Hidalgo, that the United States paid $15 million for California and the Southwest, and that the Wilmot Proviso made slavery in the new lands the central question of American politics.
+Read this passage, which says the war ended in 1848 with the Treaty of Guadalupe Hidalgo, that the United States paid $15 million for California and the Southwest, and that the Wilmot Proviso made slavery in the new lands the central question of American politics.
 
 a. Identify one territorial gain the United States made in the Mexican-American War, as described in the passage.
 
@@ -206,7 +206,7 @@ Model answer: The Free-Soil Party formed in 1848 around opposition to slavery's 
 
 How to think about it: part a asks for one gain from the passage, so name a place the United States took. Part b asks what the Proviso showed, so look at how the vote split. Part c asks for a political result, so name the party that formed around the argument.
 
-### Worked item 2 — apush-saq-0142 (Topic 5.4)
+### Worked item 2 — apush-saq-0128 (Topic 5.4)
 
 The stimulus is a paraphrase of historian David Potter’s account of the 1850s: the slavery question stopped being a subject for debate and became a test of loyalty, with each section demanding the other prove its good faith.
 
@@ -224,7 +224,7 @@ Model answer: The Fugitive Slave Act showed the settlement had failed because it
 
 How to think about it: part a asks for one issue, so name the fight over slavery in the Mexican Cession. Part b asks how one measure tried to settle it, so name the measure and what each side got. Part c asks how the Fugitive Slave Act showed the failure, so name what it forced Northerners to do and how they answered.
 
-### Worked item 3 — apush-saq-0144 (Topic 5.4)
+### Worked item 3 — apush-saq-0130 (Topic 5.4)
 
 The stimulus is the title page of Uncle Tom’s Cabin, shown as Figure 2 above. It reads “UNCLE TOM’S CABIN; OR, LIFE AMONG THE LOWLY. BY HARRIET BEECHER STOWE.” Below the title, an engraving shows a woman standing in the doorway of a log cabin, with children and a man carrying an axe nearby. The page also states “VOL. I.” and “TENTH THOUSAND,” meaning ten thousand copies had already been printed.
 

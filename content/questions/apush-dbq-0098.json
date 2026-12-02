@@ -1,179 +1,170 @@
 {
-  "id": "apush-dbq-0098",
-  "type": "dbq",
-  "unit": 8,
-  "topics": [
-    "8.12"
+ "id": "apush-dbq-0098",
+ "lesson": "apush-u6-l4",
+ "type": "dbq",
+ "pool": "test",
+ "unit": 6,
+ "topics": [
+  "6.8"
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "MIG",
+  "SOC"
+ ],
+ "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus_set": null,
+ "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.8 Immigration and Migration in the Gilded Age"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "The Rise of the Modern American City"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
+   }
   ],
-  "lesson": "apush-u8-l4",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "SOC",
-    "PCE"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Topic 8.12 Youth Culture of the 1960s"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Students for a Democratic Society and the Rise of the New Left"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The “Hippie Movement” and Haight-Ashbury"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Woodstock and Altamont"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 27",
-        "section": "The Expansion of Rights Movements"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 12",
-        "section": "The New Left, Feminism, and the Counterculture"
-      }
-    ],
-    "primary_sources": [
-      "Port Huron Statement, June 1962 (paraphrased)",
-      "Mario Savio, ‘Bodies Upon the Gears’ speech, December 2, 1964 (paraphrased)",
-      "Twenty-sixth Amendment to the U.S. Constitution, ratified July 1, 1971",
-      "National Center for Education Statistics, Table 303.10"
-    ]
+  "primary_sources": [
+   "Chinese Exclusion Act, May 6, 1882 (22 Stat. 58)",
+   "Emma Lazarus, “The New Colossus” (1883)",
+   "Jacob A. Riis, How the Other Half Lives (1890)",
+   "Jacob A. Riis, “Bandits’ Roost, 59 1-2 Mulberry Street” (1888)",
+   "U.S. Bureau of the Census, Population of the 100 Largest Urban Places, 1870 and 1890",
+   "Jane Addams, Twenty Years at Hull-House (1910)",
+   "Denis Kearney, speeches to the Workingmen’s Party of California (1877–1878)"
+  ]
+ },
+ "status": "final",
+ "prompt": "Evaluate the extent to which immigration changed American cities between 1865 and 1898.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "1882",
+   "title": "The Chinese Exclusion Act",
+   "source": "Chinese Exclusion Act, May 6, 1882 (22 Stat. 58), Section 1.",
+   "sourcing": "The law itself; shows Congress singling out one nationality for exclusion.",
+   "text": "“Whereas in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof. . . . That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended.”"
   },
-  "source": "original; documents are paraphrases of public sources (see each document’s sourcing note); the table is from the National Center for Education Statistics; the photographs are public domain",
-  "stimulus": {
-    "kind": "none",
-    "source_note": "DBQ: documents below are the stimulus."
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1883",
+   "title": "Lazarus welcomes the poor",
+   "source": "Emma Lazarus, “The New Colossus” (1883).",
+   "sourcing": "A poem for the Statue of Liberty; shows America pictured as a refuge for the poor.",
+   "text": "“Give me your tired, your poor,\nYour huddled masses yearning to breathe free,\nThe wretched refuse of your teeming shore.\nSend these, the homeless, tempest-tost to me,\nI lift my lamp beside the golden door!”"
   },
-  "stimulus_set": null,
-  "prompt": "Evaluate the extent to which young people challenged the values of the postwar consensus in the 1960s.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "June 1962",
-      "title": "A manifesto for participation",
-      "source": "Paraphrase of the Port Huron Statement, adopted by Students for a Democratic Society, June 1962.",
-      "sourcing": "The statement is a student manifesto, so it states the movement’s aims in its own hopeful terms.",
-      "text": "Paraphrase of the Port Huron Statement, adopted by Students for a Democratic Society at its first national convention in Port Huron, Michigan, in June 1962. The statement says American society has failed to live up to its promises of peace and justice. It calls for a ‘democracy of individual participation,’ in which ordinary people share in the decisions that shape their lives, and it says students must lead the change."
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "December 2, 1964",
-      "title": "Stop the machine",
-      "source": "Paraphrase of Mario Savio’s speech at the University of California, Berkeley, December 2, 1964.",
-      "sourcing": "Savio spoke to a rally about to occupy a building, so his words are a call to action, not a calm analysis.",
-      "text": "Paraphrase of Mario Savio’s speech at Sproul Hall, University of California, Berkeley, December 2, 1964. Savio told the rally that the university was run like a machine. When its workings became unbearable, he said, students had to block them with their own bodies to bring the machine to a halt."
-    },
-    {
-      "n": 3,
-      "kind": "image",
-      "date": "1964",
-      "title": "Four mop-tops",
-      "source": "Photograph: The Beatles in 1964, by Bernard Gotfryd, public domain (Library of Congress).",
-      "sourcing": "The studio portraits show the band as its managers presented it: matching suits and matching hair.",
-      "figure": "u8/beatles-ed-sullivan-1964.jpg"
-    },
-    {
-      "n": 4,
-      "kind": "text",
-      "date": "January 14, 1967",
-      "title": "Turn on, tune in, drop out",
-      "source": "Account of Timothy Leary’s speech at the Human Be-In, Golden Gate Park, San Francisco, January 14, 1967.",
-      "sourcing": "Leary spoke to a friendly crowd of hippies, so his words preach to believers rather than persuade skeptics.",
-      "text": "At the Human Be-In in Golden Gate Park, Timothy Leary told a crowd of about 30,000 that they should ‘Turn on, tune in, drop out.’ Leary, a former Harvard professor who promoted the psychedelic drug LSD, urged young people to leave mainstream life behind and seek inner experience instead."
-    },
-    {
-      "n": 5,
-      "kind": "image",
-      "date": "April 1967",
-      "title": "On Haight Street",
-      "source": "Photograph: young people on Haight Street, San Francisco, printed in The Greenville News, April 30, 1967, public domain.",
-      "sourcing": "The newspaper photograph shows the hippies as outsiders saw them: a street scene, not a portrait the hippies posed for.",
-      "figure": "u8/hippies-haight-ashbury-1967.jpg"
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "August-December 1969",
-      "title": "Woodstock and Altamont",
-      "source": "Account of the Woodstock and Altamont festivals, 1969, drawn from the grounding books.",
-      "sourcing": "The account is written after both festivals, so it judges Woodstock by what Altamont showed next.",
-      "text": "In August 1969, more than 400,000 young people gathered at Woodstock for three days of rock music, far more than the 50,000 the promoters had expected. Four months later, a free festival at Altamont Speedway in California ended in disorganization and violence, and a concertgoer was stabbed and killed during the Rolling Stones’ set."
-    },
-    {
-      "n": 7,
-      "kind": "table",
-      "date": "1961-1970",
-      "title": "More students than ever",
-      "source": "Table: Total fall enrollment in degree-granting colleges and universities, National Center for Education Statistics, Table 303.10.",
-      "sourcing": "The table counts enrollment; it does not say what the new students believed.",
-      "text": "1961: 4,145,065. 1965: 5,920,864. 1970: 8,580,887. College enrollment more than doubled during the 1960s, as baby-boom students filled expanding universities."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which young people challenged the values of the postwar consensus in the 1960s, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as postwar prosperity and suburban conformity, the Cold War consensus, or the civil rights movement of the early 1960s.",
-      "notEarned": "A sentence of background with no link to the argument does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (first point): earns the point for describing specific examples from at least three documents that support the argument.",
-      "notEarned": "Quoting documents without describing what they show does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (second point): earns the point for using the content of at least six documents to support the argument.",
-      "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (outside evidence): earns the point for describing at least one specific piece of evidence beyond the documents that supports the argument.",
-      "notEarned": "Repeating a document’s content as outside evidence does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining how the point of view, purpose, historical situation, or audience of at least one document shapes what it says.",
-      "notEarned": "Naming a document’s author without explaining how that shapes the document does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining both the challenge and its limits, or qualifying the argument with evidence that cuts the other way.",
-      "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: Young people challenged the values of the postwar consensus deeply — in politics, culture, and daily life — but the challenge stayed partial. Background: Mainstream America pushed back, and the market absorbed much of the rebellion.\nGrouping: Documents 1-2 show the political challenge (Port Huron, Savio); Documents 3-5 show the cultural challenge (Beatles, Leary, Haight Street); Documents 6-7 show the scale and the limits (Woodstock and Altamont, enrollment).\nOutside evidence: Background: The Twenty-sixth Amendment, ratified July 1, 1971, lowered the voting age to 18 after young men argued they were old enough to fight and old enough to vote; the Free Speech Movement’s tactics spread to the Columbia University protests of 1968 and the student strike after Kent State in 1970.\nComplexity: Background: The same decade that filled Haight-Ashbury also elected Richard Nixon in 1968 on an appeal to the ‘silent majority,’ and the music the counterculture made became big business. Background: Woodstock’s promoters had expected 50,000 and got more than 400,000, so youth culture was a market as well as a movement.",
-  "totalPoints": 7
+  {
+   "n": 3,
+   "kind": "text",
+   "date": "1890",
+   "title": "Riis on the tenements",
+   "source": "Jacob A. Riis, How the Other Half Lives (1890), Introduction.",
+   "sourcing": "A reformer’s own account; shows how far tenement crowding had gone by 1890.",
+   "text": "“To-day three-fourths of its people live in the tenements, and the nineteenth century drift of the population to the cities is sending ever-increasing multitudes to crowd them. The fifteen thousand tenant houses that were the despair of the sanitarian in the past generation have swelled into thirty-seven thousand, and more than twelve hundred thousand persons call them home.”"
+  },
+  {
+   "n": 4,
+   "kind": "image",
+   "date": "1888",
+   "title": "An alley in the slums",
+   "source": "Jacob A. Riis, “Bandits’ Roost, 59 1-2 Mulberry Street,” 1888.",
+   "sourcing": "A photograph from the slums; shows a crowded tenement alley as Riis’s readers saw it.",
+   "figure": "u7/5s24-exam2-mcq-12.jpg"
+  },
+  {
+   "n": 5,
+   "kind": "table",
+   "date": "1890",
+   "title": "Cities grow",
+   "source": "U.S. Bureau of the Census, Population of the 100 Largest Urban Places, 1870 and 1890. Public data.",
+   "sourcing": "Census counts; shows how fast the great cities grew in twenty years.",
+   "text": "| City | 1870 | 1890 |\n| New York | 942,292 | 1,515,301 |\n| Chicago | 298,977 | 1,099,850 |\n| Philadelphia | 674,022 | 1,046,964 |\n| St. Louis | 310,864 | 451,770 |\n| Boston | 250,526 | 448,477 |"
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "1889",
+   "title": "Hull House opens",
+   "source": "Paraphrased from Jane Addams, Twenty Years at Hull-House (1910).",
+   "sourcing": "A settlement founder’s account; shows reformers moving into immigrant neighborhoods to help.",
+   "text": "Paraphrased from Jane Addams: in September 1889, Addams and Ellen Starr opened Hull House in a poor immigrant neighborhood on Chicago’s West Side, offering classes, a kindergarten, and a meeting place for the area’s Italian, Irish, Jewish, and German neighbors."
+  },
+  {
+   "n": 7,
+   "kind": "text",
+   "date": "1878",
+   "title": "Kearney demands exclusion",
+   "source": "Paraphrased from Denis Kearney’s speeches to the Workingmen’s Party of California, 1877–1878.",
+   "sourcing": "A nativist leader’s own slogan; shows the demand for restriction that Congress answered in 1882.",
+   "text": "Paraphrased from Kearney’s speeches: Chinese laborers undercut white wages, and “the Chinese must go.” The Workingmen’s Party demanded that Congress exclude Chinese immigrants."
+  }
+ ],
+ "rubric": [
+  {
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which immigration changed American cities between 1865 and 1898, with a line of reasoning.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
+   "workedExample": "Between 1865 and 1898 immigration changed American cities profoundly, remaking who lived in them, where newcomers crowded, and how cities responded through reform and restriction. The change was uneven because immigrant neighborhoods and labor markets were transformed most completely, while business districts and wealthy quarters often carried on with greater continuity.",
+   "points": 1,
+   "skill": "6.A"
+  },
+  {
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of cities, or the rise of mass immigration.",
+   "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
+   "workedExample": "After the Civil War, factories, railroads, and mines drew workers from abroad and from American farms into rapidly growing cities. The 1880s brought the largest immigration wave yet, increasingly from southern and eastern Europe, so urban growth and foreign arrival reinforced each other rather than occurring as separate developments.",
+   "points": 1,
+   "skill": "4.B"
+  },
+  {
+   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 5, New York growing from 942,292 in 1870 to 1,515,301 in 1890 and Chicago nearly quadrupling, shows cities expanding at extraordinary speed. Document 3, Riis reporting three-fourths of New Yorkers in tenements and tenant houses rising from fifteen thousand to thirty-seven thousand, shows where that growth crowded. Document 6, Hull House opening in 1889 for Italian, Irish, Jewish, and German neighbors, shows reform institutions answering immigrant neighborhoods.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "Document 5, Chicago rising from 298,977 to 1,099,850, shows urban scale transformed. Document 3, over 1,200,000 people calling tenements home, shows housing overwhelmed. Document 4, Riis's crowded Mulberry Street alley, shows tenement life at street level. Document 2, Lazarus welcoming tired and poor huddled masses, shows America imagined as refuge. Document 1, Congress suspending Chinese laborers for ten years, shows welcome denied by nationality. Document 7, Kearney demanding that the Chinese must go, shows nativist politics driving exclusion.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the opening of Ellis Island in 1892, the Exoduster movement, or the settlement house movement, to support the argument.",
+   "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
+   "workedExample": "Ellis Island made immigration's reshaping of New York a permanent federal institution. Opened in New York Harbor in 1892, the federal immigration station processed millions of newcomers, including medical inspections and legal questioning before admission. Ellis Island supports the argument because immigration had become so large that the federal government built a dedicated gateway in the harbor, making the city's identity as an entry point a permanent feature of American life.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
+   "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
+   "workedExample": "Because Riis wrote Document 3, How the Other Half Lives, in 1890 as a reformer exposing tenement crowding, his count of thirty-seven thousand tenant houses is useful for proving the scale reformers documented, though he chose worst conditions to move readers toward action. Because Kearney spoke in Document 7 as a Workingmen's Party leader demanding exclusion, his claim that Chinese laborers undercut white wages is useful for showing restriction's political demand as organizers stated it, not for describing immigrants themselves.",
+   "points": 1,
+   "skill": "3.B"
+  },
+  {
+   "criterion": "Earns the point for a complex argument, such as showing that immigration changed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
+   "workedExample": "The same immigration that strained cities also made their growth possible. Document 3 shows tenements swelling to thirty-seven thousand houses crowded with over 1,200,000 people, a burden on housing and health. Document 5 shows Chicago nearly quadrupling in twenty years, growth that required immigrant labor to build, staff, and consume. Immigration therefore burdened urban services while supplying the workforce and neighborhoods through which industrial cities expanded, so its effects cannot be separated into damage alone.",
+   "points": 1,
+   "skill": "6.D"
+  }
+ ],
+ "modelOutline": "Thesis: Between 1865 and 1898 immigration changed American cities profoundly, remaking who lived in them, where they lived, and how the cities were governed and reformed, although the change was uneven, since the cities’ business districts and wealthy quarters carried on much as before.\nContext: After the Civil War, factories drew workers from abroad and from American farms into the cities, and the 1880s brought the largest immigration wave yet, mostly from southern and eastern Europe.\nEvidence: Document 5 shows the scale: New York grew from 942,292 to 1,515,301 between 1870 and 1890, and Chicago nearly quadrupled. Document 3 shows where the newcomers lived: three-fourths of New Yorkers in tenements, with tenant houses rising from fifteen thousand to thirty-seven thousand. Document 4 shows the same crowding in one alley.\nEvidence continued: Document 2 shows the welcome America promised the poor, while Document 1 shows the opposite answer: Congress suspending Chinese laborers for ten years. Document 7 shows the nativist demand behind that law. Document 6 shows the reform answer: Hull House opening in an immigrant neighborhood in 1889.\nSourcing: Document 3 is Jacob A. Riis, a reformer writing How the Other Half Lives (1890) to expose tenement crowding, reporting three-fourths of New Yorkers in tenements. Writing to move readers toward reform, Riis proves crowding as reform documented it, worst conditions chosen. Document 7 is Denis Kearney, a nativist California Workingmen's Party leader, demanding in 1877–1878 that the Chinese must go. His speeches prove exclusion's political demand as organizers stated it, not about immigrants themselves — why urban change ran through politics as much as housing.\nOutside evidence: Ellis Island opened in New York harbor in 1892 to receive the new immigrants, and the Lower East Side became the most densely populated place in the world by the end of the century.\nComplexity: the same immigration that crowded the tenements also built the cities’ workforce and their ethnic neighborhoods, so the change was both a burden the cities struggled with and the labor that made their growth possible.",
+ "totalPoints": 7
 }

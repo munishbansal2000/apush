@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Mississippi, A Declaration of the Immediate Causes Which Induce and Justify the Secession of the State of Mississippi from the Federal Union, January 9, 1861. Public domain. Wording verified against the Mississippi Department of Archives and History text (mshistory.mdah.ms.gov) and Wikisource. Passages appear in this order; '. . .' marks omitted text.",
+  "source_note": "Mississippi, A Declaration of the Immediate Causes Which Induce and Justify the Secession of the State of Mississippi from the Federal Union, January 9, 1861.",
   "text": ". . . Our position is thoroughly identified with the institution of slavery—the greatest material interest of the world. Its labor supplies the product which constitutes by far the largest and most important portions of the commerce of the earth. . . . That blow has been long aimed at the institution, and was at the point of reaching its consummation. There was no choice left us but submission to the mandates of abolition, or a dissolution of the Union, whose principles had been subverted to work out our ruin. . . . We must either submit to degradation, and to the loss of property worth four billions of money, or we must secede from the Union framed by our fathers to secure this as well as every other species of property."
  },
  "stimulus_set": "mississippi-declaration-1861",
@@ -51,18 +51,18 @@
  "options": [
   {
    "key": "A",
-   "text": "Mississippi seceded mainly to protect states' rights in the abstract.",
-   "misconception": "The declaration names slavery as the interest at stake, not states' rights in general."
+   "text": "Mississippi seceded mainly to protect abstract states' rights.",
+   "misconception": "Abstracts slavery-identified position into generic states' rights."
   },
   {
    "key": "B",
-   "text": "Mississippi's leaders were indifferent to the future of slavery.",
-   "misconception": "The declaration calls slavery “the greatest material interest of the world,” the opposite of indifference."
+   "text": "Mississippi's leaders were indifferent to slavery's future.",
+   "misconception": "Reverses greatest-material-interest declaration into indifference."
   },
   {
    "key": "C",
-   "text": "Mississippi expected the North to pay for its slaves.",
-   "misconception": "The declaration demands no payment; it chooses secession over submission."
+   "text": "Mississippi expected Northern payment for its slaves.",
+   "misconception": "Invents payment demand where secession chosen over submission."
   },
   {
    "key": "D",
@@ -73,7 +73,7 @@
   "A": "The declaration names slavery as the interest at stake, not states' rights in general.",
   "B": "The declaration calls slavery “the greatest material interest of the world,” the opposite of indifference.",
   "C": "The declaration demands no payment; it chooses secession over submission.",
-  "D": "The declaration opens by tying the state's whole position to slavery and calls it the greatest material interest of the world. Background: the rest of the document measures every grievance against the danger to slavery.",
-  "general": "1. The first sentence names the cause: the state's position is slavery itself.\n2. The next lines count the money: the world's commerce rests on slave labor.\n3. Background: Mississippi's cotton economy made slavery its largest form of wealth.\n4. When a declaration opens with its reason, believe it.\nRemember: the first line of a secession declaration is its thesis — the rest is evidence for it."
+  "D": "The declaration opens by tying the state's whole position to slavery and calls it the greatest material interest of the world. The rest of the document measures every grievance against the danger to slavery.",
+  "general": "1. The first sentence names the cause: the state's position is slavery itself.\n2. The next lines count the money: the world's commerce rests on slave labor.\n3. Mississippi's cotton economy made slavery its largest form of wealth.\n4. When a declaration opens with its reason, believe it.\nRemember: the first line of a secession declaration is its thesis — the rest is evidence for it."
  }
 }

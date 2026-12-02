@@ -3,21 +3,19 @@
  "type": "saq",
  "unit": 5,
  "topics": [
-  "5.2"
+  "5.7"
  ],
- "lesson": "apush-u5-l1",
+ "lesson": "apush-u5-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 2,
- "totalPoints": 3,
  "skills": [
-  "2.A",
-  "3.A"
+  "1.A",
+  "2.B"
  ],
  "themes": [
-  "NAT",
-  "PCE"
+  "PCE",
+  "NAT"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -25,12 +23,12 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.2 Manifest Destiny"
+    "section": "Topic 5.7 Election of 1860 and Secession"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 15",
+    "section": "Union Divided: The Civil War (1861–1865)"
    },
    {
     "book": "princeton-25e",
@@ -38,52 +36,56 @@
     "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "James Ford Rhodes, History of the Civil War, 1861–1865 (1917), Chapter 1"
+  ]
  },
+ "source": "original; stimulus as noted in stimulus.source_note",
+ "saq_slot": 1,
  "stimulus": {
   "kind": "text",
-  "source_note": "John L. O'Sullivan, “Annexation,” United States Magazine and Democratic Review, July 1845. Public domain.",
-  "text": "Why, were other reasoning wanting, in favor of now elevating this question of the reception of Texas into the Union, out of the lower region of our past party dissensions, up to its proper level of a high and broad nationality... It is now time for the opposition to the Annexation of Texas to cease, all further agitation of the waters of bitterness and strife, at least in connexion with this question..."
+  "source_note": "James Ford Rhodes, History of the Civil War, 1861–1865 (New York: Macmillan, 1917), Chapter 1.",
+  "text": "The array was now complete. Twenty-three States were pitted against eleven; twenty-two million people against nine, and of the nine, three and one-half million were slaves. Each side had peculiar advantages. But neither section understood the other. If the South had known that secession must result in war and that the foe would be a united North, it is doubtful if she would have proceeded to the last extremity. It is still more doubtful if the North would have fought, had she known that she must contend against a united Southern people. . . . But now the North confronted five and a half million earnest and brave people, supported by three and a half million servants, who grew the food and took care of the women and children at home while the men fought in the field."
  },
  "stimulus_set": null,
- "source": "original; stimulus is a verbatim excerpt from John L. O'Sullivan, “Annexation,” July 1845, public domain",
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify the author's purpose in writing this passage.",
-   "modelAnswer": "O'Sullivan wants to lift the annexation of Texas out of party politics and make it a national cause. He asks his readers to stop opposing annexation and treat it as a matter of American nationality.",
+   "prompt": "Identify Rhodes's claim about what each side misunderstood at the start of the war.",
+   "modelAnswer": "Rhodes claims that neither section understood the other. The South did not know that secession would mean war against a united North, and the North did not know it would face a united Southern people. Each side expected the other to give way.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying that O'Sullivan wants to end opposition to annexation and make it a national rather than a party question.",
-     "notEarned": "Describing the passage without naming its purpose does not earn the point."
+     "criterion": "Earns the point for identifying Rhodes's claim that each side misunderstood the other, such as the South not expecting war or the North not expecting a united South.",
+     "notEarned": "Naming Rhodes or the war with no claim identified does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how the author's language shows that annexation was controversial in 1845.",
-   "modelAnswer": "O'Sullivan writes about “the opposition to the Annexation of Texas” and “the waters of bitterness and strife,” which shows a heated debate was raging. He also contrasts the “lower region” of party dissension with a “high and broad nationality,” admitting that partisanship had defined the question so far.",
+   "prompt": "Explain ONE event or development from 1860 or 1861 that supports Rhodes's claim that the South misjudged the North.",
+   "modelAnswer": "The Northern response to Fort Sumter supports Rhodes. After the bombardment of April 12, 1861, Lincoln's call for 75,000 volunteers was answered by men across the North, and the Northern states united behind the war. The South had expected the North to let it go in peace, but instead it faced a mobilized enemy.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how O'Sullivan's words about opposition, bitterness, and strife show that annexation was contested, with at least one phrase from the passage used.",
-     "notEarned": "Quoting the passage without explaining what the language shows does not earn the point."
+     "criterion": "Earns the point for explaining one 1860–1861 event showing the South misjudged the North, such as the united Northern response to Fort Sumter or the flood of volunteers after Lincoln's call.",
+     "notEarned": "Naming an event with no explanation of how it supports Rhodes does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one reason the annexation of Texas was controversial in the 1840s.",
-   "modelAnswer": "Annexation raised the slavery question, because Texas would enter as a slave state and upset the balance between free and slave states. It also risked war with Mexico, which still claimed Texas and refused to recognize its independence.",
+   "prompt": "Explain ONE event or development before the Civil War that shows one side's unwillingness to compromise.",
+   "modelAnswer": "The failure of the Crittenden Compromise shows unwillingness to compromise. Republicans in Congress refused to accept federal protection for slavery south of the Missouri Compromise line, the price of the deal, because it surrendered the free-soil position that had won them the election. With that refusal, the last political path back to union closed.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason annexation was contested, such as the slavery balance or the risk of war with Mexico.",
-     "notEarned": "Naming a controversy with no reason explained does not earn the point."
+     "criterion": "Earns the point for explaining one pre-war development showing unwillingness to compromise, such as the Republican refusal of the Crittenden Compromise or South Carolina's secession within weeks of the election.",
+     "notEarned": "Naming a compromise with no explanation of who refused it or why does not earn the point."
     }
    ]
   }

@@ -1,93 +1,93 @@
 {
  "id": "apush-saq-0063",
- "lesson": "apush-u2-l5",
  "type": "saq",
+ "unit": 3,
+ "lesson": "apush-u3-l1",
+ "status": "final",
  "pool": "practice",
- "unit": 2,
- "topics": [
-  "2.7"
- ],
+ "saq_slot": 1,
+ "difficulty": 3,
  "skills": [
   "1.B",
-  "3.A"
+  "2.A"
  ],
  "themes": [
-  "PCE",
-  "SOC"
+  "WXT",
+  "PCE"
  ],
  "reasoning": "causation",
- "difficulty": 3,
  "stimulus_set": null,
- "stimulus": {
-  "kind": "text",
-  "text": "\"The care of souls cannot belong to the civil magistrate, because his power consists only in outward force; but true and saving religion consists in the inward persuasion of the mind, without which nothing can be acceptable to God.\" \u2014 John Locke, A Letter Concerning Toleration, 1689.",
-  "source_note": "John Locke, A Letter Concerning Toleration, 1689 (Popple translation); public domain."
- },
- "source": "original; stimulus is a verbatim public-domain primary source",
+ "source": "original; paraphrase of Edmund S. Morgan's argument on the postwar fiscal crisis (see stimulus source_note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Topic 2.7 Colonial Society and Culture"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 6",
-    "section": "Massachusetts Bay"
+    "chapter": "Chapter 5",
+    "section": "B. Debt and Taxation Following the French and Indian War"
    },
    {
     "book": "5steps-2024",
+    "chapter": "Chapter 9",
+    "section": "The British Need Money"
+   },
+   {
+    "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "Massachusetts and the New England Colonies"
+    "section": "The Seven Years' War (1754–1763)"
    }
   ],
-  "primary_sources": [
-   "Locke, A Letter Concerning Toleration (1689)"
-  ]
+  "primary_sources": []
  },
- "status": "final",
- "saq_slot": 2,
- "totalPoints": 3,
+ "stimulus": {
+  "type": "text",
+  "text": "The Seven Years' War left Britain with a debt so large that the interest alone consumed more than half of the government's annual revenue. Ministers concluded that the American colonies, which had benefited most from the victory, should contribute to the cost of their own defense. The colonists, who had fought alongside British regulars and borne the war's frontier hardships, answered that they had already paid — in blood, in supplies, and in the taxes their own assemblies had levied.",
+  "source": "Edmund S. Morgan on Britain's postwar fiscal crisis, 1763",
+  "rights": "Original paraphrase; no copyrighted text reproduced.",
+  "source_note": "Edmund S. Morgan on Britain's postwar fiscal crisis, 1763"
+ },
  "parts": [
   {
    "part": "a",
-   "points": 1,
-   "prompt": "Identify Locke's claim about the civil magistrate's power.",
-   "modelAnswer": "Locke claims the magistrate's power consists only in outward force \u2014 fines, prisons, and punishments. It cannot reach the inward persuasion of the mind, so the care of souls cannot belong to the magistrate.",
+   "modelAnswer": "The war left Britain deeply in debt, and ministers began to treat the colonies as a source of revenue rather than as self-governing communities that taxed themselves. Where earlier policy had left colonial taxation to the assemblies, after 1763 Parliament imposed its own revenue measures — the Sugar Act, the Stamp Act, and the Townshend duties — and the colonies answered by questioning Parliament's right to tax them at all.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying Locke's claim: the magistrate's power is only outward force and cannot care for souls.",
-     "notEarned": "Stating only that Locke wrote about toleration, with no claim identified, does not earn the point."
+     "criterion": "Names a specific postwar change in the British-colonial relationship tied to the war's costs or to new revenue measures.",
+     "notEarned": "Naming only that Britain won Canada, with no change in how Britain treated the colonies, does not earn the point."
     }
-   ]
+   ],
+   "prompt": "Identify ONE way in which the Seven Years' War changed the relationship between Britain and its American colonies.",
+   "points": 1
   },
   {
    "part": "b",
-   "points": 1,
-   "prompt": "Explain why Locke argues the magistrate cannot care for souls.",
-   "modelAnswer": "True religion consists in the inward persuasion of the mind, which no outward force can produce. A magistrate can compel outward conformity, but he cannot compel belief, so his power is the wrong tool for souls.",
+   "modelAnswer": "Ministers argued that the colonies had benefited most from the victory: the French threat was gone, and British troops would remain in North America to protect them. Since the colonies gained the security the war had bought, London reasoned it was only fair for them to share the expense of their own defense.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that inward persuasion cannot be compelled by outward force.",
-     "notEarned": "Stating only that religion is personal, with no explanation of why force fails, does not earn the point."
+     "criterion": "Explains a ministerial reason for colonial contributions, such as the benefit of British protection or the removal of the French threat.",
+     "notEarned": "Stating only that Britain needed money, with no reason the colonies in particular should pay, such as the protection they gained, does not earn the point."
     }
-   ]
+   ],
+   "prompt": "Explain ONE reason why British ministers believed the colonies should help pay the costs of the war.",
+   "points": 1
   },
   {
    "part": "c",
-   "points": 1,
-   "prompt": "Explain one way Locke's ideas influenced colonial thinking about religious freedom.",
-   "modelAnswer": "Locke's argument shaped later 18th-century advocates of toleration, who used it to defend dissenters against established churches. That claim \u2014 that government cannot compel belief \u2014 became a foundation for religious freedom in America.",
+   "modelAnswer": "Colonists argued they had already paid for the war in blood and in supplies — about 24,000 provincials had served alongside British regulars — and that their own assemblies had taxed them throughout the conflict. More fundamentally, they held that only their elected assemblies could tax them, so a tax imposed by a Parliament in which they had no representation violated their rights as Englishmen.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining an influence, such as later 18th-century advocates of toleration defending dissenters, or the later idea of religious freedom.",
-     "notEarned": "Stating only that Locke influenced America, with no example or mechanism, does not earn the point."
+     "criterion": "Explains a colonial objection, such as prior wartime sacrifice, taxation by their own assemblies, or the principle of no taxation without representation.",
+     "notEarned": "Saying only that colonists disliked taxes, with no objection such as their wartime sacrifice or taxation without representation, does not earn the point."
     }
-   ]
+   ],
+   "prompt": "Explain ONE reason why colonists objected to paying new taxes imposed by Parliament after the war.",
+   "points": 1
   }
+ ],
+ "totalPoints": 3,
+ "topics": [
+  "3.2"
  ]
 }

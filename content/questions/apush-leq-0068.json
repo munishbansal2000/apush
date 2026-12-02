@@ -3,9 +3,9 @@
  "type": "leq",
  "unit": 7,
  "topics": [
-  "7.3"
+  "7.12"
  ],
- "lesson": "apush-u7-l1",
+ "lesson": "apush-u7-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,74 +14,75 @@
   "6.B"
  ],
  "themes": [
-  "WXT",
-  "PCE"
+  "SOC",
+  "WXT"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 9",
-    "section": "Topic 7.3 The Spanish-American War and Its Aftermath"
+    "section": "Topic 7.12 World War II: Mobilization"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 19",
-    "section": "The Spanish-American War"
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 11",
-    "section": "Unit 7: The Early 20th Century (1890-1945)"
+    "section": "New Deal and WWII (1934-1945)"
    }
-  ]
+  ],
+  "primary_sources": []
  },
- "source": "original; prompt written for this question",
  "stimulus_set": null,
  "stimulus": {
   "kind": "none",
   "source_note": "No stimulus; LEQ prompt only."
  },
- "prompt": "Evaluate the extent to which economic interests, rather than humanitarian concern for the Cuban people, caused the United States to go to war with Spain in 1898.",
+ "source": "original; prompt written for this question",
+ "prompt": "Evaluate the extent to which mobilization for World War II changed the role of women in American society from 1941 to 1945.",
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which economic interests, rather than humanitarian concern, caused the war in 1898, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of the economic cause does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which mobilization for World War II changed the role of women in American society from 1941 to 1945, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the search for markets after the Panic of 1893, the closing of the frontier, or the growth of the yellow press and mass newspapers.",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the suffrage movement and the 19th Amendment, the Depression's push of women out of jobs for male breadwinners, or the Progressive era's reform campaigns.",
    "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of economic interests pushing toward war, such as American sugar investments in Cuba, the interruption of the sugar harvest, or the search for markets and coaling stations.",
-   "notEarned": "General statements about economics with no specific example do not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of women's wartime roles, such as the Women's Army Corps and WAVES, Rosie the Riveter and the six million new women workers, or the rise in employed women from about 12 million to more than 19 million.",
+   "notEarned": "General statements about women working, with no specific example, do not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of humanitarian concern pushing toward war, such as reconcentration, the suffering reported in the press, or McKinley's first reason in his war message.",
-   "notEarned": "Repeating an economic example, or naming a humanitarian concern with no specific detail, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of limits or reversals, such as lower pay than men for the same work, most mothers of young children staying home, or the post-1945 push of women out of factory jobs for returning veterans.",
+   "notEarned": "Repeating a first-point example, or naming a limit with no specific detail, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Analysis and reasoning (causation): earns the point for explaining how the evidence shows which cause mattered more and how the causes worked together, linking examples to the thesis rather than listing them.",
-   "notEarned": "Listing examples with no explanation of how they show the relative weight of the causes does not earn the point."
+   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how women's roles changed and what stayed the same, linking the wartime work to the change rather than listing jobs.",
+   "notEarned": "Listing examples with no explanation of what changed and what continued does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by group or by moment, explaining why different Americans wanted war for different reasons, or weighing the Maine and the de L\u00f4me letter against the deeper causes.",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the change by group or time, showing that Black women moved from domestic service to factory work while most married women stayed home, or weighing how far the wartime change lasted.",
    "notEarned": "A second example with no qualification or weighing does not earn the point."
   }
  ],
- "modelOutline": "Thesis: Economic interests were a real cause of the war, but they were not the deciding one: humanitarian outrage and the politics of the Maine did more to move the country, while business interests mostly wanted the fighting in Cuba to stop, whichever way it ended.\nContext: After the Panic of 1893, American factories produced more than Americans could buy, and by 1894 some 90 percent of Cuba's exports went to the United States, so the Cuban war hit American wallets directly.\nEvidence for economics: American businessmen owned sugar plantations in Cuba and were angered when the fighting interrupted the sugar harvest; naval thinkers wanted coaling stations and bases to protect trade; McKinley himself cited injury to American commerce as his third reason for war.\nEvidence for humanitarian concern: Spain's reconcentration camps killed hundreds of thousands of Cuban civilians; the yellow press spread lurid accounts of that suffering; McKinley put humanity first in his war message, ahead of trade.\nComplexity: The causes split by group \u2014 humanitarians wanted to end suffering, businessmen wanted the disruption to end, and expansionists wanted the empire that followed \u2014 and the Maine explosion turned all three into a single political demand for war.",
+ "modelOutline": "Thesis: Mobilization for World War II changed women's roles to a considerable extent, proving women could do industrial and military work and drawing millions into the paid workforce, but the change was bounded: the war ended with women pushed back toward the home, and pay and opportunity stayed unequal.\nContext: Women won the vote with the 19th Amendment in 1920 after decades of organizing, yet custom still held that a woman's place was the home, and the Depression pushed women out of jobs so men could be breadwinners.\nEvidence for change in World War II: about six million women entered the workforce, the number of employed women rose from about 12 million to more than 19 million, and more than 300,000 served in uniform in the WAC, the WAVES, and as nurses.\nEvidence for limits: women in war plants were often paid less than men, most mothers of young children stayed home, and after the war women were urged to give up jobs to returning veterans.\nContinuity and change: the war proved women's capacity and widened what was acceptable work, yet the domestic ideal returned after the war, so the lasting change was in expectations and experience more than in permanent jobs.\nComplexity: The change differed by group: Black women moved from domestic service into better-paid factory work, a lasting gain, while married white women were the most likely to leave work after the war, so the war changed the most for those with the fewest options before.",
  "totalPoints": 6
 }

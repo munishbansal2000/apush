@@ -1,83 +1,101 @@
 {
  "id": "apush-saq-0055",
- "lesson": "apush-u2-l4",
+ "lesson": "apush-u2-l5",
  "type": "saq",
  "pool": "practice",
  "unit": 2,
  "topics": [
-  "2.6"
+  "2.7"
  ],
  "skills": [
-  "2.A",
-  "2.B"
+  "1.A",
+  "3.A"
  ],
  "themes": [
   "SOC",
   "ARC"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "difficulty": 3,
  "stimulus_set": null,
  "stimulus": {
-  "kind": "text",
-  "text": "'These are the reasons why we are against the traffik of men-body.' \u2014 Germantown Quaker petition against slavery, Pennsylvania, 1688. The petition was written by German Quakers and sent to the Philadelphia Yearly Meeting, which set it aside without acting on it.",
-  "source_note": "Germantown Quaker petition against slavery (1688), quoted verbatim, public domain."
+  "kind": "image",
+  "text": "An illustration by Howard Pyle, published in 1883. An older woman in a shawl walks along a snowy path between men carrying muskets; one man holds a paper.",
+  "source_note": "Howard Pyle, illustration of a woman in a shawl escorted through snow by men with muskets, 1883."
  },
- "source": "original; stimulus is a verbatim public-domain primary source",
+ "source": "original; stimulus is a real historical image from the shared pool",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "Quakerism and the 'Holy Experiment'"
+    "section": "Topic 2.7 Colonial Society and Culture"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 8",
+    "section": "British Empire in America: Growth and Conflict (1650-1750)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "Massachusetts Bay"
    }
   ],
-  "primary_sources": [
-   "Germantown Quaker petition against slavery (1688)"
-  ]
+  "primary_sources": []
  },
  "status": "final",
- "saq_slot": 2,
+ "saq_slot": 3,
  "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify the purpose of the Germantown petition.",
-   "modelAnswer": "The petition's purpose was to persuade the Quaker meeting to condemn the buying and selling of enslaved people. The petitioners called the trade 'the traffik of men-body' and asked the meeting to declare it wrong on grounds of conscience and faith.",
+   "prompt": "Identify what the image shows happening.",
+   "modelAnswer": "The image shows the arrest of an accused witch: an older woman in a shawl is led away along a snowy path by armed men, one of them holding a paper warrant. The arrest is staged outdoors, in public, before the community.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying the petition's purpose: persuading the Quaker meeting to condemn the slave trade.",
-     "notEarned": "Stating only that Quakers disliked slavery, with no purpose named, does not earn the point."
+     "criterion": "Earns the point for identifying the arrest of an accused witch, led away by armed men with a warrant.",
+     "notEarned": "Stating only that the image shows a woman and some men, with no arrest identified, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain the historical context that produced this petition.",
-   "modelAnswer": "The petition came from German Quakers in Pennsylvania, religious dissenters whose faith taught that all people were equal before God. Their conviction produced the earliest organized moral opposition to slavery in English America, even though the meeting set the petition aside.",
+   "prompt": "Explain what the image's date, 1883, means for its use as evidence about Salem.",
+   "modelAnswer": "Because the painting was made in 1883, nearly two centuries after the Salem trials of 1692, it cannot show what an arrest actually looked like. It is evidence of how 19th-century Americans imagined the trials, not of the trials themselves.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining the Quaker religious context, such as egalitarian faith, dissent, or the 'holy experiment' in Pennsylvania.",
-     "notEarned": "Naming only the year or the place, with no context explained, does not earn the point."
+     "criterion": "Earns the point for explaining that the 1883 date limits the image to evidence of later memory, not of the 1692 event.",
+     "notEarned": "Stating only the date, with no explanation of what it limits, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one limitation of the petition as evidence about opposition to slavery in the colonies.",
-   "modelAnswer": "The petition shows one group's view, not a movement: the Philadelphia Yearly Meeting set it aside without acting, and it changed nothing for a century. It cannot prove that most colonists opposed slavery \u2014 it proves only that some Quakers did, and that their own meeting was not ready to act.",
+   "prompt": "Explain one factor that made witchcraft accusations plausible in Puritan New England.",
+   "modelAnswer": "Witchcraft was plausible because Puritans lived inside an active cosmic struggle: God and Satan contended daily, and Satan's agents worked real mischief in ordinary life. Inside that worldview, a neighbor's sickness or a bad harvest could be the Devil's work.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limitation, such as the meeting setting it aside, its narrow authorship, or its lack of effect.",
-     "notEarned": "Stating only that the petition is old, with no limitation explained, does not earn the point."
+     "criterion": "Earns the point for explaining a factor that made accusations plausible, such as the cosmic-struggle worldview or daily supernatural activity.",
+     "notEarned": "Stating only that Puritans believed in witches, with no factor explained, does not earn the point."
     }
    ]
+  }
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-saq-0061",
+   "file": "u2/5s24-ch03-mcq-34.jpg",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/ArrestingAWitch-Pyle.jpg",
+   "license": "Public domain",
+   "caption": "Howard Pyle, illustration, 1883",
+   "alt": "Illustration of an older woman in a shawl walking along a snowy path between armed men, one holding a paper"
   }
  ]
 }

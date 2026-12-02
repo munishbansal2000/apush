@@ -1,103 +1,101 @@
 {
+ "id": "apush-saq-0065",
+ "type": "saq",
+ "unit": 3,
+ "lesson": "apush-u3-l1",
+ "status": "final",
+ "pool": "practice",
+ "saq_slot": 3,
  "difficulty": 3,
+ "skills": [
+  "1.A",
+  "2.B"
+ ],
+ "themes": [
+  "GEO",
+  "WOR"
+ ],
+ "reasoning": "comparison",
+ "stimulus_set": null,
+ "source": "original; stimulus describes Shepherd's Historical Atlas map (public domain)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Topic 2.8 Subject to Debate"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Religious Toleration"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Maryland"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 6",
-    "section": "Other Early Colonies"
+    "chapter": "Chapter 5",
+    "section": "The Treaty of Paris (1763)"
    },
    {
     "book": "5steps-2024",
+    "chapter": "Chapter 9",
+    "section": "Defeat of New France"
+   },
+   {
+    "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "English Interest in America"
+    "section": "The Seven Years' War (1754–1763)"
    }
   ],
-  "primary_sources": [
-   "Maryland Toleration Act (1649)"
-  ]
+  "primary_sources": []
  },
- "id": "apush-saq-0065",
- "lesson": "apush-u2-l5",
+ "stimulus": {
+  "kind": "map",
+  "text": "A historical atlas map by William R. Shepherd, published in 1911, showing North America in 1763–1775. One color covers the Atlantic coast, northern territory, and a southeastern peninsula; a second color marks two small islands off the northeastern coast; a third color covers territory west of a major river; and a red line runs along a mountain range inland from the coast.",
+  "source_note": "William R. Shepherd, Historical Atlas (1911), \"The British Colonies in North America, 1763-1775.\"."
+ },
  "parts": [
   {
-   "modelAnswer": "The Act protects anyone in Maryland who professes to believe in Jesus Christ from being troubled, molested, or discountenanced for their religion. It guarantees them the free exercise of their religion within the province.",
    "part": "a",
-   "points": 1,
-   "prompt": "Identify the protection the Act gives.",
+   "modelAnswer": "The map shows Canada and all the lands east of the Mississippi colored as British territory, where before the war they had belonged to France. France is reduced on the map to the two small green islands of Miquelon and St. Pierre off Newfoundland, with its former mainland empire gone.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying the protection: Christians in Maryland may practice their religion without being troubled, molested, or discountenanced.",
-     "notEarned": "Stating only that the Act is about religion, with no protection identified, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Names a specific territorial change visible on the map, such as Britain gaining Canada, the lands east of the Mississippi, or Florida, or France's reduction to Miquelon and St. Pierre.",
+     "notEarned": "Saying only that borders changed, with no specific change such as Britain gaining Canada, does not earn the point."
     }
-   ]
+   ],
+   "prompt": "Identify ONE territorial change shown on the map that resulted from the Treaty of Paris of 1763.",
+   "points": 1
   },
   {
-   "modelAnswer": "Maryland was founded by Lord Baltimore as a refuge for Catholics, and Catholics and Protestants lived side by side there. The Act was meant to keep the peace between them by promising that no Christian would be punished for their faith.",
    "part": "b",
-   "points": 1,
-   "prompt": "Explain why Maryland passed this Act.",
+   "modelAnswer": "With France removed from the continent, the colonies no longer faced a rival empire on their frontier, which encouraged settlers to look west toward the lands Britain had gained. At the same time, the map's red Proclamation Line shows London trying to hold those settlers back, creating a new source of friction between the colonies and the imperial government.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining the reason, such as Maryland as a Catholic refuge or keeping peace between Catholic and Protestant settlers.",
-     "notEarned": "Stating only that Maryland wanted toleration, with no reason given, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains a specific effect on the colonies, such as the removal of the French threat, encouragement of westward settlement, or friction over the Proclamation Line.",
+     "notEarned": "Stating only that the colonies grew larger, with no effect such as the removal of the French threat or friction over the Proclamation Line, does not earn the point."
     }
-   ]
+   ],
+   "prompt": "Explain ONE way in which the territorial changes shown on the map affected the British colonies.",
+   "points": 1
   },
   {
-   "modelAnswer": "The Act protected only Christians \u2014 anyone who denied the Trinity or blasphemed God could be put to death under the same Act. Jews and people of other faiths had no protection at all.",
    "part": "c",
-   "points": 1,
-   "prompt": "Explain one limit of the Act's protection.",
+   "modelAnswer": "The map was drawn in 1911, nearly 150 years after the events it depicts, so it reflects a historian's summary rather than a contemporary view. It also shows territory as solid blocks of color, which hides the reality on the ground: Native nations still controlled much of the interior, and British authority in the newly gained lands was thin and contested.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one limit, such as protection for Christians only, death for denying the Trinity or blasphemy, or no protection for Jews and people of other faiths.",
-     "notEarned": "Stating only that the Act was limited, with no limit named, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Identifies a specific limitation, such as the map's 1911 date, its simplification of territorial control, or its omission of Native nations' actual control of the interior.",
+     "notEarned": "Stating only that the map is old or colored, with no limitation such as its 1911 date or its solid blocks hiding Native control of the interior, does not earn the point."
     }
-   ]
+   ],
+   "prompt": "Explain ONE limitation of the map as a source for understanding the situation in North America in 1763.",
+   "points": 1
   }
  ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 2,
- "skills": [
-  "1.B",
-  "3.A"
- ],
- "source": "original; stimulus is a verbatim public-domain primary source",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "An Act Concerning Religion (Maryland Toleration Act), passed April 21, 1649; public domain. Text as transcribed by the Maryland State Archives, spelling modernized.",
-  "text": "\"...that no person or persons whatsoever within this Province, or the Islands, ports, harbours, creeks or havens thereunto belonging, professing to believe in Jesus Christ, shall from henceforth be any ways troubled, molested, or discountenanced, for or in respect of his or her religion, nor in the free exercise thereof within this Province...\" \u2014 An Act Concerning Religion (Maryland Toleration Act), passed April 21, 1649."
- },
- "stimulus_set": null,
- "themes": [
-  "PCE",
-  "SOC"
- ],
- "topics": [
-  "2.8"
- ],
  "totalPoints": 3,
- "type": "saq",
- "unit": 2
+ "topics": [
+  "3.2"
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-saq-0071",
+   "file": "u3/barrons-2027-ch05-02.png",
+   "caption": "William R. Shepherd, historical atlas map of North America, 1763–1775 (published 1911)",
+   "alt": "Atlas map with one color along the Atlantic coast, north, and southeast, two small islands in a second color, territory west of a river in a third color, and a red line along inland mountains",
+   "license": "Public domain",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/British_colonies_1763-76_shepherd1923.PNG"
+  }
+ ]
 }

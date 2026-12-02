@@ -1,169 +1,171 @@
 {
  "id": "apush-dbq-0055",
+ "lesson": "apush-u6-l4",
  "type": "dbq",
  "pool": "practice",
  "unit": 6,
  "topics": [
-  "6.4"
+  "6.9"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "SOC",
-  "WXT"
+  "MIG",
+  "SOC"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "difficulty": 4,
- "status": "final",
- "lesson": "apush-u6-l2",
- "totalPoints": 7,
- "stimulus_set": null,
- "source": "original; documents are public-domain primary sources (see each document’s sourcing note)",
+ "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 8",
-    "section": "Topic 6.4 The “New South”"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 16",
-    "section": "Era of Reconstruction (1865–1877)"
+    "section": "Topic 6.9 Responses to Immigration in the Gilded Age"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 18",
-    "section": "America Transformed into the Industrial Giant"
+    "section": "The New Immigration"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10"
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
    }
   ],
   "primary_sources": [
-   "Henry W. Grady, “The New South” (1886)",
-   "Udo J. Keppler, “The New South — The Triumph of Free Labor,” Puck (1895)",
-   "Booker T. Washington, address at the Atlanta Cotton States and International Exposition (1895)",
-   "Plessy v. Ferguson, 163 U.S. 537 (1896)",
-   "Ida B. Wells, Southern Horrors (1892)",
-   "W. E. B. Du Bois, “Strivings of the Negro People” (1897)"
+   "Chinese Exclusion Act, May 6, 1882 (22 Stat. 58)",
+   "William Graham Sumner, What Social Classes Owe to Each Other (1883)",
+   "Henry Cabot Lodge, “The Restriction of Immigration,” North American Review, January 1891",
+   "Immigration Restriction League, founding statement (Boston, 1894)",
+   "U.S. Immigration Commission, 1911, Table 2",
+   "Jane Addams, “The Subjective Necessity for Social Settlements,” in Philanthropy and Social Progress (1893)",
+   "Carl Schurz, “Restricting Immigration,” Harper's Weekly, January 8, 1898"
   ]
  },
- "prompt": "Evaluate the extent to which the South changed in the period 1865–1898.",
+ "status": "final",
+ "stimulus_set": null,
+ "stimulus": null,
+ "prompt": "Evaluate the extent to which responses to immigration changed the United States between 1865 and 1898.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "December 1886",
-   "title": "Grady’s “New South”",
-   "source": "Henry W. Grady, “The New South,” address to the New England Society of New York, December 1886. Public domain.",
-   "text": "“There was a South of slavery and secession — that South is dead. There is a South of union and freedom — that South, thank God, is living, breathing, growing every hour.” . . . “The old South rested everything on slavery and agriculture, unconscious that these could neither give nor maintain healthy growth. The new South presents a perfect democracy, the oligarchs leading in the popular movement; a social system compact and closely knitted, less splendid on the surface, but stronger at the core; a hundred farms for every plantation, fifty homes for every palace; and a diversified industry that meets the complex needs of this complex age.”",
-   "sourcing": "Grady, an Atlanta editor, speaking to Northern businessmen; his purpose is to win their investment by promising a reconciled, industrial South."
+   "date": "1882",
+   "title": "Congress suspends Chinese labor immigration",
+   "source": "Chinese Exclusion Act, May 6, 1882 (22 Stat. 58), Section 1 and preamble.",
+   "sourcing": "The law itself; shows Congress banning entry by nationality for the first time.",
+   "text": "“Whereas in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof: Therefore, Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended; and during such suspension it shall not be lawful for any Chinese laborer to come, or having so come after the expiration of said ninety days to remain within the United States.”\n\nChinese Exclusion Act, approved May 6, 1882."
   },
   {
    "n": 2,
-   "kind": "image",
-   "date": "October 23, 1895",
-   "title": "The New South — The Triumph of Free Labor",
-   "source": "Udo J. Keppler, “The New South — The Triumph of Free Labor,” Puck magazine, October 23, 1895. Public domain (Library of Congress).",
-   "text": "A large Black worker wearing a sash reading “FREE LABOR” stands with a hammer in one hand and a plow at his feet. Behind him, a crowd of Black and white Southerners, including Civil War veterans, walks past a statue of Abraham Lincoln toward a bright fairground. A flag reads “ATLANTA EXPOSITION,” and the word “PROSPERITY” shines in the sky above the fairground.",
-   "sourcing": "A Northern magazine cartoon celebrating the Atlanta Exposition; its purpose is to sell the New South as free labor’s triumph to a national audience.",
-   "figure": "u6/original-u6-newsouth-05.jpg"
+   "kind": "text",
+   "date": "1883",
+   "title": "Sumner on survival of the fittest",
+   "source": "William Graham Sumner, What Social Classes Owe to Each Other (1883).",
+   "sourcing": "A Yale sociologist's argument; shows an idea that justified leaving the poor unaided.",
+   "text": "“The struggle for existence is aimed against nature. . . . Competition, therefore, is a law of nature. Nature is entirely neutral; she submits to him who most energetically and resolutely assails her. She grants her rewards to the fittest, therefore, without regard to other considerations of any kind. . . . Let it be understood that we cannot go outside of this alternative: liberty, inequality, survival of the fittest; not-liberty, equality, survival of the unfittest.”"
   },
   {
    "n": 3,
-   "kind": "image",
-   "date": "1867",
-   "title": "A sharecropping contract",
-   "source": "Sharecropping contract, De Soto County, Mississippi, 1867. Salisbury University, Nabb Research Center. Public domain.",
-   "text": "The title page of a sharecropping contract from De Soto County, Mississippi, dated 1867. Sharecropping contracts bound freedmen to work a landowner’s fields for a year and pay rent with a share of the crop, while buying supplies on credit from the landowner.",
-   "sourcing": "A labor contract between a landowner and freedmen, showing the terms on which freedpeople worked the land after emancipation.",
-   "figure": "u6/original-u6-newsouth-08.jpg"
+   "kind": "text",
+   "date": "1891",
+   "title": "Lodge demands restriction",
+   "source": "Henry Cabot Lodge, “The Restriction of Immigration,” North American Review, vol. 152 (January 1891), p. 32.",
+   "sourcing": "A congressman's case for restriction; shows nativism framed as a judgment on race and literacy.",
+   "text": "“Thus it is proved, first, that immigration to this country is increasing, and, second, that it is making its greatest relative increase from races most alien to the body of the American people and from the lowest and most illiterate classes among those races. In other words, it is apparent that, while our immigration is increasing, it is showing at the same time a marked tendency to deteriorate in character.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "September 18, 1895",
-   "title": "The Atlanta Compromise",
-   "source": "Booker T. Washington, address at the Atlanta Cotton States and International Exposition, September 18, 1895. Public domain.",
-   "text": "“Cast down your bucket where you are.” . . . “In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress.”",
-   "sourcing": "Washington, the leading Black spokesman of the day, addressing a mostly white Southern audience; his purpose is to offer a bargain of economic cooperation in exchange for tolerance."
+   "date": "1894",
+   "title": "The Immigration Restriction League",
+   "source": "Paraphrased from the founding statement of the Immigration Restriction League, Boston, 1894.",
+   "sourcing": "Nativists' own program; shows restriction moving from one group to all new immigrants.",
+   "text": "Paraphrased from the League's founding statement: the League called for a literacy test for all arriving immigrants, arguing that the flood of illiterate newcomers from southern and eastern Europe threatened American institutions and that only a reading test could keep out those unfit for citizenship."
   },
   {
    "n": 5,
-   "kind": "text",
-   "date": "1896",
-   "title": "Plessy v. Ferguson",
-   "source": "Plessy v. Ferguson, 163 U.S. 537 (1896). Majority opinion by Justice Henry Billings Brown. Public domain.",
-   "text": "“We consider the underlying fallacy of the plaintiff’s argument to consist in the assumption that the enforced separation of the two races stamps the colored race with a badge of inferiority. If this be so, it is not by reason of anything found in the act, but solely because the colored race chooses to put that construction upon it.”",
-   "sourcing": "The Supreme Court majority ruling on Louisiana’s Separate Car Act; its reasoning gave segregation the cover of law."
+   "kind": "table",
+   "date": "1890",
+   "title": "Immigration by decade",
+   "source": "U.S. Immigration Commission, 1911, Table 2, “Immigration to the United States, 1820 to 1910, by Decade,” compiled from official sources. Public data.",
+   "sourcing": "Immigration counts; shows the 1880s surge that fed the nativist response.",
+   "text": "| Decade | Immigrants |\n| 1871–1880 | 2,812,191 |\n| 1881–1890 | 5,246,613 |"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1892",
-   "title": "Southern Horrors",
-   "source": "Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (1892), quoting her editorial in the Memphis Free Speech, May 21, 1892. Public domain.",
-   "text": "“Eight negroes lynched since last issue of the Free Speech, one at Little Rock, Ark., . . . and five on the same old racket — the new alarm about raping white women. The same programme of hanging, then shooting bullets into the lifeless bodies was carried out to the letter. Nobody in this section of the country believes the old thread-bare lie that Negro men rape white women.”",
-   "sourcing": "Wells, a Black journalist whose Memphis newspaper was destroyed for this editorial; her purpose is to expose lynching as terror, not punishment."
+   "date": "1893",
+   "title": "Addams on the settlement",
+   "source": "Jane Addams, “The Subjective Necessity for Social Settlements,” in Philanthropy and Social Progress (1893).",
+   "sourcing": "A settlement founder's own account; shows reformers answering immigration with aid, not exclusion.",
+   "text": "“The Settlement, then, is an experimental effort to aid in the solution of the social and industrial problems which are engendered by the modern conditions of life in a great city. . . . It must be hospitable and ready for experiment.”"
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "August 1897",
-   "title": "Strivings of the Negro People",
-   "source": "W. E. B. Du Bois, “Strivings of the Negro People,” Atlantic Monthly, August 1897. Public domain.",
-   "text": "“It is a peculiar sensation, this double-consciousness, this sense of always looking at one’s self through the eyes of others, of measuring one’s soul by the tape of a world that looks on in amused contempt and pity. One ever feels his two-ness, — an American, a Negro; two souls, two thoughts, two unreconciled strivings; two warring ideals in one dark body, whose dogged strength alone keeps it from being torn asunder.”",
-   "sourcing": "Du Bois, a young Black scholar writing for a Northern magazine audience; his purpose is to describe what it feels like to be Black in a Jim Crow nation."
+   "date": "1898",
+   "title": "Schurz answers the literacy test",
+   "source": "Carl Schurz, “Restricting Immigration,” Harper's Weekly, January 8, 1898.",
+   "sourcing": "A critic of restriction writing for a general magazine; shows the literacy test opposed on its own terms.",
+   "text": "“No educational test is needed to that end. Nor will any educational test keep out unknown anarchists or other dangerous characters, for such persons are sure to be able to read and write twenty words of our Constitution in one language or more. . . . It is more than grotesque to exclude by law persons with two strong arms and an honest willingness to work because they are unable to read and write twenty words of the Federal Constitution.”"
   }
  ],
- "modelOutline": "Thesis: The South changed in real ways between 1865 and 1898 — new mills, cities, and a free-labor economy replaced slavery — but the change was partial, because white supremacy was rebuilt through sharecropping, segregation, disenfranchisement, and terror, so the New South was new in its industry and old in its racial order.\n\nEconomic change: Grady’s promise of diversified industry (Doc 1) and the Keppler cartoon’s celebration of free labor (Doc 2) show a South selling itself as industrial and modern.\n\nEconomic continuity: the sharecropping contract (Doc 3) shows freedpeople still working white-owned land and paying rent with the crop, so the labor system echoed slavery’s dependence.\n\nRacial order: Washington’s bargain of economic cooperation (Doc 4), the Plessy ruling blessing separation (Doc 5), Wells’s account of lynching as terror (Doc 6), and Du Bois’s double-consciousness (Doc 7) show Black Southerners negotiating, enduring, and naming a system built to keep them second-class.\n\nOutside evidence: the Compromise of 1877 and the withdrawal of federal troops, the Mississippi constitution of 1890 and the collapse of Black voter registration, and the growth of Southern textile mills and Birmingham steel.\n\nComplexity: change and continuity ran together — the economy industrialized in pockets while the racial order hardened, so the New South was both a real break from the plantation past and a rebuilding of white supremacy in new forms.",
  "rubric": [
   {
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which responses to immigration changed the United States between 1865 and 1898, with a line of reasoning.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
+   "workedExample": "Between 1865 and 1898, responses to immigration changed the United States to a large extent, writing exclusion into federal law for the first time and building a new reform movement in the cities, although the change stopped short of shutting the door, since immigration kept growing through the whole period.",
    "points": 1,
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the South changed between 1865 and 1898, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
    "skill": "6.A"
   },
   {
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of cities, or the rise of mass immigration.",
+   "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
+   "workedExample": "The Civil War ended with factories, railroads, and mines expanding fast, and the 1880s brought the largest immigration wave yet, mostly from southern and eastern Europe, on top of older Irish, German, and Chinese arrivals. Americans who had welcomed newcomers as workers now had to decide whether the new arrivals could become citizens.",
    "points": 1,
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Civil War and emancipation, Reconstruction and its end in 1877, or the rise of industrial America.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
    "skill": "4.B"
   },
   {
+   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 5 shows the scale that forced a response: immigration nearly doubled from 2,812,191 in 1871–1880 to 5,246,613 in 1881–1890. Document 1 shows the sharpest response, as Congress in 1882 suspended the entry of Chinese laborers for ten years, banning immigration by nationality for the first time. Document 3 shows restriction widening, with Henry Cabot Lodge calling the new immigrants 'the lowest and most illiterate classes among those races' and warning of deterioration in character.",
    "points": 1,
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in the South.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
    "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "Exclusion and aid grew side by side. Document 1 suspended Chinese labor immigration for ten years, Document 3 shows Lodge branding new immigrants the lowest and most illiterate classes, and Document 4 shows the Immigration Restriction League demanding a literacy test for all newcomers. Document 2 supplies the idea of leaving the poor unaided, with Sumner calling competition a law of nature, while Document 6 shows Addams building settlements as 'an experimental effort to aid' the city and Document 7 shows Schurz mocking the literacy test as grotesque.",
    "points": 1,
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
    "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the opening of Ellis Island in 1892, the Alien Contract Labor Law of 1885, or the settlement house movement, to support the argument.",
+   "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
+   "workedExample": "The Alien Contract Labor Law of 1885 barred employers from importing workers under contract from abroad, an early federal attempt to protect American wages from immigrant competition. Its passage supports the argument that responses to immigration were reshaping federal law years before the literacy-test campaigns of the 1890s.",
    "points": 1,
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Compromise of 1877, the Mississippi constitution of 1890, the collapse of Black voter registration, or the growth of Southern textile mills.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
    "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
+   "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
+   "workedExample": "Document 3 is Congressman Henry Cabot Lodge arguing for restriction in 1891, calling new immigrants 'the lowest and most illiterate classes among those races.' Because Lodge wrote to persuade readers to support restriction, his article proves nativism framed as a judgment on race and literacy, not a measured description of the immigrants themselves. Document 6 is Jane Addams, a settlement-house founder, describing the settlement in 1893 as 'an experimental effort to aid' the city. Because Addams wrote from inside Hull House, she proves the other response, institutions planted in immigrant neighborhoods, as its builders understood it: restriction changed the law while settlements changed the cities.",
    "points": 1,
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least three documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing fewer than three documents, does not earn the point.",
    "skill": "3.B"
   },
   {
+   "criterion": "Earns the point for a complex argument, such as showing that restriction changed the law while aid changed the cities, or that the same arrivals were welcomed as workers and feared as strangers.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
+   "workedExample": "Restriction changed the law while settlement houses changed the cities, so the same immigration produced two opposite transformations at once. Congress wrote exclusion into statute and nativists demanded literacy tests, yet Schurz could still ridicule the test as grotesque in 1898, showing that the response to immigration divided Americans over what their country should be.",
    "points": 1,
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why change was uneven, or showing that different groups experienced the New South differently.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point.",
    "skill": "6.D"
   }
- ]
+ ],
+ "modelOutline": "Thesis: Between 1865 and 1898 responses to immigration changed the United States to a large extent, writing exclusion into federal law for the first time and building a new reform movement in the cities, although the change stopped short of shutting the door, since immigration kept growing.\nContext: The Civil War ended with factories, railroads, and mines growing fast, and the 1880s brought the largest immigration wave yet, mostly from southern and eastern Europe, on top of older Irish, German, and Chinese arrivals.\nEvidence: Document 5 shows the scale: immigration nearly doubled from 2,812,191 in 1871-1880 to 5,246,613 in 1881-1890. Document 1 shows the sharpest response: Congress suspended the entry of Chinese laborers for ten years. Document 3 shows restriction widening, with Lodge calling the new immigrants the lowest and most illiterate classes among those races.\nEvidence continued: Document 4 shows the Immigration Restriction League demanding a literacy test for all newcomers. Document 2 shows the idea behind leaving the poor alone: Sumner called competition a law of nature that rewarded the fittest. Document 6 answers differently: Addams called the settlement an experimental effort to aid the city, and Document 7 shows Schurz mocking the literacy test as grotesque.\nSourcing: Document 3 is Congressman Lodge arguing restriction in 1891, calling new immigrants the lowest and most illiterate classes among those races. Arguing a policy, Lodge proves nativism framed as judgment on race and literacy, not a measured description of immigrants. Document 6 is Addams, a settlement founder, describing the settlement in 1893 as an experimental effort to aid the city. From inside Hull House, she proves the other response — institutions in immigrant neighborhoods — as builders understood it: restriction changed law, settlements changed cities.\nOutside evidence: Ellis Island opened in 1892 to process the new arrivals, and the Alien Contract Labor Law of 1885 had already barred employers from importing contract workers.\nComplexity: restriction changed the law while settlement houses changed the cities, so the same immigration that filled the factories also divided Americans over what America should be.",
+ "totalPoints": 7
 }

@@ -1,86 +1,93 @@
 {
-  "id": "apush-saq-0224",
-  "type": "saq",
-  "unit": 7,
-  "topics": [
-    "7.11"
+ "id": "apush-saq-0224",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.7"
+ ],
+ "lesson": "apush-u8-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "1.B",
+  "3.A"
+ ],
+ "themes": [
+  "WOR",
+  "GEO"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.7 America as a World Power"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 25",
+    "section": "Cold War (1945-1960)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+   }
   ],
-  "lesson": "apush-u7-l4",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "1.B",
-    "2.A"
-  ],
-  "themes": [
-    "WOR",
-    "PCE"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.11 Interwar Foreign Policy"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "Jazz Age and Great Depression (1920-1933)"
-      }
-    ],
-    "primary_sources": []
-  },
-  "stimulus": {
-    "kind": "text",
-    "text": "In the 1920s the United States practiced what historians call internationalism without entanglement. It hosted the Washington Naval Conference, signed the Kellogg-Briand Pact with more than sixty other nations, and took part in disarmament talks, all without joining the League of Nations or accepting any binding promise to defend another country.",
-    "source_note": "Original secondary text, written for this question from Barron's Premium 2027, Chapter 9, Topic 7.11, and Princeton Review, Chapter 11."
-  },
-  "stimulus_set": null,
-  "source": "original; stimulus is original secondary text grounded in Barron's Premium 2027, Chapter 9, Topic 7.11, and Princeton Review, Chapter 11",
-  "saq_slot": 1,
-  "totalPoints": 3,
-  "parts": [
-    {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify ONE example of American internationalism without entanglement in the 1920s.",
-      "modelAnswer": "The Washington Naval Conference of 1921-1922 is one example. The United States hosted the conference and signed the Five-Power Treaty, which limited battleship tonnage. It did all this without joining the League of Nations.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Names a specific 1920s example, such as the Washington Naval Conference, the Kellogg-Briand Pact, or the Four-Power or Nine-Power treaties.",
-          "notEarned": "A vague statement that America wanted peace, with no specific example named."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain ONE reason the United States pursued disarmament and peace pacts in the 1920s without joining the League of Nations.",
-      "modelAnswer": "Americans were weary of war and feared that League membership would drag the country into foreign wars. The Senate had already refused to ratify the Treaty of Versailles, so disarmament talks offered a way to limit war without the binding commitments the League required.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a specific reason, such as fear of entanglement, the Senate's rejection of the League, or the wish to cut military spending.",
-          "notEarned": "Restating that the United States stayed out of the League, with no reason given."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain ONE limit of the disarmament and peace efforts of the 1920s.",
-      "modelAnswer": "The treaties had no enforcement mechanism, so a nation could break them without consequence. Japan resented its lower battleship ratio and renounced the naval limits in the mid-1930s, and its invasion of Manchuria in 1931 showed the Kellogg-Briand Pact could not stop aggression.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a specific limit, such as no enforcement, unregulated ship types, or a later violation like Manchuria.",
-          "notEarned": "A vague statement that the efforts failed, with no specific limit named."
-        }
-      ]
-    }
+  "primary_sources": [
+   "Dwight D. Eisenhower, special message to Congress, January 5, 1957 (paraphrased)"
   ]
+ },
+ "source": "original; stimulus paraphrased from Eisenhower's message to Congress, January 5, 1957",
+ "saq_slot": 2,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "After President Dwight D. Eisenhower's special message to Congress, January 5, 1957.",
+  "text": "Eisenhower asked Congress for authority to use American armed forces to help any Middle Eastern nation that asked for aid against armed aggression by any nation controlled by international communism. He also asked for funds for economic aid to the region. He said the Middle East mattered because it held the Suez Canal and much of the world's oil, and because a power hostile to the West could use those resources to threaten Europe."
+ },
+ "stimulus_set": null,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one thing Eisenhower asked Congress to authorize in the message.",
+   "modelAnswer": "Eisenhower asked Congress to authorize the use of American armed forces to help a Middle Eastern nation that asked for aid against aggression by a nation controlled by international communism. He also asked for funds for economic aid to the region.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for identifying one thing Eisenhower asked Congress to authorize, such as the use of American armed forces to aid a Middle Eastern nation, or funds for economic aid to the region.",
+     "notEarned": "Naming the Middle East without stating what Eisenhower asked Congress to authorize does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason the United States took on a larger role in the Middle East in the 1950s.",
+   "modelAnswer": "The United States took on a larger role because Britain and France had lost their standing in the region after the Suez Crisis. American leaders feared the Soviet Union would gain influence over the canal and the oil the region held.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one reason for the larger American role, such as the decline of British and French power after Suez, fear of Soviet influence in the region, or the importance of the Suez Canal and Middle Eastern oil to Europe.",
+     "notEarned": "Restating that Eisenhower asked for authority without explaining why the United States acted does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way the Eisenhower Doctrine was put into practice.",
+   "modelAnswer": "The doctrine was put into practice in July 1958, when Eisenhower sent American troops to Lebanon. They supported its pro-Western government against a rebellion sympathetic to Egypt's Nasser.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for explaining one way the doctrine was put into practice, such as the dispatch of American troops to Lebanon in 1958, or American economic and military aid to Middle Eastern states threatened by communism.",
+     "notEarned": "Naming a Middle Eastern country without explaining what the United States did there does not earn the point."
+    }
+   ]
+  }
+ ]
 }

@@ -1,81 +1,84 @@
 {
-  "difficulty": 3,
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 7",
-        "section": "Topic 5.2 Manifest Destiny"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 14",
-        "section": "Union Expanded and Challenged (1835–1860)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 9"
-      }
-    ],
-    "primary_sources": []
+ "difficulty": 4,
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.7 Labor in the Gilded Age"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "The Emergence of Labor Unions"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
+   }
+  ]
+ },
+ "id": "apush-leq-0055",
+ "lesson": "apush-u6-l3",
+ "modelOutline": "Thesis: Between 1865 and 1898 labor unions changed the United States profoundly but unevenly, building the first national labor movement, putting the eight-hour day, child-labor reform, and safer workplaces onto the national agenda, and forcing government and courts to take a side, while losing nearly every great strike and leaving employers with the upper hand.\nContext: The Civil War ended with factories, railroads, and mines growing fast, and with immigrants, women, and children flooding into industrial work for low pay, long hours, and dangerous conditions.\nEvidence: The Knights of Labor, founded in 1869, welcomed skilled and unskilled workers, women, and Black workers, grew to about 800,000 members by 1886, and demanded the eight-hour day, an end to child labor, and equal pay. The American Federation of Labor, founded in 1886 under Samuel Gompers, organized only skilled crafts and won steady gains in wages and hours by sticking to bread-and-butter demands.\nEvidence continued: The great strikes tested the movement and mostly broke it: the railroad strike of 1877 met federal troops, the Haymarket bombing of 1886 turned the public against the Knights, the Homestead lockout of 1892 ended with 8,000 National Guard troops retaking the mill, and the Pullman strike of 1894 ended with an injunction, federal troops, and Eugene Debs in jail, upheld in In re Debs in 1895.\nComplexity: the same decades that broke the strikes also built the movement, since the AFL survived and grew, the eight-hour day and child-labor reform stayed on the agenda, and Debs’s jailing pushed him toward socialism, so labor’s defeats planted the arguments the next century would use.",
+ "pool": "practice",
+ "prompt": "Evaluate the extent to which labor unions changed the United States in the period from 1865 to 1898.",
+ "reasoning": "causation",
+ "rubric": [
+  {
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which labor unions changed the United States between 1865 and 1898.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
+   "points": 1,
+   "skill": "6.A"
   },
-  "id": "apush-leq-0055",
-  "lesson": "apush-u5-l1",
-  "modelOutline": "Thesis: Westward expansion transformed American politics by intensifying sectional conflict over slavery, even as it extended democratic participation and economic opportunity for many white men, but it did so at the cost of Indigenous dispossession and deepened racial inequality.\n\nPolitics: expansion forced repeated compromises over slavery in the territories, from the Missouri Compromise to the Compromise of 1850 to the Kansas-Nebraska Act, and eventually broke the party system.\n\nSociety and economy: expansion created new opportunities for white settlers and new markets, while dispossessing Indigenous nations and expanding slavery.\n\nContinuity: racial and gender hierarchies persisted; expansion did not create equality.\n\nComplexity: change was extensive in politics and demography, but limited in who fully shared in its benefits, and expansion both strengthened national identity and threatened national unity.",
-  "pool": "test",
-  "prompt": "From the Louisiana Purchase to the California Gold Rush to the debates over slavery in new territories, westward expansion shaped American politics, economics, and identity in the nineteenth century. Different groups experienced expansion in very different ways.\n\nEvaluate the extent to which westward expansion changed American politics and society in the period 1800–1860.\n\nYou may focus your argument on political change, social change, economic change, or a combination. Your argument must address both change and continuity, and must be supported by specific evidence from the period 1800–1860.",
-  "reasoning": "continuity-change",
-  "rubric": [
-    {
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which westward expansion changed American politics and society, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Louisiana Purchase, Jeffersonian expansion, the Market Revolution, or the Constitution’s silence on slavery in the territories.",
-      "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Evidence (first point): earns the point for describing at least two specific and relevant pieces of evidence, such as the Missouri Compromise, the Indian Removal Act and Trail of Tears, Texas annexation, or the Kansas-Nebraska Act.",
-      "notEarned": "General statements about expansion with no specific example do not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Evidence (second point): earns the point for using evidence to support the argument throughout, not as a list, such as showing how expansion forced repeated compromises over slavery in the territories.",
-      "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Analysis and reasoning (causation or continuity and change): earns the point for explaining how the evidence shows expansion changing politics and society, linking examples to the thesis rather than listing them.",
-      "notEarned": "Listing examples with no explanation of how they show change does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by region or by group, showing that expansion expanded opportunity for some and destroyed it for others, or weighing political change against persisting racial and gender hierarchies.",
-      "notEarned": "A second example with no qualification or weighing does not earn the point.",
-      "points": 1
-    }
-  ],
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "source": "original; prompt written for this question",
-  "status": "final",
-  "stimulus": {
-    "kind": "none",
-    "source_note": "No stimulus; LEQ prompt only."
+  {
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as the Civil War’s end, the growth of factories and railroads, or the flood of immigrants into industrial work.",
+   "notEarned": "A context that is only background on one example, or one set outside the period, does not earn the point.",
+   "points": 1,
+   "skill": "4.B"
   },
-  "stimulus_set": null,
-  "themes": [
-    "MIG",
-    "PCE"
-  ],
-  "topics": [
-    "5.2"
-  ],
-  "totalPoints": 6,
-  "type": "leq",
-  "unit": 5
+  {
+   "criterion": "Earns the point for supporting the argument with specific evidence about at least one labor organization, such as the Knights of Labor or the American Federation of Labor.",
+   "notEarned": "General claims about unions without specific examples do not earn the point.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for supporting the argument with specific evidence about a second part of the story, such as a major strike, the government’s response, or the courts.",
+   "notEarned": "Repeating the same example, or adding examples without connecting them to the argument, does not earn the point.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for using historical reasoning to explain how the evidence connects, such as showing a chain from a strike to troops and injunctions to a union’s decline or survival.",
+   "notEarned": "Listing evidence without explaining the links between the pieces does not earn the point.",
+   "points": 1,
+   "skill": "6.C"
+  },
+  {
+   "criterion": "Earns the point for a complex argument, such as showing that unions changed some parts of American life while leaving others unchanged, or that the same defeats built the movement that later won.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
+   "points": 1,
+   "skill": "6.D"
+  }
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "source": "original",
+ "status": "final",
+ "stimulus": null,
+ "stimulus_set": null,
+ "themes": [
+  "WOR",
+  "SOC"
+ ],
+ "topics": [
+  "6.7"
+ ],
+ "totalPoints": 6,
+ "type": "leq",
+ "unit": 6
 }

@@ -2,89 +2,100 @@
  "id": "apush-saq-0072",
  "type": "saq",
  "unit": 3,
- "lesson": "apush-u3-l2",
+ "lesson": "apush-u3-l3",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 3,
  "topics": [
-  "3.3"
+  "3.5"
  ],
  "skills": [
-  "1.B",
-  "2.A"
+  "3.A",
+  "1.B"
  ],
  "themes": [
-  "WXT",
-  "PCE"
+  "WOR"
  ],
  "reasoning": "causation",
  "stimulus_set": null,
- "source": "original; rewrite of staged survivor 5s24-ch09-saq-01 against the books, with an original secondary stimulus (not a quotation)",
+ "source": "original; stimulus viewed before writing — John Trumbull, Surrender of Lord Cornwallis, 1820, public domain.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "A. Colonial Resistance to British Policies in the Aftermath of the French and Indian War"
+    "section": "Topic 3.5 The American Revolution, A. The War for Independence"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 9",
-    "section": "Stamp Act Crisis"
+    "chapter": "Chapter 10"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "The Sugar Act, the Currency Act, and the Stamp Act"
+    "section": "Fighting the Revolution"
    }
   ],
   "primary_sources": []
  },
- "saq_slot": 1,
+ "saq_slot": 3,
  "stimulus": {
-  "type": "text",
-  "text": "The Stamp Act of 1765 was the first tax Parliament imposed directly on the colonies, and it touched nearly everyone who handled paper \u2014 lawyers, printers, merchants, and ordinary readers. That October, nine colonies sent delegates to New York, the first time colonial assemblies had met together to answer a British policy. The delegates agreed that only their own assemblies could tax them, and across the colonies crowds, boycotts, and committees carried the argument from the meeting hall into the streets.",
-  "source": "Original secondary passage written for this question; no copyrighted text reproduced.",
-  "rights": "Original passage; no copyrighted text reproduced.",
-  "source_note": "Original secondary passage written for this question. The facts \u2014 first direct tax, nine colonies at New York in October 1765, Declaration of Rights and Grievances \u2014 follow the three course books."
+  "type": "image",
+  "text": "The painting shows the surrender at Yorktown on October 19, 1781. In the center, a British officer in a red coat stands before an American officer on a white horse and presents his sword. American officers on horseback and on foot stand to the right, under the American flag, while British officers wait to the left under a white flag. The painting is John Trumbull's Surrender of Lord Cornwallis, painted in 1820. Cornwallis himself did not attend the surrender; he sent his second-in-command, General Charles O'Hara, who is the British officer shown presenting the sword.",
+  "source": "John Trumbull, Surrender of Lord Cornwallis, 1820. Public domain.",
+  "rights": "Public domain.",
+  "source_note": "John Trumbull, Surrender of Lord Cornwallis, 1820."
  },
  "parts": [
   {
    "part": "a",
-   "prompt": "Identify ONE action the Stamp Act Congress took in response to the Stamp Act.",
-   "modelAnswer": "The Stamp Act Congress adopted a Declaration of Rights and Grievances, asserting that only the colonial assemblies could tax the colonists. It also sent petitions to the king and to Parliament asking for the Stamp Act to be repealed. By acting together, the nine delegations turned nine separate complaints into one colonial position.",
+   "prompt": "Identify ONE detail in the painting that shows the surrender at Yorktown was a formal ceremony, not a battle.",
+   "modelAnswer": "One detail is the British officer presenting his sword to the American officer, a formal gesture of surrender performed in front of the assembled officers of both armies. The men stand in order under their flags — the Americans under their flag, the British under a white flag — with no fighting, no smoke, and no fallen soldiers visible. The scene is arranged as a ceremony, with officers on horseback and on foot watching the exchange.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific action of the Stamp Act Congress, such as adopting the Declaration of Rights and Grievances or petitioning the king and Parliament for repeal."
+     "criterion": "Names one detail showing a formal ceremony, such as the sword being presented, the officers standing in order under flags, the white flag of truce, or the absence of fighting.",
+     "notEarned": "Naming a battle detail the painting does not show, such as cannon fire or fallen soldiers, does not earn the point."
     }
    ],
    "points": 1
   },
   {
    "part": "b",
-   "prompt": "Explain ONE reason colonists objected to the Stamp Act.",
-   "modelAnswer": "Colonists objected because the Stamp Act was the first tax Parliament levied directly on them, rather than a duty on trade they could avoid by not buying. It also fell hardest on the very people who wrote and argued about public affairs \u2014 lawyers, printers, and merchants \u2014 so the protest was organized by men who knew how to make a case. Above all, colonists held that a tax laid by a Parliament in which they had no elected representatives violated their rights as Englishmen.",
+   "prompt": "Explain ONE reason Cornwallis's army surrendered at Yorktown.",
+   "modelAnswer": "Cornwallis surrendered because he was cut off: Washington and Rochambeau had besieged him by land, and the French fleet under de Grasse had won the Battle of the Virginia Capes, blocking his escape by sea. With no way out and no relief coming, his army faced starvation and destruction if it kept fighting. Surrender was the only choice left once the siege closed every door.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a colonial objection, such as the Stamp Act being the first direct tax, its burden on lawyers and printers, or the principle of no taxation without representation."
+     "criterion": "Explains one reason for the surrender, such as the French fleet blocking escape by sea, the American and French siege by land, or the lack of relief from the British navy.",
+     "notEarned": "Saying only that the British were outnumbered, with no reason such as the French fleet blocking escape by sea, does not earn the point."
     }
    ],
    "points": 1
   },
   {
    "part": "c",
-   "prompt": "Explain ONE way the Stamp Act crisis changed colonial politics.",
-   "modelAnswer": "The crisis taught the colonies to act together: the Stamp Act Congress was the first meeting of colonial assemblies called to answer a British policy, and it set a pattern for the Continental Congresses that followed. It also widened politics beyond the assemblies, as the Sons of Liberty, boycotts, and Committees of Correspondence drew artisans, women, and ordinary townspeople into the resistance. After 1765, opposing British policy was no longer a matter for governors and assemblies alone.",
+   "prompt": "Explain ONE way the surrender at Yorktown changed the course of the war.",
+   "modelAnswer": "Yorktown ended major fighting because it convinced Britain the war was unwinnable: Parliament voted to end offensive operations, and the two sides moved toward the peace negotiations that produced the Treaty of Paris in 1783. The surrender turned a colonial rebellion into a settled question, with Britain recognizing American independence. Without Yorktown, the war might have dragged on for years more, but after it, neither side expected another great battle.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a change in colonial politics, such as intercolonial cooperation, the rise of the Sons of Liberty and Committees of Correspondence, or the widening of political participation beyond the assemblies."
+     "criterion": "Explains one way Yorktown changed the war, such as ending major fighting, persuading Parliament to stop offensive operations, or leading to the Treaty of Paris and British recognition of independence.",
+     "notEarned": "Stating only that the war ended, with no way Yorktown changed it such as leading to the Treaty of Paris, does not earn the point."
     }
    ],
    "points": 1
   }
  ],
- "totalPoints": 3
+ "totalPoints": 3,
+ "figures": [
+  {
+   "id": "fig-apush-saq-0079",
+   "file": "u3/surrender-cornwallis-yorktown.jpg",
+   "caption": "John Trumbull, Surrender of Lord Cornwallis, 1820",
+   "alt": "Trumbull painting of the British surrender at Yorktown, with a British officer presenting his sword to the Americans under their flag",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg"
+  }
+ ]
 }

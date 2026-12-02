@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "map",
-  "source_note": "John Haven, “Map of the United States, including Oregon, Texas, and the Californias,” 1846, Haven & Emmerson, New York. Public domain.",
+  "source_note": "John Haven, “Map of the United States, including Oregon, Texas, and the Californias,” 1846, Haven & Emmerson, New York.",
   "text": "A map of the United States published in New York in 1846. It shows the United States stretching to the Pacific, with Texas, Oregon, and the Californias drawn in. The map labels the boundary claimed by the United States, the boundary offered as a compromise, and the boundary proposed by Great Britain. It also marks the route of the contemplated Great Oregon Rail-Road and the route of the Santa Fe traders, and it carries tables of the population of principal cities, Texas, Mexico, and Oregon."
  },
  "stimulus_set": "map-1846-oregon-texas",
@@ -51,17 +51,17 @@
   {
    "key": "A",
    "text": "warn American readers that Britain was about to invade Oregon.",
-   "misconception": "The map shows proposed boundaries and a railroad route; it does not depict any invasion."
+   "misconception": "Reads boundary proposals and routes as invasion warning."
   },
   {
    "key": "B",
    "text": "record the exact borders settled by the Oregon Treaty of 1846.",
-   "misconception": "The map was published in 1846 while the boundary was still disputed; it shows claimed and proposed lines, not a settled treaty."
+   "misconception": "Reads competing boundary claims as a settled treaty map."
   },
   {
    "key": "C",
    "text": "teach schoolchildren the capitals of the new western territories.",
-   "misconception": "The map is a broadside of claims, routes, and tables, not a school geography of capitals."
+   "misconception": "Recasts a claims broadside as school geography for children."
   },
   {
    "key": "D",
@@ -70,8 +70,8 @@
  ],
  "rationales": {
   "A": "The map labels boundaries claimed and proposed, but shows no invasion and no British troops.",
-  "B": "The map shows several competing boundary lines, which means the border was not yet settled when it was drawn. Background: the Oregon Treaty fixing the 49th parallel was signed in June 1846.",
-  "C": "The map's tables list populations and armies, and its lines mark claims and railroad routes — not capitals for schoolchildren.",
+  "B": "The map shows several competing boundary lines, which means the border was not yet settled when it was drawn. The Oregon Treaty fixing the 49th parallel was signed in June 1846.",
+  "C": "The map's tables list populations and armies, and its lines mark claims and railroad routes in Oregon and California — not capitals for schoolchildren.",
   "D": "The map draws Texas, Oregon, and the Californias inside an American frame and labels the United States' claimed boundary, picturing a continent-wide nation.",
   "general": "1. Look at what the map draws. Texas, Oregon, and the Californias all appear inside the American picture.\n2. Look at what it labels. It shows the boundary the United States claimed, alongside lines offered as compromise or proposed by Britain.\n3. Ask what a map like this does. It does not settle anything; it shows readers the biggest possible American map.\nRemember: a map can argue. When every disputed line is drawn the American way, the map is making a case, not just giving directions."
  },

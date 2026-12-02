@@ -1,13 +1,13 @@
 {
  "id": "apush-dbq-0078",
  "type": "dbq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.10"
+  "8.3"
  ],
- "lesson": "apush-u7-l4",
+ "lesson": "apush-u8-l1",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 4,
  "skills": [
   "6.A",
@@ -22,134 +22,151 @@
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.10 The New Deal"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.3 The Red Scare"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 23",
-    "section": "Great Depression and the New Deal (1929-1939)"
+    "chapter": "Chapter 25",
+    "section": "The Second Red Scare"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "New Deal and WWII (1934-1945)"
+    "chapter": "Chapter 12",
+    "section": "McCarthyism"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Harry S. Truman, Executive Order 9835, March 1947",
+   "Whittaker Chambers, testimony before the House Committee on Un-American Activities, 1948",
+   "Joseph McCarthy, speech in Wheeling, West Virginia, February 9, 1950",
+   "Harry S. Truman, veto message on the McCarran Internal Security Act, September 22, 1950"
+  ]
+ },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note)",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "DBQ: documents below are the stimulus."
  },
  "stimulus_set": null,
- "source": "original; documents drawn from public-domain sources, paraphrases, and book-grounded data",
- "prompt": "Evaluate the extent to which the New Deal changed the relationship between the federal government and American citizens from 1933 to 1939.",
+ "prompt": "Evaluate the extent to which the fear of communism changed American life and government between 1947 and 1957.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1933",
-   "title": "Relief as a duty",
-   "source": "Paraphrase of Franklin Roosevelt's view of relief, as described in 5 Steps to a 5 2024, Chapter 23.",
-   "text": "Paraphrase: President Roosevelt argued that relief for the unemployed must be extended by the government, not as a matter of charity, but as a matter of social duty. The government, he said, owed help to citizens who could not help themselves.",
-   "sourcing": "A textbook account of Roosevelt's view, written long after the events. A summary of his position, not his own words."
+   "date": "March 1947",
+   "title": "Truman creates the loyalty program",
+   "source": "Harry S. Truman, Executive Order 9835, March 1947. Paraphrased.",
+   "sourcing": "Truman, issuing an executive order to answer charges that his administration was soft on communism, setting up the first loyalty program.",
+   "text": "President Truman's order barred communists and fascists from federal jobs and set up loyalty boards to investigate millions of government workers. Employees could be dismissed if investigators found disloyalty or associations that made them security risks."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1933",
-   "title": "Saving the banks",
-   "source": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.10.",
-   "text": "Paraphrase: When Roosevelt took office in March 1933, banks were failing as frightened depositors withdrew their money. He closed all banks for four days so the government could inspect them, and the Banking Act of 1933 then created the Federal Deposit Insurance Corporation, which insured individual deposits.",
-   "sourcing": "A textbook account of the bank holiday, written long after the events. A summary of the policy, not a voice from 1933."
+   "date": "October 1947",
+   "title": "HUAC investigates Hollywood",
+   "source": "House Committee on Un-American Activities, hearings on the movie industry, 1947. Paraphrased.",
+   "sourcing": "HUAC, a House committee investigating communism in the movie industry, questioning witnesses in public hearings.",
+   "text": "The House Committee on Un-American Activities called writers and directors to testify about their politics and to name others with communist ties. Ten witnesses refused to answer, citing the First Amendment, and were jailed for contempt of Congress."
   },
   {
    "n": 3,
-   "kind": "table",
-   "date": "1935",
-   "title": "The Social Security Act",
-   "source": "Table built from 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.10.",
-   "text": "| Part of the act | What it provided |\n| Retirement pension | A pension for workers over 65, funded by workers and employers; first payments January 1942 |\n| Unemployment insurance | Insurance for workers who lost jobs, funded by a payroll tax on employers and run by the states |\n| Aid | Aid for dependent children, the blind, and people with disabilities |\n| Left out at first | Farm workers and domestic workers |",
-   "sourcing": "A table built from textbooks, listing what the act covered and who it left out. Numbers and categories, not an argument."
+   "kind": "text",
+   "date": "1948",
+   "title": "The Hiss case",
+   "source": "Whittaker Chambers, testimony before the House Committee on Un-American Activities, 1948. Paraphrased.",
+   "sourcing": "Chambers, a former communist testifying before HUAC, accusing a respected official; his testimony made the spy threat seem real.",
+   "text": "Whittaker Chambers told HUAC that Alger Hiss, a former State Department official, had passed secret documents to the Soviet Union in the 1930s. Hiss denied the charges, Chambers produced copies of the documents, and Hiss was later convicted of perjury."
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1935",
-   "title": "The Liberty League answers",
-   "source": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.10.",
-   "text": "Paraphrase: The American Liberty League, founded in 1934 and led by Du Pont businessmen and former Democratic presidential candidate Al Smith, denounced the New Deal as an American form of bolshevism. The League was outraged by the Revenue Act of 1935, which sharply raised taxes on incomes over 50,000 dollars.",
-   "sourcing": "A textbook account of the League's position, written long after the events. A summary of its charges, not the League's own words."
+   "date": "February 1950",
+   "title": "McCarthy speaks at Wheeling",
+   "source": "Joseph McCarthy, speech in Wheeling, West Virginia, February 9, 1950. Paraphrased.",
+   "sourcing": "McCarthy, a junior senator seeking national attention, making a dramatic claim he never documented.",
+   "text": "Senator Joseph McCarthy told an audience in Wheeling, West Virginia, that he held a list of 205 communists working in the State Department. The number changed in later speeches, and the list was never fully shown."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1936",
-   "title": "The Court strikes back",
-   "source": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10.",
-   "text": "Paraphrase: In 1935 the Supreme Court struck down the National Industrial Recovery Act in Schechter Poultry Corp. v. United States, holding that Congress could not hand its lawmaking power to the executive branch. In 1936 the Court struck down the Agricultural Adjustment Act in United States v. Butler.",
-   "sourcing": "A textbook account of the decisions, written long after the events. A summary of the rulings, not the opinions themselves."
+   "date": "September 1950",
+   "title": "Truman vetoes the McCarran Act",
+   "source": "Harry S. Truman, veto message on the McCarran Internal Security Act, September 22, 1950. Paraphrased.",
+   "sourcing": "Truman, vetoing a bill he saw as a threat to civil liberties, speaking against the anti-communist measures of his own era.",
+   "text": "President Truman vetoed the McCarran Internal Security Act, warning that it threatened basic freedoms and moved the government toward controlling thought. Congress passed the act over his veto."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1935",
-   "title": "Pressure from the left",
-   "source": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.10.",
-   "text": "Paraphrase: Critics on the left said the New Deal did not go far enough. Dr. Francis Townsend proposed a 200-dollar monthly pension for Americans over 60, and Senator Huey Long built thousands of Share Our Wealth clubs around a plan to cap large fortunes and guarantee every family a minimum income.",
-   "sourcing": "A textbook account of the left's pressure, written long after the events. A summary of the plans, not the critics' own words."
+   "date": "June 1953",
+   "title": "The Rosenbergs are executed",
+   "source": "Account of the Rosenberg espionage case, 1950-1953. Paraphrased.",
+   "sourcing": "A newspaper-style account of the executions, showing how far the punishment of espionage reached.",
+   "text": "Julius and Ethel Rosenberg, convicted of passing atomic secrets to the Soviet Union, were executed in the electric chair. Both had insisted they were innocent, and pleas for clemency came from around the world."
   },
   {
    "n": 7,
-   "kind": "table",
-   "date": "1929-1939",
-   "title": "Unemployment, 1929-1939",
-   "source": "Table from the U.S. Bureau of Labor Statistics historical unemployment series.",
-   "text": "| Year | Unemployment rate |\n| 1929 | 3.2 percent |\n| 1933 | 24.9 percent |\n| 1935 | 20.1 percent |\n| 1937 | 14.3 percent |\n| 1938 | 19.0 percent |\n| 1939 | 17.2 percent |",
-   "sourcing": "A table of official figures, counting unemployment rather than arguing a case. Numbers that show the New Deal easing, but not ending, the Depression."
+   "kind": "image",
+   "date": "1954",
+   "title": "The Army-McCarthy hearings",
+   "source": "Photograph: Army-McCarthy hearings, 1954, via Wikimedia Commons.",
+   "sourcing": "A photograph from the televised Army-McCarthy hearings, the event that turned public opinion against McCarthy.",
+   "figure": "u8/5s24-ch25-mcq-01.jpg",
+   "text": "The photograph shows Senator Joseph McCarthy standing at a hearing table, pointing at a large map of the United States headed COMMUNIST PARTY, while the Army's lawyer, Joseph Welch, sits at the left. The hearings were carried live on television, and Welch's public rebuke of McCarthy drew loud applause."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the New Deal changed the relationship between the federal government and American citizens from 1933 to 1939, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the fear of communism changed American life and government between 1947 and 1957, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "The fear of communism changed American life and government deeply between 1947 and 1957, building a loyalty apparatus that reached federal workers, Hollywood, and anyone accused of Communist ties. The change was extensive because suspicion alone could cost a person a job or freedom, although overreach eventually produced resistance that limited the scare."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the limited government of the 1920s, the Progressive era's earlier reforms, or the Panics of 1893 and 1907.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the wartime alliance with the Soviet Union, the Cold War abroad, or the First Red Scare of 1919-1920.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The United States and the Soviet Union had fought as allies in World War II, so the rapid turn to rivalry after 1945 made Communist influence at home seem like an extension of a foreign threat. Americans also remembered the First Red Scare of 1919–1920, when fear of radicals had already cost people jobs and liberty, giving the postwar scare a familiar pattern to follow."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-   "notEarned": "Naming documents without describing their content does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in American life and government.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1, Truman's loyalty order barring Communists from federal jobs and creating boards to investigate millions of workers, supports deep change because the government judged employees by associations as well as actions. Document 2, HUAC's Hollywood hearings in which ten witnesses who refused to answer were jailed for contempt, shows the scare reaching American culture. Document 4, McCarthy's claim to hold a list of 205 Communists in the State Department, shows fear becoming a political weapon even though the list was never fully shown."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
-   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, loyalty boards investigating millions of federal workers, shows suspicion built into government. Document 2, ten Hollywood witnesses jailed for refusing HUAC's questions, shows suspicion reaching private careers. Document 3, Chambers's testimony that Hiss passed secret documents, followed by Hiss's perjury conviction, shows espionage fears gaining credibility. Document 4, McCarthy's list of 205 Communists, shows accusation outrunning proof. Document 6, the Rosenbergs' executions for passing atomic secrets, shows punishment at its harshest. Document 7, applause for Welch's rebuke at the televised Army-McCarthy hearings, shows the public turning."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the court-packing plan, the Wagner Act, the election of 1936, or the Indian Reorganization Act.",
-   "notEarned": "A vague reference to the New Deal with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Smith Act prosecutions, the Hollywood blacklist, the Taft-Hartley loyalty oath, or the Yates decision of 1957.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Smith Act prosecutions carried the scare into criminal law. In 1949 eleven leaders of the American Communist Party were convicted under the Smith Act for conspiring to advocate the violent overthrow of the government, and the Supreme Court upheld the convictions in Dennis v. United States in 1951. The case supports the argument because the federal government punished Communist leadership itself, not only spying or disloyal employment."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a textbook account written long after the events, or a government poster meant to build support for a program.",
-   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Because McCarthy spoke at Wheeling as a junior senator seeking national attention and never fully produced his list of 205 Communists, Document 4 is useful as evidence of how fear could be exploited for political fame, but limited as evidence that the State Department actually held those Communists. Because Truman issued the loyalty program in Document 1 yet vetoed the McCarran Act in Document 5 as a threat to basic freedoms, his two positions show tension inside the government itself, with anti-communism expanding federal power even as a president warned that it was moving toward controlling thought."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the change by showing its limits, or weighing how far the change lasted.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why the change was uneven, or connecting the Red Scare to the limits placed on it by the courts and the Senate.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was real but uneven over time. In 1950 Congress could pass the McCarran Act over Truman's veto, as Document 5 shows, because fear still outweighed warnings about civil liberties. By 1954, however, Document 7 shows televised hearings letting the public watch McCarthy at work and applaud Welch's rebuke, so the same publicity that had spread accusation helped discredit it. The scare therefore grew strongest where suspicion stayed abstract and weakened when its methods were seen directly."
   }
  ],
- "modelOutline": "Thesis: The New Deal changed the relationship between the government and its citizens to a great extent: by 1939 Americans expected the federal government to protect them against hard times, a duty no president before 1933 had accepted.\nContext: The 1920s ran on limited government, with Coolidge cutting taxes and Hoover refusing direct federal relief, while earlier panics in 1893 and 1907 had already shown the economy could collapse.\nEvidence: Documents 1-3 show the new duty taking shape: Roosevelt called relief a social duty, the FDIC insured bank deposits, and the Social Security Act built pensions and unemployment insurance.\nEvidence: Documents 4-5 show the limits and the pushback: the Liberty League denounced the New Deal as bolshevism, and the Supreme Court struck down the NIRA and the AAA.\nEvidence: Documents 6-7 show pressure and results: critics on the left demanded more, while unemployment fell from 24.9 percent in 1933 to 17.2 percent in 1939 but never below 14 percent.\nBeyond the documents: the court-packing plan of 1937 showed Roosevelt fighting the Court, and the election of 1936, won 523 to 8, showed voters endorsing the new relationship.\nSourcing: the textbook accounts summarize events long after, while the table counts official figures, so each document's purpose shapes what it shows.\nComplexity: The change was real but uneven: farm and domestic workers were left out of Social Security at first, and the Depression itself did not end until wartime production, yet the expectation of a federal floor survived.",
+ "modelOutline": "Thesis: The fear of communism changed American life and government deeply between 1947 and 1957, building a loyalty apparatus that reached federal workers, Hollywood, and labor unions, though the change was checked by dissenters like Truman and by the courts.\nContext: The United States and the Soviet Union had been wartime allies, and the First Red Scare of 1919-1920 had already shown how fear of radicals could cost Americans their jobs and freedom.\nEvidence: Documents 1-4 show the change spreading, the loyalty program, the Hollywood hearings, the Hiss case, and McCarthy's list. Documents 5-7 show its reach and its limits, Truman's veto, the Rosenberg executions, and the televised hearings that broke McCarthy.\nBeyond the documents: The Smith Act prosecutions jailed Communist Party leaders, the Hollywood blacklist kept accused writers out of work until 1960, and the Yates decision of 1957 overturned Smith Act convictions.\nSourcing: Truman writes both as the author of the loyalty program and as the vetoer of the McCarran Act, so his two documents show the tension inside the government itself. McCarthy speaks as a junior senator seeking fame, so his list is a claim to weigh, not a fact to accept.\nComplexity: The change was real but uneven. The government grew powerful enough to investigate millions, yet it could not silence Truman's veto, Welch's rebuke, or the Supreme Court, so the scare ended where the Constitution pushed back.",
  "totalPoints": 7
 }

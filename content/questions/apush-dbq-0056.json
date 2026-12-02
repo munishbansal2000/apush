@@ -1,158 +1,170 @@
 {
-  "id": "apush-dbq-0056",
-  "type": "dbq",
-  "unit": 6,
-  "topics": [
-    "6.5"
+ "id": "apush-dbq-0056",
+ "lesson": "apush-u6-l4",
+ "type": "dbq",
+ "pool": "practice",
+ "unit": 6,
+ "topics": [
+  "6.10"
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "SOC",
+  "WXT"
+ ],
+ "reasoning": "continuity-change",
+ "difficulty": 4,
+ "source": "original; documents are public-domain primary sources or data from the United States Census Bureau (see each document's sourcing note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.10 Development of the Middle Class"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "Uneven Affluence"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
+   }
   ],
-  "lesson": "apush-u6-l2",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "WXT",
-    "SOC"
-  ],
-  "reasoning": "causation",
-  "stimulus_set": null,
-  "prompt": "Evaluate the extent to which technological innovation transformed the United States between 1865 and 1898.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "1876",
-      "title": "Bell's telephone patent",
-      "source": "U.S. Patent No. 174,465, granted to Alexander Graham Bell, March 7, 1876. Public domain.",
-      "sourcing": "The patent's claim language, written by Bell himself to define what he had invented; shows how the invention was legally described.",
-      "text": "\"The method of, and apparatus for, transmitting vocal or other sounds telegraphically, as herein described, by causing electrical undulations, similar in form to the vibrations of the air accompanying the said vocal or other sounds, substantially as set forth.\""
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "1889",
-      "title": "Carnegie on the duty of wealth",
-      "source": "Andrew Carnegie, \"Wealth,\" North American Review, June 1889. Public domain.",
-      "sourcing": "A steel magnate's own argument for what great fortunes were for; shows how the men who made the new wealth justified it.",
-      "text": "\"Individualism will continue, but the millionaire will be but a trustee for the poor; intrusted for a season with a great part of the increased wealth of the community, but administering it for the community far better than it could or would have done for itself.\""
-    },
-    {
-      "n": 3,
-      "kind": "image",
-      "date": "1870s",
-      "title": "A Bessemer converter at work",
-      "source": "Nineteenth-century engraving of a Bessemer converter in operation. Public domain.",
-      "sourcing": "A contemporary image of the new steelmaking process; shows the scale and heat of the work, and the workers beside the vessel.",
-      "figure": "u6/original-u6-tech-07.jpg"
-    },
-    {
-      "n": 4,
-      "kind": "table",
-      "date": "1865-1900",
-      "title": "Miles of railroad in operation",
-      "source": "Emory R. Johnson, American Railway Transportation (1908), using Interstate Commerce Commission figures. Public domain.",
-      "sourcing": "Official railroad figures across the period; shows the scale and the pace of the network's growth.",
-      "text": "| Year | Miles of railroad |\n| 1865 | 35,085 |\n| 1870 | 52,922 |\n| 1880 | 93,296 |\n| 1890 | 163,597 |\n| 1900 | 193,346 |"
-    },
-    {
-      "n": 5,
-      "kind": "table",
-      "date": "1870-1900",
-      "title": "United States steel production",
-      "source": "Encyclopaedia Britannica, 11th edition (1911), Table IX, Production of Steel. Public domain.",
-      "sourcing": "Production figures across the period; shows how fast steel output grew once the Bessemer process spread.",
-      "text": "| Year | Steel produced, thousands of long tons |\n| 1870 | 69 |\n| 1880 | 1,247 |\n| 1890 | 4,277 |\n| 1900 | 10,188 |"
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "1883",
-      "title": "The railroads adopt standard time",
-      "source": "Paraphrase of the General Time Convention's decision, October-November 1883, as reported by the Library of Congress. The facts are from the Library of Congress, \"Today in History — November 18.\"",
-      "sourcing": "A paraphrase of the railroads' own decision; shows a private industry setting a standard the whole nation then followed.",
-      "text": "On November 18, 1883, at noon, the railroads of the United States and Canada set their clocks to a new system of four standard time zones: Eastern, Central, Mountain, and Pacific. Before that day, railroads had run on more than fifty different local times, and no two towns agreed on the hour. Within days, American cities adopted the railroad zones as their own local time."
-    },
-    {
-      "n": 7,
-      "kind": "image",
-      "date": "1883",
-      "title": "Lashing the stays of the Brooklyn Bridge",
-      "source": "Frank Leslie's Illustrated Newspaper, April 28, 1883. Public domain.",
-      "sourcing": "A newspaper engraving of the bridge's construction; shows the dangerous work, high above the river, that steel made possible.",
-      "figure": "u6/original-u6-tech-09.jpg"
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which technological innovation transformed the United States between 1865 and 1898, with a line of reasoning.",
-      "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of corporations, or the settlement of the West.",
-      "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Earns the point for using the content of at least three documents to support the argument.",
-      "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
-      "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the transcontinental railroad, the telephone's spread, or farm mechanization, to support the argument.",
-      "notEarned": "Repeating document content without adding outside evidence does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Earns the point for explaining how at least one document's point of view, purpose, historical situation, or audience matters to the argument.",
-      "notEarned": "Identifying a document's author without explaining why that matters does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.D",
-      "criterion": "Earns the point for a complex argument, such as showing that transformation was uneven, that new technology helped some Americans and hurt others, or that change and continuity ran together.",
-      "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: Between 1865 and 1898 technological innovation transformed the United States profoundly but unevenly, knitting the continent together, remaking cities and work, and concentrating wealth, while leaving many farmers, workers, and Native peoples worse off.\nContext: The Civil War ended with a vast public domain, a railroad-building habit, and eastern industry hungry for grain, beef, and minerals.\nEvidence: Documents 1, 4, and 6 show connection: Bell's patent, the railroad network growing from 35,085 to 193,346 miles, and standard time adopted by the railroads in 1883. Documents 3 and 5 show production: the Bessemer converter and steel output rising from 69 thousand to over 10 million tons. Document 7 shows the human cost and the new skyline: men lashing the Brooklyn Bridge's steel stays high above the river.\nOutside evidence: the telephone reaching almost 50,000 users by 1880, the Pearl Street power station of 1882, farm machines doubling grain output while prices fell, and the transcontinental railroad completed in 1869.\nComplexity: the same innovations that lowered prices and shrank distance also concentrated power, as Carnegie's own defense of great wealth in Document 2 shows, and the transformation reached cities and factories far faster than farms and reservations.",
-  "totalPoints": 7,
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Steel and the Bessemer Process"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "The Second Industrial Revolution"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "The Age of Invention and Economic Growth"
-      }
-    ],
-    "primary_sources": [
-      "U.S. Patent No. 174,465 (Bell, 1876)",
-      "Andrew Carnegie, \"Wealth,\" North American Review, June 1889"
-    ]
+  "primary_sources": [
+   "Andrew Carnegie, “Wealth,” North American Review, June 1889",
+   "Jacob A. Riis, How the Other Half Lives (1890)",
+   "H. Leh and Company newspaper advertisement, Allentown, Pennsylvania, 1890",
+   "Remington Standard typewriter, 1890",
+   "United States Census Bureau, urban population figures, 1870-1890",
+   "Scene at Coney Island chromolithograph trade card, Lindner, Eddy and Clauss, ca. 1885-1896",
+   "Charlotte Perkins Gilman, Women and Economics (1898)"
+  ]
+ },
+ "status": "final",
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which the growth of the middle class changed American society in the period 1865–1898.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "1889",
+   "title": "Carnegie on the Administration of Wealth",
+   "source": "Andrew Carnegie, “Wealth,” North American Review, June 1889.",
+   "sourcing": "A steel maker writing for a magazine read by the educated middle class, arguing that the rich should give during their lives.",
+   "text": "“There are but three modes in which surplus wealth can be disposed of. It can be left to the families of the decedents; or it can be bequeathed for public purposes; or, finally, it can be administered during their lives by its possessors....\n\nThis policy would work powerfully to induce the rich man to attend to the administration of wealth during his life, which is the end that society should always have in view, as being that by far most fruitful for the people.”"
   },
-  "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document's sourcing note)"
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1890",
+   "title": "Riis on the Tenements",
+   "source": "Jacob A. Riis, How the Other Half Lives (Charles Scribner's Sons, 1890), Introduction.",
+   "sourcing": "A Danish immigrant and police reporter writing to show comfortable readers the slum conditions they ignored.",
+   "text": "“Of one thing New York made sure at that early stage of the inquiry: the boundary line of the Other Half lies through the tenements. ... To-day three-fourths of its people live in the tenements, and the nineteenth century drift of the population to the cities is sending ever-increasing multitudes to crowd them.”"
+  },
+  {
+   "n": 3,
+   "kind": "image",
+   "date": "1890",
+   "title": "Department-Store Advertisement",
+   "source": "Newspaper advertisement for H. Leh and Company, Allentown, Pennsylvania, 1890.",
+   "sourcing": "A store's own advertisement, made to bring shoppers in; it shows what the store wanted customers to see.",
+   "figure": "u6/original-u6-midclass-03.jpg"
+  },
+  {
+   "n": 4,
+   "kind": "image",
+   "date": "1890",
+   "title": "The Office Typewriter",
+   "source": "Remington Standard typewriter, 1890.",
+   "sourcing": "An engraving of the machine that created typing jobs; it shows the tool, not the worker who used it.",
+   "figure": "u6/original-u6-midclass-02.png"
+  },
+  {
+   "n": 5,
+   "kind": "table",
+   "date": "1870-1890",
+   "title": "The Urban Share of the Population Grows",
+   "source": "United States Census Bureau, urban population as a percentage of total population (places of 2,500 or more).",
+   "sourcing": "Census figures showing the cities growing faster than the country as a whole through the period.",
+   "text": "| Year | Share of Americans living in urban places |\n| 1870 | 25.7% |\n| 1880 | 28.2% |\n| 1890 | 35.1% |"
+  },
+  {
+   "n": 6,
+   "kind": "image",
+   "date": "1885-1896",
+   "title": "A Day at Coney Island",
+   "source": "Chromolithograph trade card, “Scene at Coney Island,” Lindner, Eddy and Clauss, New York, ca. 1885-1896.",
+   "sourcing": "A trade card made to sell children's clothing; its cheerful beach scene is the leisure the firm wanted buyers to picture.",
+   "figure": "u6/u6-coney-island-scene.jpg"
+  },
+  {
+   "n": 7,
+   "kind": "text",
+   "date": "1898",
+   "title": "Gilman on Women's Work",
+   "source": "Charlotte Perkins Gilman, Women and Economics (1898), Chapters 8 and 10.",
+   "sourcing": "A reform writer arguing that women's lives should reach beyond the home, at a time when women were entering offices and schools.",
+   "text": "“There is no female mind. The brain is not an organ of sex. As well speak of a female liver.”\n\n“Only as we live, think, feel, and work outside the home, do we become humanly developed, civilized, socialized.”"
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the growth of the middle class changed American society between 1865 and 1898, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1865 and 1898, the growth of the middle class changed American society a great deal, creating new salaried work, new habits of shopping and leisure, and new energy for reform, though the change reached the cities far more than the countryside and left the poor crowded in tenements the middle class first ignored and then tried to reform."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as industrialization creating corporations and cities, the growth of urban population, or the older middle class of the early nineteenth century.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Industrialization built giant corporations and crowded cities, and the urban share of the population rose from 25.7 percent in 1870 to 35.1 percent in 1890. The older middle class of small shopkeepers and independent farmers gave way to salaried clerks, managers, and professionals whose incomes depended on the new corporate economy."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the middle class and American society.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 4, the Remington typewriter, supports the claim that middle-class growth created new kinds of work, because the machine filled offices with clerical jobs that women increasingly held. Document 5 shows the setting for that change, with the urban share of Americans rising from 25.7 percent in 1870 to 35.1 percent in 1890. Document 7 shows the ideas that followed, as Charlotte Perkins Gilman argued in 1898 that women become 'humanly developed' only by working outside the home."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Work, consumption, and ideas changed together. Document 4's typewriter created office jobs, Document 3's department-store advertisement courted shoppers with advertised prices, and Document 6's Coney Island trade card pictured commercial leisure for families with money to spend. Document 1 shows Andrew Carnegie urging the rich to administer their wealth for the public during their lives, Document 7 shows Gilman demanding work outside the home for women, and Document 2 shows the other side: three-fourths of New Yorkers living in tenements."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as Hull House (1889), the expansion of public high schools from 100 in 1860 to about 6,000 by 1900, or electric streetcars and streetcar suburbs.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "Public high schools grew from about 100 in 1860 to roughly 6,000 by 1900, as middle-class families demanded education that would qualify their children for clerical and professional work. That expansion supports the argument that the new middle class reshaped American institutions, not just American shopping, by making schooling a normal stage of growing up."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Document 1 is Andrew Carnegie, a steel magnate, arguing in a middle-class magazine that the rich should administer their surplus wealth for society during their lives. Because Carnegie was defending his own class before comfortable readers, his essay proves wealth now had to be justified by public duty, not that the rich gave generously. Document 2 is Jacob Riis, a police reporter, telling those readers that three-fourths of New Yorkers lived in tenements. Because Riis wrote to accuse readers who 'did not care,' his book proves reformers had to shame the middle class into seeing poverty, supporting the claim that its growth produced both comfort and a reform conscience."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, showing that the middle class both benefited from industrialization and criticized its harms, or explaining why the same growth produced different results for men and women, or for the middle class and the poor.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was real but uneven, and it cut in two directions. The middle class took the new economy's salaries and bought its goods, yet its reformers attacked the tenements and child labor the same economy produced, so one class both carried industrialization forward and tried to fix its harms, while the poor who served it gained far less."
+  }
+ ],
+ "modelOutline": "Thesis: Between 1865 and 1898 the growth of the middle class changed American society a great deal, creating new work, new shopping, new suburbs, and new reform energy, though the change reached the cities far more than the countryside and left the poor behind.\nContext: Industrialization built giant corporations and crowded cities, while the urban share of the population rose from about a quarter in 1870 to over a third in 1890, and the old middle class of small shopkeepers and farmers gave way to salaried office workers.\nEvidence: Documents 1 and 7 show the ideas that came with the new class, Carnegie's duty of giving and Gilman's claim for women's work outside the home.\nEvidence continued: Documents 3 and 4 show its daily life, advertised prices and brand names in a department-store ad and the typewriter that filled offices with women typists. Document 5 measures the city growth behind it all, and Document 6 shows its leisure, a crowded commercial beach. Document 2 shows its other side, the tenements the middle class looked down on and then tried to reform.\nBeyond the documents: Hull House opened in Chicago in 1889, public high schools grew from 100 in 1860 to about 6,000 by 1900, and electric streetcars let families buy homes in early suburbs.\nSourcing: Document 1, Andrew Carnegie, a steel maker writing in 1889 for educated middle-class readers that surplus wealth be administered during possessors' lives, defends his class, proving wealth required justification by public duty, not rich generosity. Document 2, Jacob Riis, a Danish immigrant police reporter writing in 1890 to show comfortable readers tenements holding three-fourths of New Yorkers, proves the new class had to be made to see poverty its growth left behind. Together they show middle-class growth producing comfort and reform conscience, strongest in cities.\nComplexity: The change was real but uneven. The middle class bought the new economy's goods and took its salaries, yet its reformers attacked the slums and the abuses the same economy produced, so one class both carried industrialization forward and tried to fix it.",
+ "totalPoints": 7
 }

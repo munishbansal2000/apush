@@ -89,11 +89,11 @@ questions:
   - apush-mcq-1422
   - apush-mcq-1423
   - apush-mcq-1424
-  - apush-saq-0152
-  - apush-saq-0153
-  - apush-saq-0154
-  - apush-dbq-0044
-  - apush-leq-0050
+  - apush-saq-0137
+  - apush-saq-0138
+  - apush-saq-0139
+  - apush-dbq-0039
+  - apush-leq-0046
   - apush-mcq-1425
   - apush-mcq-1426
   - apush-mcq-1427
@@ -132,12 +132,12 @@ questions:
   - apush-mcq-1460
   - apush-mcq-1461
   - apush-mcq-1462
-  - apush-saq-0155
-  - apush-saq-0156
-  - apush-saq-0157
-  - apush-dbq-0045
-  - apush-dbq-0046
-  - apush-leq-0051
+  - apush-saq-0140
+  - apush-saq-0141
+  - apush-saq-0286
+  - apush-dbq-0040
+  - apush-dbq-0041
+  - apush-leq-0047
   - apush-mcq-1463
   - apush-mcq-1464
   - apush-mcq-1465
@@ -174,11 +174,11 @@ questions:
   - apush-mcq-1603
   - apush-mcq-1604
   - apush-mcq-1605
-  - apush-saq-0158
-  - apush-saq-0159
-  - apush-saq-0160
-  - apush-dbq-0047
-  - apush-leq-0052
+  - apush-saq-0142
+  - apush-saq-0143
+  - apush-saq-0144
+  - apush-dbq-0042
+  - apush-leq-0048
 status: final
 ---
 
@@ -195,7 +195,7 @@ Lincoln swept the Electoral College, carrying every Northern and Western state. 
 Look at the map. Lincoln's red covers the North. He won California and Oregon statewide, but at county level the Pacific coast is mixed, with green, blue, and orange counties. Purple marks fusion tickets, and gray marks counties with no vote. Breckinridge's green covers the Deep South. Douglas's blue and Bell's yellow split the border and the upper South. The map shows a nation voting in sections.
 
 ![United States presidential election results by county, 1860](u5/election-1860-county-map.gif)
-Figure 1: The 1860 election by county. Lincoln in red, Breckinridge in green, Douglas in blue, Bell in yellow. CC-BY, Tilden76.
+Figure 1: The 1860 election by county. Lincoln in red, Breckinridge in green, Douglas in blue, Bell in yellow. Map by Tilden76.
 
 ## Secession and Fort Sumter
 
@@ -226,7 +226,7 @@ In 1863 Congress passed a draft law, **conscription**. The $300 fee to buy out o
 General Winfield Scott, the Union army’s elderly commander, alone predicted a long war. His **Anaconda Plan** — mocked by newspapers — was to blockade the Southern coast and seize the Mississippi, strangling the Confederacy. Look at the cartoon. J. B. Elliott’s "Scott’s Great Snake" of 1861 draws the blockade as a giant snake coiling around the South, its head at the Mississippi.
 
 ![Scott's Great Snake, J. B. Elliott, 1861](u5/5s24-ch15-mcq-06.jpg)
-Figure 2: "Scott's Great Snake," 1861. The blockade coils around the South. Public domain.
+Figure 2: J. B. Elliott, "Scott's Great Snake," 1861. The blockade coils around the South.
 
 The blockade took time, but it worked: the navy closed Southern ports, captured New Orleans in April 1862, and cut off cotton exports and manufactured imports. Britain and France never intervened for cotton; Europe found other supplies, and neither power would defend slavery.
 
@@ -235,7 +235,7 @@ In the East, Lee won at Second Bull Run, Fredericksburg, and Chancellorsville. I
 Alexander Gardner photographed dead Confederate soldiers by a fence at Antietam, Maryland, in September 1862. Antietam was the bloodiest single day of the war, and the Union’s narrow victory there gave Lincoln the moment he needed to issue the Emancipation Proclamation. About 360,000 Union soldiers and 258,000 Confederates died in the war, more than 500,000 in all. Disease killed far more than battle: about 250,000 Union soldiers died of disease against about 110,000 in battle, and the same pattern held for the Confederacy.
 
 ![Dead Confederate soldiers at Antietam, Maryland, September 1862](u5/pr25e-ch09-q11.jpg)
-Figure 3: Gardner's Antietam photograph, September 1862. Dead soldiers lie by a fence. Public domain.
+Figure 3: Gardner's Antietam photograph, September 1862. Dead soldiers lie by a fence.
 
 ## Total war and victory
 
@@ -260,7 +260,7 @@ At the start Lincoln’s only goal was to restore the Union, and he resisted abo
 On September 22, 1862, he issued the preliminary **Emancipation Proclamation**, effective January 1, 1863. The printed proclamation, signed by Lincoln and Secretary of State Seward, declares that all persons held as slaves in the states in rebellion "are, and henceforward shall be free."
 
 ![Emancipation Proclamation broadside, January 1, 1863](u5/original-ctx-u5-06.jpg)
-Figure 4: The Emancipation Proclamation broadside, January 1, 1863, signed by Lincoln and Seward. Public domain.
+Figure 4: The Emancipation Proclamation broadside, January 1, 1863, signed by Lincoln and Seward.
 
 The proclamation freed no one where the Union could enforce it: not the border states, not the Union-held parts of the South. But it changed the war’s purpose: the Union now fought for freedom as well as reunion, and it opened the army to Black soldiers. It also ended any chance of European aid. He feared white Northerners and border-state Unionists would read emancipation as an invitation to slave rebellion, so he presented it as orderly and safe.
 
@@ -270,7 +270,7 @@ In March 1865, Lincoln’s Second Inaugural looked past victory: "with malice to
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0152 (Topic 5.7)
+### Worked item 1 — apush-saq-0137 (Topic 5.7)
 
 The stimulus is James Ford Rhodes’s account of the two sides at the start of the war, from his History of the Civil War (1917):
 
@@ -294,7 +294,7 @@ Model answer: The failure of the Crittenden Compromise shows unwillingness to co
 
 How to think about it: part a asks for Rhodes’s claim, so restate what each side misunderstood. Part b asks for an event from 1860 or 1861 that supports the claim, so name the Northern response to Fort Sumter. Part c asks for an unwillingness to compromise, so name the compromise that failed and who refused it.
 
-### Worked item 2 — apush-saq-0155 (Topic 5.8)
+### Worked item 2 — apush-saq-0140 (Topic 5.8)
 
 The stimulus is a paraphrase of historian James McPherson’s argument that Americans on both sides expected a short, glorious war in 1861, yet the conflict dragged on for four years. He writes that the South’s will to resist and the North’s need to conquer an entire society made anything swift impossible.
 
@@ -312,7 +312,7 @@ Model answer: One turning point came in July 1863, when the Union won at Gettysb
 
 How to think about it: parts a and b ask for two different reasons the war lasted, so name the size of the task first and the weapons second. Part c asks for one turning point, so name July 1863 and say what changed on both fronts.
 
-### Worked item 3 — apush-saq-0159 (Topic 5.9)
+### Worked item 3 — apush-saq-0143 (Topic 5.9)
 
 The stimulus is Abraham Lincoln’s Emancipation Proclamation of January 1, 1863:
 

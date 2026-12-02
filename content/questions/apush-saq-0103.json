@@ -3,86 +3,89 @@
  "type": "saq",
  "unit": 4,
  "topics": [
-  "4.2"
+  "4.6"
  ],
- "lesson": "apush-u4-l1",
+ "lesson": "apush-u4-l3",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 1,
+ "saq_slot": 2,
  "totalPoints": 3,
  "skills": [
-  "1.B",
-  "5.A"
+  "2.A",
+  "3.A"
  ],
  "themes": [
-  "PCE"
+  "SOC",
+  "WXT"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.2 The Rise of Political Parties and the Era of Jefferson, A. Political Parties and the Rise of the First Two-Party System"
+    "section": "Topic 4.6 Market Revolution: Society and Culture, C. Workers and New Methods of Production"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 12",
-    "section": "Election of 1800"
+    "chapter": "Chapter 13",
+    "section": "The Rise of Manufacturing"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 8",
-    "section": "The “Revolution of 1800”"
+    "section": "The North and the Textile Industry"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Charles Dickens, American Notes (1842)"
+  ]
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
-  "text": "By 1800 two parties had formed in the United States, though the founders had never planned for them. The Federalists, following Alexander Hamilton, wanted a strong national government that would promote commerce and manufacturing through a national bank and tariffs. The Democratic-Republicans, following Thomas Jefferson, wanted a limited national government, with most power kept in the states, and a republic of independent farmers.\n\nThe election of 1800 passed the presidency from the Federalists to the Democratic-Republicans, and the transfer happened peacefully, without violence. Yet the old arguments did not vanish: the Federalist program lived on in the Supreme Court under Chief Justice John Marshall, and in Henry Clay's American System after the War of 1812."
+  "text": "Charles Dickens visited Lowell, Massachusetts, in 1842 and wrote about the mills in American Notes: “These girls, as I have said, were all well dressed: and that phrase necessarily includes extreme cleanliness. They had serviceable bonnets, good warm cloaks, and shawls. . . . They were healthy in appearance, many of them remarkably so, and had the manners and deportment of young women: not of degraded brutes of burden.” Dickens also wrote that “in July, 1841, no fewer than nine hundred and seventy-eight of these girls were depositors in the Lowell Savings Bank.”",
+  "source_note": "Charles Dickens, American Notes (1842), Chapter 4."
  },
  "stimulus_set": null,
- "source": "original; stimulus is an original secondary passage written for this question",
+ "source": "original; stimulus as described in the stimulus source note",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one difference between the Federalist and Democratic-Republican visions of government.",
-   "modelAnswer": "Federalists wanted a strong national government that would promote commerce and manufacturing. Democratic-Republicans wanted a limited national government with most power kept in the states.",
+   "prompt": "Briefly identify the group of workers Dickens describes.",
+   "modelAnswer": "Dickens describes the young women working in the textile mills of Lowell, Massachusetts. They were mostly farm daughters from New England who came to the mills for a few years to earn cash wages before returning home.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one difference from the passage, such as a strong national government versus a limited one, or commerce and manufacturing versus farming.",
-     "notEarned": "Naming a party with no difference identified does not earn the point."
+     "criterion": "Earns the point for identifying the group as the young women, or mill girls, working in the Lowell textile mills.",
+     "notEarned": "Naming factory workers generally, with no link to Lowell or to young women, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason the election of 1800 is sometimes called the “Revolution of 1800.”",
-   "modelAnswer": "The election passed power peacefully from one party to another, the first such transfer in American history. Jefferson claimed it returned the nation to its founding principles after Federalist rule. No violence accompanied the change, which was rare for a change of government at the time.",
+   "prompt": "Briefly explain ONE thing Dickens's account shows about mill work in Lowell.",
+   "modelAnswer": "Dickens shows that Lowell mill work paid cash wages the girls could save, since 978 of them held deposits in the Lowell Savings Bank by July 1841. His account presents mill work as respectable wage labor for farm daughters, not as degrading toil.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason, such as the first peaceful transfer of power between parties, or Jefferson's claim that it restored founding principles.",
-     "notEarned": "Stating only that Jefferson won the election, with no reason given, does not earn the point."
+     "criterion": "Earns the point for explaining one thing the account shows about mill work, such as cash wages, savings, respectable conditions, or the temporary nature of the work.",
+     "notEarned": "Restating a quotation with no explanation of what it shows does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one continuity in American politics after 1800.",
-   "modelAnswer": "Political parties stayed at the center of American politics after 1800, organizing debate around national issues. The Federalist program also survived its party, living on in Marshall's Court and in Clay's American System.",
+   "prompt": "Briefly explain ONE limitation of Dickens's account as evidence about the lives of all mill workers.",
+   "modelAnswer": "Dickens visited Lowell briefly and saw the mills as the owners showed them, so his account captures a favorable first impression rather than daily life over time. It also says nothing about the immigrant workers who replaced the farm daughters in the 1840s, or about the strikes over wages and rents.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one continuity, such as parties remaining central to politics, or the Federalist program surviving in the courts or in the American System.",
-     "notEarned": "Naming a change instead of a continuity, or giving a continuity with no explanation, does not earn the point."
+     "criterion": "Earns the point for explaining one limitation, such as a short visit, an owner's-eye view, the absence of immigrant workers, or silence about strikes and wages.",
+     "notEarned": "Saying the account is limited without naming what it leaves out does not earn the point."
     }
    ]
   }

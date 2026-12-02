@@ -66,10 +66,10 @@ questions:
   - apush-mcq-2862
   - apush-mcq-2863
   - apush-mcq-2864
-  - apush-saq-0268
-  - apush-saq-0269
-  - apush-saq-0270
-  - apush-leq-0089
+  - apush-saq-0241
+  - apush-saq-0242
+  - apush-saq-0243
+  - apush-leq-0081
   - apush-mcq-2865
   - apush-mcq-2866
   - apush-mcq-2867
@@ -96,14 +96,14 @@ questions:
   - apush-mcq-2888
   - apush-mcq-2889
   - apush-mcq-2890
-  - apush-saq-0271
-  - apush-saq-0272
-  - apush-saq-0273
-  - apush-saq-0274
-  - apush-saq-0275
-  - apush-saq-0276
-  - apush-leq-0090
-  - apush-leq-0091
+  - apush-saq-0298
+  - apush-saq-0244
+  - apush-saq-0245
+  - apush-saq-0246
+  - apush-saq-0247
+  - apush-saq-0248
+  - apush-leq-0099
+  - apush-leq-0082
 status: final
 ---
 
@@ -138,7 +138,7 @@ The results were mixed. Growth returned and inflation fell, but the tax cuts plu
 Reagan's hardest line came against organized labor. In August 1981 the air-traffic controllers' union, **PATCO**, went on strike — the **PATCO strike**. Reagan gave the strikers 48 hours to return, then fired more than 11,000 who stayed out. Look at the photograph: Reagan is speaking in the Rose Garden days after the strike began, setting his terms in public.
 
 ![President Reagan in the Rose Garden, August 1981](u9/original-ctx-u9-01.jpg)
-Figure 1: President Reagan speaks in the Rose Garden in August 1981, days after the air-traffic controllers' strike began. Public domain (U.S. federal government work).
+Figure 1: President Reagan speaks in the Rose Garden in August 1981, days after the air-traffic controllers' strike began.
 
 The firing broke the strike and the union, and it signaled a sharp break from the New Deal era, when the federal government had backed organized labor. Employers took the message, and union membership kept falling for decades. Yet Reagan could not shrink the government as a whole: Social Security and Medicare were too popular to cut, and voters would not give them up.
 
@@ -151,7 +151,7 @@ The hard line had costs. In Nicaragua, Reagan backed the Contras against the lef
 But Reagan also knew when to talk. In June 1987 he stood at the Brandenburg Gate in Berlin, with the Wall behind him, and challenged the Soviet leader Mikhail Gorbachev to prove his reforms were real by removing it. Look at the photograph: the Wall, covered in graffiti, rises behind the platform, with a sign warning that you are leaving West Berlin.
 
 ![President Reagan at the Brandenburg Gate, June 1987](u9/pr25e-ch13-q06.jpg)
-Figure 2: President Reagan speaks at the Brandenburg Gate in West Berlin in June 1987, with the Berlin Wall behind him. Public domain (U.S. federal government work).
+Figure 2: President Reagan speaks at the Brandenburg Gate in West Berlin in June 1987, with the Berlin Wall behind him.
 
 The speech paired pressure with an open door: Reagan pressed Gorbachev in public while keeping the way open to negotiate. Just over two years later the Wall fell, and about four and a half years later the Soviet Union was gone. The lesson covers that ending in full in the next lesson.
 
@@ -164,7 +164,7 @@ The 1992 election showed how divided the country had become. Bill Clinton won, b
 Clinton governed as a centrist. He embraced the North American Free Trade Agreement, which removed trade barriers among the United States, Canada, and Mexico, breaking with organized labor. Look at the photograph: Clinton signs the agreement in December 1993, with former presidents Ford, Carter, and Bush standing behind him. Free trade, the photograph shows, had support across party lines.
 
 ![President Clinton signs NAFTA, December 8, 1993](u9/original-ctx-u9-04.jpg)
-Figure 3: President Clinton signs the North American Free Trade Agreement on December 8, 1993, with three former presidents behind him. Public domain (U.S. federal government work).
+Figure 3: President Clinton signs the North American Free Trade Agreement on December 8, 1993, with three former presidents behind him.
 
 In 1994 Republicans won control of both houses of Congress behind the **Contract with America**, a platform promising smaller government and **welfare reform**. Clinton answered by moving further to the center. In 1996 he signed the welfare reform law, ending the federal guarantee of welfare aid and adding work requirements, and he declared that the era of big government was over.
 
@@ -177,15 +177,15 @@ The impeachment of President Clinton in 1998 deepened the divide between the par
 The election of 2000 showed the same split. Neither Al Gore nor George W. Bush had 270 electoral votes without Florida, and the Supreme Court's decision in Bush v. Gore settled the recount in Bush's favor. Eight years later, Barack Obama's election brought a Democratic president who expanded government's role in health care despite conservative opposition. Look at the photograph: Obama signs the Affordable Care Act in March 2010.
 
 ![President Obama signs the Affordable Care Act, March 23, 2010](u9/5s24-ch30-mcq-03.jpg)
-Figure 4: President Obama signs the Affordable Care Act on March 23, 2010, with Vice President Biden and Speaker Pelosi behind him. Public domain (U.S. federal government work).
+Figure 4: President Obama signs the Affordable Care Act on March 23, 2010, with Vice President Biden and Speaker Pelosi behind him.
 
 Opposition to the health-care law helped fuel the Tea Party, a movement that rose sharply after 2009 among voters who saw government as too big. And in 2016, Donald Trump's campaign, built on immigration, border security, and trade deals, split the conservative movement itself: mainstream Republicans grew uneasy with its populist wing. The turn had remade politics, but it had not settled it.
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0268 (Topic 9.1)
+### Worked item 1 — apush-saq-0241 (Topic 9.1)
 
-The stimulus is a short secondary passage: between 1980 and the present, the United States passed through three great changes — a conservative turn after 1980, the end of the Cold War, and globalization, with new technology and the attacks of September 11 remaking American life.
+Read this passage: Between 1980 and the present, the United States passed through three great changes — a conservative turn after 1980, the end of the Cold War, and globalization, with new technology and the attacks of September 11 remaking American life.
 
 a. Identify one change described in the passage that reshaped American politics after 1980.
 
@@ -201,7 +201,7 @@ Model answer: The United States stayed deeply engaged in the world throughout th
 
 How to think about it: part a asks for one change from the passage, so take it straight from the text — the conservative turn. Part b asks for a change in America's role, so name what the Cold War's end made possible: sole-superpower leadership. Part c asks for a continuity, so name something that ran through the whole period, such as engagement abroad or the argument over government's size.
 
-### Worked item 2 — apush-saq-0271 (Topic 9.2)
+### Worked item 2 — apush-saq-0298 (Topic 9.2)
 
 The stimulus is historian Lisa McGirr's argument, paraphrased: the late twentieth century saw a new conservatism triumph, as suburban activists, evangelical Christians, and free-market economists reshaped American politics from the grassroots up.
 
@@ -219,7 +219,7 @@ Model answer: President Nixon pursued detente with the Soviet Union, easing tens
 
 How to think about it: parts a and b ask for two different examples of the same direction, so pick one from government policy and one from grassroots politics. Part c asks for a Cold War approach, so name a president and what he did — Nixon's detente or Reagan's buildup both work.
 
-### Worked item 3 — apush-saq-0272 (Topic 9.2)
+### Worked item 3 — apush-saq-0244 (Topic 9.2)
 
 The stimulus is a paraphrase of President Bill Clinton's State of the Union address, January 1996: Clinton declared that the era of big government was over. He said the federal government should be smaller and smarter, working with states and citizens rather than directing their lives, and he called on Congress to finish the work of reforming welfare.
 

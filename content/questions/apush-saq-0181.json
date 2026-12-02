@@ -1,89 +1,96 @@
 {
-  "difficulty": 3,
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Corporations Look Abroad"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "Big Business"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
-      }
-    ]
-  },
-  "id": "apush-saq-0181",
-  "lesson": "apush-u6-l3",
-  "parts": [
+ "id": "apush-saq-0181",
+ "type": "saq",
+ "unit": 7,
+ "topics": [
+  "7.1"
+ ],
+ "lesson": "apush-u7-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "3.A",
+  "4.A"
+ ],
+ "themes": [
+  "PCE",
+  "WOR"
+ ],
+ "reasoning": "continuity-change",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "Topic 7.1 Contextualizing Period 7"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "Topic 7.10 The New Deal"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 24",
+    "section": "World War II (1933–1945)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 11",
+    "section": "The New Deal and World War II (1934–1945)"
+   }
+  ],
+  "primary_sources": []
+ },
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Two questions for 1890–1945: government's role and America's role",
+  "text": "Between 1890 and 1945, Americans debated two questions above all: what role the government should play in the country’s economic and social life, and what role the United States should play in the world. The period opened with overseas expansion and closed with the United States as the world’s richest and most powerful nation. After World War II, unlike after World War I, the United States did not retreat into isolation."
+ },
+ "stimulus_set": null,
+ "source": "original; stimulus paraphrased from Barron’s Premium 2027, Chapter 9, Topic 7.1",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one way the federal government’s role in the economic life of the country changed between 1890 and 1945.",
+   "modelAnswer": "In 1890 the federal government played a small role in the economy, mainly collecting tariffs and regulating railroads in limited ways. By 1945 it managed the economy directly: the New Deal had created Social Security, regulated banking, and set labor standards, and wartime mobilization had put Washington in charge of production. The change was from a government that mostly watched the economy to one that managed it.",
+   "scoring": [
     {
-      "modelAnswer": "American exports grew sharply between 1870 and 1900, rising from about $400 million to about $1,400 million. Exports more than tripled across the thirty years shown.",
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify the trend shown in the table.",
-      "scoring": [
-        {
-          "criterion": "Earns the point for identifying the trend, such as exports more than tripling from 1870 to 1900.",
-          "notEarned": "Naming one year’s figure without stating the trend does not earn the point.",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "modelAnswer": "Mass production in factories and on farms created more goods than Americans at home could buy, leaving a surplus to sell abroad. Businessmen therefore sought foreign buyers for goods their home market could not absorb.",
-      "part": "b",
-      "points": 1,
-      "prompt": "Briefly explain one reason American exports grew in this period.",
-      "scoring": [
-        {
-          "criterion": "Earns the point for explaining one reason for export growth, such as surplus production or the search for foreign markets.",
-          "notEarned": "Restating the trend without explaining why exports grew does not earn the point.",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "modelAnswer": "Selling abroad let firms keep their factories running when home demand fell, as after the Panic of 1893, when businessmen looked harder for foreign markets. It also pushed firms like Standard Oil to open branches in other countries, making American business international.",
-      "part": "c",
-      "points": 1,
-      "prompt": "Briefly explain one way the growth of foreign trade affected American businesses.",
-      "scoring": [
-        {
-          "criterion": "Earns the point for explaining one effect on American businesses, such as keeping factories running in hard times or opening foreign branches.",
-          "notEarned": "Naming foreign trade without explaining its effect on businesses does not earn the point.",
-          "points": 1
-        }
-      ]
+     "points": 1,
+     "criterion": "Names a specific change in the federal government’s economic role, such as New Deal programs, banking regulation, or wartime economic controls.",
+     "notEarned": "A vague statement that the government “got bigger” without a specific program or power."
     }
-  ],
-  "pool": "practice",
-  "reasoning": "causation",
-  "saq_slot": 3,
-  "skills": [
-    "2.A",
-    "5.A"
-  ],
-  "source": "original; stimulus written for this question from the grounding books",
-  "status": "final",
-  "stimulus": {
-    "kind": "table",
-    "source_note": "Figures from Barron’s Premium 2027, Chapter 8 (Topic 6.6, Corporations Look Abroad).",
-    "text": "| Year | Value of American exports |\n| 1870 | About $400 million |\n| 1880 | About $850 million |\n| 1900 | About $1,400 million |"
+   ]
   },
-  "stimulus_set": null,
-  "themes": [
-    "WXT"
-  ],
-  "topics": [
-    "6.6"
-  ],
-  "totalPoints": 3,
-  "type": "saq",
-  "unit": 6
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain how one development between 1890 and 1945 shows a change in the United States’ role in the world.",
+   "modelAnswer": "The Spanish-American War of 1898 changed America’s world role by making it an overseas empire holding the Philippines, Guam, and Puerto Rico. Before 1898 the United States had expanded mainly across its own continent, but after the war it ruled peoples overseas and built the Panama Canal to project naval power. The country had become a global power rather than a continental one.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific development and how it changed the United States’ role in the world.",
+     "notEarned": "Names a development without explaining how it changed the American role abroad."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain how one development between 1890 and 1945 shows a continuity in the United States’ role in the world.",
+   "modelAnswer": "Reluctance to join binding international commitments continued across the period. The Senate rejected the League of Nations in 1919, and through the 1930s the Neutrality Acts kept the United States out of foreign wars. Even as American power grew, the wish to avoid entangling alliances persisted until World War II.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific development and how it shows continuity in the United States’ role in the world.",
+     "notEarned": "Names a development that shows change rather than continuity."
+    }
+   ]
+  }
+ ]
 }

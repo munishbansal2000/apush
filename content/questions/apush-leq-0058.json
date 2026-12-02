@@ -1,88 +1,84 @@
 {
  "id": "apush-leq-0058",
+ "lesson": "apush-u6-l5",
  "type": "leq",
  "pool": "practice",
  "unit": 6,
  "topics": [
-  "6.4"
+  "6.11"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "WXT",
   "PCE",
   "SOC"
  ],
  "reasoning": "continuity-change",
- "difficulty": 3,
- "status": "final",
- "lesson": "apush-u6-l2",
- "totalPoints": 6,
- "stimulus_set": null,
- "stimulus": {
-  "kind": "none",
-  "source_note": "No stimulus; LEQ prompt only."
- },
- "source": "original; prompt written for this question",
+ "difficulty": 4,
+ "source": "original",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 8",
-    "section": "Topic 6.4 The “New South”"
+    "section": "Topic 6.11 Reform in the Gilded Age"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 18",
-    "section": "America Transformed into the Industrial Giant"
+    "section": "Social Criticism in the Gilded Age"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10"
+    "chapter": "Chapter 10",
+    "section": "The Silver Issue and the Populist Movement"
    }
-  ],
-  "primary_sources": []
+  ]
  },
- "prompt": "The end of the Civil War remade the South’s economy and society, yet much of the old order survived into the twentieth century.\n\nEvaluate the extent to which the South changed economically and socially in the period 1865–1898.\n\nYour argument must address both change and continuity, and must be supported by specific evidence from the period 1865–1898.",
- "modelOutline": "Thesis: The South changed economically and socially between 1865 and 1898, but the change was partial: new industries, cities, and a free-labor system replaced slavery, while sharecropping, segregation, and disenfranchisement rebuilt white supremacy in new forms.\n\nEconomic change: textile mills multiplied across the Piedmont, Birmingham built an iron and steel industry, and tobacco factories grew in North Carolina, all drawing on cheap labor and Northern capital.\n\nEconomic continuity: most Southerners still farmed, and sharecropping and the crop-lien system kept Black and poor white farmers landless and in debt, so the plantation’s dependence survived emancipation.\n\nSocial and political change: emancipation made Black Southerners citizens, and Reconstruction briefly gave them the vote, schools, and office.\n\nSocial and political continuity: after 1877, Southern states rewrote constitutions with poll taxes, literacy tests, and grandfather clauses, the Supreme Court blessed segregation in Plessy, and lynching enforced the new order, so Black citizenship was hollowed out.\n\nComplexity: the New South was genuinely new in its industry and its cities, and genuinely old in its racial order, so the extent of change depends on whether one measures the economy or the distribution of power.",
+ "status": "final",
+ "stimulus_set": null,
+ "stimulus": null,
+ "prompt": "Evaluate the extent to which reform movements changed the relationship between Americans and their government in the period 1865–1898.",
  "rubric": [
   {
    "points": 1,
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the South changed economically and socially, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
-   "skill": "6.A"
+   "skill": "6.A",
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which reform movements changed the relationship between Americans and their government between 1865 and 1898.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Civil War and emancipation, Reconstruction, or the industrialization of the United States.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
-   "skill": "4.B"
+   "skill": "4.B",
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as industrialization building corporations and cities, the growth of the federal government after the Civil War, or the older American suspicion of government power.",
+   "notEarned": "A context that is only background on one example, or one set outside the period, does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Evidence (first point): earns the point for describing at least two specific and relevant pieces of evidence, such as sharecropping and the crop-lien system, Southern textile mills, Birmingham steel, Jim Crow laws, or the disenfranchising constitutions.",
-   "notEarned": "General statements about the South with no specific example do not earn the point.",
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Earns the point for supporting the argument with specific evidence about at least one reform effort, such as the Pendleton Act, the Grange and the Populists, or the settlement houses.",
+   "notEarned": "General claims about reform without specific examples do not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Evidence (second point): earns the point for using evidence to support the argument throughout, not as a list, such as showing how industrial growth and racial retrenchment advanced together.",
-   "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point.",
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Earns the point for supporting the argument with specific evidence about a second part of the story, such as temperance and women’s suffrage, the Social Gospel, or the limits set by the courts and the spoils system.",
+   "notEarned": "Repeating the same example, or adding examples without connecting them to the argument, does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how the evidence shows the South changing and staying the same, linking examples to the thesis rather than listing them.",
-   "notEarned": "Listing examples with no explanation of how they show change or continuity does not earn the point.",
-   "skill": "6.C"
+   "skill": "6.C",
+   "criterion": "Earns the point for using historical reasoning to explain how the evidence connects, such as showing a chain from an abuse to a reform demand to a law or a new institution.",
+   "notEarned": "Listing evidence without explaining the links between the pieces does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by region or by group, showing that industrial change benefited some Southerners while racial retrenchment harmed others, or weighing economic change against political continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point.",
-   "skill": "6.D"
+   "skill": "6.D",
+   "criterion": "Earns the point for a complex argument, such as showing that reformers asked government to do more while government still protected property and business, or that the same reforms expanded democracy for some Americans and left others out.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point."
   }
- ]
+ ],
+ "modelOutline": "Thesis: Between 1865 and 1898 reform movements changed the relationship between Americans and their government a great deal in what people asked government to do, moving from a hands-off state toward one expected to hire by merit, regulate railroads and trusts, and aid the poor, though the change stayed partial because courts, parties, and the spoils system blocked much of it.\nContext: The Civil War left a larger federal government, and industrialization then built corporations, crowded cities, and new poverty, while the old parties offered farmers and workers little help and corruption spread from city machines to Washington.\nEvidence: Civil-service reform answered the spoils system after Garfield’s assassination, as the Pendleton Act of 1883 set examinations for classified jobs and coverage rose from about 10 percent to about 40 percent by 1897.\nEvidence continued: Farmers answered corporate power through the Grange, the Alliances, and the Populist Party, whose Omaha Platform of 1892 demanded railroad regulation, a graduated income tax, and free silver, while temperance women and settlement workers asked government to protect homes and neighborhoods.\nEvidence continued: The Social Gospel carried Christian duty into factories and cities, Henry George’s single tax and Bellamy’s nationalized economy offered deeper answers, and the Interstate Commerce Act of 1887 and the Sherman Antitrust Act of 1890 put regulation into law.\nComplexity: Reformers won new laws and institutions, yet the same government still guarded property, the courts narrowed the Sherman Act in United States v. E.C. Knight in 1895, and Black Southerners and many immigrants gained little from reforms aimed at others.",
+ "totalPoints": 6
 }

@@ -1,1 +1,79 @@
-{"difficulty":3,"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 3","section":"Topic 1.4 Columbian Exchange, Spanish Exploration, and Conquest"},{"book":"5steps-2024","chapter":"Chapter 6","section":"The Europeans Arrive"},{"book":"princeton-25e","chapter":"Chapter 6","section":"The Early Colonial Era: Spain Colonizes the New World"}],"primary_sources":[]},"id":"apush-leq-0005","lesson":"apush-u1-l3","modelOutline":"Thesis: the Columbian Exchange transformed both the Americas and Europe deeply, but unevenly: Europe gained foods that fed population growth, while the Americas lost people to disease and gained new animals and crops at the cost of conquest.\nContext: European demand for Asian trade, the costly overland routes, and Portugal's voyages down the African coast; Native societies ranging from empires to farming towns before contact.\nEvidence of change in Europe: maize and potatoes feeding population growth; tobacco and sugar changing diets and trade.\nEvidence of change in the Americas: smallpox and measles killing between 50 and 90 percent of Native peoples; horses transforming Plains cultures; wheat and sugar reshaping farming.\nEvidence of connection: silver from Potosi flowing into world trade; the labor crisis leading to enslaved African labor.\nComplexity: the Exchange was not a fair trade; its gains and losses fell on different sides, so the extent of transformation was great but its direction was uneven.","pool":"test","prompt":"Evaluate the extent to which the Columbian Exchange transformed life in the Americas and Europe from 1492 to 1607.","reasoning":"continuity-change","rubric":[{"criterion":"The thesis takes a clear, defensible position that answers the prompt, naming the extent of the change or cause, and sets up the argument that follows.","points":1,"skill":"6.A"},{"criterion":"The response describes a broader historical context relevant to the prompt, such as European demand for Asian trade, the Reconquista, or the diversity of Native societies before contact.","points":1,"skill":"4.B"},{"criterion":"The response supports its argument with at least two specific, accurate pieces of evidence about the Exchange, such as the movement of maize and potatoes, the spread of smallpox, the introduction of horses, or the growth of the silver economy.","points":2,"skill":"6.B"},{"criterion":"The response explains how the evidence supports the argument and shows awareness that the Exchange changed both sides unevenly, such as Europe gaining food while the Americas lost people to disease and forced labor.","points":2,"skill":"6.B"}],"skills":["6.A","6.B"],"source":"original","status":"final","stimulus":{"kind":"none"},"themes":["WXT","GEO"],"topics":["1.4"],"totalPoints":6,"type":"leq","unit":1}
+{
+ "difficulty": 4,
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "Topic 1.4 Columbian Exchange, Spanish Exploration, and Conquest"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "The Conquistadores and the Defeat of Native Peoples"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 6",
+    "section": "Cortes in Mexico"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "The Early Colonial Era: Spain Colonizes the New World"
+   }
+  ],
+  "primary_sources": []
+ },
+ "id": "apush-leq-0005",
+ "lesson": "apush-u1-l3",
+ "modelOutline": "Thesis: Spanish conquest changed Native American societies profoundly, but the change was uneven: disease and conquest destroyed empires and emptied towns, while Native peoples adapted, resisted, and kept parts of their cultures.\nContext: diverse Native societies before contact, from the Mexica and Inca empires to farming towns; Spanish motives of gold, God, and glory; the Treaty of Tordesillas dividing the new lands.\nEvidence of destruction: smallpox killing between 50 and 90 percent of Native peoples; the fall of Tenochtitlan in 1521 and the seizure of Atahualpa in 1532.\nEvidence of forced change: the encomienda system and the mit'a draft putting Native labor to work in mines and fields; Christianity imposed through missions.\nEvidence of continuity and resistance: Native allies shaping the conquests; peoples keeping languages, farming, and beliefs; revolts and flight from Spanish rule.\nComplexity: conquest was not a single event but a long process, so the extent of change differed by place and by people.",
+ "pool": "practice",
+ "prompt": "Evaluate the extent to which Spanish conquest changed Native American societies in the Americas from 1492 to 1607.",
+ "reasoning": "causation",
+ "rubric": [
+  {
+   "points": 1,
+   "criterion": "The thesis takes a clear, defensible position that answers the prompt, naming the extent of the change or cause, and sets up the argument that follows.",
+   "notEarned": "Restating that the Spanish conquered Native peoples, with no claim about how completely their societies changed, does not earn the point.",
+   "skill": "6.A"
+  },
+  {
+   "points": 1,
+   "criterion": "The response describes a broader historical context relevant to the prompt, such as European demand for Asian trade, the Reconquista, or the diversity of Native societies before contact.",
+   "notEarned": "Background about Spain's rise with no link to the Native societies conquest struck, or background from the later colonial period, does not earn the point.",
+   "skill": "4.B"
+  },
+  {
+   "points": 2,
+   "criterion": "The response supports its argument with at least two specific, accurate pieces of evidence about the conquest and its effects, such as the fall of Tenochtitlan, the seizure of Atahualpa, the smallpox epidemics, or the encomienda system.",
+   "notEarned": "Naming only the fall of Tenochtitlan, with no second specific example such as the encomienda or smallpox epidemics, does not earn the point.",
+   "skill": "6.B"
+  },
+  {
+   "points": 2,
+   "criterion": "The response explains how the evidence supports the argument and shows awareness that change was uneven, such as disease and conquest destroying some societies while Native peoples adapted, resisted, or kept parts of their cultures.",
+   "notEarned": "Treating conquest as total destruction with no recognition that Native peoples adapted, resisted, or kept parts of their cultures does not earn the point.",
+   "skill": "6.B"
+  }
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "source": "original",
+ "status": "final",
+ "stimulus": {
+  "kind": "none"
+ },
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "topics": [
+  "1.4"
+ ],
+ "totalPoints": 6,
+ "type": "leq",
+ "unit": 1
+}

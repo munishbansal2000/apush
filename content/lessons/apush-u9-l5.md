@@ -81,14 +81,14 @@ questions:
   - apush-mcq-2981
   - apush-mcq-2982
   - apush-mcq-2983
-  - apush-saq-0292
-  - apush-saq-0293
-  - apush-saq-0294
-  - apush-saq-0295
-  - apush-saq-0296
-  - apush-saq-0297
-  - apush-leq-0098
-  - apush-leq-0099
+  - apush-saq-0300
+  - apush-saq-0263
+  - apush-saq-0264
+  - apush-saq-0265
+  - apush-saq-0266
+  - apush-saq-0267
+  - apush-leq-0100
+  - apush-leq-0089
   - apush-mcq-2984
   - apush-mcq-2985
   - apush-mcq-2986
@@ -103,10 +103,10 @@ questions:
   - apush-mcq-2995
   - apush-mcq-2996
   - apush-mcq-2997
-  - apush-saq-0298
-  - apush-saq-0299
-  - apush-saq-0300
-  - apush-leq-0100
+  - apush-saq-0268
+  - apush-saq-0269
+  - apush-saq-0270
+  - apush-leq-0090
 status: final
 ---
 
@@ -119,7 +119,7 @@ On the morning of September 11, 2001, nineteen hijackers from the terrorist grou
 Nearly 3,000 people died that day, the worst attack on American soil since Pearl Harbor. Look at the photograph: the Pentagon after the attack, its western wedge collapsed and blackened by fire, with cranes and fire trucks at work and a large American flag hung on the intact facade.
 
 ![The Pentagon after the September 11 attacks](u9/pr25e-ch13-q11.jpg)
-Figure 1: The Pentagon after the September 11 attacks, its western wedge collapsed and blackened by fire. Public domain (U.S. federal government work).
+Figure 1: The Pentagon after the September 11 attacks, its western wedge collapsed and blackened by fire.
 
 The attacks launched the **War on Terror**, a campaign against terrorist networks abroad and new security measures at home. Security became a central job of the federal government, and the country began a long argument over how much liberty to trade for safety.
 
@@ -130,7 +130,7 @@ The first target was Afghanistan, where the Taliban government sheltered al-Qaed
 Three days after the attacks, President George W. Bush stood at Ground Zero in New York, speaking through a bullhorn to rescue workers. Look at the photograph: Bush with the bullhorn, standing beside a firefighter, with rescue workers and heavy equipment behind them.
 
 ![President Bush speaks through a bullhorn at Ground Zero, September 14, 2001](u9/original-ctx-u9-05.jpg)
-Figure 2: President Bush speaks through a bullhorn at Ground Zero on September 14, 2001. Public domain (U.S. federal government work).
+Figure 2: President Bush speaks through a bullhorn at Ground Zero on September 14, 2001.
 
 In January 2002, Bush named Iraq, Iran, and North Korea an **axis of evil**, warning that they might arm terrorists with weapons of mass destruction. The phrase set the case for a new policy, the **Bush Doctrine**: rather than deter threats, the United States would strike first against nations seen as dangers.
 
@@ -173,7 +173,7 @@ American foreign policy swung with each president. The United States signed the 
 In the Middle East, the **Abraham Accords** of September 2020 normalized relations between Israel and the United Arab Emirates and Bahrain, with the United States mediating. Look at the photograph: the signing at the White House, with President Trump, Prime Minister Netanyahu, and the representatives of the Emirates and Bahrain seated at an outdoor table.
 
 ![The Abraham Accords are signed at the White House, September 2020](u9/5s24-ch31-mcq-08.jpg)
-Figure 3: The Abraham Accords are signed at the White House in September 2020. Public domain (U.S. federal government work).
+Figure 3: The Abraham Accords are signed at the White House in September 2020.
 
 When Russia invaded Ukraine in February 2022, the United States backed Ukraine with aid and sanctions, but sent no troops. The contrast with Iraq in 2003 was plain: America would arm an ally, not invade. The old question of when to use force had a new answer, and a new president could change it.
 
@@ -183,7 +183,7 @@ The twenty-first century has not settled the twentieth century's questions. How 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0292 (Topic 9.6)
+### Worked item 1 — apush-saq-0300 (Topic 9.6)
 
 The stimulus is a photograph of President George W. Bush speaking through a bullhorn at Ground Zero in New York City on September 14, 2001, three days after the attacks, standing beside a firefighter in a helmet marked 164, with rescue workers and heavy equipment behind them. The photograph appears as Figure 2 in this lesson.
 
@@ -201,7 +201,7 @@ Model answer: Congress passed the USA Patriot Act, which greatly expanded the go
 
 How to think about it: part a asks what the photograph shows, so describe only what you can see — Bush with the bullhorn at Ground Zero. Part b asks how foreign policy changed, so name the action: the invasion of Afghanistan. Part c asks for a domestic change, so name a law or a department — the Patriot Act or Homeland Security.
 
-### Worked item 2 — apush-saq-0296 (Topic 9.6)
+### Worked item 2 — apush-saq-0266 (Topic 9.6)
 
 The stimulus is a paraphrase of President George W. Bush's State of the Union address, January 2002: Bush said Iraq, Iran, and North Korea formed a grouping of hostile states that threatened the United States and its allies. He said Iraq had defied the world for years over its weapons programs. He warned that the United States would not wait for such states to arm terrorists with weapons of mass destruction.
 
@@ -219,9 +219,9 @@ Model answer: The address laid out the case for striking first against nations s
 
 How to think about it: part a asks for one country Bush named, so take it from the address — Iraq, Iran, or North Korea. Part b asks why he named them, so name his reason: they threatened America and its allies, and might arm terrorists. Part c asks for an effect, so follow the idea to the action: the case for striking first, then the authorization and the invasion of Iraq.
 
-### Worked item 3 — apush-saq-0298 (Topic 9.7)
+### Worked item 3 — apush-saq-0268 (Topic 9.7)
 
-The stimulus is a paraphrase of a secondary account: The 1990s brought the longest economic expansion the United States had seen to that point. Personal computers and then the internet created whole new industries, and trade agreements such as the North American Free Trade Agreement linked American firms to suppliers and customers abroad. The federal budget, which had run deficits for decades, moved into surplus from 1998 to 2001 as tax revenue grew.
+Read this passage: The 1990s brought the longest economic expansion the United States had seen to that point. Personal computers and then the internet created whole new industries, and trade agreements such as the North American Free Trade Agreement linked American firms to suppliers and customers abroad. The federal budget, which had run deficits for decades, moved into surplus from 1998 to 2001 as tax revenue grew.
 
 Yet the boom did not lift everyone: manufacturing jobs kept shrinking as a share of employment, and the gap between rich and poor kept widening. When the dot-com bubble burst in 2001, the expansion ended.
 

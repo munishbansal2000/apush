@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Decoded text of the Zimmermann telegram, January 16, 1917 (public domain; U.S. National Archives). Photograph: the telegram as received by the German ambassador to Mexico, NARA 302025.",
+  "source_note": "Decoded text of the Zimmermann telegram, January 16, 1917 (U.S. National Archives). Photograph: the telegram as received by the German ambassador to Mexico, NARA 302025.",
   "text": "The decoded telegram, sent by German Foreign Secretary Arthur Zimmermann from Berlin on January 16, 1917, to the German minister in Mexico (verbatim excerpts):\n\n\"We intend to begin on the first of February unrestricted submarine warfare. We shall endeavor in spite of this to keep the United States of America neutral. In the event of this not succeeding, we make Mexico a proposal of alliance on the following basis: make war together, make peace together, generous financial support and an understanding on our part that Mexico is to reconquer the lost territory in Texas, New Mexico, and Arizona.\"\n\nThe photograph shows the telegram as received: a Western Union form headed \"GERMAN LEGATION, MEXICO CITY,\" filled with rows of code numbers and stamped \"JAN 19 1917.\""
  },
  "stimulus_set": "zimmermann-telegram",
@@ -50,8 +50,8 @@
  "options": [
   {
    "key": "A",
-   "text": "had decided to abandon submarine warfare and seek a negotiated peace with Britain",
-   "misconception": "The telegram announces the opposite: unrestricted submarine warfare begins on February 1. Germany was escalating, not seeking peace."
+   "text": "had decided to abandon submarine warfare and seek a negotiated peace with Britain in 1917",
+   "misconception": "Reverses announced escalation into abandonment and peace-seeking."
   },
   {
    "key": "B",
@@ -60,12 +60,12 @@
   {
    "key": "C",
    "text": "wanted Mexico to declare war on Britain and France",
-   "misconception": "The offer is aimed at the United States, not at Britain and France. Mexico was to attack the United States if the United States entered the war."
+   "misconception": "Aims Mexico's alliance at Britain and France instead of America."
   },
   {
    "key": "D",
    "text": "had learned that the United States planned to invade Mexico",
-   "misconception": "Nothing in the telegram suggests the United States planned to invade Mexico. Germany feared the United States would enter the European war, not invade Mexico."
+   "misconception": "Invented American invasion plan absent from the telegram."
   }
  ],
  "rationales": {

@@ -43,7 +43,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Henry Clay, resolutions offered in the Senate, January 29, 1850 (Congressional Globe, 31st Congress, 1st session). Public domain.",
+  "source_note": "Henry Clay, resolutions offered in the Senate, January 29, 1850 (Congressional Globe, 31st Congress, 1st session).",
   "text": "It being desirable, for the peace, concord, and harmony of the Union of these States, to settle and adjust amicably all existing questions of controversy between them arising out of the institution of slavery upon a fair, equitable and just basis: therefore,\n\n1. Resolved, That California, with suitable boundaries, ought, upon her application to be admitted as one of the States of this Union, without the imposition by Congress of any restriction in respect to the exclusion or introduction of slavery within those boundaries.\n\n2. Resolved, That as slavery does not exist by law, and is not likely to be introduced into any of the territory acquired by the United States from the republic of Mexico, it is inexpedient for Congress to provide by law either for its introduction into, or exclusion from, any part of the said territory; and that appropriate territorial governments ought to be established by Congress in all of the said territory, not assigned as the boundaries of the proposed State of California, without the adoption of any restriction or condition on the subject of slavery."
  },
  "stimulus_set": "clay-resolutions-1850",
@@ -52,18 +52,18 @@
  "options": [
   {
    "key": "A",
-   "text": "ban slavery in every territory taken from Mexico.",
-   "misconception": "Banning slavery is what Clay refuses to do here; he calls providing for its exclusion inexpedient."
+   "text": "ban slavery in every territory taken from Mexico by the treaty.",
+   "misconception": "Reverses Clay's refusal to exclude slavery by law."
   },
   {
    "key": "B",
-   "text": "extend the Missouri Compromise line to the Pacific coast.",
-   "misconception": "Background from the books: the Missouri Compromise line is not mentioned in these resolutions; Clay never proposes extending it westward."
+   "text": "extend the Missouri Compromise line westward to the Pacific coast.",
+   "misconception": "Imports a line-extension plan Clay never proposed here."
   },
   {
    "key": "C",
-   "text": "let the Supreme Court decide whether slavery could enter the territories.",
-   "misconception": "The resolutions give the courts no role; they ask Congress itself to organize territorial governments."
+   "text": "let the Supreme Court decide whether slavery could enter the territories in every territorial case.",
+   "misconception": "Outsources territorial organization to judges."
   },
   {
    "key": "D",
@@ -72,7 +72,7 @@
  ],
  "rationales": {
   "A": "Banning slavery is what Clay refuses to do here; he calls providing for its exclusion inexpedient.",
-  "B": "Background from the books: the Missouri Compromise line is not mentioned in these resolutions; Clay never proposes extending it westward.",
+  "B": "The Missouri Compromise line is not mentioned in these resolutions; Clay never proposes extending it westward.",
   "C": "The resolutions give the courts no role; they ask Congress itself to organize territorial governments.",
   "D": "The second resolution calls it “inexpedient for Congress to provide by law either for its introduction into, or exclusion from, any part of the said territory,” and asks for territorial governments “without the adoption of any restriction or condition on the subject of slavery.”",
   "general": "1. Find the key word in the second resolution: “inexpedient,” meaning unwise to do.\n2. Ask what Clay calls unwise: Congress providing by law either for slavery's introduction or for its exclusion.\n3. Notice the result: territorial governments with no slavery condition at all, so Congress decides nothing.\nRemember: when a lawmaker calls both choices unwise, he is choosing to decide nothing."

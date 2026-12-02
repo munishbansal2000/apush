@@ -65,11 +65,11 @@ questions:
 - apush-mcq-2350
 - apush-mcq-2351
 - apush-mcq-2352
-- apush-saq-0226
-- apush-saq-0227
-- apush-saq-0228
-- apush-dbq-0081
-- apush-leq-0075
+- apush-saq-0203
+- apush-saq-0204
+- apush-saq-0294
+- apush-dbq-0072
+- apush-leq-0068
 - apush-mcq-2353
 - apush-mcq-2354
 - apush-mcq-2355
@@ -100,10 +100,10 @@ questions:
 - apush-mcq-2380
 - apush-mcq-2381
 - apush-mcq-2382
-- apush-saq-0229
-- apush-saq-0230
-- apush-dbq-0082
-- apush-leq-0076
+- apush-saq-0205
+- apush-saq-0206
+- apush-dbq-0073
+- apush-leq-0069
 - apush-mcq-2383
 - apush-mcq-2384
 - apush-mcq-2385
@@ -132,9 +132,9 @@ questions:
 - apush-mcq-2408
 - apush-mcq-2409
 - apush-mcq-2410
-- apush-saq-0231
-- apush-saq-0232
-- apush-dbq-0083
+- apush-saq-0207
+- apush-saq-0208
+- apush-dbq-0074
 - apush-mcq-2411
 - apush-mcq-2412
 - apush-mcq-2413
@@ -156,10 +156,10 @@ questions:
 - apush-mcq-2429
 - apush-mcq-2430
 - apush-mcq-2431
-- apush-saq-0233
-- apush-saq-0234
-- apush-dbq-0084
-- apush-leq-0077
+- apush-saq-0209
+- apush-saq-0210
+- apush-dbq-0075
+- apush-leq-0070
 status: final
 ---
 Between 1890 and 1945, the United States went from a continental republic to the world's richest and most powerful nation. This lesson answers the question of how the Second World War finished that change: how the country mobilized, how it fought, and what kind of peace it built when the fighting stopped.
@@ -197,12 +197,12 @@ The war's cost was enormous. More than 400,000 Americans died in the war, and te
 The victors planned the peace before the war ended. At the **Yalta Conference** in February 1945, Roosevelt, Churchill, and Stalin agreed to divide Germany into occupation zones, promised free elections in the nations freed from German rule, and agreed to create the United Nations. Look at the photograph: Churchill, Roosevelt, and Stalin sit together on the patio of the Livadia Palace at Yalta on February 9, 1945, with their advisers standing behind them.
 
 ![Churchill, Roosevelt, and Stalin seated together at Yalta, February 1945](u7/yalta-big-three-1945.jpg)
-Figure 1: Churchill, Roosevelt, and Stalin at Yalta, February 9, 1945. Public domain (U.S. Army Signal Corps).
+Figure 1: Churchill, Roosevelt, and Stalin at Yalta, February 9, 1945. (U.S. Army Signal Corps).
 
 Within months, the promises frayed. Soviet-backed governments took power in Eastern Europe, and the free elections never came. Roosevelt died in April 1945, and Harry Truman took his place. At the **Potsdam Conference** in July and August 1945, Truman and Stalin — joined by Britain's Clement Attlee, who replaced Winston Churchill midway through the conference after Churchill's party lost the British election — disagreed over Germany's future, with the Soviets taking heavy reparations from their zone while the Western Allies wanted Germany rebuilt enough to feed itself.
 
 ![Attlee, Truman, and Stalin seated together at Potsdam, July 1945](u7/potsdam-big-three-1945.jpg)
-Figure 2: Attlee, Truman, and Stalin at Potsdam, July 1945. Public domain (U.S. Army Signal Corps).
+Figure 2: Attlee, Truman, and Stalin at Potsdam, July 1945. (U.S. Army Signal Corps).
 
 The **United Nations** was the one plan that held. Its Charter was signed in San Francisco on June 26, 1945, and came into force on October 24, 1945. The United States, which had refused to join the League of Nations after World War I, became a founding member, with a permanent seat and a veto on the Security Council. The lesson of the 1930s was that staying out of world affairs had not kept the country safe, and this time the Senate agreed.
 
@@ -216,13 +216,13 @@ One continuity ran through the whole period: fear of outsiders. The Red Scare, t
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0226 (Topic 7.12)
+### Worked item 1 — apush-saq-0203 (Topic 7.12)
 
-The stimulus is original secondary text on how mobilization for World War II changed the American economy.
+Read this passage on how mobilization for World War II changed the American economy:
 
 > Historians note that mobilization for World War II changed the American economy more in four years than the New Deal had in eight. Factories that had made cars and refrigerators turned to tanks and planes, and the federal government decided what they would build, in what order, and at what price. Unemployment, still near 15 percent in 1940, nearly vanished. At the same time, the war opened factory doors to women and Black workers who had been shut out before, even as the government forced Japanese Americans from their homes.
 
-Source: Original secondary passage written for this question, summarizing the account in Barron's Premium 2027, Chapter 9, Topic 7.12, and 5 Steps to a 5 2024, Chapter 24.
+Source: Summary account of mobilization for World War II and the American economy.
 
 a. Identify ONE way mobilization changed the American economy.
 
@@ -238,13 +238,13 @@ Model answer: The government forced about 120,000 Japanese Americans from their 
 
 How to think about it: part a asks for one economic change, so name the turn from civilian goods to war production. Part b asks for one new opportunity, so name the factory jobs that opened to women or Black workers. Part c asks for one limit on rights, so name the removal of Japanese Americans.
 
-### Worked item 2 — apush-saq-0229 (Topic 7.13)
+### Worked item 2 — apush-saq-0205 (Topic 7.13)
 
-The stimulus is original secondary text on the Battle of Midway, June 1942.
+Read this passage on the Battle of Midway, June 1942:
 
-> Secondary text: Historians describe the Battle of Midway in June 1942 as the turning point of the Pacific war. Japan lost four aircraft carriers and more than 200 planes, while the United States lost one carrier. From Midway on, Japan fought on the defensive, unable to replace its heavy losses, while American factories built new ships faster than Japan could sink them.
+> Historians describe the Battle of Midway in June 1942 as the turning point of the Pacific war. Japan lost four aircraft carriers and more than 200 planes, while the United States lost one carrier. From Midway on, Japan fought on the defensive, unable to replace its heavy losses, while American factories built new ships faster than Japan could sink them.
 
-Source: Original secondary text summarizing 5 Steps Chapter 24 and Barron's Chapter 9 on the Battle of Midway.
+Source: Summary account of the Battle of Midway, June 1942.
 
 a. Identify ONE way the Battle of Midway changed the course of the Pacific war.
 
@@ -252,7 +252,7 @@ Model answer: After Midway, Japan fought on the defensive for the rest of the wa
 
 b. Explain ONE reason the United States was able to replace its losses after Midway while Japan could not.
 
-Model answer: American industry was far larger than Japan's, and the United States was already building ships at a pace Japan could not match. The books call the United States the 'arsenal of democracy,' and its factories turned out new carriers and planes through the rest of the war.
+Model answer: American industry was far larger than Japan's, and the United States was already building ships at a pace Japan could not match. The United States was known as the 'arsenal of democracy,' and its factories turned out new carriers and planes through the rest of the war.
 
 c. Explain ONE other turning point in World War II besides Midway.
 
@@ -260,13 +260,13 @@ Model answer: The D-Day landings of June 6, 1944, opened the second front in Wes
 
 How to think about it: part a asks how Midway changed the Pacific war, so name Japan's move to the defensive. Part b asks why the United States could replace its losses, so name American industrial size. Part c asks for one other turning point, so name D-Day and what it opened.
 
-### Worked item 3 — apush-saq-0231 (Topic 7.14)
+### Worked item 3 — apush-saq-0207 (Topic 7.14)
 
-The stimulus is original secondary text on the Yalta Conference, February 1945.
+Read this passage on the Yalta Conference, February 1945:
 
-> Secondary text: Historians describe the Yalta Conference of February 1945 as the high point of wartime cooperation and the seed of the Cold War. At Yalta the three leaders agreed to divide Germany into occupation zones, promised free elections in the nations freed from German rule, and agreed to create the United Nations. Within months, Soviet-backed governments held power in Eastern Europe, and the free elections never came. The United States, which had refused to join the League of Nations after World War I, became a founding member of the United Nations in 1945.
+> Historians describe the Yalta Conference of February 1945 as the high point of wartime cooperation and the seed of the Cold War. At Yalta the three leaders agreed to divide Germany into occupation zones, promised free elections in the nations freed from German rule, and agreed to create the United Nations. Within months, Soviet-backed governments held power in Eastern Europe, and the free elections never came. The United States, which had refused to join the League of Nations after World War I, became a founding member of the United Nations in 1945.
 
-Source: Original secondary text summarizing Barron's Chapter 9 (Yalta Conference) and Princeton Chapter 11 (Yalta and the United Nations).
+Source: Summary account of the Yalta Conference, February 1945.
 
 a. Identify ONE decision made at the Yalta Conference.
 

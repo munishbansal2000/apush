@@ -1,11 +1,11 @@
 {
  "id": "apush-dbq-0076",
  "type": "dbq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.9"
+  "8.2"
  ],
- "lesson": "apush-u7-l3",
+ "lesson": "apush-u8-l1",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,156 +14,159 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "WOR",
+  "PCE"
  ],
  "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.9 The Great Depression"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.2 The Cold War from 1945 to 1980"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 23",
-    "section": "Great Depression and the New Deal (1929-1939)"
+    "chapter": "Chapter 25",
+    "section": "Origins of the Cold War (1945-1960)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "Jazz Age and Great Depression (1920-1933)"
+    "chapter": "Chapter 12",
+    "section": "Truman and the Beginning of the Cold War (1945-1953)"
    }
   ],
   "primary_sources": [
-   "Calvin Coolidge, address “Economy in the Interest of All,” June 30, 1924",
-   "Herbert Hoover, address accepting the Republican presidential nomination, August 11, 1928"
+   "Winston Churchill, 'Sinews of Peace' address, March 5, 1946",
+   "George Kennan, Long Telegram, February 1946",
+   "Harry S. Truman, address to Congress, March 12, 1947",
+   "North Atlantic Treaty, April 4, 1949",
+   "John F. Kennedy, address on the Cuban Missile Crisis, October 22, 1962"
   ]
  },
- "source": "original; documents drawn from public-domain sources, paraphrases, and book-grounded data",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "DBQ: documents below are the stimulus."
+ },
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which the Great Depression changed the role of the federal government in American life from 1929 to 1933.",
+ "source": "original; documents are paraphrases of public sources or compiled tables (see each document's sourcing note)",
+ "prompt": "Evaluate the extent to which the Cold War changed American foreign policy between 1945 and 1962.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1924",
-   "title": "Coolidge on taxes and freedom",
-   "source": "Calvin Coolidge, address “Economy in the Interest of All,” June 30, 1924. Verbatim excerpt, abridged; public domain.",
-   "text": "“One of the rights which the freeman has always guarded with most jealous care is that of enjoying the rewards of his own industry. . . . A government which lays taxes on the people not required by urgent public necessity and sound public policy is not a protector of liberty, but an instrument of tyranny.” — President Calvin Coolidge, June 30, 1924.",
-   "sourcing": "A president defending limited government in a boom year. A statement of principle, not a report on the economy."
+   "date": "March 1946",
+   "title": "Churchill warns of an 'iron curtain'",
+   "source": "Winston Churchill, 'Sinews of Peace' address, Fulton, Missouri, March 5, 1946. Paraphrased.",
+   "sourcing": "Churchill, the former British prime minister, speaking in the United States months after the war's end, warning Americans about Soviet control of Eastern Europe. Paraphrased from the address.",
+   "text": "Churchill warned that a line of Communist-controlled states now cut Europe in two, from the Baltic Sea in the north to the Adriatic Sea in the south, and that the free nations of the West should take notice of the danger."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1928",
-   "title": "Hoover promises an end to poverty",
-   "source": "Herbert Hoover, address accepting the Republican presidential nomination, August 11, 1928. Verbatim excerpt, abridged; public domain.",
-   "text": "“We in America today are nearer to the final triumph over poverty than ever before in the history of any land. The poorhouse is vanishing from among us. We have not yet reached the goal, but, given a chance to go forward with the policies of the last 8 years, we shall soon with the help of God be in sight of the day when poverty will be banished from this Nation.” — Herbert Hoover, August 11, 1928.",
-   "sourcing": "A presidential candidate accepting his party's nomination in a boom year. A campaign promise, so it shows the confidence of 1928 rather than a measured report."
+   "date": "February 1946",
+   "title": "Kennan's Long Telegram",
+   "source": "George Kennan, Long Telegram from Moscow, February 1946. Paraphrased.",
+   "sourcing": "Kennan, an American diplomat in Moscow, reporting to Washington on Soviet motives and what American policy should be. Paraphrased from the telegram.",
+   "text": "Kennan argued that the Soviet Union was driven by ideology and old Russian insecurity to press outward wherever it met no firm resistance, and he urged the United States to answer with firm and patient containment over many years."
   },
   {
    "n": 3,
-   "kind": "table",
-   "date": "1933",
-   "title": "Unemployment, 1929-1933",
-   "source": "Table built from the U.S. Bureau of Labor Statistics historical series (Economic Report of the President, Table B-22).",
-   "text": "| Year | Unemployment rate |\n| 1929 | 3.2% |\n| 1930 | 8.7% |\n| 1931 | 15.9% |\n| 1932 | 23.6% |\n| 1933 | 24.9% |",
-   "sourcing": "A table built from government statistics, counting joblessness rather than arguing a case. Numbers that show how far the Depression spread."
+   "kind": "text",
+   "date": "March 1947",
+   "title": "The Truman Doctrine",
+   "source": "Harry S. Truman, address to a joint session of Congress, March 12, 1947. Paraphrased.",
+   "sourcing": "Truman, speaking to Congress to request aid for Greece and Turkey, stating the wider rule behind the request. Paraphrased from the address.",
+   "text": "Truman said the United States must support free peoples who were resisting attempted subjugation by armed minorities or by outside pressures, and he asked Congress for aid to Greece and Turkey, warning that the fall of Greece would spread disorder through the Middle East."
   },
   {
    "n": 4,
    "kind": "table",
-   "date": "1933",
-   "title": "Bank suspensions, 1929-1933",
-   "source": "Table built from the Federal Reserve Bulletin, September 1937, Table 1.",
-   "text": "| Year | Banks that closed |\n| 1929 | 659 |\n| 1930 | 1,350 |\n| 1931 | 2,293 |\n| 1932 | 1,453 |\n| 1933 | 4,000 |\nThe 1933 figure counts banks closed in the banking crisis and not licensed to reopen after the March 1933 bank holiday.",
-   "sourcing": "A table built from Federal Reserve figures, counting closures rather than arguing a case. Numbers that show the banking system collapsing."
+   "date": "1948-1952",
+   "title": "Marshall Plan aid to Western Europe",
+   "source": "Aid figures: U.S. Department of State, Office of the Historian, Marshall Plan figures (approximate).",
+   "sourcing": "A table of Marshall Plan aid by country, drawn from State Department figures, showing where American rebuilding money went.",
+   "text": "| Country | Aid received (billions of dollars) |\n| United Kingdom | 3.3 |\n| France | 2.7 |\n| Italy | 1.5 |\n| West Germany | 1.4 |\n| Netherlands | 1.1 |\n| All other recipients | 3.3 |\n| Total | about 13 |"
   },
   {
    "n": 5,
-   "kind": "image",
-   "date": "1929",
-   "title": "The crowd outside the Stock Exchange",
-   "source": "Photograph taken October 29, 1929, outside the New York Stock Exchange. Public domain (pre-1930); via Wikimedia Commons.",
-   "figure": "u7/5s24-ch23-mcq-01.jpg",
-   "text": "The photograph shows a large crowd of men in suits and hats filling the street outside the New York Stock Exchange on October 29, 1929, with automobiles stopped among them and tall buildings on both sides.",
-   "sourcing": "A news photograph taken on the day of the crash. A picture of panic, not a count of losses."
+   "kind": "text",
+   "date": "April 1949",
+   "title": "The North Atlantic Treaty, Article 5",
+   "source": "North Atlantic Treaty, signed April 4, 1949. Paraphrased.",
+   "sourcing": "The founding treaty of NATO, signed by the United States, Canada, and ten Western European nations, setting out the alliance's central promise. Paraphrased from the treaty.",
+   "text": "The treaty said that an armed attack against one member in Europe or North America would be treated as an attack against them all, and that each member would help the one attacked with such action as it judged necessary."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1932",
-   "title": "The Bonus Army is driven out",
-   "source": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.9.",
-   "text": "Paraphrase: In the summer of 1932 thousands of unemployed World War I veterans marched on Washington to demand early payment of bonuses legally due them in 1945. After clashes with police left two veterans dead, President Hoover ordered federal troops to clear the veterans from downtown Washington. General Douglas MacArthur went further than his orders, storming the veterans' camp with fixed bayonets and tear gas, and the shelters were burned.",
-   "sourcing": "A textbook account of the episode, written long after the event. A summary of what happened, not a voice from 1932."
+   "date": "April 1950",
+   "title": "NSC-68 calls for a military buildup",
+   "source": "National Security Council Paper 68 (NSC-68), April 1950. Paraphrased.",
+   "sourcing": "A secret government planning paper, drafted under Secretary of State Dean Acheson and Paul Nitze, urging a much larger American military effort. Paraphrased from the paper.",
+   "text": "The paper argued that the Soviet Union sought to expand its power everywhere and that the United States must assume leadership of the free world, raising taxes and spending far more on its military to meet the threat."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "1932",
-   "title": "Roosevelt promises a New Deal",
-   "source": "Paraphrase of Franklin Roosevelt's words as governor of New York and as a candidate in 1932, per 5 Steps to a 5 2024, Chapter 23.",
-   "text": "Paraphrase: As governor of New York, Roosevelt set up an extensive relief program and said government relief was a matter of social duty, not charity. In the 1932 campaign he promised the American people a “New Deal,” offering a president who seemed to care about their troubles and an alternative to the care-worn incumbent.",
-   "sourcing": "A paraphrase of Roosevelt's own words as governor and candidate. A promise of change, made before he held federal power."
+   "date": "October 1962",
+   "title": "Kennedy announces the quarantine of Cuba",
+   "source": "John F. Kennedy, address on the Cuban Missile Crisis, October 22, 1962. Paraphrased.",
+   "sourcing": "Kennedy, speaking on television to announce the discovery of Soviet missiles in Cuba and the American answer. Paraphrased from the address.",
+   "text": "Kennedy announced a naval quarantine of Cuba and demanded the removal of the Soviet missiles, warning that any missile launched from Cuba against the Western Hemisphere would be treated as an attack by the Soviet Union itself."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Depression changed the federal government's role from 1929 to 1933, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Cold War changed American foreign policy between 1945 and 1962, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1945 and 1962 the Cold War fundamentally changed American foreign policy, replacing a tradition of avoiding peacetime alliances with permanent commitments to contain communism through aid, alliances, and military buildup. The change was driven by fear of Soviet expansion, so Washington increasingly defined its security as requiring leadership of a worldwide anti-Communist coalition."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the prosperity and limited government of the 1920s, the Progressive era's earlier expansion of federal power, or the Panics of 1893 and 1907.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as American isolationism before World War II, the wartime alliance with the Soviet Union, or the postwar position of the United States as a superpower.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "Before World War II the United States avoided permanent alliances and kept only a small peacetime military, turning inward after the First World War. The Second World War then left America the strongest power on earth, but its wartime alliance with the Soviet Union broke apart over Eastern Europe, forcing Washington to decide what role it would play in a divided world."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the federal government's role from 1929 to 1933.",
-   "notEarned": "Naming documents without describing their content does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in American foreign policy.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1, Churchill's warning that Communist-controlled states cut Europe in two from the Baltic to the Adriatic, supports the claim that Americans now saw Europe divided by ideology. Document 2, Kennan's argument that the Soviet Union pressed outward wherever it met no firm resistance, supports containment as the answer because he urged firm and patient resistance over many years. Document 3, Truman's pledge to support free peoples resisting subjugation, turned that thinking into policy through aid to Greece and Turkey."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about the federal government's role from 1929 to 1933.",
-   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, Churchill's iron-curtain warning, shows a divided Europe. Document 3, Truman's support for free peoples and aid to Greece and Turkey, shows the pledge becoming policy. Document 4, Marshall Plan aid totaling about 13 billion dollars, shows money rebuilding Western Europe. Document 5, NATO's promise that an attack on one was an attack on all, shows a permanent alliance. Document 6, NSC-68's call for American leadership and far greater military spending, shows global ambition. Document 7, Kennedy's quarantine of Cuba, shows that ambition enforced by naval power."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Agricultural Marketing Act and Farm Board of 1929, the Hawley-Smoot Tariff of 1930, Hoovervilles, or the election of 1932.",
-   "notEarned": "A vague reference to the Depression with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Berlin airlift of 1948-1949, the Korean War, or the creation of the Warsaw Pact in 1955.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Berlin airlift of 1948–1949 put the new policy into action. After the Soviet Union blocked ground routes into West Berlin, American and British aircraft flew in food and fuel until the Soviet Union lifted the blockade in May 1949. The airlift supports the claim of fundamental change because the United States sustained a distant city under pressure without going to war, using logistics and resolve as tools of containment."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as Coolidge defending limited government in 1924, Hoover promising prosperity as a candidate in 1928, or Roosevelt redefining relief as social duty.",
-   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Because Kennan wrote Document 2 as an American diplomat in Moscow reporting to Washington, his claim that the Soviet Union pressed outward until it met firm resistance is useful for showing how containment began as an eyewitness warning, though it is limited because he was also arguing for the policy he recommended. Because Kennedy spoke on television in Document 7 to announce the quarantine, his warning that a missile from Cuba would count as a Soviet attack was both a military order and a public signal, useful for showing how containment now had to deter Moscow while reassuring Americans at home."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the change by showing Hoover already expanded federal action before Roosevelt, or weighing how far the federal role actually changed by 1933.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why change was uneven, or connecting the early Cold War to the crises of the 1960s.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was fundamental in commitment but more cautious in practice. Document 5 bound the United States to treat an attack on any NATO member as an attack on all, and Document 6 urged leadership of the free world backed by far larger forces, yet Document 7 shows Kennedy choosing a quarantine and demanding removal of the missiles rather than invading Cuba. Containment therefore expanded American obligations everywhere while still leaving presidents room to calibrate force below open war."
   }
  ],
- "modelOutline": "Thesis: The Depression changed the federal government's role a great deal by 1933, but the change came in two steps: Hoover already stretched the old limits, and Roosevelt then broke through them.\nContext: The 1920s ran on limited government and confidence in business, with Coolidge cutting taxes and Hoover promising the end of poverty, while earlier panics in 1893 and 1907 had already shown the economy could collapse.\nEvidence: Documents 1-2 show the old view: Coolidge calls heavy taxation tyranny and Hoover promises poverty will soon be banished.\nEvidence: Documents 3-5 show the old view failing: unemployment rises to 24.9 percent, 4,000 banks close in 1933, and a panicked crowd fills Wall Street.\nEvidence: Documents 6-7 show the turn: troops drive out the Bonus Army, confirming Hoover as a symbol of hard times, while Roosevelt calls relief a social duty and promises a New Deal.\nBeyond the documents: Hoover signed the Agricultural Marketing Act and backed the Reconstruction Finance Corporation in 1932, and the Hawley-Smoot Tariff of 1930 deepened the crisis, while voters gave Roosevelt 472 electoral votes in 1932.\nSourcing: Coolidge defends principle in a boom year, Hoover promises as a candidate, and Roosevelt promises change before holding federal power, so each voice must be weighed by its moment.\nComplexity: The change was real but uneven: Hoover expanded federal lending while refusing direct relief, so the federal role grew before Roosevelt, and even in 1933 direct relief remained new and contested.",
- "totalPoints": 7,
- "figures": [
-  {
-   "id": "fig-apush-dbq-0076",
-   "file": "u7/5s24-ch23-mcq-01.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Crowd_outside_nyse.jpg",
-   "license": "Public domain (photograph taken October 29, 1929; pre-1930)",
-   "caption": "A crowd gathers outside the New York Stock Exchange on October 29, 1929.",
-   "alt": "A large crowd of men in suits and hats fills a street between tall buildings, with automobiles stopped among them."
-  }
- ]
+ "modelOutline": "Thesis: The Cold War changed American foreign policy fundamentally between 1945 and 1962, turning a country that had avoided peacetime alliances into the leader of a permanent military alliance and the world's policeman against communism, though the change was driven by Soviet actions as much as by American choice.\nContext: Before World War II the United States avoided permanent alliances and kept a small peacetime military. The war left America the strongest power on earth, with the Soviet Union as the only rival, and the two allies broke apart over Eastern Europe.\nEvidence: Documents 1-3 show the new thinking, Churchill's warning, Kennan's containment, and Truman's Doctrine. Documents 4-6 show the new instruments, Marshall Plan aid, the NATO alliance, and the NSC-68 buildup. Document 7 shows the new reach, a president blockading Cuba and threatening war over missiles ninety miles away.\nBeyond the documents: The Berlin airlift of 1948-1949 showed the new policy working without war, and the Korean War showed its cost, with American forces fighting under the United Nations flag to hold a border.\nSourcing: Kennan writes as a diplomat in Moscow warning Washington, so his call for patience carries the weight of an eyewitness. Kennedy speaks on television to the nation and the world, so his quarantine is both a policy and a public warning.\nComplexity: The change was real but uneven. The United States built alliances and a huge military, yet it also practiced restraint, refusing to roll back communism in Hungary and settling the missile crisis by negotiation.",
+ "totalPoints": 7
 }

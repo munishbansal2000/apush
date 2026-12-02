@@ -43,7 +43,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Abraham Lincoln, Gettysburg Address, delivered November 19, 1863. Public domain; Bliss copy text. The two quoted passages appear in this order in the address; “. . .” marks omitted text. The figure shows the Bliss copy in Lincoln’s hand.",
+  "source_note": "Abraham Lincoln, Gettysburg Address, delivered November 19, 1863. Bliss copy text.",
   "text": "“Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal. . . . But, in a larger sense, we can not dedicate—we can not consecrate—we can not hallow—this ground. . . . It is for us the living, rather, to be dedicated here to the unfinished work which they who fought here have thus far so nobly advanced. It is rather for us to be here dedicated to the great task remaining before us—that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion—that we here highly resolve that these dead shall not have died in vain. . . . that this nation, under God, shall have a new birth of freedom—and that government of the people, by the people, for the people, shall not perish from the earth.”\n\n—Abraham Lincoln, Gettysburg Address, November 19, 1863 (Bliss copy)"
  },
  "stimulus_set": "gettysburg-address",
@@ -52,13 +52,13 @@
  "options": [
   {
    "key": "A",
-   "text": "From a war for emancipation to a war for the Union only.",
-   "misconception": "The change ran the other way: the war gained emancipation as a purpose, it did not lose it."
+   "text": "From a war for emancipation to a war for Union only.",
+   "misconception": "Reverses emancipation gain into emancipation loss."
   },
   {
    "key": "B",
    "text": "From a defensive war to a war of conquest.",
-   "misconception": "Lincoln’s address is about the nation’s promise, not about conquering new land."
+   "misconception": "Recasts national-promise rededication as territorial conquest."
   },
   {
    "key": "C",
@@ -67,15 +67,15 @@
   {
    "key": "D",
    "text": "From a war over slavery to a war over states’ rights.",
-   "misconception": "Lincoln’s address puts equality at the center; it does not shift the war toward states’ rights."
+   "misconception": "Shifts equality-centered war toward states' rights."
   }
  ],
  "rationales": {
-  "A": "The change ran the other way: the war gained emancipation as a purpose, it did not lose it.",
+  "A": "The change ran the other way: the war gained emancipation and equality as purposes, it did not lose them.",
   "B": "Lincoln’s address is about the nation’s promise, not about conquering new land.",
-  "C": "Background from the books: the address changed the focus of the war from preserving the Union to the moral cause of ending slavery.",
+  "C": "The address changed the focus of the war from preserving the Union to the moral cause of ending slavery.",
   "D": "Lincoln’s address puts equality at the center; it does not shift the war toward states’ rights.",
-  "general": "1. Background from the books: in 1861 Lincoln’s stated goal was one thing only: to restore the Union.\n2. Background from the books: by late 1863 the Emancipation Proclamation had added a second goal, ending slavery.\n3. The address weaves the two together: a new birth of freedom for a nation of the people.\n4. Background from the books: the address changed the focus of the war from preserving the Union to the moral cause of ending slavery.\nRemember: track the war’s purpose across 1861 to 1863: Union alone, then Union plus freedom."
+  "general": "1. In 1861 Lincoln’s stated goal was one thing only: to restore the Union.\n2. By late 1863 the Emancipation Proclamation had added a second goal, ending slavery.\n3. The address weaves the two together: a new birth of freedom for a nation of the people.\n4. The address changed the focus of the war from preserving the Union to the moral cause of ending slavery.\nRemember: track the war’s purpose across 1861 to 1863: Union alone, then Union plus freedom."
  },
  "figures": [
   {

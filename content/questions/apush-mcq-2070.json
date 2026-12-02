@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "image",
-  "source_note": "Detroit Photographic Co. photochrom, copyright 1900, Library of Congress cph.3g03933; public domain.",
+  "source_note": "Detroit Photographic Co. photochrom, copyright 1900, Library of Congress cph.3g03933.",
   "text": "The photograph is a photochrom print, copyrighted 1900 by the Detroit Photographic Co., titled \"Restos del U.S.S. Maine, Habana.\" It shows the wrecked battleship USS Maine sitting low in the water of Havana harbor, its hull twisted and broken with one tall mast still standing. Small boats float nearby, and the Havana waterfront stands across the harbor behind it."
  },
  "stimulus_set": "maine-wreck-1900",
@@ -49,18 +49,18 @@
  "options": [
   {
    "key": "A",
-   "text": "Proved Spain had mined the harbor",
-   "misconception": "The cause was never proven; the books say the explosion was probably a boiler failure."
+   "text": "Proved Spain had mined the harbor at Havana",
+   "misconception": "Treats an unproven explosion cause as established Spanish guilt."
   },
   {
    "key": "B",
-   "text": "Ended the Cuban rebellion",
-   "misconception": "The rebellion was still going; the explosion pushed the United States into the war, not the rebels out."
+   "text": "Ended the Cuban rebellion against Spanish rule",
+   "misconception": "Confuses American political shock with ending Cuba's rebellion."
   },
   {
    "key": "C",
-   "text": "Forced Spain to free Cuba at once",
-   "misconception": "Spain freed no one at once; the United States had to fight a war and negotiate a treaty first."
+   "text": "Forced Spain to free Cuba and withdraw troops from Havana",
+   "misconception": "Compresses explosion, war, and treaty into instant liberation."
   },
   {
    "key": "D",
@@ -68,10 +68,10 @@
   }
  ],
  "rationales": {
-  "A": "The cause was never proven. The books say the Maine probably blew up because of a boiler failure.",
+  "A": "The cause was never proven. The Maine probably blew up because of a boiler failure.",
   "B": "The rebellion kept going until the war ended it. The explosion changed American politics, not Cuba's war.",
-  "C": "Spain held Cuba until the war and the Treaty of Paris. The explosion started a process, it did not finish one.",
-  "D": "Background from the books: after the Maine, war became a political necessity for McKinley, and he asked Congress to act.",
+  "C": "Spain held Cuba and Havana until the war and the Treaty of Paris. The explosion started a process, it did not finish one.",
+  "D": "After the Maine, war became a political necessity for McKinley, and he asked Congress to act.",
   "general": "1. Fix the date. The Maine exploded on February 15, 1898, killing 266 sailors.\n2. Follow the politics. The yellow press blamed Spain, and the public demanded war.\n3. Watch McKinley. He had held back, but after the Maine, war became a political necessity.\nRemember: a single event changes politics when it makes the old policy impossible to keep, not when it proves a fact."
  },
  "figures": [

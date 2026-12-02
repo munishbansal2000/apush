@@ -19,10 +19,10 @@
  "stimulus_set": "shays-kendrick",
  "stimulus": {
   "kind": "image",
-  "text": "The engraving shows armed farmers fleeing through a village street in Springfield, Massachusetts, as uniformed troops with a cannon advance behind them. The farmers, many carrying muskets, run past bare winter trees and a white house. The artist's signature, \u201cC. Kendrick,\u201d appears at the lower right.\n\u2014 C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902 (from a 1902 publication)",
-  "source_note": "C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902. Public domain (pre-1930 publication)."
+  "text": "The engraving shows armed farmers fleeing through a village street in Springfield, Massachusetts, as uniformed troops with a cannon advance behind them. The farmers, many carrying muskets, run past bare winter trees and a white house. The artist's signature, “C. Kendrick,” appears at the lower right.\n— C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902 (from a 1902 publication)",
+  "source_note": "C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902."
  },
- "source": "original; stimulus viewed before writing \u2014 C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902, public domain.",
+ "source": "original; stimulus viewed before writing — C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902, public domain.",
  "grounding": {
   "books": [
    {
@@ -51,7 +51,7 @@
   {
    "key": "A",
    "text": "The rebels won control of the Springfield armory",
-   "misconception": "The rebels failed to take the armory; the troops in the engraving are driving them off."
+   "misconception": "Holds an armory rebels are shown fleeing."
   },
   {
    "key": "B",
@@ -60,21 +60,21 @@
   {
    "key": "C",
    "text": "The rebels were mostly merchants from Boston",
-   "misconception": "Background: the rebels were farmers from western Massachusetts, not Boston merchants."
+   "misconception": "Relocates indebted western farmers into Boston's merchant class."
   },
   {
    "key": "D",
    "text": "The rebellion ended when Congress sent the Continental Army into Massachusetts",
-   "misconception": "Background: Congress had no army to send; the force came from Massachusetts itself."
+   "misconception": "Imagines a federal army that did not exist."
   }
  ],
  "answerKey": "B",
  "rationales": {
-  "B": "Background from the books: the rebellion was put down by a Massachusetts militia of nearly 4,000 men, raised by the governor and paid for by Boston merchants, because Congress had no troops to send.",
+  "B": "The rebellion was put down by a Massachusetts militia of nearly 4,000 men, raised by the governor and paid for by Boston merchants, because Congress had no troops to send.",
   "A": "The engraving shows the rebels fleeing, not holding the armory they tried to seize.",
-  "C": "Background: the rebels were western Massachusetts farmers facing taxes and foreclosures, not Boston merchants.",
-  "D": "Background: Congress under the Articles could not raise an army, so no federal force was sent.",
-  "general": "1. Read the image. Armed farmers flee while uniformed troops with a cannon advance.\n2. Background: the troops were a Massachusetts militia, raised by the governor.\n3. Background: Congress had no army of its own to send to Springfield.\n4. The force that ended the rebellion came from the state, not from the nation.\nRemember: the picture shows a state solving by force what the nation could not touch."
+  "C": "The rebels were western Massachusetts farmers facing taxes and foreclosures, not Boston merchants.",
+  "D": "Congress under the Articles could not raise an army, so no federal force was sent.",
+  "general": "1. Read the image. Armed farmers flee while uniformed troops with a cannon advance.\n2. The troops were a Massachusetts militia, raised by the governor.\n3. Congress had no army of its own to send to Springfield.\n4. The force that ended the rebellion came from the state, not from the nation.\nRemember: the picture shows a state solving by force what the nation could not touch."
  },
  "figures": [
   {

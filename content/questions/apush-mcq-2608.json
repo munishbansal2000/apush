@@ -39,7 +39,7 @@
  "source": "original; stimulus is an original secondary passage written for this question, facts from the grounding books",
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
+  "source_note": "CIA Coups in Iran and Guatemala, 1953–1954",
   "text": "In the early 1950s, the Central Intelligence Agency helped remove two elected leaders. In Iran in 1953, Prime Minister Mohammad Mosaddegh had nationalized the oil industry; the CIA backed a coup that restored the Shah to power. In Guatemala in 1954, President Jacobo Arbenz had taken unused land from the United Fruit Company for redistribution to peasants; the CIA armed an opposition force that drove him from office."
  },
  "stimulus_set": "covert-action-iran-guatemala",
@@ -47,8 +47,8 @@
  "options": [
   {
    "key": "A",
-   "text": "were open invasions by large American armies",
-   "misconception": "The passage says the CIA backed a coup in Iran and armed an opposition force in Guatemala, not that American armies invaded."
+   "text": "were open invasions by substantial American armies",
+   "misconception": "Overstates covert operations as open army invasions."
   },
   {
    "key": "B",
@@ -56,21 +56,21 @@
   },
   {
    "key": "C",
-   "text": "were ordered by the United Nations to restore peace",
-   "misconception": "Background from the books: the operations were secret American actions, not United Nations orders."
+   "text": "were mandated by the UN to reestablish peace",
+   "misconception": "Credits a UN order with secret CIA operations."
   },
   {
    "key": "D",
    "text": "installed Communist governments friendly to the Soviet Union",
-   "misconception": "The passage says the operations removed leaders and restored rulers friendly to the United States, not Communist governments."
+   "misconception": "Installs communists operations removed instead."
   }
  ],
  "answerKey": "B",
  "rationales": {
   "A": "The passage describes a CIA-backed coup and an armed opposition force, not open invasions by large American armies.",
-  "B": "Background from the books: Mosaddegh nationalized oil and Arbenz took United Fruit Company land, and both were removed by American-backed action.",
-  "C": "Background from the books: the operations were secret CIA actions, not orders from the United Nations.",
+  "B": "Mosaddegh nationalized oil and Arbenz took United Fruit Company land, and both were removed by American-backed action.",
+  "C": "The operations were secret CIA actions, not orders from the United Nations.",
   "D": "The passage says the coup in Iran restored the Shah, and the force in Guatemala drove Arbenz out, which served American interests, not the Soviet Union's.",
-  "general": "1. In Iran, the leader removed had nationalized the oil industry.\n2. In Guatemala, the leader removed had taken land from an American company.\n3. Background from the books: both leaders were elected, and both policies cut against American interests.\n4. The shared pattern is removal of an elected leader by secret American action.\nRemember: to compare two cases, find what is the same in both before naming the difference."
+  "general": "1. In Iran, the leader removed had nationalized the oil industry.\n2. In Guatemala, the leader removed had taken land from an American company.\n3. Both leaders were elected, and both policies cut against American interests.\n4. The shared pattern is removal of an elected leader by secret American action.\nRemember: to compare two cases, find what is the same in both before naming the difference."
  }
 }

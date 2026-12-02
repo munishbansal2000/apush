@@ -3,21 +3,19 @@
  "type": "saq",
  "unit": 4,
  "topics": [
-  "4.6"
+  "4.11"
  ],
- "lesson": "apush-u4-l3",
+ "lesson": "apush-u4-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 2,
- "totalPoints": 3,
  "skills": [
-  "2.A",
+  "1.B",
   "3.A"
  ],
  "themes": [
   "SOC",
-  "WXT"
+  "ARC"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -25,27 +23,22 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.6 Market Revolution: Society and Culture, C. Workers and New Methods of Production"
+    "section": "Topic 4.11 An Age of Reform, A. Reform Movements in the Antebellum Period"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "The Rise of Manufacturing"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "The North and the Textile Industry"
+    "section": "An Age of Reform"
    }
   ],
-  "primary_sources": [
-   "Charles Dickens, American Notes (1842)"
-  ]
+  "primary_sources": []
  },
+ "saq_slot": 1,
+ "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "text": "Charles Dickens visited Lowell, Massachusetts, in 1842 and wrote about the mills in American Notes: “These girls, as I have said, were all well dressed: and that phrase necessarily includes extreme cleanliness. They had serviceable bonnets, good warm cloaks, and shawls. . . . They were healthy in appearance, many of them remarkably so, and had the manners and deportment of young women: not of degraded brutes of burden.” Dickens also wrote that “in July, 1841, no fewer than nine hundred and seventy-eight of these girls were depositors in the Lowell Savings Bank.”",
-  "source_note": "Charles Dickens, American Notes (1842), Chapter 4. Verbatim quotations verified against the Project Gutenberg text."
+  "text": "In the first half of the nineteenth century, reform movements grew in importance. The largest was the temperance movement, which sought to limit or ban alcohol. The American Temperance Society, founded in 1826, claimed 1.5 million members by 1835, and drinking per person fell by about half between 1830 and 1860. Reformers also built new institutions, including asylums for people with mental illness and free public schools. The reform impulse came partly from the Second Great Awakening, whose perfectionism taught that people could improve themselves and then improve society.",
+  "source_note": "Reform Movements in the Antebellum Period."
  },
  "stimulus_set": null,
  "source": "original; stimulus as described in the stimulus source note",
@@ -53,39 +46,39 @@
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly identify the group of workers Dickens describes.",
-   "modelAnswer": "Dickens describes the young women working in the textile mills of Lowell, Massachusetts. They were mostly farm daughters from New England who came to the mills for a few years to earn cash wages before returning home.",
+   "prompt": "Briefly identify ONE reform movement described in the passage.",
+   "modelAnswer": "The passage describes the temperance movement, which sought to limit or ban alcohol. The American Temperance Society, founded in 1826, led that movement.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying the group as the young women, or mill girls, working in the Lowell textile mills.",
-     "notEarned": "Naming factory workers generally, with no link to Lowell or to young women, does not earn the point."
+     "criterion": "Earns the point for naming one movement from the passage, such as temperance, the asylum movement, or public-school reform.",
+     "notEarned": "Naming a reform movement not described in the passage does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE thing Dickens's account shows about mill work in Lowell.",
-   "modelAnswer": "Dickens shows that Lowell mill work paid cash wages the girls could save, since 978 of them held deposits in the Lowell Savings Bank by July 1841. His account presents mill work as respectable wage labor for farm daughters, not as degrading toil.",
+   "prompt": "Briefly explain ONE reason the temperance movement attracted a large following.",
+   "modelAnswer": "Temperance attracted women because heavy drinking cost families dearly: men spent their pay in taverns and came home drunk, sometimes abusing their wives and children. The movement promised to protect the home from that harm.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one thing the account shows about mill work, such as cash wages, savings, respectable conditions, or the temporary nature of the work.",
-     "notEarned": "Restating a quotation with no explanation of what it shows does not earn the point."
+     "criterion": "Earns the point for explaining one reason for the following, such as the harm drinking did to women and families, the peak in alcohol use around 1830, or the moral energy of the Second Great Awakening.",
+     "notEarned": "Restating that temperance was popular without giving a reason does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE limitation of Dickens's account as evidence about the lives of all mill workers.",
-   "modelAnswer": "Dickens visited Lowell briefly and saw the mills as the owners showed them, so his account captures a favorable first impression rather than daily life over time. It also says nothing about the immigrant workers who replaced the farm daughters in the 1840s, or about the strikes over wages and rents.",
+   "prompt": "Briefly explain ONE limitation of the passage as evidence about reform in the antebellum period.",
+   "modelAnswer": "The passage describes Northern, mostly Protestant reform movements such as temperance, asylums, and public schools. It says nothing about Southern resistance to reform, or about Black reformers such as Frederick Douglass, who fought slavery rather than drink.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limitation, such as a short visit, an owner's-eye view, the absence of immigrant workers, or silence about strikes and wages.",
-     "notEarned": "Saying the account is limited without naming what it leaves out does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as the focus on Northern Protestant reformers, the absence of Southern resistance, or the absence of Black reformers and the abolition movement.",
+     "notEarned": "Saying the passage is incomplete without naming what it leaves out does not earn the point."
     }
    ]
   }

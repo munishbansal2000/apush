@@ -1,90 +1,103 @@
 {
- "id": "apush-saq-0272",
- "type": "saq",
- "pool": "practice",
- "unit": 9,
- "topics": [
-  "9.2"
- ],
- "skills": [
-  "1.B",
-  "4.B"
- ],
- "themes": [
-  "PCE"
- ],
- "reasoning": "continuity-change",
  "difficulty": 3,
- "status": "final",
- "lesson": "apush-u9-l1",
- "source": "original; stimulus paraphrased from the grounding books or drawn from the shared image pool",
+ "figures": [],
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "D. Debates over the Scope of Government and International Trade"
+    "chapter": "Chapter 3",
+    "section": "Topic 1.4 Columbian Exchange, Spanish Exploration, and Conquest"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "Disease and Death"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 3",
+    "section": "The Columbian Exchange Transforms the Americas"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 29",
-    "section": "Prosperity and a New World Order (1988-2000)"
+    "chapter": "Chapter 6",
+    "section": "Columbus"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Reagan, H. W., Clinton, and W. (1980-2001)"
+    "chapter": "Chapter 6",
+    "section": "The Early Colonial Era: Spain Colonizes the New World"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Nahua account of smallpox, Florentine Codex (16th century), compiled by Bernardino de Sahagun with Nahua scholars"
+  ]
  },
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of President Bill Clinton, State of the Union address, January 1996. Post-1929 material is paraphrased, not quoted.",
-  "text": "Paraphrase of President Bill Clinton's State of the Union address, January 1996: Clinton declared that the era of big government was over. He said the federal government should be smaller and smarter, working with states and citizens rather than directing their lives, and he called on Congress to finish the work of reforming welfare."
- },
- "stimulus_set": null,
- "saq_slot": 2,
+ "id": "apush-saq-0272",
+ "lesson": "apush-u1-l3",
  "parts": [
   {
+   "modelAnswer": "The account describes the sick lying in their houses, unable to move or stir. So many fell ill at once that the healthy could not bury the dead.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one change in the Democratic Party's approach that Clinton's words reflect.",
-   "modelAnswer": "Clinton's words reflect the Democratic Party's move away from the liberalism of Lyndon Johnson's Great Society. Where Johnson created and expanded federal welfare programs, Clinton accepted that the federal government should do less and leave more to the states.",
+   "prompt": "Identify one feature of the epidemic described in the account.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying the Democratic shift toward the center, such as accepting limits on federal power, welfare reform, or triangulation.",
-     "notEarned": "Restating Clinton's words with no change in the party's approach identified does not earn the point."
+     "criterion": "Earns the point for naming one accurate feature from the account, such as the sick unable to move, the unburied dead, or whole neighborhoods falling ill at once.",
+     "notEarned": "Naming a feature not in the account, such as Spanish soldiers spreading the disease on purpose, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The epidemic emptied towns and broke the systems that fed and defended them. With so many dead or too sick to fight, Spanish forces faced far less resistance than an untouched empire would have offered.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain one development that led Clinton to make this declaration.",
-   "modelAnswer": "The Republican victory in the 1994 midterm elections gave the GOP control of both houses of Congress and put Clinton on the defensive. To survive politically, he adopted parts of the Republican agenda and presented himself as a centrist rather than a liberal.",
+   "prompt": "Explain how the epidemic described in the account helped Spanish conquest.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining a cause, such as the 1994 Republican victory, the Contract with America, or the failure of Clinton's health-care plan.",
-     "notEarned": "Naming a development with no link to Clinton's declaration does not earn the point."
+     "criterion": "Earns the point for explaining how the epidemic aided conquest, such as by emptying towns, breaking food systems, or leaving too few fighters to resist.",
+     "notEarned": "Stating only that many people died, with no link to conquest, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The account was compiled by a Spanish friar working with Nahua scholars, so it reaches us through Spanish mediation. A student must therefore check its details against other records before treating any single claim as settled fact.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way Clinton acted on this outlook during his presidency.",
-   "modelAnswer": "Clinton signed the 1996 welfare reform law, which ended the federal guarantee of welfare aid and let states set their own rules. He also embraced the North American Free Trade Agreement, breaking with organized labor in the name of free trade and smaller government.",
+   "prompt": "Explain one limitation of using this account as evidence about the epidemic.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining an action, such as signing welfare reform, embracing NAFTA, or declaring the era of big government over in policy.",
-     "notEarned": "Naming an action with no explanation of how it reflects the outlook does not earn the point."
+     "criterion": "Earns the point for explaining one accurate limitation, such as Spanish mediation, the account's focus on one city, or the lack of numbers in the text.",
+     "notEarned": "Stating only that the account is old, with no limitation explained, does not earn the point.",
+     "points": 1
     }
    ]
   }
  ],
- "totalPoints": 3
+ "pool": "test",
+ "reasoning": "causation",
+ "saq_slot": 2,
+ "skills": [
+  "3.B",
+  "2.C"
+ ],
+ "source": "original; stimulus is a paraphrase of a public-domain primary source",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "A Nahua account in the Florentine Codex (16th century), compiled by Bernardino de Sahagun with Nahua scholars.",
+  "text": "Paraphrase of a Nahua account of smallpox in Tenochtitlan, recorded in the Florentine Codex, compiled by the Franciscan friar Bernardino de Sahagun with Nahua scholars in the 1500s. The account describes the sick lying in their houses and sleeping places, no longer able to move or stir, while the healthy could not bury the dead fast enough. Whole neighborhoods fell ill at once."
+ },
+ "themes": [
+  "GEO",
+  "SOC"
+ ],
+ "topics": [
+  "1.4"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 1
 }

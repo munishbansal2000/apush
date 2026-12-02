@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.8"
+  "4.11"
  ],
- "lesson": "apush-u4-l4",
+ "lesson": "apush-u4-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,9 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "NAT",
-  "MIG"
+  "SOC",
+  "ARC"
  ],
  "reasoning": "continuity-change",
  "grounding": {
@@ -24,152 +23,153 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
+    "section": "Topic 4.11 An Age of Reform, B. Debating the Future of Slavery in America"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, B. Contention Between Whites and American Indians over Western Lands"
+    "section": "Topic 4.11 An Age of Reform, C. Growing Tensions over Slavery"
    },
    {
-    "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "Native American Removal"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "The Nullification Controversy"
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.11 An Age of Reform, D. The Women's Rights Movement"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 8",
-    "section": "The Jackson Presidency and Jacksonian Democracy"
+    "section": "The Abolition Movement"
    }
   ],
   "primary_sources": [
-   "John C. Calhoun, South Carolina Exposition and Protest, 1828",
-   "Robert Y. Hayne, speech in the Senate, January 1830"
+   "David Walker, Appeal to the Coloured Citizens of the World, 1829",
+   "William Lloyd Garrison, \"To the Public,\" The Liberator, 1831",
+   "Sarah Grimké, Letters on the Equality of the Sexes, 1838"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1830-1840. See documents."
+  "source_note": "Seven documents, 1817-1857. See documents."
  },
  "stimulus_set": null,
  "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which federal power grew relative to state power in the period 1828-1840.",
+ "prompt": "Evaluate the extent to which the abolition movement transformed the debate over slavery in the United States in the period 1817–1860.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1828",
-   "title": "Calhoun states the compact theory",
-   "source": "Paraphrase of John C. Calhoun, South Carolina Exposition and Protest, 1828 (published anonymously). Public domain.",
-   "sourcing": "The vice president, writing anonymously, sets out the doctrine South Carolina later used.",
-   "text": "Calhoun argued that the Constitution was a compact among sovereign states. Since the states created the federal government, any state could declare a federal law it found unconstitutional null and void within its borders."
+   "date": "1817",
+   "title": "A society for colonization",
+   "source": "Account of the founding of the American Colonization Society, 1817.",
+   "sourcing": "A new society proposes sending free Black Americans to Africa.",
+   "text": "In 1817, the American Colonization Society was founded to transport free African Americans to Africa. Its founders disagreed about why: some hoped to free Black people from American racism, while others wanted to rid the country of free Black people altogether."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1830",
-   "title": "Hayne defends the states",
-   "source": "Paraphrase of Robert Y. Hayne, speech in the Senate, January 1830. Public domain.",
-   "sourcing": "A South Carolina senator answers Webster in the debate over tariffs and nullification.",
-   "text": "Hayne argued that the Union was created by the states to serve their interests, so the states kept the right to judge federal laws. He warned that the tariff served northern manufacturers at the South's expense."
+   "date": "1829",
+   "title": "Walker's Appeal",
+   "source": "Paraphrase of David Walker, Appeal to the Coloured Citizens of the World (Boston, 1829).",
+   "sourcing": "A free Black Bostonian calls on Black Americans to resist slavery.",
+   "text": "Walker, a free Black man in Boston, urged enslaved people to resist their enslavement and free Black people to fight for abolition. His pamphlet reached the South and alarmed slaveholders, who saw it as a call to rebellion."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1830",
-   "title": "The Removal Act",
-   "source": "Paraphrase of the Indian Removal Act of 1830 and Barron's Premium 2027, Chapter 6, Topic 4.8 B. Public domain.",
-   "sourcing": "A summary of the federal law that set removal in motion.",
-   "text": "Congress passed the Indian Removal Act, authorizing the president to negotiate the removal of tribes east of the Mississippi to land west of the river. Jackson presented the move as protection for the tribes; Georgia pressed for Cherokee land."
+   "date": "1831",
+   "title": "Garrison's vow",
+   "source": "William Lloyd Garrison, \"To the Public,\" The Liberator, January 1, 1831.",
+   "sourcing": "An abolitionist editor promises uncompromising language.",
+   "text": "\"I will be as harsh as truth, and as uncompromising as justice. On this subject, I do not wish to think, or speak, or write, with moderation.\""
   },
   {
    "n": 4,
-   "kind": "image",
-   "date": "1838",
-   "title": "Se-Quo-Yah",
-   "source": "Portrait 'Se-Quo-Yah,' McKenney-Hall series, published 1838 (Library of Congress). Public domain.",
-   "sourcing": "A portrait of the Cherokee leader who invented the Cherokee syllabary.",
-   "text": "The portrait shows Sequoyah (Se-Quo-Yah), a Cherokee leader, holding a tablet covered with the characters of the Cherokee syllabary, the writing system he invented. The Cherokee used the syllabary to print their own newspaper, the Cherokee Phoenix, beginning in 1828.",
-   "figure": "u4/barrons-2027-ch06-04.jpg"
+   "kind": "text",
+   "date": "1837",
+   "title": "The Lovejoy murder",
+   "source": "Account of the murder of Elijah Lovejoy, 1837.",
+   "sourcing": "A mob kills an abolitionist editor in Illinois.",
+   "text": "In 1837, a proslavery mob in Alton, Illinois, killed the abolitionist newspaper publisher Elijah Lovejoy. Mobs had destroyed his printing press three times before they killed him."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1833",
-   "title": "The Force Bill",
-   "source": "Paraphrase of the Force Bill and the Compromise Tariff of 1833. Public domain.",
-   "sourcing": "A summary of Congress's two-part answer to nullification.",
-   "text": "Congress passed the Force Bill, authorizing the president to use military force to collect the tariff in South Carolina. On the same day it passed a compromise tariff that cut rates gradually to 20 percent by 1842."
+   "date": "1838",
+   "title": "Grimké on equality",
+   "source": "Sarah Grimké, Letters on the Equality of the Sexes, 1838.",
+   "sourcing": "An abolitionist argues that women's equality follows from antislavery.",
+   "text": "\"But I ask no favors for my sex. I surrender not our claim to equality. All I ask of our brethren is, that they will take their feet from off our necks, and permit us to stand upright on that ground which God designed us to occupy.\""
   },
   {
    "n": 6,
-   "kind": "image",
-   "date": "1838",
-   "title": "The Trail of Tears map",
-   "source": "Map: 'Trail of Tears National Historic Trail,' U.S. National Park Service. Public domain.",
-   "sourcing": "A National Park Service map of the routes the Cherokee were forced to travel.",
-   "text": "The National Park Service map shows the Trail of Tears National Historic Trail. Routes run from the Cherokee homelands in Georgia, Tennessee, and North Carolina west to Tahlequah in present-day Oklahoma: a dotted land route, a blue water route along the Tennessee and Mississippi Rivers, and green 'other major routes.'",
-   "figure": "u4/pr25e-test3-q19.jpg"
+   "kind": "text",
+   "date": "1850",
+   "title": "The Fugitive Slave Act",
+   "source": "Fugitive Slave Act of 1850, Section 5, approved September 18, 1850.",
+   "sourcing": "Congress orders every citizen to help return escaped slaves.",
+   "text": "In 1850, Congress passed the Fugitive Slave Act, which required the return of people who had escaped slavery. Its fifth section commanded that \"all good citizens are hereby commanded to aid and assist in the prompt and efficient execution of this law.\" Northerners who had ignored the debate now faced it in their own towns."
   },
   {
    "n": 7,
-   "kind": "table",
-   "date": "1840",
-   "title": "The election of 1840",
-   "source": "National Archives, Electoral College results, 1840; U.S. Bureau of the Census, Historical Statistics of the United States. Public domain.",
-   "sourcing": "Official results of the election that ended Van Buren's presidency.",
-   "text": "Electoral votes, 1840: William Henry Harrison (Whig), 234; Martin Van Buren (Democratic), 60. Share of eligible voters who voted: 80.2 percent."
+   "kind": "text",
+   "date": "1857",
+   "title": "Dred Scott",
+   "source": "Dred Scott v. Sandford, 60 U.S. 393 (1857), opinion of Chief Justice Roger Taney.",
+   "sourcing": "The Supreme Court rules that Black people are not citizens.",
+   "text": "In 1857, Chief Justice Roger Taney, writing for the Supreme Court in Dred Scott v. Sandford, ruled that Black people were not citizens and could not sue in federal court. Looking back to the founding era, he wrote that Black people had been regarded as beings of an inferior order, so far inferior \"that they had no rights which the white man was bound to respect.\""
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the abolition movement transformed the debate over slavery, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1817 and 1860 the abolition movement transformed the debate over slavery to a great extent by turning a quiet hope for gradual emancipation into an immediate moral and political fight over slavery's existence and expansion. Abolitionists forced the nation to argue in public, although they did not end slavery and their opponents answered with mob violence, censorship, and proslavery law."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Marshall Court's assertion of federal power, the fall of property qualifications, or the rise of mass parties.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Second Great Awakening, the market revolution, or the expansion of white male democracy.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Second Great Awakening gave Northern reformers a perfectionist conviction that sinful institutions could be abolished now, while the cotton boom made slavery more profitable and more central to Southern wealth. That collision explains why debate hardened: abolitionists spoke of slavery as a sin to be repented of immediately, while slaveholders increasingly defended it as necessary property and social order."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 2, David Walker's Appeal urging enslaved people to resist and free Black people to fight for abolition, supports the claim that immediatism entered the debate because a Black author demanded action rather than gradual removal. Document 3, Garrison's vow to be 'as harsh as truth,' shows white abolitionism adopting the same uncompromising tone. Document 1, the American Colonization Society's plan to transport free Black Americans to Africa, shows the older gradualist alternative both men rejected."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "The full set shows abolition widening the argument and provoking institutional backlash. Document 2 demands resistance, Document 3 refuses moderation, and Document 5, Sarah Grimké's plea to 'take their feet from off our necks,' carries abolition into women's equality. Document 4 records a mob killing Elijah Lovejoy after destroying his press three times, Document 6 shows Congress commanding citizens to aid fugitive-slave returns, and Document 7 shows the Supreme Court denying Black citizenship, so debate became national coercion."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Bank War, Jackson's refusal to enforce Worcester v. Georgia, or the Webster-Hayne debate.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Female Moral Reform Society, the Seneca Falls Convention, or the temperance movement.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The gag rule adopted by the House of Representatives in 1836 automatically tabled antislavery petitions without debate, as Southern congressmen tried to keep abolitionist mail and petitions out of national politics. That suppression supports the transformation argument because opponents no longer treated abolition as harmless talk; they used congressional procedure to silence it, which in turn convinced many Northerners that slavery threatened free speech itself."
   },
   {
    "points": 1,
    "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because David Walker wrote Document 2 as a free Black Bostonian addressing Black Americans, his call to resist proves immediatism argued by a Black author to a Black audience, not white gradualism speaking for Black people. Because Chief Justice Roger Taney wrote Document 7 as the Supreme Court's majority in 1857, his claim that Black people had 'no rights which the white man was bound to respect' proves backlash hardened into constitutional law, limiting abolition's legal path."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where federal power grew and where states still held power, such as Georgia defying the Court or the states keeping control of slavery.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where reform changed society and where its reach stopped, or who it included and left out.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Abolition transformed the debate by forcing moral argument into politics, yet the transformation cut both ways because every abolitionist advance produced a stronger defense of slavery. Grimké's equality claim in Document 5 expanded freedom's meaning, while Lovejoy's murder in Document 4 and Taney's ruling in Document 7 showed opponents willing to kill and to rewrite citizenship to protect slavery, so the debate grew louder as slavery itself grew more defended."
   }
  ],
- "modelOutline": "Thesis: Federal power grew to a great extent between 1828 and 1840, as the presidency and Congress asserted the Union over a defiant state and over Native nations, yet states kept real power where federal leaders chose not to use it.\nContext: The Marshall Court had spent three decades asserting federal supremacy, and the 1820s brought mass parties and a broader electorate that gave presidents a popular mandate.\nGrouping: Documents 1 and 2 state the states'-rights claim: the compact theory and Hayne's defense of it. Documents 3, 5, and 6 show federal power in action: the Removal Act, the Force Bill, and the forced march west. Documents 4 and 7 show the human stakes and the political verdict: a Cherokee nation with its own press, and voters turning Jackson's successor out by 234 to 60.\nBeyond the documents: Jackson vetoed the Bank's recharter and claimed each branch must judge the Constitution for itself, while refusing to enforce Worcester v. Georgia, which had ruled for the Cherokee.\nComplexity: Federal power grew unevenly: it crushed nullification and removed Native peoples, but it bowed to Georgia on removal and left slavery entirely to the states.",
+ "modelOutline": "Thesis: The abolition movement transformed the debate over slavery to a great extent between 1817 and 1860, turning a quiet question of gradual emancipation into a loud moral and political fight, yet it did not end slavery, and its opponents answered with censorship and violence.\nContext: The Second Great Awakening gave reformers a perfectionist faith, while the cotton boom made slavery richer and more entrenched in the South.\nEvidence for transformation: Walker's Appeal and Garrison's Liberator made immediatism public; Grimké carried it into women's rights; the Fugitive Slave Act dragged the debate into Northern towns and turned indifferent Northerners into abolitionists.\nEvidence for limits: a mob killed Lovejoy in 1837, Southern states banned abolitionist papers, and the Supreme Court ruled in Dred Scott (1857) that Black people were not citizens and had no rights that white men were bound to respect.\nSourcing: Document 2 is David Walker's Appeal of 1829, a free Black Bostonian calling Black Americans to resist slavery, so it proves immediatism argued by a Black author to a Black audience, not white gradualism. Document 7 is Chief Justice Roger Taney's opinion in Dred Scott in 1857, the Supreme Court ruling Black people were not citizens, so it proves backlash institutionalized in law. Together they show the debate transformed: abolition forced a moral argument; the Court answered by settling it against Black citizenship.\nComplexity: Abolitionism transformed the debate by forcing the nation to argue about slavery in moral terms, even as its enemies proved the debate itself had become dangerous.",
  "totalPoints": 7
 }

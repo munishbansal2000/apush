@@ -45,7 +45,7 @@
  "stimulus": {
   "kind": "text",
   "text": "Thirteenth Amendment, Section 1 (ratified 1865):\n“Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.”\n\nFourteenth Amendment, Section 1 (ratified 1868):\n“All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.”\n\nFifteenth Amendment, Section 1 (ratified 1870):\n“The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude.”",
-  "source_note": "Section 1 of each amendment, quoted verbatim from the United States Constitution (Constitution Annotated, Library of Congress, constitution.congress.gov). Public domain."
+  "source_note": "Section 1 of each amendment from the United States Constitution (Constitution Annotated, Library of Congress, constitution.congress.gov)."
  },
  "stimulus_set": "three-amendments",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -54,28 +54,28 @@
   {
    "key": "A",
    "text": "It gave Congress no power to enforce the amendment.",
-   "misconception": "Background: Section 2 of each amendment gives Congress power to enforce it by appropriate legislation."
+   "misconception": "Erases the enforcement power each amendment grants."
   },
   {
    "key": "B",
    "text": "It limited voting rights to people born in the United States, leaving immigrants without protection.",
-   "misconception": "The amendment says nothing about birthplace; that condition comes from the Fourteenth Amendment's citizenship clause."
+   "misconception": "Imports a birthplace condition from the citizenship clause."
   },
   {
    "key": "C",
-   "text": "It barred denial of the vote only on account of race, color, or previous servitude."
+   "text": "It prohibited vote denial solely for race, skin color, or former enslavement."
   },
   {
    "key": "D",
    "text": "It applied only to federal elections, not to state elections.",
-   "misconception": "The amendment binds the United States and every state alike."
+   "misconception": "Confines a state-binding amendment to federal elections."
   }
  ],
  "rationales": {
-  "A": "Background: Section 2 of the amendment gives Congress enforcement power; the gap lies in Section 1.",
+  "A": "Section 2 of the amendment gives Congress enforcement power; the gap lies in Section 1.",
   "B": "The Fifteenth Amendment never mentions birthplace; the opening is in the list of forbidden reasons.",
-  "C": "Because only race, color, and previous servitude are named, states could demand poll taxes and literacy tests and claim the reason was not race.",
+  "C": "Because vote denial was prohibited solely for race, skin color, or former enslavement, states could demand poll taxes and literacy tests and claim the reason was not race.",
   "D": "The text says the right shall not be denied by the United States or by any State, so it covers state elections too.",
-  "general": "1. Compare the two amendments: the Fourteenth promises equal protection of the laws in general, while the Fifteenth names only three forbidden reasons for denying the vote.\n2. Notice what the Fifteenth does not name: taxes on voting, reading tests, or property rules.\n3. Background: after Reconstruction, Southern states used poll taxes and literacy tests that fell hardest on Black voters.\n4. The gap is in the list itself: anything not listed could be used as a barrier.\nRemember: a ban that names only some reasons leaves every unlisted reason open."
+  "general": "1. Compare the two amendments: the Fourteenth promises equal protection of the laws in general, while the Fifteenth names only three forbidden reasons for denying the vote.\n2. Notice what the Fifteenth does not name: taxes on voting, reading tests, or property rules.\n3. After Reconstruction, Southern states used poll taxes and literacy tests that fell hardest on Black voters.\n4. The gap is in the list itself: anything not listed could be used as a barrier.\nRemember: a ban that names only some reasons leaves every unlisted reason open."
  }
 }

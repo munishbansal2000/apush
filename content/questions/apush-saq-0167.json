@@ -1,93 +1,93 @@
 {
  "id": "apush-saq-0167",
+ "lesson": "apush-u6-l4",
  "type": "saq",
- "unit": 5,
- "topics": [
-  "5.12"
- ],
- "lesson": "apush-u5-l5",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 6,
+ "topics": [
+  "6.8"
+ ],
  "skills": [
-  "1.A",
-  "5.A"
+  "3.A",
+  "2.B"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "MIG",
+  "PCE"
  ],
- "reasoning": "comparison",
+ "reasoning": "causation",
+ "difficulty": 3,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Lee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903. Text follows the Re-imagining Migration and Gilder Lehrman excerpts.",
+  "text": "“When I got to San Francisco, which was before the passage of the Exclusion act, I was half starved. . . . A man got me work as a house servant in an American family, and my start was the same as that of almost all the Chinese in this country. . . . The reason why so many Chinese go into the laundry business in this country is because it requires little capital and is one of the few opportunities that are open. . . . More than half the Chinese in this country would become citizens if allowed to do so, and would be patriotic Americans. But how can they make this country their home as matters now are!”\n\nLee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903, recalling his arrival in San Francisco before the Exclusion Act."
+ },
+ "source": "original; stimulus is a public-domain primary source (see source_note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.12 Comparison in Period 5"
+    "chapter": "Chapter 8",
+    "section": "Topic 6.8 Immigration and Migration in the Gilded Age"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 15",
-    "section": "The Civil War"
+    "chapter": "Chapter 18",
+    "section": "The New Immigration"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844-1877)"
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
    }
   ],
   "primary_sources": [
-   "Abraham Lincoln, Second Inaugural Address, March 4, 1865"
+   "Lee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903"
   ]
  },
- "source": "original; stimulus as noted in stimulus.source_note",
+ "status": "final",
  "saq_slot": 2,
- "stimulus": {
-  "kind": "text",
-  "text": "Abraham Lincoln, Second Inaugural Address, March 4, 1865:\n“On the occasion corresponding to this four years ago all thoughts were anxiously directed to an impending civil war. All dreaded it, all sought to avert it. ... Both parties deprecated war, but one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish, and the war came. ... With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation's wounds, to care for him who shall have borne the battle and for his widow and his orphan, to do all which may achieve and cherish a just and lasting peace among ourselves and with all nations.”",
-  "source_note": "Abraham Lincoln, Second Inaugural Address, March 4, 1865, quoted verbatim from the Avalon Project, Yale Law School (avalon.law.yale.edu/19th_century/lincoln2.asp). Ellipses mark omissions between non-adjacent passages. Public domain."
- },
- "stimulus_set": null,
- "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE thing Lincoln says both sides agreed on in 1861.",
-   "modelAnswer": "Lincoln says that four years earlier all thoughts were anxiously directed to an impending civil war, and that all dreaded it and all sought to avert it. Both sides feared the war that was coming and tried to avoid it. Neither side went into 1861 wanting the war that followed.",
+   "prompt": "Identify one job Lee Chew held in the United States.",
+   "modelAnswer": "Lee Chew first worked as a house servant in an American family in San Francisco, and he later opened a laundry business with a partner. Both jobs were among the few open to Chinese immigrants.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying one thing both sides agreed on, such as dreading the war, seeking to avert it, or fearing civil war.",
-     "notEarned": "Naming something only one side wanted does not earn the point."
+     "criterion": "Earns the point for identifying one job Lee Chew held, such as house servant or laundryman.",
+     "notEarned": "Naming a job Chinese immigrants held in general, without tying it to Lee Chew, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE way Lincoln's account of who started the war differs from the Confederate view of the war's cause.",
-   "modelAnswer": "Lincoln says one side would make war rather than let the nation survive, placing the choice for war on the side that chose secession over the Union. The Confederate view, by contrast, held that the North forced the war by refusing to respect Southern rights and the states' choice to leave. Lincoln blames the decision to break the Union, while Confederates blamed Northern coercion.",
+   "prompt": "Briefly explain one reason Lee Chew gives for why so many Chinese immigrants worked in laundries.",
+   "modelAnswer": "Lee Chew says the laundry business required little capital and was one of the few opportunities open to Chinese immigrants. With most doors closed to them, Chinese workers took the work they could start cheaply.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one difference between Lincoln's account and the Confederate view, such as who chose war, secession versus coercion, or the role of slavery and Southern rights.",
-     "notEarned": "Restating Lincoln's words without comparing them to the Confederate view does not earn the point."
+     "criterion": "Earns the point for explaining one reason Lee Chew gives, such as little capital needed or few opportunities open.",
+     "notEarned": "Naming the laundry business without explaining Lee Chew’s reason does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE way Lincoln's closing call for peace points to a different Reconstruction from the one Radical Republicans wanted.",
-   "modelAnswer": "Lincoln calls for malice toward none and charity for all, which points to a lenient peace that binds up the nation's wounds and brings the South back quickly. Radical Republicans, by contrast, wanted Congress to remake the South, protect Black rights with federal power, and bar former Confederate leaders from office. Lincoln's tone promises reconciliation, while the Radical plan promised a remade South.",
+   "prompt": "Briefly explain one way the Exclusion Act affected Chinese immigrants’ ability to make America their home, as Lee Chew describes it.",
+   "modelAnswer": "Lee Chew says more than half the Chinese in the country would become citizens if allowed, but the law barred them from citizenship. Because they could not become citizens, he asks how they can call America home at all.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining one way Lincoln's closing points to a different Reconstruction, such as leniency versus punishment, quick reunion versus a remade South, or charity versus federal enforcement of Black rights.",
-     "notEarned": "Saying only that Lincoln wanted peace, without contrasting it with the Radical plan, does not earn the point."
+     "criterion": "Earns the point for explaining one effect of exclusion on making a home, such as the bar on citizenship.",
+     "notEarned": "Naming the Exclusion Act without explaining how it kept Chinese immigrants from making a home does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "totalPoints": 3
 }

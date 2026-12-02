@@ -2,83 +2,80 @@
  "id": "apush-saq-0004",
  "lesson": "apush-u1-l1",
  "type": "saq",
- "pool": "test",
+ "pool": "practice",
  "unit": 1,
  "topics": [
   "1.2"
  ],
  "skills": [
-  "1.B",
-  "5.A"
+  "2.A",
+  "2.C"
  ],
  "themes": [
   "GEO",
-  "NAT"
+  "ARC"
  ],
- "reasoning": "comparison",
+ "reasoning": "causation",
  "difficulty": 3,
  "stimulus_set": null,
  "stimulus": {
   "kind": "text",
-  "text": "Secondary passage written for this question. Before Europeans arrived, Native peoples across North America had built many different ways of life. In the Southeast and Midwest, Mississippian chiefdoms farmed maize in river valleys and raised great earthen mounds at Cahokia. In the arid Southwest, Pueblo peoples farmed dry land and built adobe villages. In the Northeast woodlands, Iroquois villagers farmed maize, beans, and squash together. On the rainy Pacific coast, peoples fished for salmon and built settled villages without farming maize.",
-  "source_note": "Original secondary passage written for this question, summarizing the grounding books."
+  "text": "Paraphrase of Thomas Harriot, A Briefe and True Report of the New Found Land of Virginia (1588). Harriot, who lived with the Roanoke colony in 1585 and 1586, wrote that the people of Virginia planted maize, beans, and pumpkins in fields near their towns, and that their harvests fed them through the year. He also wrote that the land held good soil, timber, and other goods that English settlers could use.",
+  "source_note": "Thomas Harriot, A Briefe and True Report (1588)."
  },
- "source": "original; secondary passage written for this question from the grounding books",
+ "source": "original; stimulus paraphrased from Thomas Harriot, A Briefe and True Report (1588), public domain",
  "status": "final",
- "saq_slot": 1,
+ "saq_slot": 2,
  "totalPoints": 3,
  "grounding": {
   "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 3",
-    "section": "Topic 1.2 Native American Societies Before European Contact"
-   },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 6",
     "section": "Native America"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Thomas Harriot, A Briefe and True Report of the New Found Land of Virginia (1588)"
+  ]
  },
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one way in which environment shaped how a Native society in the passage lived.",
-   "modelAnswer": "In the arid Southwest, Pueblo peoples farmed dry land and built adobe villages, a way of life fitted to a dry climate. With little rain, they had to farm dry land and build with sun-dried earth, so the climate itself set the shape of their homes and fields.",
+   "prompt": "Identify one claim Harriot makes about Native farming in Virginia.",
+   "modelAnswer": "Harriot claims the people planted maize, beans, and pumpkins in fields near their towns and that the harvests fed them through the year. Planting three crops in fields near town shows a settled farming life, since the people relied on harvests they had grown themselves.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming one environment-society link from the passage, such as Pueblo dry farming, Iroquois three sisters farming, or Pacific coast fishing villages.",
-     "notEarned": "Naming a society with no link to its environment does not earn the point."
+     "criterion": "Earns the point for naming one claim from the report, such as planting maize, beans, or pumpkins, or harvests feeding the towns.",
+     "notEarned": "Naming a claim Harriot did not make in this report, such as growing tobacco as a cash crop, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how maize farming helped Mississippian chiefdoms like Cahokia grow large.",
-   "modelAnswer": "Maize farming in the fertile river valleys produced surpluses that fed dense populations, and those surpluses supported chiefs, priests, and the labor that raised the mounds. That surplus is what let a farming town grow into a city with mounds, plazas, and thousands of residents.",
+   "prompt": "Explain the purpose of Harriot in writing this report.",
+   "modelAnswer": "Harriot wrote to report what the Roanoke venture had found and to encourage English readers to support further settlement, so he stressed fertile soil, good harvests, and useful goods. A report meant to win backers would play up the colony's promise, so Harriot chose details that made Virginia look worth settling.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that maize surpluses fed dense populations and supported hierarchy or large-scale building.",
-     "notEarned": "Stating only that Cahokia was large, with no link to maize surpluses, does not earn the point."
+     "criterion": "Earns the point for explaining that Harriot wrote to report success and win support or funding for further voyages and settlement.",
+     "notEarned": "Stating only that he wrote to describe the voyage, with no purpose such as winning support, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one similarity between the Pueblo peoples and the Iroquois villagers described in the passage.",
-   "modelAnswer": "Both were settled farming peoples: Pueblo peoples farmed dry land in the Southwest and Iroquois villagers farmed the three sisters in the Northeast, and both lived in permanent villages. In both places, farming gave a steady food supply, so families could stay in one place year after year instead of moving to find food.",
+   "prompt": "Explain one limitation of this report as evidence about Native peoples before European contact.",
+   "modelAnswer": "Harriot wrote as an English colonist hoping to promote settlement, and he describes Native life briefly from outside, so the report shows an English view of Native farming rather than how Native peoples understood their own lives. Because he never lived as a member of those towns, he could record what he saw but not the reasons behind Native choices, so the report is useful for what he observed and limited for what Native peoples thought.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming a similarity with specifics for both groups, such as settled farming or permanent villages.",
-     "notEarned": "Naming a similarity for one group only, with no detail on the other, does not earn the point."
+     "criterion": "Earns the point for explaining one limitation, such as the report reflects Harriot's purpose and brief contact, or it gives no Indigenous voice.",
+     "notEarned": "Stating only that the report is old, with no limitation explained, does not earn the point."
     }
    ]
   }

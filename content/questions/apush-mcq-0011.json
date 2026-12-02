@@ -21,7 +21,7 @@
  "stimulus": {
   "kind": "mixed",
   "text": "The map shows the four voyages of Christopher Columbus, 1492 to 1504. | Voyage | Years | Main landfalls | | First | 1492 to 1493 | Bahamas, Cuba, Hispaniola | | Second | 1493 to 1496 | Lesser Antilles, Puerto Rico, Jamaica, Hispaniola | | Third | 1498 to 1500 | Trinidad and the South American mainland near Venezuela | | Fourth | 1502 to 1504 | Coast of Central America, from Honduras to Panama |",
-  "source_note": "Map by Albert Bushnell Hart, 1906, public domain; voyage dates verified against standard accounts."
+  "source_note": "Albert Bushnell Hart, map of the four voyages of Christopher Columbus, 1492–1504, 1906."
  },
  "source": "original; stimulus map from the shared pool, Hart 1906, public domain; voyage dates verified against standard accounts",
  "grounding": {
@@ -51,12 +51,12 @@
   {
    "key": "B",
    "text": "Each voyage crossed a different ocean to reach the Americas.",
-   "misconception": "Treats four Atlantic crossings as four different oceans; all four crossed the Atlantic."
+   "misconception": "Splits four Atlantic crossings into four different oceans."
   },
   {
    "key": "C",
-   "text": "The voyages ended Spanish interest in the Americas after 1504.",
-   "misconception": "Reads the end of the story backward; Spain kept sending ships and settlers after 1504."
+   "text": "The voyages ended Spanish interest in the Americas after Columbus's fourth voyage.",
+   "misconception": "Reads the voyages' end as the end of Spanish interest itself."
   },
   {
    "key": "D",

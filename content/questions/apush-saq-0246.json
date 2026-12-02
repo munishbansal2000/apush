@@ -1,90 +1,90 @@
 {
  "id": "apush-saq-0246",
  "type": "saq",
- "unit": 8,
- "topics": [
-  "8.6"
- ],
- "lesson": "apush-u8-l2",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 9,
+ "topics": [
+  "9.2"
+ ],
  "skills": [
   "1.B",
-  "2.B"
+  "5.A"
  ],
  "themes": [
-  "SOC",
   "PCE"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
+ "difficulty": 3,
+ "status": "final",
+ "lesson": "apush-u9-l1",
+ "source": "original; stimulus paraphrased from the grounding books or drawn from the shared image pool",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)"
+    "chapter": "Chapter 11",
+    "section": "C. Reducing Big Government: Rhetoric and Reality"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 26",
-    "section": "Prosperity and Anxiety: The 1950s"
+    "chapter": "Chapter 29",
+    "section": "Prosperity and a New World Order (1988-2000)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+    "chapter": "Chapter 13",
+    "section": "Reagan, H. W., Clinton, and W. (1980-2001)"
    }
-  ]
+  ],
+  "primary_sources": []
  },
- "source": "original; stimulus is an original secondary passage written for this question, facts from the grounding books",
- "saq_slot": 1,
- "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
-  "text": "The Montgomery Bus Boycott did not begin with a single act of defiance. For years before Rosa Parks was arrested, the Women's Political Council in Montgomery had planned a boycott of the city buses. When Parks was arrested on December 1, 1955, its leader, Jo Ann Robinson, wrote a leaflet that night, and she and her students ran off thousands of copies overnight, and Black residents of Montgomery stayed off the buses the next day. The boycott then lasted for more than a year, held together by carpools, church networks, and the Montgomery Improvement Association, led by the young minister Martin Luther King Jr."
+  "source_note": "The limits of shrinking government after Reagan",
+  "text": "Republican leaders from Reagan onward often promised to bring the era of big government to an end. Yet the federal government kept growing. Popular programs like Social Security and Medicare proved politically untouchable, military spending rose sharply under Reagan, and later Republican presidents added new federal responsibilities in security and education."
  },
  "stimulus_set": null,
+ "saq_slot": 1,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one group the passage says helped plan or carry out the Montgomery Bus Boycott.",
-   "modelAnswer": "The passage says the Women's Political Council had planned a boycott. Its leader, Jo Ann Robinson, wrote a leaflet the night of the arrest and ran off thousands of copies overnight.",
+   "prompt": "Identify one limit on conservative efforts to shrink the government described in the passage.",
+   "modelAnswer": "The passage describes popular programs like Social Security and Medicare as politically untouchable. No president could cut them without paying a heavy electoral price, so the core of the welfare state survived every conservative attack.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying the Women's Political Council, the Montgomery Improvement Association, or church networks, as named in the passage.",
-     "notEarned": "Naming a group the passage does not mention, such as the NAACP Legal Defense Fund, does not earn the point."
+     "criterion": "Earns the point for identifying a limit, such as the popularity of Social Security and Medicare, rising military spending, or new federal responsibilities.",
+     "notEarned": "Restating the passage with no limit identified does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason the boycott was able to last for more than a year.",
-   "modelAnswer": "The boycott lasted because the community built its own way to travel, with carpools and church networks carrying people who refused to ride the buses. That support system let ordinary residents keep the boycott going day after day.",
+   "prompt": "Explain how one specific development supports the passage's claim that government kept growing.",
+   "modelAnswer": "Under President George W. Bush, the federal government created the Department of Homeland Security and passed the No Child Left Behind Act. Both expanded Washington's reach into security and education, even though Bush campaigned as a conservative.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason the boycott lasted, such as the carpool system, church networks, the Montgomery Improvement Association's organization, or the economic pressure on the bus company.",
-     "notEarned": "Restating that the boycott lasted a long time without explaining what sustained it does not earn the point."
+     "criterion": "Earns the point for explaining a development showing government growth, such as the Department of Homeland Security, No Child Left Behind, the Medicare prescription-drug benefit, or rising military spending.",
+     "notEarned": "Naming a development with no link to the passage's claim does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one effect of the Montgomery Bus Boycott on the civil rights movement.",
-   "modelAnswer": "The boycott made Martin Luther King Jr. a national figure, since he led the Montgomery Improvement Association through the long campaign. It also showed that disciplined nonviolent protest could win, which encouraged the movement's later campaigns.",
+   "prompt": "Explain one way the conservative movement nonetheless changed American politics.",
+   "modelAnswer": "The conservative movement changed the terms of political debate, making tax cuts, deregulation, and suspicion of Washington the default language of both parties. Even Democratic presidents like Clinton declared the era of big government over and signed welfare reform.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one effect, such as King's rise to national leadership, the founding of the Southern Christian Leadership Conference in 1957, or the spread of nonviolent protest as a tactic.",
-     "notEarned": "Naming a later event without explaining how the boycott helped cause it does not earn the point."
+     "criterion": "Earns the point for explaining a lasting conservative change, such as reshaping the debate over government's role, cutting taxes and regulation, or pulling Democrats toward the center.",
+     "notEarned": "Naming a change with no explanation does not earn the point."
     }
    ]
   }
- ]
+ ],
+ "totalPoints": 3
 }

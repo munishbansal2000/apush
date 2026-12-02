@@ -37,7 +37,7 @@
  "stimulus": {
   "kind": "table",
   "text": "Black population of the United States, counted by the federal census:\n\n| Year | Enslaved people | Free Black people |\n| --- | --- | --- |\n| 1790 | 697,681 | 59,527 |\n| 1800 | 893,602 | 108,435 |\n| 1820 | 1,538,022 | 233,634 |\n| 1840 | 2,487,355 | 386,293 |\n\nCongress banned the importation of enslaved people from abroad, effective January 1, 1808.",
-  "source_note": "Data table from the United States federal census, 1790-1840: free and enslaved Black population. Totals checked against the Census Bureau's Negro Population 1790-1915 and Gannett, Statistics of the Negroes in the United States (1894)."
+  "source_note": "Free and enslaved Black population of the United States, 1790–1840. Source: United States federal census."
  },
  "stimulus_set": "census-table",
  "source": "original; data table from the United States federal census, 1790-1840",
@@ -51,7 +51,7 @@
   {
    "key": "B",
    "text": "Congress banned the importation of enslaved people in 1808",
-   "misconception": "The ban is real, but the table shows growth continued anyway."
+   "misconception": "Treats closing slave imports as evidence that slavery itself was dying out."
   },
   {
    "key": "C",
@@ -60,7 +60,7 @@
   {
    "key": "D",
    "text": "New York ended slavery gradually, with final emancipation in 1827",
-   "misconception": "One state’s law does not answer a national claim."
+   "misconception": "Generalizes New York’s gradual emancipation into a national decline in slavery."
   }
  ],
  "rationales": {
@@ -68,6 +68,6 @@
   "B": "The 1808 ban closed imports, yet the enslaved column keeps rising. The ban does not show slavery dying.",
   "C": "The enslaved rose from 697,681 in 1790 to 2,487,355 in 1840, more than triple. A dying institution does not triple.",
   "D": "New York’s gradual emancipation is one state’s story. The table counts the whole country.",
-  "general": "1. Test the claim against the enslaved column. It rises in every census shown.\n2. Measure the rise. About 698,000 in 1790 becomes about 2,487,000 in 1840, more than triple.\n3. Name the answer. A dying institution does not more than triple.\nBackground: The census counted enslaved people every ten years from 1790.\nRemember: test a claim about dying out against the numbers, not against the hopes."
+  "general": "1. Test the claim against the enslaved column. It rises in every census shown.\n2. Measure the rise. About 698,000 in 1790 becomes about 2,487,000 in 1840, more than triple.\n3. Name the answer. A dying institution does not more than triple.\nThe census counted enslaved people every ten years from 1790.\nRemember: test a claim about dying out against the numbers, not against the hopes."
  }
 }

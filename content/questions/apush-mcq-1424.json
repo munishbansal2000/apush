@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "map",
-  "source_note": "Presidential election results by county, 1860 (Tilden76, Wikimedia Commons, File:PresidentialCounty1860Colorbrewer.gif; data: Minnesota Population Center, National Historical Geographic Information System v2.0, 2011). Viewed before writing. The file page confirms: “No vote was taken in South Carolina because presidential electors were chosen by the state legislature.” License: attribution — free use with credit to the holder.",
+  "source_note": "Presidential election results by county, 1860 (Tilden76, Wikimedia Commons; data: Minnesota Population Center, National Historical Geographic Information System v2.0, 2011). No vote was taken in South Carolina because presidential electors were chosen by the state legislature. License: attribution — free use with credit to the holder.",
   "text": "A map of the presidential election of 1860, by county. Red shades mark counties won by Abraham Lincoln, green shades counties won by John C. Breckinridge, blue shades counties won by Stephen A. Douglas, and yellow shades counties won by John Bell. Purple shades mark counties where fusion tickets won. Hatched counties mark ties. Darker shades mean a larger share of the vote. Gray marks counties where no vote was recorded. The territories in the West cast no electoral votes."
  },
  "figures": [
@@ -59,13 +59,13 @@
  "options": [
   {
    "key": "A",
-   "text": "It proves Lincoln won a majority of the popular vote.",
-   "misconception": "A county map shows where votes were won, not how many were cast; it cannot give a national total."
+   "text": "It proves Lincoln won a majority of the popular vote in 1860 across America.",
+   "misconception": "Reads county shading as national popular-vote totals."
   },
   {
    "key": "B",
-   "text": "It proves Breckinridge would have won a two-man race.",
-   "misconception": "The map records a four-way race; it cannot show what a different race would have done."
+   "text": "It proves Breckinridge would have won a two-man race against Lincoln in 1860.",
+   "misconception": "Infers two-man outcome from four-way county results."
   },
   {
    "key": "C",
@@ -74,14 +74,14 @@
   {
    "key": "D",
    "text": "It proves the territories voted for Douglas.",
-   "misconception": "The territories cast no electoral votes and appear blank on the map."
+   "misconception": "Counts western territories as Douglas electoral states."
   }
  ],
  "rationales": {
   "A": "A county map shows where votes were won, not how many were cast; it cannot give a national total.",
   "B": "The map records a four-way race; it cannot show what a different race would have done.",
-  "C": "The colors sit in blocs: Lincoln's red in the North, Breckinridge's green in the South, Bell's yellow in the Upper South. Background: the map is evidence of regional voting, not of national totals.",
+  "C": "The colors sit in blocs: Lincoln's red in the North, Breckinridge's green in the South, Bell's yellow in the Upper South. The map is evidence of regional voting, not of national totals.",
   "D": "The territories cast no electoral votes and appear blank on the map.",
-  "general": "1. A map shows place, not totals.\n2. What it shows well is where each man's strength lay.\n3. Background: the Electoral College turns those regional blocs into state victories, which is how Lincoln won.\n4. Use a source for what it measures, and ask what it cannot measure.\nRemember: a map answers “where,” not “how many” — match the claim to the evidence."
+  "general": "1. A map shows place, not totals.\n2. What it shows well is where each man's strength lay.\n3. The Electoral College turns those regional blocs into state victories, which is how Lincoln won.\n4. Use a source for what it measures, and ask what it cannot measure.\nRemember: a map answers “where,” not “how many” — match the claim to the evidence."
  }
 }

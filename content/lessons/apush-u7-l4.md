@@ -67,12 +67,12 @@ questions:
 - apush-mcq-2433
 - apush-mcq-2434
 - apush-mcq-2435
-- apush-saq-0221
-- apush-saq-0222
-- apush-saq-0223
-- apush-dbq-0078
-- apush-dbq-0079
-- apush-leq-0074
+- apush-saq-0293
+- apush-saq-0199
+- apush-saq-0200
+- apush-dbq-0099
+- apush-dbq-0070
+- apush-leq-0097
 - apush-mcq-2297
 - apush-mcq-2298
 - apush-mcq-2299
@@ -99,9 +99,9 @@ questions:
 - apush-mcq-2320
 - apush-mcq-2321
 - apush-mcq-2322
-- apush-saq-0224
-- apush-saq-0225
-- apush-dbq-0080
+- apush-saq-0201
+- apush-saq-0202
+- apush-dbq-0071
 status: final
 ---
 The Depression broke the old idea that the government should leave the economy alone. This lesson answers the question of what took its place: how Franklin Roosevelt rebuilt the federal government in four years, where his New Deal stopped short, and why the country that rebuilt itself at home still tried to stay out of the world's wars.
@@ -123,7 +123,7 @@ Banking reform came first in importance. The Glass-Steagall Act of 1933 separate
 The **TVA**, the Tennessee Valley Authority, showed the new reach of the federal government. Congress created it in 1933 to develop the Tennessee River Valley through dams and electricity. Look at the photograph: Norris Dam under construction on the Clinch River in 1936, its concrete face rising above the water while workers cross narrow walkways. The dam made power, controlled floods, and brought work to a poor region that had little of any of these.
 
 ![Norris Dam under construction on the Clinch River, Tennessee, 1936](u7/norris-dam-1936.jpg)
-Figure 1: Norris Dam under construction, Clinch River, Tennessee, 1936. Public domain (Tennessee Valley Authority).
+Figure 1: Norris Dam under construction, Clinch River, Tennessee, 1936. (Tennessee Valley Authority).
 
 ## The Second New Deal
 
@@ -134,7 +134,7 @@ Roosevelt answered with the Second New Deal of 1935, which shifted from reviving
 Look at the poster "Work Pays America," made for the Works Progress Administration in the late 1930s. A farmer with a rake and a worker with a hammer shake hands over a stalk of wheat, under the word "Prosperity." The poster says the New Deal's case in one picture: work, not charity, would rebuild the country, and the government would provide the work. The WPA employed more than eight million people before it closed in 1943.
 
 ![A farmer and a worker shake hands over a stalk of wheat under the word Prosperity](u7/wpa-work-pays-america-1937.jpg)
-Figure 2: Vera Bock, "Work Pays America," Works Progress Administration, 1936-1941. Public domain (Library of Congress).
+Figure 2: Vera Bock, "Work Pays America," Works Progress Administration, 1936-1941. (Library of Congress).
 
 ## Limits and opposition
 
@@ -158,13 +158,13 @@ Congress then tried to keep the country out of war. The **Neutrality Acts** of 1
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0222 (Topic 7.10)
+### Worked item 1 — apush-saq-0199 (Topic 7.10)
 
 The stimulus is a paraphrase of Senator Huey Long's Share Our Wealth radio address, February 1934.
 
 > Paraphrase of Senator Huey Long, Share Our Wealth radio address, February 1934: Long charged that a tiny elite hoarded the nation's wealth while millions suffered in the Depression. He proposed capping personal fortunes, guaranteeing every family a homestead and a minimum yearly income, shortening the workweek, and providing free college and old-age pensions, all paid for by steep taxes on the rich.
 
-Source: Paraphrase of Senator Huey Long, Share Our Wealth radio address, February 1934. Post-1929 source, paraphrased, not quoted.
+Source: Paraphrase of Senator Huey Long, Share Our Wealth radio address, February 1934.
 
 a. Identify ONE proposal in Long's Share Our Wealth plan.
 
@@ -180,7 +180,7 @@ Model answer: Pressure from the left pushed Roosevelt toward the Second New Deal
 
 How to think about it: part a asks for one proposal in Long's plan, so name the cap on fortunes or a guarantee for families. Part b asks why Long threatened Roosevelt, so count his following and his talk of running in 1936. Part c asks for one effect on the New Deal, so connect the pressure from the left to the Second New Deal.
 
-### Worked item 2 — apush-saq-0223 (Topic 7.10)
+### Worked item 2 — apush-saq-0200 (Topic 7.10)
 
 The stimulus is a photograph of Norris Dam under construction on the Clinch River in Tennessee, 1936.
 
@@ -202,13 +202,13 @@ Model answer: The TVA was the federal government's first experiment in regional 
 
 How to think about it: part a asks which agency built the dam, so name the TVA and its date. Part b asks for one purpose beyond jobs, so name electricity or flood control. Part c asks how the agency showed a new federal role, so name regional planning: Washington built and ran the dams itself.
 
-### Worked item 3 — apush-saq-0224 (Topic 7.11)
+### Worked item 3 — apush-saq-0201 (Topic 7.11)
 
-The stimulus is original secondary text on American internationalism without entanglement in the 1920s.
+Read this passage on American internationalism without entanglement in the 1920s:
 
 > In the 1920s the United States practiced what historians call internationalism without entanglement. It hosted the Washington Naval Conference, signed the Kellogg-Briand Pact with more than sixty other nations, and took part in disarmament talks, all without joining the League of Nations or accepting any binding promise to defend another country.
 
-Source: Original secondary text, written for this question from Barron's Premium 2027, Chapter 9, Topic 7.11, and Princeton Review, Chapter 11.
+Source: Summary account of American internationalism without entanglement in the 1920s.
 
 a. Identify ONE example of American internationalism without entanglement in the 1920s.
 

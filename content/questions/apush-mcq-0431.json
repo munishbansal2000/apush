@@ -18,10 +18,10 @@
  "stimulus_set": "revere-massacre",
  "stimulus": {
   "kind": "image",
-  "text": "The engraving, 'The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,' was engraved, printed, and sold by Paul Revere. It shows a neat line of British soldiers firing a single volley into a crowd of Bostonians, with five men fallen in the foreground. Below the image, the names of the dead are listed: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr \u2014 'Killed. Six wounded.'",
-  "source_note": "Paul Revere, 1770. Library of Congress. Public domain (pre-1930)."
+  "text": "The engraving, 'The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,' was engraved, printed, and sold by Paul Revere. It shows a neat line of British soldiers firing a single volley into a crowd of Bostonians, with five men fallen in the foreground. Below the image, the names of the dead are listed: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr — 'Killed. Six wounded.'",
+  "source_note": "Paul Revere, “The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,” engraving, 1770 (Library of Congress)."
  },
- "source": "original; stimulus viewed before writing \u2014 Paul Revere, 1770, Library of Congress, public domain.",
+ "source": "original; stimulus viewed before writing — Paul Revere, 1770, Library of Congress, public domain.",
  "grounding": {
   "books": [
    {
@@ -47,18 +47,18 @@
  "options": [
   {
    "key": "A",
-   "text": "Fleeing from an armed colonial militia",
-   "misconception": "No militia is shown, and the soldiers are not fleeing \u2014 they stand in a neat firing line, which is the point of the image."
+   "text": "Fleeing from an armed colonial militia advancing through King Street",
+   "misconception": "Reads a disciplined firing line as soldiers fleeing colonial militia."
   },
   {
    "key": "B",
-   "text": "Defending themselves against a surprise attack",
-   "misconception": "The engraving shows no attack on the soldiers \u2014 the crowd is unarmed and falling, while the soldiers fire in order."
+   "text": "Defending themselves against a surprise attack by an armed crowd",
+   "misconception": "Invents an armed attack on an ordered firing line."
   },
   {
    "key": "C",
-   "text": "Refusing an order to fire on the crowd",
-   "misconception": "The soldiers are shown firing, not refusing \u2014 the image's charge is that they fired deliberately, on command."
+   "text": "Refusing an order to fire on the crowd gathered before them",
+   "misconception": "Refuses a volley the soldiers are shown firing."
   },
   {
    "key": "D",
@@ -67,11 +67,11 @@
  ],
  "answerKey": "D",
  "rationales": {
-  "D": "Look at the line: the soldiers stand shoulder to shoulder, muskets level, firing together through one cloud of smoke. The engraving shows a deliberate volley, not a scramble \u2014 that is the charge it makes.",
+  "D": "Look at the line: the soldiers stand shoulder to shoulder, muskets level, firing together through one cloud of smoke. The engraving shows a deliberate volley, not a scramble — that is the charge it makes.",
   "A": "There is no militia and no flight. The soldiers advance in formation; the crowd falls.",
   "B": "No attack on the soldiers is shown. The crowd is unarmed, and the soldiers fire in order.",
   "C": "The soldiers are firing, not refusing. The image's accusation is that they fired on command.",
-  "general": "1. Look at the soldiers first. They stand in a neat line, muskets level, firing as one \u2014 the image of an ordered volley.\n2. Look at the crowd. Men fall in the foreground, unarmed, with no weapons shown in their hands.\n3. Ask what the picture argues. Not that shots were fired \u2014 everyone agreed on that \u2014 but that the firing was deliberate murder, ordered and carried out.\nRemember: an image can argue as loudly as a paragraph \u2014 read the arrangement, not just the subject."
+  "general": "1. Look at the soldiers first. They stand in a neat line, muskets level, firing as one — the image of an ordered volley.\n2. Look at the crowd. Men fall in the foreground, unarmed, with no weapons shown in their hands.\n3. Ask what the picture argues. Not that shots were fired — everyone agreed on that — but that the firing was deliberate murder, ordered and carried out.\nRemember: an image can argue as loudly as a paragraph — read the arrangement, not just the subject."
  },
  "figures": [
   {

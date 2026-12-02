@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.5"
+  "4.7"
  ],
- "lesson": "apush-u4-l3",
+ "lesson": "apush-u4-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,9 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "WXT",
-  "WOR",
-  "SOC"
+  "PCE",
+  "NAT"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -24,149 +23,157 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, B. Advances in Technology"
+    "section": "Topic 4.7 Expanding Democracy, A. Participatory Democracy and an Expanding Electorate"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, D. Regional Specialization"
+    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "The Rise of Manufacturing"
+    "section": "The Election of 1824"
    },
    {
-    "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "The North and the Textile Industry"
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "President Jackson"
    },
    {
-    "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "Market Revolution"
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "The Whig Party and the Second Party System"
    }
   ],
   "primary_sources": [
-   "\"Dignity of Labor,\" The Lowell Offering, 1842"
+   "Alexis de Tocqueville, Democracy in America, vol. 2 (1840)"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1813-1842. See documents."
+  "source_note": "Seven documents, 1824-1841. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Lowell Offering wording verified against the Project Gutenberg text",
- "prompt": "Evaluate the extent to which industrialization changed the daily lives of American workers in the period 1800-1848.",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Tocqueville wording verified against the Bill of Rights Institute excerpts",
+ "prompt": "Evaluate the extent to which political parties transformed American democracy in the period 1824-1848.",
  "documents": [
   {
    "n": 1,
-   "kind": "text",
-   "date": "1813",
-   "title": "The first power loom",
-   "source": "Account of the first power loom in the United States, 1813, paraphrased. Public domain.",
-   "sourcing": "A description of the power loom that let American mills make finished cloth in the factory.",
-   "text": "The first power loom, built in 1813, meant that textile manufacturers could produce both thread and finished fabric in their own factories, quickly and cheaply. Women who had woven their own cloth at home began to buy cloth instead."
+   "kind": "table",
+   "date": "1824",
+   "title": "The election of 1824",
+   "source": "Electoral vote totals for the presidential election of 1824 (public record).",
+   "sourcing": "Election returns for a four-way race that no candidate won outright.",
+   "text": "Electoral votes: Andrew Jackson 99, John Quincy Adams 84, William H. Crawford 41, Henry Clay 37. No candidate won a majority, so the House of Representatives chose the president. The House chose Adams, and Adams named Clay secretary of state."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1816",
-   "title": "The Waltham-Lowell system",
-   "source": "Description of the Waltham-Lowell system, 1810s, paraphrased. Public domain.",
-   "sourcing": "A description of the factory system developed in Waltham and Lowell, Massachusetts.",
-   "text": "The Waltham-Lowell system brought all stages of textile production under one roof, with employees living in company housing. Mill owners recruited young women from nearby farms, paid them cash wages, and housed them in chaperoned boardinghouses."
+   "date": "1829",
+   "title": "Jackson defends rotation in office",
+   "source": "Andrew Jackson, first annual message to Congress, 1829, paraphrased.",
+   "sourcing": "The new president explains his policy of replacing officeholders.",
+   "text": "Jackson argued that long tenure in office corrupted public officials and that rotation in office would keep government honest. He replaced many of Adams's officeholders with his own supporters, holding that any reasonably capable citizen could do a government job."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1834",
-   "title": "The Lowell mill girls turn out",
-   "source": "Account of the Lowell turn-out of 1834, paraphrased. Public domain.",
-   "sourcing": "A description of the strike by Lowell mill women against a wage cut.",
-   "text": "In 1834, when the Lowell mills cut wages, hundreds of mill girls walked out of the mills in protest, marching together through the town. The turn-out showed that wage workers could act together against their employers, though the mills soon replaced them."
+   "date": "1833",
+   "title": "The Whigs organize",
+   "source": "Account of the formation of the Whig Party, 1833.",
+   "sourcing": "An account of the formation of the second party system, written from the opposition's side.",
+   "text": "Jackson's opponents, led by Henry Clay, organized the Whig Party in 1833. The Whigs opposed Jackson's strong presidency and favored a national bank, protective tariffs, and federally funded internal improvements."
   },
   {
    "n": 4,
    "kind": "text",
    "date": "1836",
-   "title": "The ten-hour day",
-   "source": "Account of the ten-hour movement, 1836, paraphrased. Public domain.",
-   "sourcing": "A description of the campaign by industrial workers for shorter working hours.",
-   "text": "In the 1830s, industrial workers began calling on state legislatures to limit the working day. Mill hands commonly worked eleven to thirteen hours a day, and the ten-hour movement asked for a shorter day so workers would have time for rest and study."
+   "title": "Van Buren wins",
+   "source": "Account of the election of 1836.",
+   "sourcing": "An account of the 1836 election and of party organization.",
+   "text": "Jackson's chosen successor, Martin Van Buren, won the election of 1836. Van Buren had built the Democratic Party into a disciplined national organization, the first highly organized political party in American history."
   },
   {
    "n": 5,
-   "kind": "text",
+   "kind": "image",
    "date": "1840",
-   "title": "The ten-hour day for federal workers",
-   "source": "President Martin Van Buren's executive order, 1840, paraphrased. Public domain.",
-   "sourcing": "The president's order setting hours for workers on federal projects.",
-   "text": "In 1840, President Martin Van Buren ordered a ten-hour working day for laborers on federal public works. The order answered the workers' campaign, though it covered only federal projects and not the private mills where most factory hands worked."
+   "title": "Harrison campaign lithograph",
+   "source": "Lithograph “General Wm. H. Harrison of Tippecanoe, Fort Meigs and the Thames,” published 1840 (Library of Congress).",
+   "sourcing": "A campaign portrait published in the election year, meant to sell the candidate to voters.",
+   "figure": "u4/barrons-2027-ch06-09.jpg",
+   "text": "The lithograph shows General William Henry Harrison in military uniform, with a wreath below naming him “of Tippecanoe, Fort Meigs and the Thames.”"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1842",
-   "title": "Mill women defend their work",
-   "source": "Dignity of Labor, The Lowell Offering, 1842, abridged. Public domain.",
-   "sourcing": "An essay by the young women working in the Lowell textile mills, defending wage labor.",
-   "text": "\"From whence originated the idea, that it was derogatory to a lady's dignity, or a blot upon the female character, to labor? . . . Few American fortunes will support a woman who is above the calls of her family. . . . To be able to earn one's own living by laboring with the hands, should be reckoned among female accomplishments.\""
+   "date": "1840",
+   "title": "Log cabin and hard cider",
+   "source": "Account of the Whig campaign of 1840, paraphrased from standard histories.",
+   "sourcing": "An account of the Whig campaign of 1840, telling the campaign's own story.",
+   "text": "Democrats sneered that Harrison would be content with a log cabin and hard cider. The Whigs embraced the image, presenting the wealthy Virginia general as a humble frontiersman, and campaigned under the slogan “Tippecanoe and Tyler Too.”"
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "1837",
-   "title": "The steel plow",
-   "source": "Account of John Deere's steel plow, 1837, paraphrased. Public domain.",
-   "sourcing": "A description of the plow Deere developed for prairie farming.",
-   "text": "John Deere's steel plow, developed in 1837, proved more durable and efficient than the cast-iron plow. It cut through thick prairie soil, letting farm families work more land with fewer hands and sell more grain to distant markets."
+   "date": "1841",
+   "title": "Tyler takes the oath",
+   "source": "Account of the presidential succession of 1841.",
+   "sourcing": "An account of the first time a vice president succeeded a dead president.",
+   "text": "Harrison died a month after his inauguration in 1841. Vice President John Tyler took the presidential oath and claimed the full powers of the presidency, setting the precedent that a vice president becomes president, not merely acting president, on a president's death."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which industrialization changed the daily lives of American workers, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Political parties transformed American democracy to a great extent between 1824 and 1848, because the disputed election of 1824 destroyed caucus politics and Democrats and Whigs built disciplined national organizations that nominated candidates, distributed offices, manufactured campaign images, and mobilized mass electorates, though those parties competed for white male voters while leaving women, enslaved people, and Native nations outside the democracy they organized so energetically."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the cutoff of British imports during the Embargo and the War of 1812, or the growth of a national market after 1815.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Era of Good Feelings, the fall of property qualifications, or the rise of mass parties.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "During the Era of Good Feelings a single Democratic-Republican party dominated national politics and congressmen selected nominees through the King Caucus, leaving ordinary voters little organized choice. The four-way election of 1824, in which Jackson won the most electoral votes but the House chose Adams, shattered that arrangement. As property qualifications fell, politicians needed permanent organizations to reach a broadened electorate, and party-building became the central work of the next two decades."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, the 1824 returns giving Jackson 99 electoral votes, Adams 84, Crawford 41, and Clay 37 before the House chose Adams and made Clay secretary of state, supports the claim that old politics broke because no candidate commanded a majority and bargaining replaced voter decision. Document 4's Van Buren winning in 1836 after building a disciplined national Democratic organization shows parties replacing caucus management. Document 6's Whigs embracing log cabin and hard cider under Tippecanoe and Tyler Too shows those organizations campaigning through slogans and manufactured identity."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of the change.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1’s 1824 House decision for Adams after Jackson led in electoral votes shows caucus politics collapsing; Document 2’s Jackson defending rotation as honesty shows parties distributing offices to loyalists; Document 3’s Whigs organizing in 1833 shows opposition becoming a program; Document 4’s Van Buren winning through disciplined organization shows party machinery choosing successors; Document 5’s Harrison lithograph shows candidates marketed as heroes; Document 6’s log-cabin campaign shows image defeating biography. Document 7, Tyler claiming full presidential powers in 1841, marks a limit: succession still turned on constitutional improvisation, not party choice."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Panic of 1819, the Tariff of 1816, or the Waltham-Lowell system.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Dorr Rebellion, the expansion of white male suffrage in state constitutions, or the penny press.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The Democratic national convention at Baltimore in 1832 nominated Martin Van Buren for vice president by delegate vote, replacing selection by congressional caucus with selection by party representatives assembled for that purpose. The convention proves parties transformed democracy procedurally: legitimacy now came from organized party gatherings claiming to embody the people's will, even though delegates were party activists rather than the whole electorate choosing directly."
   },
   {
    "points": 1,
-   "skill": "6.B",
+   "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because the Harrison lithograph was published in the election year of 1840 to sell the candidate, Document 5's uniformed general beneath Tippecanoe, Fort Meigs, and the Thames is useful for showing parties marketing military heroism to mass voters, though it cannot prove Harrison's governing program. Because Jackson defended rotation in his first annual message to Congress, Document 2's anti-corruption argument is useful for showing spoils justified from the presidency as democratic honesty, proving parties transformed patronage into principle."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the market revolution transformed the economy and where older ways persisted.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D",
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where politics became more democratic and where older limits held.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Parties made democracy mass, organized, and tribal at once, because disciplined organizations could nominate Van Buren, market Harrison as a log-cabin frontiersman, and turn out millions while campaigns rewarded personality and loyalty over deliberation. John Tyler exposes the limit: Harrison's death made a vice president chosen for ticket balance into a president claiming full powers, and the Whig organization that won the election could neither control nor remove the man its own campaign had elevated."
   }
  ],
- "modelOutline": "Thesis: Industrialization changed workers' daily lives to a great extent: it moved work from the home to the factory clock, gave young women cash wages and a life of their own, and taught workers to act together, but long hours and low pay stayed, and most Americans still farmed.\nContext: Before factories, most manufacturing was home piecework under the putting-out system, and most Americans farmed for their families. The cutoff of British goods during the embargo and the War of 1812 pushed manufacturing into American mills.\nGrouping: Documents 1 and 2 show the new factory and its workforce; Documents 3, 4, and 5 show workers answering with protest and the ten-hour campaign; Documents 6 and 7 show how workers judged their new lives and how farm work changed too.\nBeyond the documents: By the early 1840s, over 75,000 workers, nearly half of them women, worked in American textile mills; the Lowell system lasted until Irish immigration in the 1840s and 1850s made factory labor plentiful.\nComplexity: The change was real but mixed: mill work gave farm daughters wages and independence, yet it also set their hours by the factory bell and cut their pay when the mills chose.",
+ "modelOutline": "Thesis: Political parties transformed American democracy to a great extent between 1824 and 1848, turning elections from elite contests into mass campaigns run by disciplined organizations, though the parties still served only the white male electorate and left the deepest exclusions untouched.\nContext: In the Era of Good Feelings one party ruled and congressmen picked nominees in caucus. The disputed election of 1824 broke that order, and by the 1830s two mass parties, Democrats and Whigs, competed for a broadened electorate.\nGrouping: Documents 1 and 2 show the break: a disputed election and Jackson's rotation in office. Documents 3 and 4 show the new organizations: the Whigs and Van Buren's disciplined Democrats. Documents 5, 6, and 7 show mass campaigning and its consequences: a hero's portrait, a log-cabin slogan, and a succession no one had planned for.\nSourcing: Document 5 is an 1840 campaign lithograph of William Henry Harrison, published in the election year to sell the candidate to voters, so it proves parties marketed a manufactured military-hero image to a mass electorate. Document 2 is Jackson's first annual message to Congress in 1829, in which the new president explains rotation in office as a cure for corruption, so it proves the spoils system was defended from the top as democratic honesty. Together they show parties transforming democracy by organizing both images and jobs.\nBeyond the documents: Tocqueville observed that Americans constantly formed associations, and parties were the largest of them; nominating conventions replaced the caucus, so party members chose nominees.\nComplexity: Parties made democracy mass and organized, yet they also made it tribal: campaigns ran on personality and slogan, and the spoils system tied government jobs to party loyalty.",
  "totalPoints": 7
 }

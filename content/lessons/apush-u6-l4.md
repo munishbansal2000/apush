@@ -77,9 +77,9 @@ questions:
 - apush-mcq-1889
 - apush-mcq-1890
 - apush-mcq-1891
-- apush-saq-0189
-- apush-saq-0190
-- apush-dbq-0064
+- apush-saq-0170
+- apush-saq-0171
+- apush-dbq-0056
 - apush-mcq-1806
 - apush-mcq-1807
 - apush-mcq-1808
@@ -110,12 +110,12 @@ questions:
 - apush-mcq-1833
 - apush-mcq-1834
 - apush-mcq-1835
-- apush-saq-0185
-- apush-saq-0186
-- apush-saq-0200
-- apush-dbq-0061
-- apush-dbq-0062
-- apush-leq-0062
+- apush-saq-0166
+- apush-saq-0167
+- apush-saq-0290
+- apush-dbq-0098
+- apush-dbq-0054
+- apush-leq-0056
 - apush-mcq-1836
 - apush-mcq-1837
 - apush-mcq-1838
@@ -144,10 +144,10 @@ questions:
 - apush-mcq-1861
 - apush-mcq-1862
 - apush-mcq-1863
-- apush-saq-0187
-- apush-saq-0188
-- apush-dbq-0063
-- apush-leq-0063
+- apush-saq-0168
+- apush-saq-0169
+- apush-dbq-0055
+- apush-leq-0057
 status: final
 ---
 
@@ -166,7 +166,7 @@ Migration moved Americans too. Black Southerners left the South for Kansas in 18
 The new immigrants crowded into cities, and the cities were not ready. They lived in **tenements**, apartment houses packed with families, often without running water or light. Jacob Riis photographed the worst of it. Look at the photograph: a narrow alley between tall tenement buildings, laundry on lines overhead, and men standing in doorways and on a wooden balcony. Riis called the alley "Bandits' Roost" and published the photograph in 1890, in How the Other Half Lives, to show middle-class readers how the other half lived.
 
 ![A narrow alley between tall tenement buildings, laundry on lines overhead](u7/5s24-exam2-mcq-12.jpg)
-Figure 1: "Bandits' Roost," Mulberry Street, New York, photographed by Jacob Riis in 1888. Public domain.
+Figure 1: "Bandits' Roost," Mulberry Street, New York, photographed by Jacob Riis in 1888.
 
 Riis counted tenant houses in New York rising from fifteen thousand to thirty-seven thousand, and he linked that growth to the drift of the population to the cities. His point was not that every immigrant lived in a crime-ridden alley. His point was that the city had built housing for profit and left the people inside it to cope. The photograph is evidence of crowding and poverty, not of the character of the people who lived there.
 
@@ -179,7 +179,7 @@ Arrival itself could be dangerous. Look at the cartoon: six swindlers wait in ho
 Frederick Burr Opper drew it for Puck in June 1882, and his point runs against most cartoons of the era. The danger in his drawing is not the immigrant. It is the swindler waiting to rob the immigrant, and the policeman who watches and does nothing.
 
 ![Swindlers wait in holes with steel jaws for immigrants outside Castle Garden](u6/original-u6-castle-garden-emigrant-catchers.jpg)
-Figure 2: Frederick Burr Opper, "Castle Garden Emigrant-Catchers," Puck, June 14, 1882. Public domain.
+Figure 2: Frederick Burr Opper, "Castle Garden Emigrant-Catchers," Puck, June 14, 1882.
 
 The Chinese faced a different welcome: the law itself. The **Chinese Exclusion Act** of 1882 was the first federal law banning immigrants by nationality, and it barred Chinese laborers from entering the country.
 
@@ -208,7 +208,7 @@ Leisure became something to buy as well. Electric streetcars let families move t
 Look at the trade card: boys in suits dig in the sand at Coney Island, with a sailboat and paddle steamer on the water and a crowded beach, amusement buildings, and an elephant-shaped hotel behind them. The card sold clothing, but it also sold the new idea that a day at the beach was a product, bought with a train ticket and an afternoon off.
 
 ![Boys digging in the sand at Coney Island, with a crowded beach behind them](u6/u6-coney-island-scene.jpg)
-Figure 3: Chromolithograph trade card, "Scene at Coney Island," Lindner, Eddy and Clauss, ca. 1885-1896. Public domain.
+Figure 3: Chromolithograph trade card, "Scene at Coney Island," Lindner, Eddy and Clauss, ca. 1885-1896.
 
 ## Key terms
 
@@ -246,15 +246,15 @@ You should be able to explain how the middle class grew, and how department stor
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0185 (Topic 6.8)
+### Worked item 1 — apush-saq-0166 (Topic 6.8)
 
-The stimulus is an original secondary passage written for this question, from Barron's Premium 2027, Chapter 8 (Topic 6.8), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.
+The passage below describes how immigration to the United States changed after 1880.
 
-Original secondary passage, written for this question from the grounding books:
+Read the passage:
 
 > Before 1880, most immigrants to the United States came from northern and western Europe, above all Ireland, Germany, and Britain. The Irish shared a language with Americans, and the Germans came from a society much like America’s, so both groups settled in fairly easily. After 1880 the pattern changed. The “new immigrants” came from southern and eastern Europe: Italy, Russia, Poland, and the Balkans. They spoke little English, most were very poor, and many were Catholic or Jewish in a largely Protestant country. Many fled religious persecution and the breakdown of old farming ways at home. They crowded into the tenements of the big coastal cities and found work in the factories, and their arrival alarmed many native-born Americans.
 
-Source: Original secondary passage, written for this question from Barron’s Premium 2027 Chapter 8 (Topic 6.8), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10.
+Source: Summary account of immigration before and after 1880.
 
 a. Identify one difference between the “old” immigration before 1880 and the “new” immigration after 1880.
 
@@ -270,7 +270,7 @@ Model answer: The new immigrants crowded into tenements in the big coastal citie
 
 How to think about it: part a asks for one old-versus-new difference, so name origin, language, or religion. Part b asks for a push factor, so name poverty, land hunger, or persecution. Part c asks how the new immigrants changed cities, so name tenements, factories, and new neighborhoods.
 
-### Worked item 2 — apush-saq-0186 (Topic 6.8)
+### Worked item 2 — apush-saq-0167 (Topic 6.8)
 
 The stimulus is an excerpt from Lee Chew, 'The Biography of a Chinaman,' The Independent, February 19, 1903.
 
@@ -278,7 +278,7 @@ The stimulus is an excerpt from Lee Chew, 'The Biography of a Chinaman,' The Ind
 >
 > Lee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903, recalling his arrival in San Francisco before the Exclusion Act.
 
-Source: Lee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903. Public domain; text checked against the Re-imagining Migration and Gilder Lehrman excerpts.
+Source: Lee Chew, “The Biography of a Chinaman,” The Independent, February 19, 1903.
 
 a. Identify one job Lee Chew held in the United States.
 
@@ -294,17 +294,17 @@ Model answer: Lee Chew says more than half the Chinese in the country would beco
 
 How to think about it: part a asks for one job Lee Chew held, so take it from the passage: house servant or laundry worker. Part b asks why so many Chinese worked in laundries, so use his reason: little capital and few openings. Part c asks how Exclusion affected them, so name what it blocked: citizenship and a real home.
 
-### Worked item 3 — apush-saq-0189 (Topic 6.10)
+### Worked item 3 — apush-saq-0170 (Topic 6.10)
 
-The stimulus is an original secondary passage written for this question, from Barron's Premium 2027, Chapter 8 (Topic 6.10) and 5 Steps to a 5, 2024, Chapter 18.
+The passage below describes the growth of white-collar work and the middle class in the late nineteenth century.
 
-Original secondary passage, written for this question from the grounding books:
+Read the passage:
 
 > In the last decades of the nineteenth century, a class of white-collar employees became essential to industrial capitalism. Their wages rose faster than those of working-class men and women, and their workday was shorter. Women filled many lower-level white-collar jobs, learning to type as the typewriter came into use, and women were also hired as schoolteachers in growing numbers.
 >
 > On the eve of the Civil War there were only 100 public high schools in the United States; by 1900 there were about 6,000. The growth of the middle class went hand in hand with the commercialization of leisure: town fairs and dances gave way to for-profit ventures in the city, and Brooklyn's Coney Island, with its boardwalk, vaudeville theaters, and attractions, became the most successful large-scale amusement park.
 
-Source: Original secondary passage, written for this question from Barron's Premium 2027 Chapter 8 (Topic 6.10, The Rise of the Middle Class, The Commercialization of Leisure) and 5 Steps to a 5, 2024, Chapter 18 (Uneven Affluence). High-school figures: Barron's Chapter 8 (100 in 1860, about 6,000 by 1900), corroborated by the United States Bureau of Education, Statistics of Public High Schools 1919-1920, Table 1 (2,526 reporting in 1890; 6,005 in 1900).
+Source: Summary account of white-collar work and the middle class in the late nineteenth century. High-school figures: United States Bureau of Education, Statistics of Public High Schools 1919–1920, Table 1 (2,526 reporting in 1890; 6,005 in 1900).
 
 a. Identify one way the growth of corporations changed the American workforce in the Gilded Age.
 

@@ -1,90 +1,103 @@
 {
-  "id": "apush-saq-0198",
-  "lesson": "apush-u6-l5",
-  "type": "saq",
-  "pool": "practice",
-  "unit": 6,
-  "topics": [
-    "6.14"
+ "id": "apush-saq-0198",
+ "type": "saq",
+ "unit": 7,
+ "topics": [
+  "7.9"
+ ],
+ "lesson": "apush-u7-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "1.A",
+  "3.A"
+ ],
+ "themes": [
+  "MIG",
+  "GEO"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "Topic 7.9 The Great Depression"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 23",
+    "section": "Great Depression and the New Deal (1929-1939)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 11",
+    "section": "Jazz Age and Great Depression (1920-1933)"
+   }
   ],
-  "skills": [
-    "2.A",
-    "3.A"
-  ],
-  "themes": [
-    "WXT",
-    "PCE"
-  ],
-  "reasoning": "continuity-change",
-  "difficulty": 3,
-  "source": "original; stimulus verified against its source (see source_note)",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Topic 6.14 Subject to Debate"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "America Transformed into the Industrial Giant of the World (1870–1910)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
-      }
-    ]
-  },
-  "status": "final",
-  "stimulus_set": null,
-  "stimulus": {
-    "kind": "text",
-    "text": "Between 1865 and 1898, the United States changed more in a generation than in any earlier period. Railroad track grew from about 35,000 miles to more than 190,000, steel output rose from almost nothing to about 10 million tons a year, and cities filled with millions of newcomers from Europe and from American farms. Yet much stayed the same. The same two parties fought the same close elections, the tariff remained the great dividing issue, and the federal government still left most economic life to private business. Even the new movements of the age, from labor unions to the Populists, asked an old question: who would gain from the nation’s growth?",
-    "source_note": "Original secondary passage written for this question from the grounding books (Barron’s Chapter 8, Topic 6.14; 5 Steps Chapter 18; Princeton Chapter 10)."
-  },
-  "saq_slot": 1,
-  "totalPoints": 3,
-  "parts": [
-    {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify one change in the American economy between 1865 and 1898.",
-      "modelAnswer": "Railroad mileage grew from about 35,000 miles in 1865 to more than 190,000 by 1900. Steel output rose from almost nothing to about 10 million tons a year. The passage names both as measures of a changed economy.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for identifying one economic change named in the passage, such as railroad growth, steel growth, or city growth from newcomers.",
-          "notEarned": "Naming a political fact, such as the tariff debate, does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain how one continuity in American politics shaped the period.",
-      "modelAnswer": "The two major parties stayed evenly matched and fought close elections over the tariff. Because neither party could win a lasting majority, both avoided bold action on labor, race, and business power. The passage says the tariff remained the great dividing issue while the government left economic life to private business.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for explaining how a political continuity, such as close two-party elections or the tariff debate, limited government action.",
-          "notEarned": "Saying only that the parties stayed the same, without explaining how that shaped the period, does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Evaluate the extent to which industrialization changed American life in this period.",
-      "modelAnswer": "Industrialization changed American life greatly but not completely. It built a national market, filled cities, and created new wealth, yet the two-party system, the tariff debate, and private control of business stayed in place. Change remade the economy while politics and power changed far more slowly.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for a judgment about the extent of change that weighs both what industrialization changed and what stayed the same.",
-          "notEarned": "Describing economic growth without judging how far American life changed does not earn the point."
-        }
-      ]
-    }
+  "primary_sources": [
+   "Dorothea Lange, “Migrant Mother,” March 1936"
   ]
+ },
+ "source": "original; stimulus photograph by Dorothea Lange, March 1936, public domain (U.S. federal government)",
+ "stimulus": {
+  "kind": "image",
+  "text": "A photograph by Dorothea Lange, taken in California in March 1936. A woman sits with her hand to her chin while two children lean against her shoulders, their faces turned away.",
+  "source_note": "Photograph by Dorothea Lange, March 1936, California. Farm Security Administration photograph."
+ },
+ "stimulus_set": null,
+ "saq_slot": 3,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify the group of Americans shown in the photograph.",
+   "modelAnswer": "The photograph shows a Dust Bowl migrant family in California. Florence Owens Thompson was a pea picker who had left the Plains with her children after drought and dust storms ruined the farms.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Names the group: Dust Bowl migrants, or a migrant farm family in California, such as Florence Owens Thompson and her children.",
+     "notEarned": "A vague statement that the photograph shows a poor family, without naming Dust Bowl migrants."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain ONE cause of the migration shown in the photograph.",
+   "modelAnswer": "An extended drought struck the Great Plains, where years of over-farming had stripped the soil. Dust storms ruined the farms, and by the end of the decade nearly 60 percent of farms in the region had been ruined or abandoned.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific cause, such as drought, over-farming and poor soil conservation, or falling farm prices and debt.",
+     "notEarned": "A vague statement that life was hard, with no specific cause named."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain ONE effect of this migration on the migrants or on California.",
+   "modelAnswer": "Many migrants became farm laborers in California, working long days in the fields for low wages. Californians often looked down on these newcomers, called “Okies,” and the migrants lived in camps with little help.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific effect, such as migrant farm labor for low wages, hostility toward “Okies,” or crowded migrant camps.",
+     "notEarned": "A vague statement that the migrants had a hard time, with no specific effect named."
+    }
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-saq-0220",
+   "file": "u8/saq-set-04-q3.jpg",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lange-MigrantMother02.jpg",
+   "license": "Public domain (U.S. federal government photograph, Farm Security Administration, 1936)",
+   "caption": "Dorothea Lange, photograph, California, March 1936",
+   "alt": "A worried woman rests her chin on her hand while two children lean against her shoulders with their faces turned away."
+  }
+ ]
 }

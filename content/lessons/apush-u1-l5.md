@@ -88,14 +88,14 @@ questions:
   - apush-mcq-0136
   - apush-mcq-0137
   - apush-mcq-0138
+  - apush-saq-0022
+  - apush-saq-0023
+  - apush-saq-0024
   - apush-saq-0025
   - apush-saq-0026
   - apush-saq-0027
-  - apush-saq-0028
-  - apush-saq-0029
-  - apush-saq-0030
+  - apush-leq-0008
   - apush-leq-0009
-  - apush-leq-0010
   - apush-mcq-0139
   - apush-mcq-0140
   - apush-mcq-0141
@@ -108,10 +108,10 @@ questions:
   - apush-mcq-0148
   - apush-mcq-0149
   - apush-mcq-0150
-  - apush-saq-0031
-  - apush-saq-0032
-  - apush-saq-0033
-  - apush-leq-0011
+  - apush-saq-0028
+  - apush-saq-0029
+  - apush-saq-0030
+  - apush-leq-0010
 status: final
 ---
 
@@ -144,7 +144,7 @@ Contact made new peoples. The mestizos, children of Spanish fathers and Native m
 The Tlaxcalans left a picture of the meeting from their side. The **Lienzo de Tlaxcala** is a pictorial history made by Tlaxcalan artists in the 1550s, and the copy below was drawn in 1773. It shows Tlaxcalan lords and Spaniards together at the foot of a cross, with Cortés among them. The Tlaxcalans were the allies who helped Cortés take Tenochtitlan, and their picture remembers the conquest as a joint act, not a Spanish one alone.
 
 ![Tlaxcalan lords and Spaniards at the foot of the cross](u1/5s24-ch06-mcq-06.jpg)
-Figure 1: Tlaxcalan lords and Spaniards at the foot of the cross. Lienzo de Tlaxcala, 1773 copy of a Tlaxcalan pictorial from the 1550s. Wikimedia Commons, public domain.
+Figure 1: Tlaxcalan lords and Spaniards at the foot of the cross. Lienzo de Tlaxcala, 1773 copy of a Tlaxcalan pictorial from the 1550s. Wikimedia Commons.
 
 ## Two pictures of the conquest
 
@@ -152,7 +152,7 @@ Cortés's own letter tells the same meeting from the other side. In his Second L
 
 > I precipitated [the idols] from their pedestals, and cast them down the steps of the temple, purifying the chapels in which they had stood, as they were all polluted with human blood, shed in the sacrifices. In the places of these I put images of our Lady and the Saints, which excited not a little feeling in Muteczuma and the inhabitants, who at first remonstrated, declaring that if my proceedings were known throughout the country, the people would rise against me; for they believed that their idols bestowed on them all temporal good, and if they permitted them to be ill-treated, they would be angry and withhold their gifts.
 
-Figure 2: Hernando Cortés on casting down the Aztec idols, Second Letter to Charles V, 30 October 1520. Public domain.
+Figure 2: Hernando Cortés on casting down the Aztec idols, Second Letter to Charles V, 30 October 1520.
 
 The two pictures do not cancel each other out. The Lienzo shows Native allies who chose a side; the letter shows a conqueror who justified his war as a mission. Both are true at once, and the exam rewards the student who can hold both: the conquest was a Native alliance and a Spanish imposition, in the same act.
 
@@ -180,7 +180,7 @@ The Europeans had steel and horses, and those mattered, but the decisive factor,
 The image below comes from Book 12 of the **Florentine Codex**, compiled around 1585 by Bernardino de Sahagún with Nahua scholars. Five panels show the sick: one lies covered in spots while another speaks over him, and four more lie still, wrapped in blankets. The drawing is a Nahua record of a Nahua catastrophe, made with a Spanish friar's help. It is the closest thing we have to the view from inside the epidemic.
 
 ![Smallpox victims in Tenochtitlan](u1/5s24-exam1-mcq-36.jpg)
-Figure 3: Smallpox victims in Tenochtitlan. Florentine Codex, Book 12, about 1585. Wikimedia Commons, public domain.
+Figure 3: Smallpox victims in Tenochtitlan. Florentine Codex, Book 12, about 1585. Wikimedia Commons.
 
 Disease led, but it did not work alone. War, slavery, and broken food systems helped the dying along. Steel, horses, and Native allies mattered too: without the Tlaxcalans, Cortés had no army, and without steel and horses, his small force could not have fought. When a question asks whether disease was the most significant cause of Spanish success, lead with disease, then name the others. A one-cause answer is half an answer.
 
@@ -188,9 +188,9 @@ The consequences ran both ways, and they are still running. Europe got new foods
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0025 (Topic 1.6)
+### Worked item 1 — apush-saq-0022 (Topic 1.6)
 
-The stimulus is a short secondary passage: in the 1500s, Spain built four missions in Florida near St. Augustine, and Franciscan missionaries worked to bring nearby Native peoples into the mission system, teaching Christianity and Spanish ways. The Guale people lived near one of these missions, and in 1597, as missionaries pressed the Guale into the mission system, a revolt known as Juanillo's Revolt broke out, and several missionaries were killed.
+Read this passage: In the 1500s, Spain built four missions in Florida near St. Augustine, and Franciscan missionaries worked to bring nearby Native peoples into the mission system, teaching Christianity and Spanish ways. The Guale people lived near one of these missions, and in 1597, as missionaries pressed the Guale into the mission system, a revolt known as Juanillo's Revolt broke out, and several missionaries were killed.
 
 a. Identify one reason Spain built missions in Florida.
 
@@ -206,9 +206,9 @@ Model answer: The Guale answered mission pressure with Juanillo's Revolt in 1597
 
 How to think about it: part a asks for one reason, so name the mission's work: teaching Christianity and Spanish ways while holding Florida with few soldiers. Part b asks for a change, so say what the mission replaced and what it put under Spanish control. Part c asks for a response, so name the revolt, the year, and what it shows about resistance.
 
-### Worked item 2 — apush-saq-0031 (Topic 1.7)
+### Worked item 2 — apush-saq-0028 (Topic 1.7)
 
-The stimulus is a short secondary passage: American silver flowed into Spain through the 1500s, yet the crown grew poorer rather than richer. Taxes rose more than fivefold to pay for armies and wars, and the crown borrowed heavily from European bankers. At the same time, prices rose across Europe as the supply of silver money grew.
+Read this passage: American silver flowed into Spain through the 1500s, yet the crown grew poorer rather than richer. Taxes rose more than fivefold to pay for armies and wars, and the crown borrowed heavily from European bankers. At the same time, prices rose across Europe as the supply of silver money grew.
 
 a. Identify one effect of American silver on Spain's economy.
 
@@ -224,7 +224,7 @@ Model answer: Silver set off a long wave of inflation across Western Europe, rai
 
 How to think about it: part a asks for one effect, so name the price rise and say why more money meant higher prices. Part b asks why the silver did not enrich Spain, so follow the money: armies, wars, and interest, not farms or workshops. Part c asks for an effect beyond Spain, so name the inflation across Western Europe and the arms race it funded.
 
-### Worked item 3 — apush-saq-0032 (Topic 1.7)
+### Worked item 3 — apush-saq-0029 (Topic 1.7)
 
 The stimulus is a short passage from Christopher Columbus's Journal of the First Voyage, 12 October 1492, as copied by Bartolomé de Las Casas: "They do not bear arms, and do not know them, for I showed them a sword, they took it by the edge and cut themselves out of ignorance. They have no iron. Their spears are made of cane. They would make fine servants. With fifty men we could subjugate them all and make them do whatever we want."
 

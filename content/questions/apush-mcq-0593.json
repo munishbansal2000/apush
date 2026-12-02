@@ -20,7 +20,7 @@
  "stimulus": {
   "kind": "text",
   "text": "| State | Total population, 1790 census | Enslaved people | Counted for representation (free people + three-fifths of enslaved people) |\n|---|---:|---:|---:|\n| Virginia | 747,610 | 292,627 | 630,559 |\n| North Carolina | 393,751 | 100,572 | 353,522 |\n| South Carolina | 249,073 | 107,094 | 206,235 |\n| Massachusetts | 378,787 | 0 | 378,787 |\n| Pennsylvania | 434,373 | 3,737 | 432,878 |",
-  "source_note": "Table drawn from the first United States census, 1790, as published. The counted column applies the Constitution's three-fifths rule: free people plus three-fifths of enslaved people."
+  "source_note": "State populations in the first United States census, 1790. The counted column applies the Constitution’s three-fifths rule: free people plus three-fifths of enslaved people."
  },
  "source": "original; table drawn from the first United States census, 1790, as published, with the counted column computed under the Constitution's three-fifths rule.",
  "grounding": {
@@ -28,7 +28,7 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, B. The Constitution and Slavery\u2014Compromise and Postponement"
+    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, B. The Constitution and Slavery—Compromise and Postponement"
    },
    {
     "book": "5steps-2024",
@@ -56,17 +56,17 @@
   {
    "key": "B",
    "text": "747,610",
-   "misconception": "747,610 is Virginia's total population, before the three-fifths rule cut the count."
+   "misconception": "Reads the unadjusted total as the counted figure."
   },
   {
    "key": "C",
    "text": "454,983",
-   "misconception": "454,983 is Virginia's free population alone, without the three-fifths of enslaved people added."
+   "misconception": "Omits the fractional share from the counted figure."
   },
   {
    "key": "D",
    "text": "292,627",
-   "misconception": "292,627 is the number of enslaved people in Virginia, not the number counted for representation."
+   "misconception": "Reads the enslaved count as the representation count."
   }
  ],
  "answerKey": "A",

@@ -1,162 +1,188 @@
 {
-  "id": "apush-dbq-0084",
-  "type": "dbq",
-  "unit": 7,
-  "topics": [
-    "7.15"
+ "id": "apush-dbq-0084",
+ "type": "dbq",
+ "unit": 8,
+ "topics": [
+  "8.9"
+ ],
+ "lesson": "apush-u8-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "reasoning": "continuity-change",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.9 The Great Society"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Other America"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Great Society"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Immigration and Nationality Act of 1965"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Liberal Hour of the 1960s"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "Lyndon Johnson's Social Agenda"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "PCE",
-    "WOR"
-  ],
-  "reasoning": "comparison",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.10 The New Deal"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 23",
-        "section": "Great Depression and the New Deal (1929-1939)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": [
-      "Paraphrase of President Theodore Roosevelt's \"New Nationalism\" speech, August 31, 1910",
-      "Paraphrase of the Espionage Act, June 1917",
-      "Paraphrase of the National Origins Act, 1924",
-      "Paraphrase of the Social Security Act, August 1935",
-      "Paraphrase of Executive Order 9066, February 1942",
-      "Description of the Works Progress Administration poster \"Work Pays America!\" (1937)"
-    ]
+  "primary_sources": [
+   "Lyndon B. Johnson, State of the Union address, January 8, 1964 (paraphrased)",
+   "Lyndon B. Johnson, Remarks at the University of Michigan, May 22, 1964 (paraphrased)",
+   "Economic Opportunity Act of 1964, Public Law 88-452 (paraphrased)",
+   "Barry Goldwater, acceptance speech, Republican National Convention, July 16, 1964 (paraphrased)",
+   "Immigration and Nationality Act of 1965, Public Law 89-236 (paraphrased)",
+   "U.S. Census Bureau, Historical Poverty Tables, Table 2"
+  ]
+ },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the table is from the U.S. Census Bureau",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "DBQ: documents below are the stimulus."
+ },
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which the Great Society changed the role of the federal government in American life from 1964 to 1968.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "January 1964",
+   "title": "An unconditional war on poverty",
+   "source": "Paraphrase of President Lyndon Johnson, State of the Union address, January 8, 1964.",
+   "sourcing": "Johnson is speaking to Congress as president, asking it to fund a new program, so he frames poverty as a war the nation must win.",
+   "text": "Paraphrase of President Lyndon Johnson, State of the Union address, January 8, 1964. Johnson declared an unconditional war on poverty in America. He said the nation would not rest until the war was won, and he asked Congress to pass laws that would give poor Americans education, training, and work."
   },
-  "stimulus_set": null,
-  "source": "original; documents drawn from paraphrases of 1910-1942 laws, orders, and speeches, and a description of a 1937 government poster",
-  "prompt": "Evaluate the extent to which the federal government's role in American society and the economy changed from 1900 to 1945.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "1910",
-      "title": "The New Nationalism",
-      "source": "Paraphrase of President Theodore Roosevelt's \"New Nationalism\" speech, Osawatomie, Kansas, August 31, 1910.",
-      "text": "Paraphrase: Roosevelt said the executive power should act as the steward of the public welfare, and that government should serve human welfare rather than property and represent all the people rather than any one class.",
-      "sourcing": "A campaign speech by a former president setting out a reform program. It states an aim, not a law already passed."
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "1913",
-      "title": "New tools for Washington",
-      "source": "Paraphrase of the Sixteenth Amendment and the Federal Reserve Act, both 1913, as described in Barron's Chapter 9.",
-      "text": "Paraphrase: In 1913 the Sixteenth Amendment gave Congress power to tax incomes, and the Federal Reserve Act created a central banking system to control credit and stabilize the money supply. For the first time the federal government had both a broad revenue base and a central bank.",
-      "sourcing": "Two 1913 measures described together. They gave Washington permanent tools, not just a one-time response to a crisis."
-    },
-    {
-      "n": 3,
-      "kind": "text",
-      "date": "1917",
-      "title": "The Espionage Act",
-      "source": "Paraphrase of the Espionage Act, June 1917.",
-      "text": "Paraphrase: The act made it a crime to interfere with military recruiting or to speak against the war effort. The government jailed critics, including the Socialist leader Eugene V. Debs, and in Schenck v. United States (1919) the Supreme Court upheld the convictions.",
-      "sourcing": "A wartime law. Students should weigh its claim of military necessity against its effect on speech."
-    },
-    {
-      "n": 4,
-      "kind": "text",
-      "date": "1924",
-      "title": "The National Origins Act",
-      "source": "Paraphrase of the National Origins Act, 1924.",
-      "text": "Paraphrase: The act set yearly quotas for immigrants at 2 percent of each nationality's population in the United States in 1890, a formula that favored northern and western Europeans. It barred immigration from Asia almost entirely.",
-      "sourcing": "A law that used federal power to choose who could enter the country. It shows Washington managing the population, not only the economy."
-    },
-    {
-      "n": 5,
-      "kind": "text",
-      "date": "1935",
-      "title": "The Social Security Act",
-      "source": "Paraphrase of the Social Security Act, August 1935.",
-      "text": "Paraphrase: The act created old-age pensions for retired workers, unemployment insurance, and aid for dependent children, paid for by taxes on workers and employers. Farm and domestic workers, many of them Black and Latino, were left out of the pension system.",
-      "sourcing": "A New Deal law that made the federal government a permanent provider of income security. Its exclusions show the limits of that promise."
-    },
-    {
-      "n": 6,
-      "kind": "image",
-      "date": "1937",
-      "title": "Work Pays America!",
-      "source": "Description of the Works Progress Administration poster \"Work Pays America!\" (1937), Federal Art Project.",
-      "text": "Description: The poster shows a strong worker holding a shovel, with the words \"Work Pays America!\" across the top. The poster was one of thousands printed by the Federal Art Project to advertise government jobs programs.",
-      "sourcing": "A government poster advertising its own jobs program. It shows Washington presenting itself as an employer, not only a regulator."
-    },
-    {
-      "n": 7,
-      "kind": "text",
-      "date": "1942",
-      "title": "Executive Order 9066",
-      "source": "Paraphrase of Executive Order 9066, February 1942.",
-      "text": "Paraphrase: President Roosevelt ordered the removal of about 120,000 Japanese Americans, most of them citizens, from the West Coast to camps in the interior. In Korematsu v. United States (1944) the Supreme Court upheld the order as a wartime necessity.",
-      "sourcing": "A wartime order by the president alone, without a vote of Congress. Students should weigh its wartime setting against the rights of citizens."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the federal government's role in American society and the economy changed from 1900 to 1945, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Gilded Age's weak federal government, the Progressive Era's reform movement, or the two world wars that expanded Washington's power.",
-      "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-      "notEarned": "Naming documents without describing their content does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
-      "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Wagner Act of 1935, the Tennessee Valley Authority, the War Production Board, or the Manhattan Project.",
-      "notEarned": "A vague reference to the New Deal or the war with no specific example does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a reform speech stating an aim rather than a law, a wartime law limiting speech, or a government poster advertising its own program.",
-      "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.C",
-      "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining that the federal role grew in both war and peace but left racial exclusion largely intact, or weighing change against continuity across the documents.",
-      "notEarned": "A one-sided argument that treats the period as only change or only continuity does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: the federal government's role changed to a great extent between 1900 and 1945, growing from a referee over business into a provider of income security and a director of the wartime economy, though the growth was uneven and left racial exclusion largely intact.\n\nGroup 1, new tools and aims: Documents 1 and 2, the New Nationalism speech and the 1913 measures, show Washington gaining both a reform aim and permanent tools, the income tax and the central bank.\nGroup 2, war and population: Documents 3, 4, and 7, the Espionage Act, the National Origins Act, and Executive Order 9066, show Washington using its power over speech, immigration, and citizens themselves.\nGroup 3, the New Deal turn: Documents 5 and 6, the Social Security Act and the WPA poster, show Washington becoming an employer and a provider of income security.\n\nOutside evidence: the Wagner Act of 1935, the Tennessee Valley Authority, and the War Production Board. Complexity: the same growth that built a safety net also built the power to jail critics and intern citizens, and the safety net excluded many Black and Latino workers, so change and limits came together.",
-  "totalPoints": 7
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "May 1964",
+   "title": "The Great Society",
+   "source": "Paraphrase of President Lyndon Johnson, Remarks at the University of Michigan, May 22, 1964.",
+   "sourcing": "Johnson is speaking to graduating students, so he sets out a broad vision of American life rather than the details of any one bill.",
+   "text": "Paraphrase of President Lyndon Johnson, Remarks at the University of Michigan, May 22, 1964. Johnson said, \"The Great Society rests on abundance and liberty for all. It demands an end to poverty and racial injustice, to which we are totally committed in our time.\" He named three places to begin building it: \"in our cities, in our countryside, and in our classrooms.\""
+  },
+  {
+   "n": 3,
+   "kind": "text",
+   "date": "August 1964",
+   "title": "Opportunity, not charity",
+   "source": "Paraphrase of the Economic Opportunity Act of 1964, Public Law 88-452, signed August 20, 1964.",
+   "sourcing": "The act is a law, so its stated purpose shows what Congress meant the program to do, not only what Johnson hoped for.",
+   "text": "Paraphrase of the Economic Opportunity Act of 1964, signed August 20, 1964. The act said it was the policy of the United States \"to eliminate the paradox of poverty in the midst of plenty\" by opening to everyone \"the opportunity for education and training, the opportunity to work, and the opportunity to live in decency and dignity.\" It created the Office of Economic Opportunity to run the Job Corps, VISTA, and community action programs."
+  },
+  {
+   "n": 4,
+   "kind": "text",
+   "date": "July 1964",
+   "title": "Extremism in the defense of liberty",
+   "source": "Paraphrase of Senator Barry Goldwater, acceptance speech, Republican National Convention, July 16, 1964.",
+   "sourcing": "Goldwater is accepting his party's nomination, so he states his opposition in the strongest terms to rally his supporters.",
+   "text": "Paraphrase of Senator Barry Goldwater, acceptance speech, July 16, 1964. Goldwater said, \"Extremism in the defense of liberty is no vice.\" He argued that the federal government had grown too large and that its welfare programs threatened freedom, so the growth of government itself had to be rolled back."
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "July 1965",
+   "title": "Medicare becomes law",
+   "source": "Paraphrase of the signing of the Social Security Amendments of 1965, July 30, 1965, in Independence, Missouri.",
+   "sourcing": "The signing ceremony honored former President Truman as the first Medicare beneficiary, so it links the new law to Truman's 1945 proposal for national health insurance.",
+   "text": "Paraphrase of the signing of the Social Security Amendments of 1965, July 30, 1965. President Lyndon Johnson signed the law creating Medicare, health insurance for Americans 65 and older, and Medicaid, medical coverage for Americans who could not afford their own insurance. Former President Harry S. Truman, then 81 years old, received the first Medicare card."
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "October 1965",
+   "title": "A new door for immigrants",
+   "source": "Paraphrase of the Immigration and Nationality Act of 1965, Public Law 89-236, signed October 3, 1965.",
+   "sourcing": "The act is a law, so its limits and exemptions show how Congress changed immigration, not only what its supporters hoped for.",
+   "text": "Paraphrase of the Immigration and Nationality Act of 1965, signed October 3, 1965. The act abolished the national quota system based on national origins that had been in place since the 1920s. It set overall limits instead: 170,000 immigrants a year from the Eastern Hemisphere and 120,000 a year from the Western Hemisphere. In the years that followed, migration from Asia, Africa, and Latin America rose sharply."
+  },
+  {
+   "n": 7,
+   "kind": "table",
+   "date": "1959-1973",
+   "title": "Poverty falls, but does not end",
+   "source": "U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2.",
+   "sourcing": "The Census Bureau counts poverty by income, so the table measures how many Americans were poor, not whether government programs caused the change.",
+   "text": "| Year | 1959 | 1964 | 1965 | 1966 | 1969 | 1973 |\n| Poverty rate | 22.4% | 19.0% | 17.3% | 14.7% | 12.1% | 11.1% |\n\nOfficial poverty rate, all people."
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Great Society changed the role of the federal government in American life from 1964 to 1968, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point.",
+   "workedExample": "The Great Society changed the role of the federal government to a great extent from 1964 to 1968, putting Washington into health care, poverty programs, immigration, and the promise of equal opportunity. The change remained partial because poverty did not end, opposition to big government intensified, and new programs created responsibilities faster than they solved the problems they named."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as postwar prosperity and the persistence of poverty, the New Deal's expansion of the federal role, or the civil rights movement of the early 1960s.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The United States emerged from World War II prosperous, yet tens of millions of Americans remained poor in cities and rural areas. The New Deal had already shown that Washington could act against economic distress, and the civil rights movement of the early 1960s pressed the federal government to extend that activism to racial injustice and poverty together."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of the Great Society changing the federal role, such as the Office of Economic Opportunity, Medicare and Medicaid, or federal aid to schools.",
+   "notEarned": "Naming programs without describing what they did does not earn the point.",
+   "workedExample": "Document 3, the Economic Opportunity Act creating the Office of Economic Opportunity to run Job Corps, VISTA, and community action, shows Washington organizing a direct attack on poverty. Document 5, Medicare for Americans 65 and older and Medicaid for those who could not afford insurance, shows the federal government entering health care as a guarantor. Document 6, the 1965 immigration act abolishing national-origins quotas, shows federal power reshaping who could enter the country."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence (second point): earns the point for supporting the argument with evidence from at least six documents, using the documents to show both change and its limits.",
+   "notEarned": "Using fewer than six documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, Johnson's unconditional war on poverty, shows the federal mission declared. Document 2, his Great Society vision of abundance and liberty in cities, countryside, and classrooms, shows its scope. Document 3, the Office of Economic Opportunity, shows programs created to fight poverty. Document 4, Goldwater's warning that federal welfare threatened freedom, shows organized resistance. Document 5, Medicare and Medicaid, shows health care federalized. Document 7, poverty falling from 19.0 percent in 1964 to 14.7 percent in 1966, shows improvement without completion."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence (third point): earns the point for using at least one piece of specific outside evidence, such as Head Start, the Elementary and Secondary Education Act, the Department of Housing and Urban Development, or the Higher Education Act.",
+   "notEarned": "Repeating only what the documents say, with no outside evidence, does not earn the point.",
+   "workedExample": "The Elementary and Secondary Education Act of 1965 carried the Great Society into classrooms. The law sent federal grants to school districts serving low-income children, making Washington a major funder of public education for the first time. It supports the argument because education had traditionally belonged to states and localities, so federal aid tied to poverty marked a durable expansion of the national government's role in everyday life."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining how the sourcing of a document shapes its meaning, such as Goldwater speaking to rally his party's supporters, or the Census table measuring income poverty rather than the cause of the fall.",
+   "notEarned": "Naming a document's author or date without explaining how it shapes the document does not earn the point.",
+   "workedExample": "Because Goldwater spoke in Document 4 while accepting the Republican nomination, his declaration that extremism in defense of liberty was no vice rallied supporters by stating opposition to big government in its strongest form, making it useful for the backlash the Great Society provoked rather than for measuring public opinion. Because Document 7 counts poverty by income, its fall from 19.0 percent in 1964 to 14.7 percent in 1966 is useful for showing that poverty declined, though the table alone cannot prove how much Great Society programs caused the decline."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for showing the change was deep and partial at once, such as the federal role growing in health, education, and housing while poverty did not end and critics pushed back against the growth of government.",
+   "notEarned": "A one-sided argument that the change was total or that nothing changed does not earn the point.",
+   "workedExample": "The federal role grew greatly without finishing the job it claimed. Document 5 made Washington responsible for health coverage for the elderly and the poor, and Document 3 built a poverty bureaucracy, yet Document 7 still counts 14.7 percent of Americans as poor in 1966. Document 4 adds that expansion itself generated a freedom-based critique, so the Great Society simultaneously enlarged government capacity, improved measurable outcomes, and created the political argument that would contest its future."
+  }
+ ],
+ "modelOutline": "Thesis: The Great Society changed the role of the federal government to a great extent from 1964 to 1968, putting Washington into health care, education, housing, and the fight against poverty, though the change was partial, since poverty did not end and the growth of government drew strong opposition.\nContext: The United States came out of World War II prosperous, yet millions stayed poor; the New Deal had already shown that Washington could act, and the civil rights movement was pressing the government to do more.\nEvidence: Document 1 declares an unconditional war on poverty. Document 2 sets the vision of abundance and liberty for all. Document 3 creates the Office of Economic Opportunity and its programs. Document 5 creates Medicare and Medicaid. Document 6 ends the national-origins quotas. Document 7 shows the poverty rate falling from 19.0 percent in 1964 to 14.7 percent in 1966.\nSourcing: Document 1 is President Johnson addressing Congress in January 1964, asking funding for a new program, framing poverty as a war to win. Selling the program to the legislature that must pay, he proves the federal role claimed, not results following. Document 7 is the Census Bureau's poverty-rate count, 1959–1973, falling from 19.0 percent in 1964 to 14.7 percent in 1966. Counting the poor without arguing for any program, it proves poverty's change itself, leaving open how much the Great Society caused.\nOutside evidence: Head Start prepared disadvantaged preschool children for school, the Elementary and Secondary Education Act sent federal grants to poor schools, and the Department of Housing and Urban Development supervised affordable housing.\nComplexity: Document 4 shows Goldwater arguing the growth of government threatened freedom, and Document 7 shows 14.7 percent of Americans still poor in 1966, so the federal role grew greatly without finishing the job.",
+ "totalPoints": 7
 }

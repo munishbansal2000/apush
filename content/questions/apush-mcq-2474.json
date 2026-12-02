@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Original summary passage written for this question; facts from the grounding books.",
+  "source_note": "The Cuban missile crisis, October 1962",
   "text": "In October 1962, American reconnaissance photographs showed Soviet missile sites under construction in Cuba, ninety miles from Florida. President John Kennedy announced a naval quarantine of the island and demanded the missiles be removed. For thirteen days the world waited while the two sides negotiated in secret. Soviet leader Nikita Khrushchev agreed to withdraw the missiles, and the United States privately promised to remove its missiles from Turkey."
  },
  "stimulus_set": "cuban-missile-crisis",
@@ -51,7 +51,7 @@
   {
    "key": "A",
    "text": "a unilateral Soviet surrender with no American concession.",
-   "misconception": "The Turkey promise was an American concession, so the ending was not one-sided."
+   "misconception": "Erases the secret Turkey concession to make the ending look one-sided."
   },
   {
    "key": "B",
@@ -60,17 +60,17 @@
   {
    "key": "C",
    "text": "a vote of the United Nations Security Council.",
-   "misconception": "The deal was struck in secret letters, not by a United Nations vote."
+   "misconception": "Credits a Security Council vote for a settlement reached in secret letters."
   },
   {
    "key": "D",
    "text": "an American invasion of Cuba that removed Castro.",
-   "misconception": "No invasion happened; Castro remained in power after the crisis."
+   "misconception": "Invents an invasion removing Castro where the settlement withdrew missiles instead."
   }
  ],
  "rationales": {
   "A": "The United States did give something up, privately promising to remove its Jupiter missiles from Turkey. A surrender with no concession would not include that promise.",
-  "B": "Khrushchev withdrew the missiles from Cuba, and Kennedy privately promised to withdraw American missiles from Turkey. Background from the books: the deal was kept secret so neither leader would look weak at home.",
+  "B": "Khrushchev withdrew the missiles from Cuba, and Kennedy privately promised to withdraw American missiles from Turkey. The deal was kept secret so neither leader would look weak at home.",
   "C": "The United Nations debated the crisis, but no Security Council vote settled it. The settlement came from secret letters between Kennedy and Khrushchev.",
   "D": "The United States never invaded Cuba in 1962, and Castro stayed in power. The crisis ended with the missiles withdrawn, not with an invasion.",
   "general": "1. The passage says the missiles left Cuba, and it also says the United States privately promised to remove its missiles from Turkey.\n2. Two withdrawals, one public and one secret, mean both sides moved, not just one.\n3. The secrecy matters too: each leader needed the deal to look like strength at home.\nRemember: When a crisis ends quietly, look for the concession that was kept out of the headlines."

@@ -1,91 +1,90 @@
 {
  "id": "apush-saq-0190",
- "lesson": "apush-u6-l4",
  "type": "saq",
- "pool": "practice",
- "unit": 6,
+ "unit": 7,
  "topics": [
-  "6.10"
+  "7.5"
  ],
+ "lesson": "apush-u7-l2",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
  "skills": [
-  "3.B",
+  "1.B",
   "2.A"
  ],
  "themes": [
-  "SOC",
-  "PCE"
+  "WOR"
  ],
  "reasoning": "causation",
- "difficulty": 3,
- "source": "original; stimulus is a verbatim public-domain primary source (see source_note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.10 Development of the Middle Class"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.5 World War I: Military and Diplomacy"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 18",
-    "section": "The Rise of the Modern American City"
+    "chapter": "Chapter 21",
+    "section": "United States and World War I (1914-1921)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "Factories and City Life"
+    "chapter": "Chapter 11",
+    "section": "The Progressive Era and World War I (1900-1920)"
    }
   ],
   "primary_sources": [
-   "Jacob A. Riis, How the Other Half Lives (1890)"
+   "Woodrow Wilson, War Message to Congress, April 2, 1917"
   ]
  },
- "status": "final",
- "stimulus_set": null,
+ "source": "original; stimulus quoted verbatim from Woodrow Wilson, War Message to Congress, April 2, 1917",
  "stimulus": {
   "kind": "text",
-  "text": "“What are you going to do about it? is the question of to-day. It was asked once of our city in taunting defiance by a band of political cutthroats, the legitimate outgrowth of life on the tenement-house level. Law and order found the answer then and prevailed.”\n\n“The story is dark enough, drawn from the plain public records, to send a chill to any heart. If it shall appear that the sufferings and the sins of the “other half,” and the evil they breed, are but as a just punishment upon the community that gave it no other choice, it will be because that is the truth.”\n\n(Jacob A. Riis, How the Other Half Lives, 1890, Introduction)",
-  "source_note": "Jacob A. Riis, How the Other Half Lives (Charles Scribner's Sons, 1890), Introduction. Public domain; wording checked against the Project Gutenberg text."
+  "source_note": "Woodrow Wilson, War Message to Congress, April 2, 1917.",
+  "text": "President Woodrow Wilson, War Message to Congress, April 2, 1917 (verbatim excerpts):\n\n\"The present German submarine warfare against commerce is a warfare against mankind. It is a war against all nations.\"\n\n. . .\n\n\"With a profound sense of the solemn and even tragical character of the step I am taking and of the grave responsibilities which it involves, but in unhesitating obedience to what I deem my constitutional duty, I advise that the Congress declare the recent course of the Imperial German Government to be in fact nothing less than war against the Government and people of the United States...\""
  },
+ "stimulus_set": null,
  "saq_slot": 2,
  "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify the question Riis says faces the city in the passage.",
-   "modelAnswer": "The question is what the city will do about the tenements. Riis quotes it directly in the passage, and he notes that law and order found the answer once before.",
+   "prompt": "Identify one reason Wilson gives for asking Congress to declare war on Germany.",
+   "modelAnswer": "Wilson says German submarine warfare is a warfare against mankind and a war against all nations. He presents the submarine campaign as an attack not only on the United States but on the rights of all neutral nations. That claim turns a German campaign at sea into a cause for war.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying the question Riis names, “What are you going to do about it?”, as the question facing the city about tenement conditions.",
-     "notEarned": "Quoting the passage without naming the question it poses does not earn the point."
+     "criterion": "Names a reason Wilson gives in the passage, such as submarine warfare against mankind and all nations, or Germany's course amounting to war against the United States.",
+     "notEarned": "A reason Wilson does not give in the passage, such as a wish for colonies or revenge for a single sinking."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain why Riis believed the sufferings of the “other half” were the community's fault.",
-   "modelAnswer": "Riis argues that the community gave tenement dwellers no other choice of housing, so their sufferings and the evils that grew from them were a just punishment upon that community. The blame falls on the city that allowed the tenements, not only on the people who lived in them.",
+   "prompt": "Explain how German submarine warfare changed the relationship between the United States and Germany.",
+   "modelAnswer": "Submarine warfare ended the pledges of restraint Germany had made after the Lusitania, Arabic, and Sussex sinkings. When Germany resumed unrestricted submarine warfare in January 1917, Wilson broke off diplomatic relations and then asked Congress for war. The campaign moved the two countries from tense neutrality to open war in a few months.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining Riis's reasoning, such as the community giving the poor no other choice of housing and therefore bearing the blame for the suffering that followed.",
-     "notEarned": "Saying only that tenement life was hard, without explaining why Riis blamed the community, does not earn the point."
+     "criterion": "Explains how submarine warfare changed the relationship, such as ending the pledges of restraint, breaking off diplomatic relations, or moving the countries from neutrality to war.",
+     "notEarned": "Names a sinking without explaining how it changed the relationship between the two countries."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Evaluate the extent to which Riis's book changed how middle-class Americans viewed the poor.",
-   "modelAnswer": "It changed views a great deal among reform-minded readers: his photographs and reporting made slum conditions visible and fed settlement houses, charity work, and later housing reform. But the change was limited, because many readers still blamed the poor themselves, and the first strong tenement law came only in 1901, more than a decade after his book.",
+   "prompt": "Explain one additional factor, besides submarine warfare, that pushed the United States toward war in 1917.",
+   "modelAnswer": "One additional factor was the Zimmermann telegram, in which Germany offered Mexico help to reconquer Texas, New Mexico, and Arizona if Mexico attacked the United States. British intelligence intercepted the telegram and gave it to Washington, and American newspapers printed it in early 1917. The offer made many Americans see Germany as a direct threat to American territory.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for a judgment about the extent of change that weighs both the book's effect on reform-minded readers and a limit on it, such as continued blame of the poor or the slow arrival of tenement law.",
-     "notEarned": "Saying only that the book was popular, without judging how far views changed, does not earn the point."
+     "criterion": "Explains a distinct additional factor, such as the Zimmermann telegram, economic ties to the Allies, or the fall of the Russian czar making the Allies look like the democratic side.",
+     "notEarned": "Repeats submarine warfare, or names a factor without explaining how it pushed the United States toward war."
     }
    ]
   }

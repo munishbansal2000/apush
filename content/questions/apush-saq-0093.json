@@ -1,95 +1,90 @@
 {
  "id": "apush-saq-0093",
- "lesson": "apush-u3-l5",
  "type": "saq",
- "pool": "practice",
- "unit": 3,
+ "unit": 4,
  "topics": [
-  "3.10"
+  "4.2"
  ],
+ "lesson": "apush-u4-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "saq_slot": 1,
+ "totalPoints": 3,
  "skills": [
-  "2.A",
-  "3.A"
+  "1.B",
+  "5.A"
  ],
  "themes": [
-  "PCE",
-  "WOR"
+  "PCE"
  ],
- "reasoning": "causation",
- "difficulty": 3,
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.10 Shaping the New Republic, G. The Struggle for Neutrality in the 1790s"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.2 The Rise of Political Parties and the Era of Jefferson, A. Political Parties and the Rise of the First Two-Party System"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 11",
-    "section": "Establishment of New Political Systems (1787-1800)"
+    "chapter": "Chapter 12",
+    "section": "Election of 1800"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 7",
-    "section": "Unit 3: Conflict and American Independence (1754-1800)"
+    "chapter": "Chapter 8",
+    "section": "The “Revolution of 1800”"
    }
   ],
-  "primary_sources": [
-   "George Washington, Farewell Address (published September 19, 1796)"
-  ]
+  "primary_sources": []
  },
- "status": "final",
- "saq_slot": 2,
- "stimulus_set": null,
- "source": "original; stimulus quotes George Washington, Farewell Address, published September 19, 1796, public domain.",
  "stimulus": {
-  "type": "text",
-  "text": "George Washington, Farewell Address, published September 19, 1796: \u201cIt is our true policy to steer clear of permanent alliances with any portion of the foreign world.\u201d Washington asked: \u201cWhy, by interweaving our destiny with that of any part of Europe, entangle our peace and prosperity in the toils of European ambition, rivalship, interest, humor, or caprice?\u201d Washington also warned, in the most solemn manner, against \u201cthe baneful effects of the spirit of party generally,\u201d saying it \u201cserves always to distract the public councils and enfeeble the public administration.\u201d",
-  "source": "George Washington, Farewell Address, published September 19, 1796. Public domain.",
-  "rights": "Public domain.",
-  "source_note": "George Washington, Farewell Address, published September 19, 1796. Public domain."
+  "kind": "text",
+  "source_note": "Federalists, Democratic-Republicans, and the election of 1800",
+  "text": "By 1800 two parties had formed in the United States, though the founders had never planned for them. The Federalists, following Alexander Hamilton, wanted a strong national government that would promote commerce and manufacturing through a national bank and tariffs. The Democratic-Republicans, following Thomas Jefferson, wanted a limited national government, with most power kept in the states, and a republic of independent farmers.\n\nThe election of 1800 passed the presidency from the Federalists to the Democratic-Republicans, and the transfer happened peacefully, without violence. Yet the old arguments did not vanish: the Federalist program lived on in the Supreme Court under Chief Justice John Marshall, and in Henry Clay's American System after the War of 1812."
  },
+ "stimulus_set": null,
+ "source": "original; stimulus is an original secondary passage written for this question",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE warning Washington gives in the Farewell Address.",
-   "modelAnswer": "One warning is against permanent alliances with any foreign nation. Washington also warns against the spirit of party, which he says distracts public councils and weakens the administration.",
+   "prompt": "Identify one difference between the Federalist and Democratic-Republican visions of government.",
+   "modelAnswer": "Federalists wanted a strong national government that would promote commerce and manufacturing. Democratic-Republicans wanted a limited national government with most power kept in the states.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one warning from the address, such as avoiding permanent alliances or guarding against the spirit of party.",
-     "notEarned": "Naming a topic Washington discussed without stating the warning does not earn the point."
+     "criterion": "Earns the point for identifying one difference from the passage, such as a strong national government versus a limited one, or commerce and manufacturing versus farming.",
+     "notEarned": "Naming a party with no difference identified does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE reason Washington gives for avoiding permanent alliances.",
-   "modelAnswer": "Washington says permanent alliances would entangle American peace and prosperity in Europe\u2019s ambition and rivalry, dragging the young nation into wars not its own. He warns against tying the nation\u2019s fate to one side in Europe\u2019s endless conflicts.",
+   "prompt": "Explain one reason the election of 1800 is sometimes called the “Revolution of 1800.”",
+   "modelAnswer": "The election passed power peacefully from one party to another, the first such transfer in American history. Jefferson claimed it returned the nation to its founding principles after Federalist rule. No violence accompanied the change, which was rare for a change of government at the time.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one reason Washington gives for avoiding permanent alliances, such as entangling American peace and prosperity in Europe\u2019s ambition and rivalry, or being dragged into Europe\u2019s wars.",
-     "notEarned": "Restating the warning without giving a reason does not earn the point."
+     "criterion": "Earns the point for explaining one reason, such as the first peaceful transfer of power between parties, or Jefferson's claim that it restored founding principles.",
+     "notEarned": "Stating only that Jefferson won the election, with no reason given, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE way the Farewell Address reflects the political divisions of the 1790s.",
-   "modelAnswer": "The address reflects the split between Federalists, who leaned toward Britain, and Democratic-Republicans, who leaned toward France. Washington warned against both foreign attachments and party spirit because each side accused the other of serving a foreign power.",
+   "prompt": "Explain one continuity in American politics after 1800.",
+   "modelAnswer": "Political parties stayed at the center of American politics after 1800, organizing debate around national issues. The Federalist program also survived its party, living on in Marshall's Court and in Clay's American System.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the address reflects the divisions of the 1790s, such as the Federalist and Democratic-Republican split over France and Britain, or the way foreign attachments fed party hatred.",
-     "notEarned": "Naming the parties without linking them to the address does not earn the point."
+     "criterion": "Earns the point for explaining one continuity, such as parties remaining central to politics, or the Federalist program surviving in the courts or in the American System.",
+     "notEarned": "Naming a change instead of a continuity, or giving a continuity with no explanation, does not earn the point."
     }
    ]
   }
- ],
- "totalPoints": 3
+ ]
 }

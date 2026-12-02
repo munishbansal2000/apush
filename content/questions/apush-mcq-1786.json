@@ -28,27 +28,27 @@
  "options": [
   {
    "key": "A",
-   "misconception": "The table lists 946 stoppages in 1888, so strikes had not ended.",
-   "text": "Strikes had ended by 1888, and workers had gone home."
+   "misconception": "Reads a smaller worker total as strikes having ended.",
+   "text": "Strikes had ended by 1888, and the workers involved had all gone home from the factories."
   },
   {
    "key": "B",
-   "misconception": "The table says nothing about what strikers won or lost.",
-   "text": "Unions had won all their demands by the year 1888."
+   "misconception": "Infers union victories from counts that record no outcomes.",
+   "text": "Unions had won all of their demands from employers by the year 1888."
   },
   {
    "key": "C",
-   "text": "The 1888 stoppages involved fewer workers on average than the 1886 stoppages."
+   "text": "The 1888 stoppages involved fewer workers on average than those in 1886."
   },
   {
    "key": "D",
-   "misconception": "The table lists 163,000 workers involved in 1888.",
-   "text": "No workers at all went on strike in the year 1888."
+   "misconception": "Treats a sharp fall in workers as zero participation.",
+   "text": "No workers at all took part in any strike during the year 1888."
   }
  ],
  "pool": "test",
  "rationales": {
-  "A": "The table lists 946 stoppages in 1888, so strikes had not ended.",
+  "A": "The table lists 946 stoppages in 1888, so strikes in factories or elsewhere had not ended.",
   "B": "The table says nothing about what strikers won or lost.",
   "C": "In 1886 about 388 workers were involved per stoppage, while in 1888 only about 172 were, so the average stoppage was smaller.",
   "D": "The table lists 163,000 workers involved in 1888.",

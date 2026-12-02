@@ -45,7 +45,7 @@
  "source": "original; stimulus is a data table from the U.S. Census Bureau, Historical Poverty Tables, Table 2",
  "stimulus": {
   "kind": "table",
-  "source_note": "Data table from the U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2.",
+  "source_note": "Official poverty rate in the United States, 1959–1973. Source: U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2.",
   "text": "| Year | 1959 | 1964 | 1965 | 1966 | 1969 | 1973 |\n| Poverty rate | 22.4% | 19.0% | 17.3% | 14.7% | 12.1% | 11.1% |\n\nOfficial poverty rate, all people. Source: U.S. Census Bureau, Current Population Survey, Historical Poverty Tables, Table 2."
  },
  "stimulus_set": "poverty-rate-table",
@@ -54,12 +54,12 @@
   {
    "key": "A",
    "text": "Johnson ended poverty completely by 1969",
-   "misconception": "The rate in 1969 is 12.1 percent, so more than one American in ten was still poor."
+   "misconception": "Treats a falling rate still above twelve percent as elimination."
   },
   {
    "key": "B",
    "text": "Johnson's programs had no effect on poverty at all",
-   "misconception": "The rate falls steeply from 1964 to 1969, so the claim of no effect does not fit the table."
+   "misconception": "Denies effect steep fall refutes."
   },
   {
    "key": "C",
@@ -68,7 +68,7 @@
   {
    "key": "D",
    "text": "Poverty rose again as soon as Johnson left office",
-   "misconception": "The rate falls from 12.1 percent in 1969 to 11.1 percent in 1973, so it did not rise."
+   "misconception": "Rebounds rate later rows lowered."
   }
  ],
  "answerKey": "C",

@@ -40,8 +40,8 @@
  },
  "stimulus": {
   "kind": "table",
-  "text": "The cost of moving goods, from Barron's Premium 2027, Chapter 6, Topic 4.5 C, and Princeton Review, Chapter 8:\n\n| Way to move a ton of wheat one mile | Cost, about |\n|---|---|\n| By wagon, 1800 | 30 to 70 cents |\n| By railroad, 1860 | about 1.2 cents |\n\nThe first railroad tracks in the United States were laid in 1829 by the Baltimore and Ohio Railroad. By 1853, New York and Chicago were linked by rail.",
-  "source_note": "Figures from Barron's Premium 2027, Chapter 6, Topic 4.5 C (wagon and railroad costs per ton-mile); railroad dates from Barron's and Princeton Review, Chapter 8. Data table, not an image."
+  "text": "The cost of moving goods:\n\n| Way to move a ton of wheat one mile | Cost, about |\n|---|---|\n| By wagon, 1800 | 30 to 70 cents |\n| By railroad, 1860 | about 1.2 cents |\n\nThe first railroad tracks in the United States were laid in 1829 by the Baltimore and Ohio Railroad. By 1853, New York and Chicago were linked by rail.",
+  "source_note": "The cost of moving goods, 1800 and 1860."
  },
  "stimulus_set": "railroad-costs",
  "source": "original; stimulus as described in the stimulus source note",
@@ -49,8 +49,8 @@
  "options": [
   {
    "key": "A",
-   "text": "farmers to grow only what their own families ate",
-   "misconception": "Cheap freight lets farmers sell far away; it pushes them toward markets, not back to subsistence."
+   "text": "farmers to grow only what their families ate at home throughout the year",
+   "misconception": "Reverses cheap freight into subsistence retreat."
   },
   {
    "key": "B",
@@ -58,13 +58,13 @@
   },
   {
    "key": "C",
-   "text": "the South to abandon cotton for wheat",
-   "misconception": "The South kept growing cotton, its most profitable crop; cheap freight helped sell it, not replace it."
+   "text": "the South to abandon cotton growing in favor of wheat",
+   "misconception": "Switches the South from its richest crop."
   },
   {
    "key": "D",
    "text": "the end of all canal building in the United States",
-   "misconception": "Thousands of miles of canals were built in the 1830s, and canals kept working; railroads overshadowed them, they did not end them at once."
+   "misconception": "Overstates rail's ascendancy into canals' immediate disappearance."
   }
  ],
  "rationales": {
@@ -72,6 +72,6 @@
   "B": "Western farmers could ship grain east cheaply, Southern planters could ship cotton, and Eastern mills could ship cloth. Each region sold its best product.",
   "C": "Cotton was the South's most profitable crop through this period. Railroads helped move it; they did not make the South switch to wheat.",
   "D": "The Canal Era ended around 1850 as railroads took the lead, but canals were still built in the 1830s and kept carrying freight.",
-  "general": "1. Ask what cheap shipping lets a region do. It can sell its surplus far away instead of consuming it at home.\n2. Ask what each region sold. Western grain, Southern cotton, and Eastern cloth each found buyers elsewhere.\n3. Put it together. Cheap freight lets each region specialize in what it does best and trade for the rest.\nBackground: By 1850 the eastern United States was crossed by roads, canals, and railroads moving goods between regions.\nRemember: transport costs decide what is worth selling far away."
+  "general": "1. Ask what cheap shipping lets a region do. It can sell its surplus far away instead of consuming it at home.\n2. Ask what each region sold. Western grain, Southern cotton, and Eastern cloth each found buyers elsewhere.\n3. Put it together. Cheap freight lets each region specialize in what it does best and trade for the rest.\nBy 1850 the eastern United States was crossed by roads, canals, and railroads moving goods between regions.\nRemember: transport costs decide what is worth selling far away."
  }
 }

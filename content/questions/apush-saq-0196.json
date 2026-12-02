@@ -1,90 +1,93 @@
 {
-  "id": "apush-saq-0196",
-  "lesson": "apush-u6-l5",
-  "type": "saq",
-  "pool": "practice",
-  "unit": 6,
-  "topics": [
-    "6.13"
+ "id": "apush-saq-0196",
+ "type": "saq",
+ "unit": 7,
+ "topics": [
+  "7.8"
+ ],
+ "lesson": "apush-u7-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "1.A",
+  "3.A"
+ ],
+ "themes": [
+  "SOC",
+  "NAT"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "Topic 7.8 1920s: Cultural and Political Controversies"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 22",
+    "section": "Beginning of Modern America: The 1920s"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 11",
+    "section": "Jazz Age and Great Depression (1920-1933)"
+   }
   ],
-  "skills": [
-    "2.A",
-    "3.A"
-  ],
-  "themes": [
-    "PCE",
-    "SOC"
-  ],
-  "reasoning": "continuity-change",
-  "difficulty": 3,
-  "source": "original; stimulus written for this question from the grounding books (see source_note)",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Topic 6.13 Politics in the Gilded Age"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "Gilded Age Politics"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "National Politics"
-      }
-    ]
-  },
-  "status": "final",
-  "stimulus_set": null,
-  "stimulus": {
-    "kind": "text",
-    "text": "Gilded Age politics looked busy but changed little. The two major parties were so evenly matched that no winning candidate won a clear majority of the popular vote in any election between 1876 and 1892, and control of Congress passed back and forth. About four in five eligible voters cast ballots, and party loyalty ran deep. Yet both parties avoided the hardest questions of the age: child labor, workplace safety, railroad abuses, and the rights of Black Americans. The one issue that sharply divided them was the tariff, with Republicans favoring high rates and Democrats favoring lower ones. Behind the close elections stood the spoils system, which filled federal jobs with party workers, and the political machines, which traded jobs and services for votes in the cities.",
-    "source_note": "Original secondary passage written for this question from the grounding books (Barron's Chapter 8, Topic 6.13; 5 Steps Chapter 18; Princeton Chapter 10)."
-  },
-  "saq_slot": 1,
-  "totalPoints": 3,
-  "parts": [
-    {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify one issue that divided the two major parties in the Gilded Age.",
-      "modelAnswer": "The tariff divided the two major parties. Republicans favored high tariff rates to protect American industry, while Democrats favored lower rates. The passage names the tariff as the one issue that sharply divided them.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for identifying the tariff as the issue dividing the parties, with the parties on opposite sides.",
-          "notEarned": "Naming an issue the passage says both parties avoided, such as child labor, does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain how the spoils system shaped Gilded Age politics.",
-      "modelAnswer": "The spoils system filled federal jobs with party workers, so winning an election meant handing out thousands of jobs. Presidents spent much of their time on appointments, and party machines traded jobs and services for votes in the cities. The system tied party loyalty to jobs, which made reformers demand civil-service reform.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for explaining that the spoils system gave federal jobs as rewards for party support, with a consequence such as presidential time on appointments or machine power.",
-          "notEarned": "Saying only that the spoils system existed, without explaining how it shaped politics, does not earn the point."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Evaluate the extent to which the major parties addressed the problems of ordinary Americans in this period.",
-      "modelAnswer": "The major parties addressed the problems of ordinary Americans only slightly. They fought over the tariff but avoided the harder questions of child labor, workplace safety, railroad abuses, and Black rights. Machines helped immigrants with jobs and services, yet corruption stayed common, so the parties offered little real relief.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Earns the point for a judgment about the extent of change that weighs both what the parties did and what they avoided, such as the tariff fight against the ignored questions.",
-          "notEarned": "Describing the parties without judging how far they addressed ordinary people's problems does not earn the point."
-        }
-      ]
-    }
+  "primary_sources": [
+   "Tennessee Butler Act (1925), Section 1"
   ]
+ },
+ "source": "original; stimulus verbatim from the Tennessee Butler Act (1925), Section 1, public domain",
+ "stimulus": {
+  "kind": "text",
+  "text": "“That it shall be unlawful for any teacher in any of the Universities, Normals and all other public schools of the State which are supported in whole or in part by the public school funds of the State, to teach any theory that denies the story of the Divine Creation of man as taught in the Bible, and to teach instead that man has descended from a lower order of animals.” — Tennessee Butler Act, Section 1, passed March 13, 1925; signed March 21, 1925.",
+  "source_note": "Tennessee Butler Act (Public Acts, 1925, Chapter 27), Section 1."
+ },
+ "stimulus_set": null,
+ "saq_slot": 2,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify the teaching that the Butler Act forbade in Tennessee's public schools.",
+   "modelAnswer": "The act forbade teaching that humans descended from a lower order of animals, or any theory denying the Bible's story of the divine creation of man. A teacher who taught evolution in a public school broke the law.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Names the forbidden teaching: evolution, or human descent from lower animals, as against the Bible's account of creation.",
+     "notEarned": "A vague statement that the law banned science without naming evolution or human descent."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason many Americans in the 1920s supported a law like the Butler Act.",
+   "modelAnswer": "Many fundamentalist Christians believed evolution contradicted the Bible and threatened traditional faith. They saw the public schools as places where their children should learn the Bible's account, not a science that denied it.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific reason for supporting the law, such as defending the Bible's authority, protecting children from evolution, or resisting modern science.",
+     "notEarned": "A vague statement that people liked tradition without linking it to the Bible or to evolution."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way the Butler Act was challenged in the 1920s.",
+   "modelAnswer": "The American Civil Liberties Union offered to defend any teacher who broke the law, and John Scopes, a teacher in Dayton, Tennessee, accepted. His 1925 trial drew national attention and put the law itself on trial before the country.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Explains a specific challenge, such as the ACLU's offer, Scopes's decision to break the law, or the national publicity of the 1925 trial.",
+     "notEarned": "A vague statement that people disagreed with the law without naming a challenge."
+    }
+   ]
+  }
+ ]
 }

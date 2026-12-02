@@ -34,7 +34,7 @@
  "source": "original; stimulus is a public-domain photograph viewed before writing (see figures)",
  "stimulus": {
   "kind": "image",
-  "source_note": "Photograph: gasoline line, 1973. EPA DOCUMERICA photograph (NARA 555459), public domain (U.S. government photograph), via Wikimedia Commons.",
+  "source_note": "Photograph: gasoline line, 1973. EPA DOCUMERICA photograph (NARA 555459) (U.S. government photograph), via Wikimedia Commons.",
   "text": "The photograph, taken during the gasoline shortage of 1973-1974, shows cars lined up at a Shell station. The car nearest the camera carries a red sign reading 'SORRY! TEMPORARILY OUT OF GAS.' A price board lists Shell Regular, Super Regular, and Super Shell."
  },
  "stimulus_set": "gas-lines-stagflation-1973",
@@ -42,8 +42,8 @@
  "options": [
   {
    "key": "A",
-   "text": "Gasoline was so plentiful that stations gave it away free",
-   "misconception": "Background from the books: the 1973 shortage raised fuel prices and emptied pumps; gasoline was scarce, not free."
+   "text": "Gasoline was so plentiful that stations gave it away free to drivers",
+   "misconception": "Makes scarce gasoline free plentiful."
   },
   {
    "key": "B",
@@ -51,21 +51,21 @@
   },
   {
    "key": "C",
-   "text": "Most Americans stopped driving cars entirely in 1973",
-   "misconception": "Background from the books: Americans kept driving and waited in lines; they did not stop driving entirely."
+   "text": "Most Americans stopped driving cars entirely in 1973 that year in America",
+   "misconception": "Inflates waiting in gasoline lines into Americans abandoning cars altogether."
   },
   {
    "key": "D",
    "text": "Gas stations closed forever across the whole country",
-   "misconception": "Background from the books: stations ran out of gas for hours at a time; they did not close forever."
+   "misconception": "Stretches a temporary 'out of gas' outage into stations closing forever."
   }
  ],
  "answerKey": "B",
  "rationales": {
-  "A": "Background from the books: the 1973 shortage raised fuel prices and emptied pumps; gasoline was scarce, not free.",
+  "A": "The 1973 shortage raised fuel prices and emptied pumps; gasoline was scarce, not free.",
   "B": "The line of cars and the sign reading out of gas show drivers waiting and then finding no gasoline.",
-  "C": "Background from the books: Americans kept driving and waited in lines; they did not stop driving entirely.",
-  "D": "Background from the books: stations ran out of gas for hours at a time; they did not close forever.",
+  "C": "Americans kept driving and waited in lines; they did not stop driving entirely.",
+  "D": "Stations ran out of gas for hours at a time; they did not close forever.",
   "general": "1. Read the photo like a witness: cars in line, a sign saying out of gas.\n2. A line means waiting, and the sign means the wait ended with no gasoline.\n3. Free gas, no driving at all, and stations closed forever all go beyond what the photo shows.\nRemember: A photograph proves the scene it shows, and the scene here is waiting without fuel."
  },
  "figures": [

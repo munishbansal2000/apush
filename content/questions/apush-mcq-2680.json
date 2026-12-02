@@ -44,8 +44,8 @@
  "source": "original; stimulus is an original secondary passage written for this question",
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question, facts from the grounding books.",
-  "text": "Paraphrase of accounts of the Great Society's critics and its legacy. The programs cost a great deal, and some critics said they burdened taxpayers and fostered a culture of dependency among the people they were meant to help. Others on the left said the programs did too little and left poverty and racial injustice in place. The poverty rate fell by about 40 percent during the Johnson years, yet poverty did not end. Medicare and Medicaid remained in place, a legacy that endured into the twenty-first century."
+  "source_note": "The Great Society: critics and legacy",
+  "text": "The Great Society drew critics from opposite sides. The programs cost a great deal, and some critics said they burdened taxpayers and fostered a culture of dependency among the people they were meant to help. Others on the left said the programs did too little and left poverty and racial injustice in place. The poverty rate fell by about 40 percent during the Johnson years, yet poverty did not end. Medicare and Medicaid remained in place, a legacy that endured into the twenty-first century."
  },
  "stimulus_set": "critics-legacy",
  "stem": "The conservative criticism described in the passage rested mainly on the claim that the Great Society",
@@ -56,24 +56,24 @@
   },
   {
    "key": "B",
-   "text": "spent too little and left poverty untouched",
-   "misconception": "Spending too little is the criticism from the left in the passage, not the conservative one."
+   "text": "spent too little and left poverty untouched in America",
+   "misconception": "Assigns left-wing too-little criticism to conservatives."
   },
   {
    "key": "C",
    "text": "failed because it never passed any laws",
-   "misconception": "The passage treats the programs as real laws with a lasting legacy, not as bills that never passed."
+   "misconception": "Denies laws whose legacy endured for decades."
   },
   {
    "key": "D",
    "text": "helped only wealthy Americans",
-   "misconception": "The passage says the programs were meant to help the poor, and critics said they burdened taxpayers."
+   "misconception": "Redirects poor-targeted programs to wealthy Americans."
   }
  ],
  "answerKey": "A",
  "rationales": {
   "A": "The passage says critics pointed to high cost, burdened taxpayers, and a culture of dependency.",
-  "B": "Spending too little is the criticism from the left in the passage, not the conservative one.",
+  "B": "Spending too little in America is the criticism from the left in the passage, not the conservative one.",
   "C": "The passage treats the programs as real laws with a lasting legacy, not as bills that never passed.",
   "D": "The passage says the programs were meant to help the poor, and critics said they burdened taxpayers.",
   "general": "1. The passage names two conservative complaints: high cost and dependency.\n2. High cost means the programs burdened taxpayers.\n3. Dependency means people came to rely on government help.\n4. The conservative criticism therefore rested on cost and dependency.\n5. The two complaints share one fear: a government that keeps growing and people who keep depending on it.\nRemember: Sort critics by their complaint before judging them."

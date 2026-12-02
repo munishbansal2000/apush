@@ -41,8 +41,8 @@
  },
  "stimulus": {
   "kind": "table",
-  "text": "Radio in the United States, 1922–1930:\n\n| Year | Licensed radio stations | Homes with a radio |\n| 1922 | about 30 | fewer than 1 in 100 |\n| 1923 | about 570 | 1 in 100 |\n| 1930 | 618 | 40 in 100 |\n\nSource: Barron's Premium 2027, Chapter 9, Topic 7.7 (almost 600 licensed stations by 1923); Proceedings of the IEEE, 2012 (stations and household ownership); “Radio in the United States” (1 percent of homes in 1923).",
-  "source_note": "Table compiled from Barron's Premium 2027, Chapter 9, Topic 7.7; Proceedings of the IEEE, 2012; and “Radio in the United States.”"
+  "text": "Radio in the United States, 1922–1930:\n\n| Year | Licensed radio stations | Homes with a radio |\n| 1922 | about 30 | fewer than 1 in 100 |\n| 1923 | about 570 | 1 in 100 |\n| 1930 | 618 | 40 in 100 |\n\nSource: Proceedings of the IEEE, 2012 (stations and household ownership); “Radio in the United States” (1 percent of homes in 1923).",
+  "source_note": "Radio in the United States, 1922–1930 (Proceedings of the IEEE, 2012; “Radio in the United States”)"
  },
  "stimulus_set": "radio-growth",
  "source": "original; stimulus table compiled from Barron's Premium 2027, Chapter 9, Topic 7.7, and the Proceedings of the IEEE, 2012",
@@ -50,8 +50,8 @@
  "options": [
   {
    "key": "A",
-   "text": "Congress banned all private radio stations outright",
-   "misconception": "Congress did not ban private stations. The government licensed them, and private companies ran them."
+   "text": "Congress banned all private radio stations",
+   "misconception": "Bans private stations licensing actually permitted."
   },
   {
    "key": "B",
@@ -59,18 +59,18 @@
   },
   {
    "key": "C",
-   "text": "Farmers asked the government for fewer programs",
-   "misconception": "Farm programs had nothing to do with the station boom. Stations grew because companies saw a market, not because farmers asked for less."
+   "text": "Farmers asked for fewer radio programs",
+   "misconception": "Credits farmer program requests market-driven boom."
   },
   {
    "key": "D",
-   "text": "The government owned every radio station itself",
-   "misconception": "The government did not own the stations. Private firms like Westinghouse owned and ran them."
+   "text": "The government owned every radio station",
+   "misconception": "Assigns stations government private firms owned."
   }
  ],
  "rationales": {
   "A": "Congress did not ban private stations. The government licensed them, and private companies ran them.",
-  "B": "Background: Westinghouse built KDKA to give people a reason to buy its radio sets, and stores and newspapers ran stations for the same reason. Selling sets drove the station boom.",
+  "B": "Westinghouse built KDKA to give people a reason to buy its radio sets, and stores and newspapers ran stations for the same reason. Selling sets drove the station boom.",
   "C": "Farm programs had nothing to do with the station boom. Stations grew because companies saw a market, not because farmers asked for less.",
   "D": "The government did not own the stations. Private firms like Westinghouse owned and ran them.",
   "general": "1. Ask who built the stations: companies, stores, and newspapers, not the government.\n2. Ask why they paid for them: a station gave people a reason to buy a radio set.\n3. Connect the motive to the table: the rush to sell sets explains the rush to build stations.\nRemember: when a new medium spreads fast, ask who profits from the spread."

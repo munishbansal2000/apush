@@ -3,9 +3,9 @@
  "type": "leq",
  "unit": 5,
  "topics": [
-  "5.5"
+  "5.9"
  ],
- "lesson": "apush-u5-l3",
+ "lesson": "apush-u5-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,48 +14,48 @@
   "6.B"
  ],
  "themes": [
-  "WXT",
-  "SOC"
+  "PCE",
+  "NAT"
  ],
- "reasoning": "comparison",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.5 Sectional Conflict: Regional Differences"
+    "section": "Topic 5.9 Government Policies During the Civil War"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
+    "chapter": "Chapter 15",
+    "section": "Union Divided: The Civil War (1861–1865)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 9",
     "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
-  ],
-  "primary_sources": []
+  ]
  },
+ "source": "original; prompt written for this question",
  "stimulus": {
   "kind": "none",
   "source_note": "No stimulus; LEQ prompt only."
  },
  "stimulus_set": null,
- "source": "original; prompt written for this question",
- "prompt": "In 1860 the free states and the slave states counted their people, their railroads, and their cotton, and the two columns told different stories about what America had become.\n\nEvaluate the extent to which the economies of the North and the South differed in the period 1820–1860.\n\nYour argument must address both similarities and differences, and must be supported by specific evidence from the period 1820–1860.",
+ "prompt": "The Civil War forced the federal government to take powers it had never exercised before, from freeing enslaved people to drafting soldiers and printing paper money.\n\nEvaluate the extent to which the Civil War expanded the power of the federal government in the period 1861–1877.\n\nYour argument must address causation, and must be supported by specific evidence from the period 1861–1877.",
+ "totalPoints": 6,
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or difference, with a clear line of reasoning.",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Civil War expanded the power of the federal government, with a clear line of reasoning.",
    "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the market revolution, the cotton boom, or the growth of American cities.",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the secession crisis, the war’s outbreak, or the antebellum limits on federal power.",
    "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
   },
   {
@@ -73,8 +73,8 @@
   {
    "points": 1,
    "skill": "6.C",
-   "criterion": "Analysis and reasoning (comparison): earns the point for explaining how the evidence shows the change or difference claimed, linking examples to the thesis.",
-   "notEarned": "Listing examples with no explanation of how they show change or difference does not earn the point."
+   "criterion": "Analysis and reasoning (causation): earns the point for explaining how the evidence shows the causation claimed, linking examples to the thesis.",
+   "notEarned": "Listing examples with no explanation of how they show causation does not earn the point."
   },
   {
    "points": 1,
@@ -83,6 +83,5 @@
    "notEarned": "A second example with no qualification or weighing does not earn the point."
   }
  ],
- "modelOutline": "Thesis: The two economies differed to a great extent, built on opposite kinds of labor — wage work in Northern factories and enslaved work on Southern plantations — though they stayed tied together by trade in cotton and by a shared national market.\nDifference: the North industrialized, with Lowell’s mills, wage workers, railroads, and immigrant labor, and by 1860 the free states held about 19 million people and 22,000 railroad miles.\nDifference: the South stayed agricultural, growing about 4.9 million bales of cotton in 1860 with nearly 4 million enslaved people, and its free population grew slowly.\nDifference: the labor systems taught opposite lessons — the free-labor ideal of rising by wages against the Southern defense of slavery as a positive good.\nSimilarity: the sections traded with each other, Southern cotton feeding Northern mills, and both sold into the same Atlantic market.\nComplexity: the economies were different and interdependent at once, which is why the differences bred conflict instead of indifference: each section needed the other’s goods while fearing the other’s labor system.",
- "totalPoints": 6
+ "modelOutline": "Thesis: The Civil War expanded the power of the federal government to a great extent, because winning the war required Washington to free enslaved people, draft soldiers, suspend habeas corpus, and print money, and the victory then let it write freedom and citizenship into the Constitution, though the expansion was checked after 1877 when federal troops left the South.\nEvidence bucket 1 — the war itself: the Confiscation Acts, the Emancipation Proclamation as a war measure, the Enrollment Act of 1863 and the draft, the suspension of habeas corpus, greenbacks and the National Bank Acts, and the enlistment of about 180,000 Black soldiers.\nEvidence bucket 2 — victory’s settlement: the Thirteenth, Fourteenth, and Fifteenth Amendments, the Freedmen’s Bureau, and the Reconstruction Acts with federal troops in the South.\nEvidence bucket 3 — the limits: the Supreme Court’s ruling in Ex parte Milligan, Northern opposition shown in the New York City draft riots, and the Compromise of 1877.\nComplexity: the same war that expanded federal power also showed its limits, since a government that could win a war could not hold the South’s consent once its armies left."
 }

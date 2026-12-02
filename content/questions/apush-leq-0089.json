@@ -1,77 +1,68 @@
 {
  "difficulty": 4,
+ "figures": [],
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 11",
-    "section": "Topic 9.1 Contextualizing Period 9"
+    "section": "The Housing Crisis and the Great Recession"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 11",
-    "section": "Topic 9.2 Reagan, Conservatism, and Partisan Divisions"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 28",
-    "section": "Decline and Rebirth (1968\u20131988)"
+    "section": "President Obama and Health Care Reform"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 30",
-    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001\u20132016)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "The Conservative Resurgence"
+    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001-2016)"
    }
   ],
   "primary_sources": []
  },
  "id": "apush-leq-0089",
- "lesson": "apush-u9-l1",
- "modelOutline": "Thesis: The period after 1980 was a real but partial turning point in the federal government's role: it reversed the New Deal and Great Society direction on taxes, regulation, and welfare, yet the government kept growing in the military, security, and health care.\nContext: Before 1980 the federal government had grown for fifty years, from the New Deal through the Great Society, taking on jobs, welfare, and regulation as its normal work.\nEvidence of change: Reagan cut taxes in 1981, deregulated banking, industry, and energy, fired the PATCO strikers, and preached that government was the problem; in the 1990s Clinton signed welfare reform and declared the era of big government over.\nEvidence of limits: military spending soared under Reagan and deficits hit record highs; Social Security and Medicare survived every attempt to cut them; after 2001 the Patriot Act and the Department of Homeland Security made the federal government larger in security; in 2010 the Affordable Care Act expanded its role in health care.\nComplexity: The turn was real in one direction and reversed in another: Washington pulled back from managing the economy and welfare, but pushed forward into the military, security, and health care \u2014 so the government did not shrink, it changed shape.",
+ "lesson": "apush-u9-l5",
+ "modelOutline": "Thesis: The federal government grew far more active in the economy after 2007, rescuing banks and spending on a vast scale, yet the change stayed within a market economy, since the rescues aimed to save private firms rather than replace them.\nContext: The postwar decades had mixed private markets with federal regulation, and the deregulation of the 1980s and the repeal of Glass-Steagall in 1999 had left banks freer to take risks with mortgages.\nEvidence of change: The Troubled Asset Relief Program gave the government up to 700 billion dollars to buy troubled assets in 2008, and the 2009 stimulus spent almost 800 billion dollars on infrastructure, schools, and hospitals.\nEvidence of change: The government lent tens of billions to General Motors and Chrysler, and the Dodd-Frank Act of 2010 imposed the widest financial regulation since the 1930s.\nEvidence of limits: The banks stayed private, the auto loans were largely repaid, and unemployment still peaked at 9.6 percent in 2010, which showed the government could cushion a crash but not prevent one.\nComplexity: The expansion was large but temporary in form, since the rescues wound down and the later rollback of Dodd-Frank rules in 2018 showed the new activism was itself contested.",
  "pool": "practice",
- "prompt": "Evaluate the extent to which the period 1980 to the present marked a turning point in the role of the federal government in American life.",
+ "prompt": "Evaluate the extent to which the role of the federal government in the American economy changed between 2007 and 2017.",
  "reasoning": "continuity-change",
  "rubric": [
   {
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the period marked a turning point in the federal government's role, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim does not earn the point.",
    "points": 1,
    "skill": "6.A"
   },
   {
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the growth of federal power from the New Deal through the Great Society before 1980, or the Cold War expansion of the federal government.",
-   "notEarned": "A sentence of background with no link to the argument, or background from before the New Deal with no connection to the prompt, does not earn the point.",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
    "points": 1,
    "skill": "4.B"
   },
   {
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of change, such as the 1981 tax cuts, deregulation, the PATCO firing, the Contract with America, or the 1996 welfare reform.",
-   "notEarned": "General statements about change with no specific example do not earn the point.",
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples supporting one side of the argument.",
+   "notEarned": "General statements with no specific example do not earn the point.",
    "points": 1,
    "skill": "6.B"
   },
   {
-   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of the limits of that change, such as rising military spending and deficits, the survival of Social Security and Medicare, the Patriot Act and the Department of Homeland Security, or the Affordable Care Act.",
-   "notEarned": "Repeating the same change example, or naming a limit with no specific detail, does not earn the point.",
+   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples supporting the other side of the argument or the limits of the first.",
+   "notEarned": "Repeating the same example, or naming a limit with no specific detail, does not earn the point.",
    "points": 1,
    "skill": "6.B"
   },
   {
-   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how the evidence shows the extent of the turning point, linking examples to the thesis rather than listing them.",
-   "notEarned": "Listing examples with no explanation of how they show a change, or a limit, in the federal government's role does not earn the point.",
+   "criterion": "Analysis and reasoning: earns the point for using historical reasoning to explain relationships among pieces of evidence, linking examples to the thesis rather than listing them.",
+   "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point.",
    "points": 1,
-   "skill": "6.B"
+   "skill": "6.C"
   },
   {
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by area of government or by period, explaining why the government shrank in some roles while growing in others, or weighing the change against its limits.",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as corroborating, qualifying, or modifying the thesis with diverse evidence.",
    "notEarned": "A second example with no qualification or weighing does not earn the point.",
    "points": 1,
-   "skill": "6.B"
+   "skill": "6.D"
   }
  ],
  "skills": [
@@ -79,6 +70,7 @@
   "6.B"
  ],
  "source": "original; prompt written for this question",
+ "source_notes": "Barron's Premium 2027 Ch. 11, The Housing Crisis and the Great Recession; 5 Steps 2024 Ch. 30; Princeton Review Ch. 13.",
  "status": "final",
  "stimulus": {
   "kind": "none",
@@ -86,11 +78,11 @@
  },
  "stimulus_set": null,
  "themes": [
-  "PCE",
-  "NAT"
+  "WXT",
+  "PCE"
  ],
  "topics": [
-  "9.1"
+  "9.6"
  ],
  "totalPoints": 6,
  "type": "leq",

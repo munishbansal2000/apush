@@ -1,166 +1,161 @@
 {
  "id": "apush-dbq-0017",
- "lesson": "apush-u3-l5",
  "type": "dbq",
- "pool": "practice",
- "unit": 3,
+ "unit": 4,
  "topics": [
-  "3.12"
+  "4.2"
  ],
+ "lesson": "apush-u4-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "MIG",
-  "GEO"
+  "PCE"
  ],
  "reasoning": "continuity-change",
- "difficulty": 4,
- "status": "final",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.12 Movement in the Early Republic"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.7 The Articles of Confederation"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.2 The Rise of Political Parties and the Era of Jefferson, B. The Supreme Court Asserts Federal Power and the Power of the Judiciary"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 11",
-    "section": "Establishment of New Political Systems (1787-1800)"
+    "chapter": "Chapter 12",
+    "section": "An Assertive Supreme Court"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 8",
+    "section": "Jefferson's First Term"
    }
   ],
-  "primary_sources": [
-   "Treaty of Paris, September 3, 1783",
-   "Land Ordinance of 1785",
-   "Northwest Ordinance, July 13, 1787",
-   "Treaty of Fort Harmar, January 9, 1789",
-   "United States Census, 1790",
-   "Act admitting Kentucky, June 1, 1792",
-   "Act admitting Tennessee, June 1, 1796"
-  ]
+  "primary_sources": []
  },
- "source": "original; documents viewed before writing — all pre-1930 public-domain sources.",
- "stimulus": {
-  "kind": "mixed",
-  "source_note": "Seven documents, 1783-1796. See documents."
- },
- "prompt": "Evaluate the extent to which westward movement changed the United States in the period 1783–1800.",
+ "stimulus_set": null,
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "prompt": "Evaluate the extent to which the Marshall Court strengthened the federal government, 1801-1832.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1783",
-   "title": "Treaty of Paris",
-   "source": "Paraphrased from the Treaty of Paris, September 3, 1783. Public domain.",
-   "sourcing": "A treaty between the United States and Britain, settling the borders of the new nation after the war.",
-   "text": "Paraphrase: In the Treaty of Paris, Britain recognized American independence and ceded the land between the Appalachian Mountains and the Mississippi River to the United States. The treaty made no provision for the Native nations who lived on that land."
+   "date": "1828",
+   "title": "The South Carolina Exposition and Protest",
+   "source": "South Carolina Exposition and Protest (John C. Calhoun, 1828), paraphrased.",
+   "sourcing": "Calhoun, writing anonymously as Vice President, protesting the Tariff of 1828; his argument restates the 1798 claim that a state may judge federal overreach, a claim the Court had spent thirty years rejecting.",
+   "text": "The Exposition argued that the states had formed the Constitution as a compact, that each state kept the right to judge when the federal government overstepped it, and that a state could declare an unauthorized federal act void within its own borders — the same claim Jefferson and Madison had made in 1798, now aimed at the tariff."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "May 20, 1785",
-   "title": "Land Ordinance of 1785",
-   "source": "Paraphrased from the Land Ordinance of May 20, 1785; the section 16 clause is quoted verbatim. Public domain.",
-   "sourcing": "A law of the Confederation Congress, setting out how western land would be measured and sold.",
-   "text": "Paraphrase: Congress ordered the western lands surveyed into townships six miles square, each cut into thirty-six sections of 640 acres, before sale. The ordinance reserved lot number 16 of every township “for the maintenance of public schools, within the said township,” and set a minimum price of $1 an acre."
+   "date": "1803",
+   "title": "Marbury: a law against the Constitution is void",
+   "source": "Chief Justice John Marshall, Marbury v. Madison (1803), abridged.",
+   "sourcing": "Marshall writing the Court's opinion in a case about an undelivered judicial commission.",
+   "text": "“Certainly all those who have framed written constitutions contemplate them as forming the fundamental and paramount law of the nation, and consequently the theory of every such government must be, that an act of the legislature, repugnant to the constitution, is void.”"
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "July 13, 1787",
-   "title": "Northwest Ordinance, Article VI",
-   "source": "Northwest Ordinance, July 13, 1787, Article VI. Public domain.",
-   "sourcing": "A law of the Confederation Congress, setting the terms on which new states would join the Union.",
-   "text": "“There shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes whereof the party shall have been duly convicted: Provided, always, That any person escaping into the same, from whom labor or service is lawfully claimed in any one of the original states, such fugitive may be lawfully reclaimed and conveyed to the person claiming his or her labor or service as aforesaid.”"
+   "date": "1819",
+   "title": "McCulloch on the bank and the tax",
+   "source": "Chief Justice John Marshall, McCulloch v. Maryland (1819), abridged.",
+   "sourcing": "Marshall writing for a unanimous Court in a fight over Maryland's tax on the Second Bank.",
+   "text": "“Let the end be legitimate, let it be within the scope of the constitution, and all means which are appropriate, which are plainly adapted to that end, which are not prohibited, but consist with the letter and spirit of the constitution, are constitutional. That the power to tax involves the power to destroy.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "January 9, 1789",
-   "title": "Treaty of Fort Harmar",
-   "source": "Paraphrased from the Treaty of Fort Harmar, January 9, 1789. Public domain.",
-   "sourcing": "A treaty made by the United States with Native leaders, showing how the government tried to gain land by agreement.",
-   "text": "Paraphrase: Leaders of several Native nations signed the Treaty of Fort Harmar, ceding lands north of the Ohio River to the United States. The Shawnee, who lived in the region, did not sign, and the treaty did not settle control of the Ohio country."
+   "date": "1821",
+   "title": "Cohens v. Virginia",
+   "source": "Cohens v. Virginia (1821), paraphrased.",
+   "sourcing": "The Court ruling in a case that began in a Virginia court over the sale of lottery tickets.",
+   "text": "The Court ruled that it could hear appeals from state courts, affirming federal judicial power over the states. At the same time it upheld Virginia's right to forbid the sale of lottery tickets inside Virginia."
   },
   {
    "n": 5,
-   "kind": "table",
-   "date": "1790",
-   "title": "United States Census, 1790",
-   "source": "United States Census, 1790 (United States Census Bureau). Public domain.",
-   "sourcing": "The first federal census, counting the people of the new nation, including its western districts.",
-   "text": "| 1790 census | Population |\n|---|---:|\n| United States, total | 3,929,214 |\n| Enslaved people | 697,681 |\n| Kentucky district | 73,677 |\n| Southwest Territory (Tennessee) | 35,691 |"
+   "kind": "text",
+   "date": "1824",
+   "title": "Gibbons v. Ogden",
+   "source": "Gibbons v. Ogden (1824), paraphrased.",
+   "sourcing": "The Court ruling in a fight over a New York steamboat monopoly.",
+   "text": "The Court struck down New York's grant of a steamboat monopoly on waters between New York and New Jersey, ruling that only Congress could regulate commerce between the states."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "June 1, 1792",
-   "title": "Kentucky Admitted to the Union",
-   "source": "Paraphrased from the act admitting Kentucky, February 4, 1791 (1 Stat. 189); admission effective June 1, 1792. Public domain.",
-   "sourcing": "An act of Congress admitting a new western state, the first formed from an existing state.",
-   "text": "Paraphrase: On June 1, 1792, Kentucky joined the Union as the fifteenth state, formed from Virginia's District of Kentucky west of the Appalachian Mountains."
+   "date": "September 1819",
+   "title": "Jefferson warns against the judiciary",
+   "source": "Thomas Jefferson to Spencer Roane, September 6, 1819, abridged.",
+   "sourcing": "Jefferson writing privately after McCulloch, alarmed at the Court's growing power.",
+   "text": "“The constitution, on this hypothesis, is a mere thing of wax in the hands of the judiciary, which they may twist, and shape into any form they please.”"
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "June 1, 1796",
-   "title": "Tennessee Admitted to the Union",
-   "source": "Paraphrased from the 1795 territorial census of the Southwest Territory and the act admitting Tennessee, June 1, 1796. Public domain.",
-   "sourcing": "A territorial count and an act of Congress, showing how population growth turned a territory into a state.",
-   "text": "Paraphrase: A territorial census in 1795 counted 77,262 people in the Southwest Territory, more than the 60,000 needed for statehood. On June 1, 1796, Tennessee joined the Union as the sixteenth state, the first formed from a federal territory."
+   "date": "1832",
+   "title": "Worcester v. Georgia",
+   "source": "Chief Justice John Marshall, Worcester v. Georgia (1832), abridged.",
+   "sourcing": "Marshall writing for the Court in a case the Jackson administration then ignored.",
+   "text": "“The Cherokee nation is a distinct community, occupying its own territory, in which the laws of Georgia can have no force.”"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which westward movement changed the United States in the period 1783–1800, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Marshall Court strengthened the federal government, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of strengthening does not earn the point.",
+   "workedExample": "The Marshall Court strengthened the federal government decisively between 1801 and 1832, because it claimed judicial review, read Congress's powers broadly enough to sustain a national bank and exclusive control of interstate commerce, and shielded federal institutions from state taxation, yet its authority remained legal rather than physical, as South Carolina's nullification theory and Georgia's defiance in the Cherokee case proved rulings still required other branches to enforce them."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the new republic holding land to the Mississippi with no plan to govern it, or the weak government under the Articles of Confederation that still organized the West.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the party battles of the 1790s, the new republic's fragile institutions, or the Napoleonic Wars in Europe.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Constitution created a Supreme Court without clearly defining whether it could void laws, while the Kentucky and Virginia Resolutions of 1798 had claimed states could judge federal overreach for themselves. After Federalists lost the presidency and Congress in 1800, John Marshall's Court became their remaining stronghold. Its decisions therefore unfolded as a contest between national judicial supremacy and a states'-rights theory that had never accepted defeat."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about westward movement.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument, such as Marbury on judicial review, McCulloch on the bank, or Gibbons on commerce.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 2, Marbury's holding that an act of the legislature repugnant to the Constitution is void, supports the claim that the Court made itself final interpreter because Congress could no longer be sole judge of its own powers. Document 3's McCulloch test sustaining appropriate means to legitimate ends while warning that the power to tax involves the power to destroy shows that supremacy protecting the bank from Maryland. Document 5's Gibbons decision striking New York's steamboat monopoly shows Congress alone regulating commerce between states."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both how the West changed the nation and the limits of that change.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of the Court's power.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's South Carolina Exposition claiming states may void unauthorized federal acts shows states'-rights theory persisting; Document 2's Marbury voiding laws repugnant to the Constitution shows judicial review claimed; Document 3's McCulloch sustaining bank means and barring destructive state taxation shows federal institutions shielded; Document 5's Gibbons ending New York's steamboat monopoly shows interstate commerce nationalized; Document 6's Jefferson calling the Constitution wax in judicial hands shows elite resistance; Document 7's Worcester declaring Georgia law powerless in Cherokee territory shows supremacy asserted yet ignored."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the cotton gin of 1793, the Wilderness Road through the Cumberland Gap, Vermont's admission in 1791, or backcountry tensions such as Shays's Rebellion.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as Fletcher v. Peck (1810), Dartmouth College v. Woodward (1819), or Martin v. Hunter's Lessee (1816).",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "In Fletcher v. Peck in 1810, the Marshall Court voided a Georgia law repealing a land grant, holding the original grant a contract the state could not impair. As the first Supreme Court invalidation of a state law, Fletcher proves federal strengthening reached beyond federal institutions themselves: state legislatures now faced a national court willing to override their acts in the name of constitutional limits, extending Marbury's logic against the states."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as the Treaty of Paris ignoring Native nations, the census counting settlers for representation, or the Fort Harmar treaty speaking for nations that did not sign it.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Jefferson writing privately to Roane, or Marshall writing a unanimous opinion to speak for the whole Court.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Jefferson wrote privately to Spencer Roane after McCulloch, Document 6's wax metaphor is useful for showing candid alarm that judges could shape the Constitution at will, revealing how threatening judicial supremacy appeared to its opponents. Because Marshall wrote McCulloch for a unanimous Court, Document 3's legitimate-ends test is useful for showing the justices speaking as one national voice to bind Maryland and Congress alike, not as divided partisans bargaining over the bank."
   },
   {
    "points": 1,
-   "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing that westward movement built equal new states while also drawing a free-slave line at the Ohio River and taking land from Native nations.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the Court strengthened the federal government and where its power stopped, or weighing the Court's rulings against the resistance they met.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The Court's strength grew through doctrine while its weakness appeared in enforcement, because McCulloch and Gibbons could bar state taxes and monopolies only when officials obeyed, whereas Worcester declared Cherokee territory beyond Georgia law and the Jackson administration let removal proceed. Cohens captures the nuance: the Court claimed appellate power over state courts while upholding Virginia's lottery ban, strengthening federal judiciary without nationalizing every state policy."
   }
  ],
- "modelOutline": "Thesis: Westward movement changed the United States to a great extent between 1783 and 1800, because it added new land, new states, and new people to the Union, though it also carried slavery west and pushed Native nations off their land.\nContext: Independence in 1783 left the United States with land to the Mississippi but no plan for governing it, and with a weak government under the Articles of Confederation that still managed to organize the West.\nA plan for new states: Documents 2 and 3 show Congress surveying the land into townships and setting a path from territory to equal statehood, with slavery banned north of the Ohio.\nLand and Native nations: Documents 1 and 4 show the United States gaining land by treaty while leaving Native nations out of the bargain, since the Treaty of Paris ignored them and the Shawnee did not sign at Fort Harmar.\nPeople and new states: Documents 5, 6, and 7 show settlers filling Kentucky and Tennessee until their counts passed the mark for statehood, so the Union grew westward by adding states.\nOutside evidence: The cotton gin of 1793 made cotton pay, so slavery spread with settlers into Kentucky and Tennessee, and the Wilderness Road of 1775 had already opened the path through the Cumberland Gap.\nComplexity: The same movement that built equal new states also drew a line at the Ohio River between free and slave territory and took land from Native nations, so westward growth spread both the republic and its deepest divisions.",
+ "modelOutline": "Thesis: The Marshall Court strengthened the federal government decisively, giving it the final word on the Constitution and shielding its institutions from the states, but its strength had a hard limit: it could rule, and others could refuse to obey.\nContext: The Constitution left the Court's power undefined, and the 1790s had seen states claim the right to judge federal law for themselves, in the Kentucky and Virginia Resolutions. The Federalists lost the elected branches in 1800 and turned to the bench.\nEvidence of strengthening: Document 2 claims judicial review, the power to void a law. Document 3 reads Congress's powers broadly and bars a state from taxing a federal bank. Document 5 gives Congress alone the power over trade between states, and Document 4 brings state courts under federal appeal.\nEvidence of limits: Document 1 shows the states'-rights claim outliving the Court's answers: in 1828 South Carolina restated it against the tariff, and Document 6 shows Jefferson's fury at what he saw as judicial overreach. Document 7 shows the limit in action: the Court ruled for the Cherokees, and the Jackson administration ignored it.\nBeyond the documents: Fletcher v. Peck (1810) first voided a state law, and Dartmouth College v. Woodward (1819) shielded private contracts from state interference, extending the same federal logic.\nSourcing: Document 3, Chief Justice Marshall for a unanimous Court in McCulloch (1819) over Maryland's Second Bank tax, proves, through its legitimate-ends test, justices speaking as one national voice binding state and Congress alike. Document 6, Jefferson writing privately to Spencer Roane after McCulloch, alarmed that the Constitution was 'a mere thing of wax in the hands of the judiciary,' proves how threatening that supremacy appeared to opponents outside the Court. Together they show federal strength as doctrine, decisive in law even where obedience could be refused.\nComplexity: The Court's strength was legal, not physical: it built a doctrine of federal supremacy that outlived Marshall, yet Worcester proves a ruling without an enforcer is only words, so the Court's power depended on the other branches after all.",
  "totalPoints": 7
 }

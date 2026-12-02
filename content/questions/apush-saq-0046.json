@@ -1,93 +1,93 @@
 {
- "id": "apush-saq-0046",
- "lesson": "apush-u2-l3",
- "type": "saq",
- "pool": "test",
- "unit": 2,
- "topics": [
-  "2.4"
- ],
- "skills": [
-  "2.A",
-  "3.A"
- ],
- "themes": [
-  "SOC",
-  "MIG"
- ],
- "reasoning": "causation",
  "difficulty": 3,
- "saq_slot": 2,
- "stimulus_set": "equiano-saq",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano (1789). Verbatim from Project Gutenberg EBook #15399. A different excerpt from the one used in MCQ 0243.",
-  "text": "The first object which saluted my eyes when I arrived on the coast, was the sea, and a slave ship, which was then riding at anchor, and waiting for its cargo. I was immediately handled, and tossed up to see if I were sound, by some of the crew; and I was now persuaded that I had gotten into a world of bad spirits, and that they were going to kill me."
- },
- "source": "original; stimulus is Olaudah Equiano, The Interesting Narrative (1789), verbatim, public domain",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "The African Slave Trade"
+    "section": "Topic 2.5 Interactions Between American Indians and Europeans"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 8",
-    "section": "British Empire in America: Growth and Conflict (1650-1750)"
+    "section": "Part of an Empire"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "THE AGE OF SALUTARY NEGLECT (1650-1750)"
+    "section": "The English Arrive"
    }
   ],
   "primary_sources": [
-   "Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano (1789)"
+   "Mary Rowlandson, Narrative of the Captivity and Restoration (1682)"
   ]
  },
- "status": "final",
+ "id": "apush-saq-0046",
+ "lesson": "apush-u2-l3",
  "parts": [
   {
+   "modelAnswer": "Rowlandson describes the attackers as “hell-hounds” and as wolves tearing sheep — as cruel, godless enemies rather than as human beings. Her language turns the attackers into agents of evil, not people with their own reasons for fighting.",
    "part": "a",
-   "prompt": "Identify one thing Equiano saw or experienced when he first reached the coast.",
-   "modelAnswer": "Equiano saw the sea and a slave ship riding at anchor, waiting for its cargo. He was then handled and tossed up by the crew to see if he was sound.",
    "points": 1,
+   "prompt": "Identify one way Rowlandson describes the Native peoples who attacked Lancaster.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one thing Equiano saw or experienced, such as the sea, the slave ship waiting for cargo, or being handled and tossed up by the crew.",
-     "notEarned": "Restating the excerpt with no identification, or naming something Equiano does not describe, does not earn the point.",
+     "criterion": "Earns the point for naming one accurate feature of Rowlandson's description, such as calling the attackers hell-hounds or wolves, or describing them as cruel and godless.",
+     "notEarned": "Naming only that Rowlandson was attacked, with no feature of her description, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Rowlandson wrote as a grieving captive who had just watched her neighbors killed and her daughter wounded, so her account is shaped by trauma and fear. She also wrote for a Puritan audience that expected her suffering to prove God's providence, so she cast the war as a struggle between Christians and heathens.",
    "part": "b",
-   "prompt": "Explain how Equiano's account shows that enslaved people were treated as goods to be inspected and sold.",
-   "modelAnswer": "The crew handled Equiano and tossed him up to see if he was sound, the way a buyer inspects goods before a purchase. The ship waited for its cargo, and Equiano was part of that cargo — a person treated as a thing to be checked and sold.",
    "points": 1,
+   "prompt": "Explain one way Rowlandson's situation as a captive shaped the way she wrote about Native peoples.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining how the account shows inspection and sale, such as the crew checking whether Equiano was sound or the ship waiting for its cargo.",
-     "notEarned": "Describing only that Equiano was frightened, with no link to inspection or sale, does not earn the point.",
+     "criterion": "Earns the point for explaining one accurate way her situation shaped her writing, such as trauma and grief from the attack, her position as a captive, or her Puritan audience's expectation of a providential story.",
+     "notEarned": "Stating only that Rowlandson disliked Native peoples, with no link to her situation as a captive, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "One consequence was the destruction of Native power in New England: Metacom was killed in August 1676, and many survivors were sold into slavery in the West Indies. The war ended organized Native resistance in southern New England and cleared the way for English expansion.",
    "part": "c",
-   "prompt": "Explain one way the passage shows that the Atlantic slave trade linked Africa and the Americas.",
-   "modelAnswer": "The ship waited at the African coast for its cargo of enslaved people, and its destination was the Americas, where plantation owners bought them. The trade moved people across the ocean from Africa to the Americas, linking the two continents in one system.",
    "points": 1,
+   "prompt": "Explain one consequence of King Philip's War for Native peoples in New England.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one link, such as ships loading captives on the African coast for sale in the Americas, or the trade moving people across the Atlantic.",
-     "notEarned": "Stating only that the slave trade existed, with no link between Africa and the Americas, does not earn the point.",
+     "criterion": "Earns the point for explaining one accurate consequence, such as the death of Metacom, the enslavement of survivors, the end of organized Native resistance, or the opening of New England to English expansion.",
+     "notEarned": "Stating only that many people died in the war, with no consequence for Native peoples explained, does not earn the point.",
      "points": 1
     }
    ]
   }
  ],
- "totalPoints": 3
+ "pool": "practice",
+ "reasoning": "continuity-change",
+ "saq_slot": 2,
+ "skills": [
+  "2.A",
+  "1.B"
+ ],
+ "source": "original; stimulus is a verbatim quotation from Mary Rowlandson, Narrative of the Captivity and Restoration (1682), public domain",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Mary Rowlandson, Narrative of the Captivity and Restoration (1682), describing the attack on Lancaster, Massachusetts, in February 1676.",
+  "text": "It is a solemn sight to see so many Christians lying in their blood, some here, and some there, like a company of sheep torn by wolves, all of them stripped naked by a company of hell-hounds, roaring, singing, ranting, and insulting, as if they would have torn our very hearts out; yet the Lord by His almighty power preserved a number of us from death, for there were twenty-four of us taken alive and carried captive."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "topics": [
+  "2.5"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
 }

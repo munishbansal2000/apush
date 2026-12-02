@@ -1,93 +1,91 @@
 {
  "id": "apush-saq-0249",
  "type": "saq",
- "unit": 8,
- "topics": [
-  "8.7"
- ],
- "lesson": "apush-u8-l3",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 9,
+ "topics": [
+  "9.3"
+ ],
  "skills": [
   "1.B",
-  "3.A"
+  "5.A"
  ],
  "themes": [
-  "WOR",
-  "GEO"
+  "WXT",
+  "PCE"
  ],
  "reasoning": "causation",
+ "difficulty": 3,
+ "status": "final",
+ "lesson": "apush-u9-l2",
+ "source": "original; stimulus from the shared image pool or paraphrased from the grounding books",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 10",
-    "section": "Topic 8.7 America as a World Power"
+    "chapter": "Chapter 11",
+    "section": "C. The United States in the Post-Cold War World"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 25",
-    "section": "Cold War (1945-1960)"
+    "chapter": "Chapter 29",
+    "section": "The Presidency of George H. W. Bush"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 12",
-    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+    "chapter": "Chapter 13",
+    "section": "George H. W. Bush"
    }
   ],
-  "primary_sources": [
-   "Dwight D. Eisenhower, special message to Congress, January 5, 1957 (paraphrased)"
-  ]
+  "primary_sources": []
  },
- "source": "original; stimulus paraphrased from Eisenhower's message to Congress, January 5, 1957",
- "saq_slot": 2,
- "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of President Dwight D. Eisenhower's special message to Congress, January 5, 1957 (public domain, U.S. government speech; paraphrased because the source is after 1929).",
-  "text": "Paraphrase of President Dwight D. Eisenhower's message to Congress, January 5, 1957. Eisenhower asked Congress for authority to use American armed forces to help any Middle Eastern nation that asked for aid against armed aggression by any nation controlled by international communism. He also asked for funds for economic aid to the region. He said the Middle East mattered because it held the Suez Canal and much of the world's oil, and because a power hostile to the West could use those resources to threaten Europe."
+  "source_note": "After historian James Patterson's argument about the end of the Cold War.",
+  "text": "Patterson writes that the Cold War's end left America without a defining enemy, forcing a search for new purposes in foreign policy and new debates at home about what government should do."
  },
  "stimulus_set": null,
+ "saq_slot": 1,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one thing Eisenhower asked Congress to authorize in the message.",
-   "modelAnswer": "Eisenhower asked Congress to authorize the use of American armed forces to help a Middle Eastern nation that asked for aid against aggression by a nation controlled by international communism. He also asked for funds for economic aid to the region.",
+   "prompt": "Briefly explain ONE effect of the Cold War's end on American foreign policy.",
+   "modelAnswer": "With the Soviet threat gone, the United States cut defense spending and claimed a peace dividend. Washington also turned to regional conflicts and humanitarian missions, sending troops to places like Somalia and the Balkans where the old superpower rivalry no longer applied.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one thing Eisenhower asked Congress to authorize, such as the use of American armed forces to aid a Middle Eastern nation, or funds for economic aid to the region.",
-     "notEarned": "Naming the Middle East without stating what Eisenhower asked Congress to authorize does not earn the point."
+     "criterion": "Earns the point for explaining one effect on foreign policy, such as the peace dividend, the turn to regional and humanitarian interventions, or the search for a new American role.",
+     "notEarned": "Naming an effect with no explanation, or describing a domestic policy, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason the United States took on a larger role in the Middle East in the 1950s.",
-   "modelAnswer": "The United States took on a larger role because Britain and France had lost their standing in the region after the Suez Crisis. American leaders feared the Soviet Union would gain influence over the canal and the oil the region held.",
+   "prompt": "Briefly explain a SECOND effect of the Cold War's end on American foreign or domestic policy.",
+   "modelAnswer": "The end of bipolar rivalry let Washington refocus on globalization, as the NAFTA agreement of 1994 tied American prosperity to trade with Canada and Mexico. At home, voters turned to domestic concerns, and the economy rather than foreign crises decided the 1992 election.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason for the larger American role, such as the decline of British and French power after Suez, fear of Soviet influence in the region, or the importance of the Suez Canal and Middle Eastern oil to Europe.",
-     "notEarned": "Restating that Eisenhower asked for authority without explaining why the United States acted does not earn the point."
+     "criterion": "Earns the point for explaining a second, distinct effect, such as globalization and NAFTA, the shift of voter attention to the economy, or the 1992 election turning on domestic issues.",
+     "notEarned": "Repeating the part (a) effect, or naming an effect with no explanation, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the Eisenhower Doctrine was put into practice.",
-   "modelAnswer": "The doctrine was put into practice in July 1958, when Eisenhower sent American troops to Lebanon. They supported its pro-Western government against a rebellion sympathetic to Egypt's Nasser.",
+   "prompt": "Briefly explain ONE continuity in American foreign policy after the Cold War ended.",
+   "modelAnswer": "Even without the Soviet Union, the United States kept using military force abroad, as the Persian Gulf War showed. The country remained the world's dominant military power, and its leaders still acted as the policeman of international order.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one way the doctrine was put into practice, such as the dispatch of American troops to Lebanon in 1958, or American economic and military aid to Middle Eastern states threatened by communism.",
-     "notEarned": "Naming a Middle Eastern country without explaining what the United States did there does not earn the point."
+     "criterion": "Earns the point for explaining one continuity, such as continued military intervention, the persistence of American military dominance, or the continued defense of access to Middle Eastern oil.",
+     "notEarned": "Describing a change rather than a continuity, or naming a development with no explanation, does not earn the point."
     }
    ]
   }
- ]
+ ],
+ "totalPoints": 3
 }

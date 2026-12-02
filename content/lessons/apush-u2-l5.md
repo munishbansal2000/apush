@@ -94,13 +94,13 @@ questions:
   - apush-mcq-0338
   - apush-mcq-0339
   - apush-mcq-0340
-  - apush-saq-0059
-  - apush-saq-0060
-  - apush-saq-0061
-  - apush-saq-0062
-  - apush-saq-0063
-  - apush-leq-0020
-  - apush-leq-0021
+  - apush-saq-0053
+  - apush-saq-0054
+  - apush-saq-0055
+  - apush-saq-0056
+  - apush-saq-0057
+  - apush-leq-0018
+  - apush-leq-0019
   - apush-mcq-0341
   - apush-mcq-0342
   - apush-mcq-0343
@@ -121,10 +121,10 @@ questions:
   - apush-mcq-0358
   - apush-mcq-0359
   - apush-mcq-0360
-  - apush-saq-0064
-  - apush-saq-0065
-  - apush-saq-0066
-  - apush-leq-0022
+  - apush-saq-0058
+  - apush-saq-0059
+  - apush-saq-0060
+  - apush-leq-0020
 status: final
 ---
 
@@ -139,7 +139,7 @@ Jonathan Edwards lit the fire. On July 8, 1741, at Enfield, Connecticut, he prea
 George Whitefield brought the fire outdoors. The English **itinerant preacher** toured the colonies from 1739, preaching in fields to crowds in the thousands, his voice carrying across open ground. Benjamin Franklin tested the claim by measuring: standing in a semicircle, he reckoned more than 30,000 people could hear Whitefield at once. The number was a guess, but the method was the point — Franklin tested a claim by measuring it.
 
 ![George Whitefield preaching, engraving published 1857](u2/pr25e-drill-mcq-q03.jpg)
-Figure 1: George Whitefield preaching, engraving published 1857. An imagining of the revivals, made a century after his tours. Public domain.
+Figure 1: George Whitefield preaching, engraving published 1857. An imagining of the revivals, made a century after his tours.
 
 The engraving of Whitefield preaching, published in 1857, shows him with arms raised and an open book — but it was made a century after his 1740s tours. Like the other pictures in this unit, it is an imagining of the past, not a record of it.
 
@@ -162,7 +162,7 @@ Fifty years before the revivals, New England showed what religious fear could do
 Look at the painting. Howard Pyle's Arresting a Witch, painted in 1883, shows an older woman in a shawl being led away by armed men along a snowy path. Pyle painted it nearly two centuries after Salem. It is an imagining — useful for how Americans remembered the trials, not for what an arrest looked like in 1692.
 
 ![Arresting a Witch, Howard Pyle, 1883](u2/5s24-ch03-mcq-34.jpg)
-Figure 2: Howard Pyle's Arresting a Witch, 1883. An older woman led away by armed men — painted two centuries after Salem. Public domain.
+Figure 2: Howard Pyle's Arresting a Witch, 1883. An older woman led away by armed men — painted two centuries after Salem.
 
 The trials ended when the accusations reached too high. They touched prominent families and the governor's wife, and Governor Phipps dissolved the Court of Oyer and Terminer in October 1692. One petition that survives is Mary Easty's, written in September 1692, pleading for the lives of the accused. The colony later apologized for the executions.
 
@@ -173,7 +173,7 @@ Salem shows the limits of Puritan authority in both directions. The authority co
 The colonies also fought over belief in the courts. In 1735, John Peter Zenger was tried for **seditious libel** after his newspaper attacked the royal governor of New York. His lawyer, Andrew Hamilton, told the jury that the case was the cause of liberty. The jury acquitted Zenger — but no law changed, and truth was still no defense against libel. The acquittal was a victory for a jury, not for the law.
 
 ![The trial of John Peter Zenger, image published 1877–1896](u2/5s24-exam2-mcq-13.jpg)
-Figure 3: The trial of John Peter Zenger, image published 1877–1896. A crowded courtroom imagining of the 1735 trial. Public domain.
+Figure 3: The trial of John Peter Zenger, image published 1877–1896. A crowded courtroom imagining of the 1735 trial.
 
 Pennsylvania answered the question of belief differently. Penn's **Charter of Privileges** of 1701 gave the colony toleration and a representative government, and the township names on Holme's map — Welsh, German, Radnor, Haverford — show who came: settlers from across Europe, drawn by the promise that their faith would not be punished.
 
@@ -199,7 +199,7 @@ The Caribbean took a large share of the Atlantic slave trade; the mainland took 
 
 ![Champlain's Habitation at Quebec, 1613](u2/champlain-habitation-quebec.jpg)
 ![New Amsterdam in 1660, redrawn 1916](u2/original-ctx-u2-07.jpg)
-Figure 4: Champlain's Habitation, 1613 (left), and the Castello Plan, 1660 (right). A fur post beside a commercial town. Public domain.
+Figure 4: Champlain's Habitation, 1613 (left), and the Castello Plan, 1660 (right). A fur post beside a commercial town.
 
 King Philip's War and Bacon's Rebellion shared a cause — English expansion onto Native land — but ended differently. The war began with Wampanoag attacks on Swansea on June 24, 1675, after the trial and execution of three Wampanoag men. The labor timeline — 1619, 1640, 1662, 1676, 1705 — shows slavery developing law by law. The 1662 partus rule is the best evidence that slavery came first and race ideas followed.
 
@@ -209,9 +209,9 @@ London could not enforce the Acts across an ocean, so smuggling was common and t
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0059 (Topic 2.7)
+### Worked item 1 — apush-saq-0053 (Topic 2.7)
 
-The stimulus is a short secondary passage: the revivals of the 1730s and 1740s did more than fill churches. They taught ordinary colonists to judge religious authority for themselves — to trust a conversion they felt over a sermon they were told to accept. Once learned, that habit of judging authority for oneself was hard to confine to the church.
+Read this passage: The revivals of the 1730s and 1740s did more than fill churches. They taught ordinary colonists to judge religious authority for themselves — to trust a conversion they felt over a sermon they were told to accept. Once learned, that habit of judging authority for oneself was hard to confine to the church.
 
 a. Identify one way the Great Awakening challenged established religious authority.
 
@@ -227,7 +227,7 @@ Model answer: Historians disagree because the evidence pulls both ways: the revi
 
 How to think about it: part a asks for a challenge, so name the itinerant preachers and the judgment they invited. Part b asks how the experience trained judgment, so put the test inside the hearer. Part c asks for a reason to disagree, so name the time gap or the unawakened leaders.
 
-### Worked item 2 — apush-saq-0063 (Topic 2.7)
+### Worked item 2 — apush-saq-0057 (Topic 2.7)
 
 The stimulus is John Locke's own words, from A Letter Concerning Toleration — written in 1685, published in 1689:
 
@@ -247,7 +247,7 @@ Model answer: Locke's argument shaped later 18th-century advocates of toleration
 
 How to think about it: part a asks for Locke's claim, so name the limit of the magistrate's power. Part b asks why, so contrast outward force with inward persuasion. Part c asks for an influence, so name the later advocates — and remember the dates, so the influence runs forward, never back to Penn or Williams.
 
-### Worked item 3 — apush-saq-0065 (Topic 2.8)
+### Worked item 3 — apush-saq-0059 (Topic 2.8)
 
 The stimulus is the Maryland Toleration Act's own words, passed April 21, 1649:
 

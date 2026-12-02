@@ -1,86 +1,89 @@
 {
  "id": "apush-saq-0125",
  "type": "saq",
- "unit": 4,
+ "unit": 5,
  "topics": [
-  "4.11"
+  "5.2"
  ],
- "lesson": "apush-u4-l5",
+ "lesson": "apush-u5-l1",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
+ "saq_slot": 3,
+ "totalPoints": 3,
  "skills": [
-  "1.B",
-  "2.B"
+  "3.A",
+  "4.A"
  ],
  "themes": [
-  "SOC",
-  "PCE"
+  "MIG",
+  "GEO"
  ],
  "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.11 An Age of Reform, D. The Women's Rights Movement"
+    "chapter": "Chapter 7",
+    "section": "Topic 5.2 Manifest Destiny"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 14",
+    "section": "Union Expanded and Challenged (1835–1860)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "Religious and Social Movements"
+    "chapter": "Chapter 9",
+    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": [
-   "Sarah Grimké, Letters on the Equality of the Sexes, 1838"
-  ]
+  "primary_sources": []
  },
- "saq_slot": 2,
- "totalPoints": 3,
  "stimulus": {
-  "kind": "text",
-  "text": "\"But I ask no favors for my sex. I surrender not our claim to equality. All I ask of our brethren is, that they will take their feet from off our necks, and permit us to stand upright on that ground which God designed us to occupy.\" — Sarah Grimké, Letters on the Equality of the Sexes, 1838",
-  "source_note": "Verbatim public-domain quotation from Sarah Grimké, Letters on the Equality of the Sexes (Boston: Isaac Knapp, 1838), Letter II, written July 1837. Wording checked against the Project Gutenberg edition. Note: the passage is Sarah Grimké's, not her sister Angelina's."
+  "kind": "table",
+  "source_note": "Population figures: United States Census, via the California Department of Finance.",
+  "text": "| Year | Population of California |\n| 1850 | 92,597 |\n| 1860 | 379,994 |\n| 1870 | 560,247 |"
  },
  "stimulus_set": null,
- "source": "original; stimulus is a verbatim public-domain quotation from Sarah Grimké, Letters (1838)",
+ "source": "original; stimulus is a table of United States Census population figures for California",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly identify ONE claim Grimké makes about women's equality.",
-   "modelAnswer": "Grimké claims that women are equal to men and asks only that men stop holding them down. She says men should take their feet from off women's necks and let women stand upright.",
+   "prompt": "Identify the change in California's population between 1850 and 1860 shown in the table.",
+   "modelAnswer": "California's population rose from 92,597 in 1850 to 379,994 in 1860, an increase of about 287,000 people. The population more than quadrupled in a single decade.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming one claim from the letter, such as women's equality, the refusal of favors, or men standing in the way of women.",
-     "notEarned": "Naming a claim Grimké does not make, such as a demand for the vote, does not earn the point."
+     "criterion": "Earns the point for identifying the increase from 92,597 in 1850 to 379,994 in 1860, with the size of the change stated.",
+     "notEarned": "Naming a population figure with no change identified, or a change with no figures, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE way Grimké's abolitionist background shaped her argument for women's equality.",
-   "modelAnswer": "Grimké came to women's rights through abolitionism: she and her sister spoke against slavery and were condemned for speaking in public. That experience taught her that the fight against slavery and the fight for women's equality were the same fight.",
+   "prompt": "Explain one cause of the population change shown in the table.",
+   "modelAnswer": "The discovery of gold at Sutter's Mill in January 1848 drew about 80,000 migrants to California in 1849, and more than 300,000 had arrived by 1855. The gold rush turned a remote Mexican province into a booming American state almost overnight.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one link, such as the sisters being silenced as abolitionist speakers, their firsthand knowledge of slavery, or their Quaker belief in equality.",
-     "notEarned": "Restating that Grimké was an abolitionist without linking it to her argument does not earn the point."
+     "criterion": "Earns the point for explaining that the gold discovery and the rush of migrants caused the population growth.",
+     "notEarned": "Naming the gold rush with no link to the population change does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE limitation of the letter as evidence about women's views in the 1830s.",
-   "modelAnswer": "Grimké writes as a committed reformer to a fellow abolitionist, so her letter shows what reformers believed, not what most American women thought. Most women in the 1830s did not speak in public or demand equality.",
+   "prompt": "Explain one effect of the population growth shown in the table on the United States.",
+   "modelAnswer": "California's rapid growth led to its admission as a free state in 1850, which upset the balance between free and slave states. The Compromise of 1850 was Congress's answer to the crisis that California's sudden statehood created.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limit, such as the reformer audience, the focus on one educated white woman's views, or the absence of most women's voices.",
-     "notEarned": "Saying the letter is one person's view without explaining why that limits it does not earn the point."
+     "criterion": "Earns the point for explaining one effect of California's growth, such as admission as a free state or the Compromise of 1850.",
+     "notEarned": "Naming an effect with no link to California's population growth does not earn the point."
     }
    ]
   }

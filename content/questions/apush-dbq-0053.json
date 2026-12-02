@@ -1,155 +1,170 @@
 {
- "id": "apush-dbq-0053",
- "type": "dbq",
- "unit": 6,
- "lesson": "apush-u6-l1",
- "status": "final",
- "pool": "practice",
  "difficulty": 4,
- "topics": [
-  "6.2"
+ "documents": [
+  {
+   "date": "1877",
+   "kind": "text",
+   "n": 1,
+   "source": "President Rutherford B. Hayes, proclamation, July 18, 1877.",
+   "sourcing": "The president’s own order; shows Washington calling strikers insurgents and sending troops.",
+   "text": "“I do hereby warn all persons engaged in or connected with said domestic violence and obstruction of the laws to disperse and retire peaceably to their respective abodes on or before 12 o’clock noon of the 19th day of July instant.”",
+   "title": "Hayes orders the strikers to disperse"
+  },
+  {
+   "date": "1890",
+   "kind": "text",
+   "n": 2,
+   "source": "Sherman Antitrust Act, Section 1, approved July 2, 1890.",
+   "sourcing": "The law itself; shows the tool courts later used against unions as combinations in restraint of trade.",
+   "text": "“Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.”",
+   "title": "The Sherman Antitrust Act"
+  },
+  {
+   "date": "1894",
+   "kind": "text",
+   "n": 3,
+   "source": "Statement of the Pullman Strikers, in Report on the Chicago Strike of June-July, 1894, U.S. Strike Commission (1895). Paraphrased.",
+   "sourcing": "The strikers’ own case, as heard by a federal commission; shows the grievance the government was asked to judge.",
+   "text": "Paraphrased from the strikers’ statement: the company cut wages by 20 to 30 percent during the depression but did not cut rents in the town it owned, and it refused to arbitrate the dispute, answering that it had nothing to arbitrate.",
+   "title": "The Pullman strikers state their case"
+  },
+  {
+   "date": "1895",
+   "kind": "text",
+   "n": 4,
+   "source": "In re Debs, 158 U.S. 564 (1895).",
+   "sourcing": "The Supreme Court’s own words; shows the Court blessing troops against strikers.",
+   "text": "“If the emergency arises, the army of the Nation, and all its militia, are at the service of the Nation to compel obedience to its laws.”",
+   "title": "The Supreme Court on the army and the militia"
+  },
+  {
+   "date": "1894",
+   "figure": "u6/original-u6-labor-pullman-arcade.jpg",
+   "kind": "image",
+   "n": 5,
+   "source": "Photograph of Illinois National Guard troops outside the Arcade Building, Pullman, Chicago, 1894.",
+   "sourcing": "A photograph from the strike; shows armed troops deployed in the company town.",
+   "title": "Troops at Pullman"
+  },
+  {
+   "date": "1892",
+   "figure": "u6/barrons-2027-pt2-17.png",
+   "kind": "image",
+   "n": 6,
+   "source": "“Promise and Performance” political cartoon on the Homestead strike, 1892.",
+   "sourcing": "A cartoonist’s view of Homestead; shows a locked-out mill under a rich owner.",
+   "title": "A cartoon of Homestead"
+  },
+  {
+   "date": "1886",
+   "kind": "text",
+   "n": 7,
+   "source": "August Spies, address to the court, October 7, 1886, in The Chicago Martyrs (1899).",
+   "sourcing": "A condemned man’s own words; shows the courts sentencing labor radicals to death.",
+   "text": "“You may pronounce the sentence upon me, honorable judge, but let the world know that in A.D. 1886, in the State of Illinois, eight men were sentenced to death, because they believed in a better future; because they had not lost their faith in the ultimate victory of liberty and justice!”",
+   "title": "Spies on his sentence"
+  }
  ],
- "skills": [
-  "6.A",
-  "6.B"
- ],
- "themes": [
-  "WXT",
-  "PCE"
- ],
- "reasoning": "continuity-change",
- "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 8",
-    "section": "Topic 6.2 Westward Expansion: Economic Development"
+    "section": "Topic 6.7 Labor in the Gilded Age"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 17",
-    "section": "Agricultural Innovation"
+    "chapter": "Chapter 18",
+    "section": "The Emergence of Labor Unions"
    },
    {
-    "book": "5steps-2024",
-    "chapter": "Chapter 17",
-    "section": "The Grange and Farmers' Alliances"
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Factories and City Life"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "President Rutherford B. Hayes, proclamation (July 18, 1877)",
+   "Sherman Antitrust Act, Section 1 (1890)",
+   "Statement of the Pullman Strikers, in Report on the Chicago Strike of June-July, 1894, U.S. Strike Commission (1895)",
+   "In re Debs, 158 U.S. 564 (1895)",
+   "Photograph of Illinois National Guard troops outside the Arcade Building, Pullman, Chicago (1894)",
+   "“Promise and Performance” political cartoon on the Homestead strike (1892)",
+   "August Spies, address to the court (October 7, 1886)"
+  ]
  },
- "prompt": "Evaluate the extent to which mechanization and market forces transformed farming on the Great Plains between 1865 and 1900.",
- "documents": [
-  {
-   "n": 1,
-   "kind": "chart",
-   "date": "1870-1900",
-   "title": "United States wheat production",
-   "source": "Chart drawn from USDA National Agricultural Statistics Service figures (1870: 254 million bushels; 1880: 502; 1890: 449; 1900: 599).",
-   "sourcing": "A chart of wheat output across the period, showing how much more grain American farms produced by 1900.",
-   "figure": "u6/u6-wheat-production-1870-1900.png"
-  },
-  {
-   "n": 2,
-   "kind": "image",
-   "date": "1886",
-   "title": "The Chrisman sisters' sod house",
-   "source": "Photograph by Solomon Butcher, 1886. Public domain.",
-   "sourcing": "A Nebraska homestead photographed by Solomon Butcher; shows the house, the open prairie, and the family that farmed it.",
-   "figure": "u6/5s24-ch17-mcq-01.jpg"
-  },
-  {
-   "n": 3,
-   "kind": "text",
-   "date": "1874",
-   "title": "Declaration of Purposes of the National Grange",
-   "source": "Declaration of Purposes of the National Grange of the Patrons of Husbandry, adopted February 11, 1874, St. Louis. Public domain.",
-   "sourcing": "Farmers speaking for themselves at their national convention; shows what they wanted from cooperation.",
-   "text": "\"We shall endeavor to advance our cause by laboring to accomplish the following objects: ... To buy less and produce more in order to make our farms self-supporting; to diversify our crops, and crop no more than we can cultivate; ... to discountenance the credit system, the mortgage system, the fashion system, and every other system tending to prodigality and bankruptcy. We propose meeting together, talking together, working together, buying together, selling together, and in general acting together for our mutual protection and advancement, as occasion may require.\""
-  },
-  {
-   "n": 4,
-   "kind": "text",
-   "date": "1886",
-   "title": "Wabash v. Illinois",
-   "source": "Wabash, St. Louis & Pacific Railway Co. v. Illinois, 118 U.S. 557 (1886), syllabus and opinion of Justice Miller. Public domain.",
-   "sourcing": "A Supreme Court decision striking down state railroad regulation; shows why farmers turned to Congress.",
-   "text": "Held: the transportation of goods under one contract from the interior of Illinois to New York is commerce among the states, even as to the part of the voyage within Illinois, and its regulation is confided to Congress exclusively. A state statute attempting to regulate the fares and charges of railroad companies for such transportation is not a valid law."
-  },
-  {
-   "n": 5,
-   "kind": "text",
-   "date": "1887",
-   "title": "The Interstate Commerce Act",
-   "source": "Interstate Commerce Act of 1887, Sections 1-3. Public domain.",
-   "sourcing": "An act of Congress answering the farmers' movement; shows the first federal regulation of railroads.",
-   "text": "\"All charges made for any service rendered or to be rendered in the transportation of passengers or property as aforesaid... shall be reasonable and just; and every unjust and unreasonable charge for such service is prohibited and declared to be unlawful.\"\n\n\"SEC. 2. That if any common carrier... shall... charge... from any person or persons a greater or less compensation for any service rendered... than it charges... from any other person or persons for doing for him or them a like and contemporaneous service... such common carrier shall be deemed guilty of unjust discrimination, which is hereby prohibited and declared to be unlawful.\""
-  },
-  {
-   "n": 6,
-   "kind": "text",
-   "date": "1892",
-   "title": "The Omaha Platform",
-   "source": "People's Party, Omaha Platform, adopted July 4, 1892. Public domain.",
-   "sourcing": "The Populist Party's platform, written by farmers and workers; shows how agrarian anger became a national political program.",
-   "text": "\"The conditions which surround us best justify our co-operation; we meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench... business prostrated, homes covered with mortgages, labor impoverished, and the land concentrating in the hands of capitalists.\""
-  },
-  {
-   "n": 7,
-   "kind": "table",
-   "date": "1865-1900",
-   "title": "Settlement of the Plains",
-   "source": "Figures: 5 Steps to a 5, 2024, Chapter 17; Barron's Premium 2027, Chapter 8.",
-   "sourcing": "A table of the scale and the human cost of Plains settlement, drawn from the course books.",
-   "text": "| Measure | Figure |\n| Population of Minnesota, the Dakotas, Kansas, and Nebraska, Civil War to 1900 | from 300,000 to 5 million |\n| Homestead claims made by 1900 | 610,000 plots, 85 million acres |\n| Share of homesteaders who had given up their farms by 1900 | about two-thirds |\n| Share of Americans working on farms, 1860 to 1900 | from 60 percent to 37 percent |"
-  }
- ],
+ "id": "apush-dbq-0053",
+ "lesson": "apush-u6-l3",
+ "modelOutline": "Thesis: Between 1865 and 1898 the federal government sided with business over labor to a large extent, sending troops, injunctions, and court rulings against strikers in every great conflict of the era, although its sympathy was not absolute, since federal commissions heard workers’ grievances and the law it wrote against trusts could in theory reach employers too.\nContext: After the Civil War, railroads, steel, and oil grew into national businesses, and workers answered low pay and long hours with national unions and nationwide strikes.\nEvidence: Document 1 shows the pattern starting in 1877, with President Hayes warning railroad strikers to disperse as insurgents. Document 3 shows the Pullman workers’ grievance: wages cut by 20 to 30 percent while rents stayed high, and a company that refused to arbitrate. Documents 4 and 5 show the answer: the Supreme Court placing the army and militia at the nation’s service, and armed troops in formation at Pullman.\nEvidence continued: Document 6 shows the same pattern at Homestead, a locked-out mill under a rich owner. Document 2 shows the legal tool: the Sherman Act’s ban on combinations, which courts read against unions. Document 7 shows the harshest edge: eight men sentenced to death after Haymarket.\nSourcing: Document 1 is President Hayes's 1877 order warning railroad strikers to disperse as insurgents. Justifying troops, his language proves Washington framed strikers as threats to order, not workers with grievances — the siding this outline describes. Document 3 is the Pullman strikers' case before a federal commission in 1894: wages cut 20–30 percent, rents high, arbitration refused. Being heard shows sympathy was not absolute, but a presented case proves grievance as workers stated it; Document 5's troops show which side prevailed.\nOutside evidence: At Homestead in 1892 the Pennsylvania governor sent 8,000 National Guard troops to retake Carnegie’s mill, and in 1894 President Cleveland sent federal troops to Chicago and jailed Eugene Debs for defying an injunction.\nComplexity: the government was not simply a hired arm of business, since the Strike Commission heard the Pullman workers and the Sherman Act was written against trusts, but in every great strike the troops, the injunctions, and the verdicts fell on labor’s side of the line.",
+ "pool": "practice",
+ "prompt": "Evaluate the extent to which the federal government sided with business over labor between 1865 and 1898.",
+ "reasoning": "causation",
  "rubric": [
   {
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which the federal government sided with business over labor between 1865 and 1898, with a line of reasoning.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
+   "workedExample": "Between 1865 and 1898, the federal government sided with business over labor to a large extent, sending troops, injunctions, and court rulings against strikers in every great conflict of the era, although its sympathy was not absolute, since a federal commission heard workers' grievances and the antitrust law was written against trusts before courts turned it on unions.",
    "points": 1,
-   "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which mechanization and market forces transformed Plains farming between 1865 and 1900, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of transformation does not earn the point."
+   "skill": "6.A"
   },
   {
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of corporations, or the rise of national unions.",
+   "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
+   "workedExample": "After the Civil War, railroads, steel, and oil grew into national businesses, and workers answered low pay and long hours with national unions and nationwide strikes. The federal government, strengthened by the war, now had to decide whether its army, courts, and laws would protect interstate commerce, the workers who ran it, or both.",
    "points": 1,
-   "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the settlement of the West after the Civil War, the growth of railroads and national markets, or the industrialization of the American economy.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "skill": "4.B"
   },
   {
+   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1 shows the pattern starting in 1877, when President Hayes warned railroad strikers to disperse or face federal force, treating them as a threat to order rather than as workers with grievances. Document 3 shows what strikers were protesting: Pullman workers whose wages were cut 20 to 30 percent while company-town rents stayed high, and whose employer refused to arbitrate. Document 4 and Document 5 show the federal answer: the Supreme Court placing the army and militia at the nation's service, and armed troops deployed at Pullman.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the transformation of Plains farming.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "The siding ran from proclamation to courtroom. Document 1 ordered the 1877 railroad strikers to disperse, Document 3 records Pullman wages cut 20 to 30 percent with rents unchanged and arbitration refused, and Document 4 put 'the army of the Nation, and all its militia' behind obedience to the laws. Document 5 shows troops in the Pullman company town, Document 6 shows locked-out Homestead workers under a wealthy owner, and Document 2 supplies the legal tool, the Sherman Act's ban on combinations, which courts read against unions.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the Great Railroad Strike of 1877, the Homestead lockout, or the AFL’s growth after 1886, to support the argument.",
+   "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
+   "workedExample": "In 1894 President Cleveland sent federal troops to Chicago during the Pullman strike, and a federal injunction led to the jailing of union leader Eugene Debs for contempt when he defied it. That sequence supports the argument that when a strike threatened interstate commerce, the federal government used its full legal and military power against the strikers rather than against the company.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as bonanza farms, the reaper and combine harvester, barbed wire, the Panic of 1893, or the election of 1896.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "skill": "6.B"
   },
   {
+   "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
+   "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
+   "workedExample": "Document 1 is President Hayes's 1877 proclamation warning railroad strikers to disperse by noon the next day. Because Hayes wrote to justify sending troops, his language of 'domestic violence' proves Washington framed strikers as threats to order, not as workers with grievances, which is exactly the siding at issue. Document 3 is the Pullman strikers' case presented to a federal strike commission in 1894: wages cut 20 to 30 percent, rents unchanged, arbitration refused. Because the workers were presenting a case for judgment, the statement proves their grievance as they stated it, while Document 5's troops show which side actually prevailed.",
    "points": 1,
-   "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "skill": "3.B"
   },
   {
+   "criterion": "Earns the point for a complex argument, such as showing that labor changed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
+   "workedExample": "The government was not simply a hired arm of business, since the federal Strike Commission heard the Pullman workers and the Sherman Act was written against trusts, yet in every great strike the troops, injunctions, and verdicts fell against labor. Washington could investigate a grievance and still end the conflict on the employer's side of the line.",
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of transformation, showing that mechanization helped and hurt farmers at once, or explaining why farmers answered economic change with political organization.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D"
   }
  ],
- "modelOutline": "Thesis: Between 1865 and 1900 mechanization and market forces transformed Plains farming from a frontier of small family farms into a mechanized, market-bound business, raising output enormously while leaving most farmers poorer and driving them to organize.\nContext: The Civil War's end opened the Plains to settlement, railroads tied the region to eastern and world markets, and new machines arrived just as millions of settlers claimed land under the Homestead Act.\nEvidence: Document 1 shows output more than doubling, while Document 7 shows the farm workforce shrinking and two-thirds of homesteaders failing. Document 2 shows the sod-house life of the settlers behind those numbers. Documents 3 and 6 show farmers answering with cooperation and then with a national party, while Documents 4 and 5 show the legal road from state regulation to the first federal railroad law.\nBeyond the documents: Bonanza farms grew single cash crops with the newest machines and sold in bulk, and the reaper and combine let one crew farm hundreds of acres; the Panic of 1893 then crushed prices further and carried the Populists into the election of 1896.\nSourcing: The Grange speaks for farmers at their own convention, and the Omaha Platform speaks for a party built from their movement, while the Wabash syllabus and the Interstate Commerce Act show the law catching up with their demands.\nComplexity: The transformation cut both ways. Machines and markets made American agriculture the most productive on earth, and the same forces pushed prices down, drove farmers into debt, and turned a farming problem into a political revolt.",
- "totalPoints": 7
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
+ "status": "final",
+ "stimulus_set": null,
+ "themes": [
+  "WOR",
+  "PCE"
+ ],
+ "topics": [
+  "6.7"
+ ],
+ "totalPoints": 7,
+ "type": "dbq",
+ "unit": 6
 }

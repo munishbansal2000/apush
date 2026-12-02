@@ -87,11 +87,11 @@ questions:
   - apush-mcq-0224
   - apush-mcq-0225
   - apush-mcq-0226
-  - apush-saq-0042
-  - apush-saq-0043
-  - apush-saq-0044
-  - apush-saq-0045
-  - apush-leq-0015
+  - apush-saq-0038
+  - apush-saq-0039
+  - apush-saq-0040
+  - apush-saq-0041
+  - apush-leq-0013
 status: final
 ---
 
@@ -144,7 +144,7 @@ The numbers tell the shape of each region. Tobacco in the Chesapeake, fish and s
 Look at the East Prospect of Philadelphia. It was drawn by George Heap in 1754, under the direction of Nicholas Scull, and engraved by Thomas Jefferys in 1768. (The name "Thomas Vandergucht" does not exist — it mixes the artist Gerard Vandergucht with the engraver.) The view shows a grid city across the Delaware, with sailing ships crowded at the wharves.
 
 ![An East Prospect of the City of Philadelphia, drawn 1754, engraved 1768](u2/philadelphia-east-prospect-1768.jpg)
-Figure 1: An East Prospect of Philadelphia, drawn 1754, engraved 1768. Ships crowd the Delaware below a grid city. Public domain.
+Figure 1: An East Prospect of Philadelphia, drawn 1754, engraved 1768. Ships crowd the Delaware below a grid city.
 
 Philadelphia grew because the middle colonies welcomed everyone. Germans, Scots-Irish, Dutch, and Swedes farmed wheat in the valleys behind the port, and the city shipped their grain abroad. Benjamin Franklin worried in 1751 that the Germans would "Germanize us instead of our Anglifying them" — a complaint that shows how fast the mixture was changing the colony.
 
@@ -157,7 +157,7 @@ By 1750 the three regions were distinct, and a traveler could tell them apart by
 Look at the painting. Howard Pyle's The Burning of Jamestown shows armed rebels with torches and muskets marching through a burning town at night, flames lighting the streets and the faces of the men. It is a dramatic picture — and it was painted in 1905, more than two centuries after the event it shows.
 
 ![The Burning of Jamestown, painted 1905](u2/pr25e-test3-q01.jpg)
-Figure 2: Howard Pyle's The Burning of Jamestown, painted 1905. Rebels with torches march through a burning town, 229 years after the event. Public domain.
+Figure 2: Howard Pyle's The Burning of Jamestown, painted 1905. Rebels with torches march through a burning town, 229 years after the event.
 
 Pyle never saw Jamestown burn. No one alive in 1905 had. The painting is an imagining, useful for what it tells us about how Americans in 1905 remembered Bacon's Rebellion, not for what happened in 1676. A source's date is part of its evidence: a painting made 229 years after the fact cannot prove what the burning looked like.
 
@@ -165,9 +165,9 @@ The rebellion itself belongs to the next lesson, where it changed Virginia's lab
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0042 (Topic 2.3)
+### Worked item 1 — apush-saq-0038 (Topic 2.3)
 
-The stimulus is a short secondary passage: by 1662, the children of the first Puritans were having children of their own — but fewer of them had joined the church, and only church members could vote or have their children baptized. The Halfway Covenant of 1662 let the children of church members be baptized even if their parents had not joined the church. Thirty years later, in Salem, more than 100 people were accused of witchcraft and 20 were executed.
+Read this passage: By 1662, the children of the first Puritans were having children of their own — but fewer of them had joined the church, and only church members could vote or have their children baptized. The Halfway Covenant of 1662 let the children of church members be baptized even if their parents had not joined the church. Thirty years later, in Salem, more than 100 people were accused of witchcraft and 20 were executed.
 
 a. Identify one change in New England religion between 1662 and 1692.
 
@@ -183,7 +183,7 @@ Model answer: Salem shows that Puritan authority could turn fear into deadly pun
 
 How to think about it: part a asks for a change, so name the loosening and the fear together. Part b asks for a reason, so start with the shrinking membership. Part c asks for a limit, so name what the authority did and where it stopped.
 
-### Worked item 2 — apush-saq-0044 (Topic 2.3)
+### Worked item 2 — apush-saq-0040 (Topic 2.3)
 
 The stimulus is the painting you have already seen as Figure 2: Howard Pyle's The Burning of Jamestown, painted in 1905 — more than two centuries after the event it shows. Armed rebels with torches and muskets march through a burning town at night. Flames light the streets and the faces of the men, while smoke rises over the houses.
 
@@ -201,9 +201,9 @@ Model answer: The rebellion frightened Virginia's leaders because former servant
 
 How to think about it: part a asks what the painting shows, so name the rebellion and the year. Part b asks for a cause, so name Berkeley's refusal. Part c asks for a consequence, so follow the fright to the laws that divided the poor by race.
 
-### Worked item 3 — apush-saq-0045 (Topic 2.3)
+### Worked item 3 — apush-saq-0041 (Topic 2.3)
 
-The stimulus is a short secondary passage: Georgia was founded in 1732 as a colony for the "deserving poor" — debtors and others who had fallen on hard times in England. Its founder, James Oglethorpe, meant it as a buffer between South Carolina and Spanish Florida, and its settlers were expected to serve as soldiers. Georgia had no assembly at first, and in 1752 it was ceded to the Crown.
+Read this passage: Georgia was founded in 1732 as a colony for the "deserving poor" — debtors and others who had fallen on hard times in England. Its founder, James Oglethorpe, meant it as a buffer between South Carolina and Spanish Florida, and its settlers were expected to serve as soldiers. Georgia had no assembly at first, and in 1752 it was ceded to the Crown.
 
 a. Identify one purpose for which Georgia was founded.
 

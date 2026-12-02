@@ -1,93 +1,100 @@
 {
  "id": "apush-saq-0188",
- "lesson": "apush-u6-l4",
  "type": "saq",
- "pool": "practice",
- "unit": 6,
+ "unit": 7,
  "topics": [
-  "6.9"
+  "7.4"
  ],
+ "lesson": "apush-u7-l2",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
  "skills": [
-  "2.A",
-  "3.B"
+  "3.A",
+  "4.A"
  ],
  "themes": [
-  "MIG",
-  "SOC"
+  "SOC",
+  "PCE"
  ],
  "reasoning": "causation",
- "difficulty": 3,
- "source": "original; stimulus verified against its source (see source_note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.9 Responses to Immigration in the Gilded Age"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.4 The Progressives — Women's Suffrage"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 18",
-    "section": "The New Immigration"
+    "chapter": "Chapter 20",
+    "section": "Progressivism and Women"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "Factories and City Life"
+    "chapter": "Chapter 11",
+    "section": "The Progressive Era and World War I (1900-1920)"
    }
-  ],
-  "primary_sources": [
-   "Jane Addams, “The Subjective Necessity for Social Settlements,” in Philanthropy and Social Progress (1893)"
   ]
  },
- "status": "final",
- "stimulus_set": null,
+ "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 20, and Barron's Premium 2027, Chapter 9",
  "stimulus": {
-  "kind": "text",
-  "source_note": "Jane Addams, “The Subjective Necessity for Social Settlements,” in Philanthropy and Social Progress (1893). Public domain; text checked against the Teaching American History transcript of the 1893 volume.",
-  "text": "“Hull House, which was Chicago’s first Settlement, was established in September 1889. It represented no association, but was opened by two women, backed by many friends, in the belief that the mere foothold of a house, easily accessible, ample in space, hospitable and tolerant in spirit, situated in the midst of the large foreign colonies which so easily isolate themselves in American cities, would be in itself a serviceable thing for Chicago. Hull House endeavors to make social intercourse express the growing sense of the economic unity of society. It is an effort to add the social function to democracy.”\n\nJane Addams, “The Subjective Necessity for Social Settlements,” in Philanthropy and Social Progress (1893)."
+  "kind": "image",
+  "source_note": "Women’s suffrage procession, Washington, D.C., March 3, 1913, photograph.",
+  "text": "A photograph taken in Washington, D.C., on March 3, 1913. Women in white march in formation behind a wagon carrying a large sign with lettering, while a tall banner with lettering rises above them. The dome of the United States Capitol stands at the right."
  },
- "saq_slot": 2,
+ "stimulus_set": null,
+ "saq_slot": 3,
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one purpose Hull House served in its immigrant neighborhood, according to Addams.",
-   "modelAnswer": "Hull House offered a hospitable house in the midst of the large foreign colonies, a place where neighbors of different classes could meet in social intercourse. It gave the neighborhood a shared meeting place it did not have before.",
+   "prompt": "Identify one detail in the image that shows organized public campaigning for women's suffrage.",
+   "modelAnswer": "One detail is the wagon's sign demanding a constitutional amendment enfranchising the women of the country, carried in a public march. Another is the column of women marching in matching white dresses in formation through the streets of Washington. A third is the banner reading 'WOMEN' and 'VOTE' carried above the marchers.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one purpose Addams names, such as a hospitable meeting place in the foreign colonies or a place for social intercourse between classes.",
-     "notEarned": "Naming Hull House without stating a purpose Addams gives for it does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Names a specific visible detail of organized campaigning, such as the amendment sign, the marching formation, or the 'WOMEN VOTE' banner.",
+     "notEarned": "A vague statement that women marched, without naming a specific visible detail."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain why Addams believed a settlement house was needed in an immigrant neighborhood.",
-   "modelAnswer": "Addams says the large foreign colonies easily isolate themselves in American cities. A settlement house was needed to break that isolation by bringing neighbors together and adding a social function to democracy.",
+   "prompt": "Explain how the 1913 procession reflected the Progressive-era campaign for women's suffrage.",
+   "modelAnswer": "The procession showed suffragists using public demonstration to pressure the federal government, marching in Washington the day before Wilson's inauguration. It reflected decades of organizing by groups like the National American Woman Suffrage Association, founded in 1890, and the newer, more confrontational National Woman's Party. The march turned a long campaign into a visible national event that newspapers across the country covered.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one reason Addams gives, such as the isolation of the foreign colonies or the need to add a social function to democracy.",
-     "notEarned": "Naming the year Hull House opened without explaining why Addams thought it was needed does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains how the procession fit the suffrage campaign, such as public demonstration pressuring the federal government after decades of organizing.",
+     "notEarned": "Describes the image without explaining how it fits the longer suffrage campaign."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain one way Addams believed Hull House could change its immigrant neighborhood.",
-   "modelAnswer": "Addams believed a hospitable house in the midst of the foreign colonies would break their isolation. It would bring neighbors of different classes together in social intercourse and add a social function to democracy.",
+   "prompt": "Explain one reason the Nineteenth Amendment was not ratified until 1920.",
+   "modelAnswer": "One reason was entrenched opposition: many politicians and voters believed politics was men's work and resisted giving women the vote. Another was that suffrage had to win state by state and then pass Congress by two-thirds before going to the states for ratification. The war changed the politics, as women's wartime work led Wilson to support suffrage in 1918, and the amendment finally passed Congress in 1919 and was ratified in 1920.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one change Addams expects, such as breaking the isolation of the foreign colonies or bringing neighbors together in social intercourse.",
-     "notEarned": "Naming Hull House without explaining how Addams thought it would change the neighborhood does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Explains a specific reason for the delay, such as entrenched opposition, the amendment process, or the need for wartime change.",
+     "notEarned": "Says only that it took a long time, without naming a specific reason for the delay."
     }
    ]
   }
  ],
- "totalPoints": 3
+ "figures": [
+  {
+   "id": "fig-apush-saq-0209",
+   "file": "u7/5s24-ch22-mcq-06.jpg",
+   "caption": "Photograph, Washington, D.C., March 3, 1913",
+   "alt": "Women in white dresses march in formation behind a wagon with a large lettered sign, with a tall lettered banner above and the Capitol dome at right",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Woman_Suffrage_Procession_1913_opening.jpg",
+   "license": "Public domain (1913 photograph, pre-1930)"
+  }
+ ]
 }

@@ -3,175 +3,171 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.5"
+  "4.7"
  ],
- "lesson": "apush-u4-l3",
+ "lesson": "apush-u4-l4",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 4,
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "WXT",
-  "GEO"
+  "PCE",
+  "NAT",
+  "SOC"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, A. The Market Revolution"
+    "section": "Topic 4.7 Expanding Democracy, A. Participatory Democracy and an Expanding Electorate"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, B. Advances in Technology"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, C. Improvements in Transportation and Regional Interdependence"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.5 Market Revolution: Economic Transformations, D. Regional Specialization"
+    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "The Rise of Manufacturing"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "Market Revolution"
+    "section": "Jacksonian Democracy"
    }
   ],
   "primary_sources": [
-   "\"Dignity of Labor,\" The Lowell Offering, 1842",
-   "Samuel Morse, first telegraph message, May 24, 1844"
+   "Daniel Webster, speech to the Massachusetts Constitutional Convention, 1820-1821",
+   "Andrew Jackson, letter to Henry Lee, October 7, 1825",
+   "Alexis de Tocqueville, Democracy in America, vol. 1 (1835)"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1807-1844. See documents."
+  "source_note": "Seven documents, 1821-1841. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Lowell Offering wording verified against the Project Gutenberg text",
- "prompt": "Evaluate the extent to which the market revolution transformed the American economy in the period 1800-1848.",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Jackson and Tocqueville wording verified against the Library of Congress citation and the Bill of Rights Institute excerpts",
+ "prompt": "Evaluate the extent to which American politics became more democratic in the period 1800-1848.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1807",
-   "title": "Fulton's steamboat on the Hudson",
-   "source": "Robert Fulton's Clermont, demonstrated on the Hudson River, 1807, paraphrased. Public domain.",
-   "sourcing": "A description of the first successful American steamboat, written after its 1807 run from New York to Albany.",
-   "text": "In 1807 Robert Fulton's steamboat Clermont traveled up the Hudson River from New York to Albany by steam power, against the current, on a timetable. Within twenty years, steamboats dominated commercial shipping on the rivers and canals of the United States."
+   "date": "1821",
+   "title": "Webster defends property",
+   "source": "Daniel Webster, speech to the Massachusetts Constitutional Convention, 1820-1821, paraphrased; short phrase quoted.",
+   "sourcing": "A leading conservative speaks against wider voting at a state convention called to revise the constitution.",
+   "text": "Webster argued that “power naturally and necessarily follows property,” and led the opponents of the convention's more egalitarian proposals. Massachusetts did end its property requirement for voting, but it kept the rule that voters must be taxpayers."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1816",
-   "title": "The Tariff of 1816",
-   "source": "Tariff of 1816, paraphrased. Public domain.",
-   "sourcing": "The tariff Congress passed after the War of 1812, when British goods flowed back into American ports.",
-   "text": "Congress placed a 25 percent duty on imported manufactured goods. The duty was meant to protect young American manufacturers, whose factories had grown while British goods were cut off during the embargo and the war."
+   "date": "1825",
+   "title": "Jackson charges a corrupt bargain",
+   "source": "Andrew Jackson, letter to Henry Lee, October 7, 1825.",
+   "sourcing": "The losing candidate in the election of 1824 writes to a friend about how Adams won the presidency.",
+   "text": "“Mr. Adams is the Constitutional President and as such I would myself be the last man in the Commonwealth to oppose him upon any other ground than that of principle. How he reached the office is an enquiry for the succeeding canvass, when the principles of the Constitution, apart from his ministerial acts, or at least without necessary opposition to them, will sanction the investigation.”"
   },
   {
    "n": 3,
-   "kind": "text",
-   "date": "1825",
-   "title": "The Erie Canal opens",
-   "source": "Account of the Erie Canal's completion, 1825, paraphrased. Public domain.",
-   "sourcing": "A description of the canal New York State built between the Hudson River and the Great Lakes.",
-   "text": "The Erie Canal, completed in 1825, joined the Hudson River to the Great Lakes and New York City to the interior. Moving a ton of freight from Buffalo to New York City cost about 90 percent less after the canal opened, and New York became the nation's commercial capital."
+   "kind": "image",
+   "date": "1832",
+   "title": "King Andrew the First",
+   "source": "Political cartoon “King Andrew the First,” published 1832, artist unknown (Library of Congress).",
+   "sourcing": "Opponents of Jackson publish a cartoon attacking his use of presidential power.",
+   "figure": "u4/pr25e-test2-q27.jpg",
+   "text": "The cartoon shows President Andrew Jackson in royal robes and a crown, holding a scepter and a scroll labeled “VETO.” He stands on torn papers, including one labeled “CONSTITUTION of the UNITED STATES.” The caption reads “KING ANDREW THE FIRST.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1831",
-   "title": "McCormick's reaper",
-   "source": "Account of Cyrus McCormick's reaper, 1831, paraphrased. Public domain.",
-   "sourcing": "A description of the harvesting machine McCormick developed for grain farmers.",
-   "text": "Cyrus McCormick's automatic reaper, developed in 1831, cut wheat and other grains and laid them in swaths. Operated by one farmer and pulled by horses, it could harvest as much wheat as five men, and it was used on the farms of the Old Northwest."
+   "date": "1835",
+   "title": "Tocqueville on equality",
+   "source": "Alexis de Tocqueville, Democracy in America, vol. 1 (1835), Introduction.",
+   "sourcing": "A French visitor describes what struck him most about American society after his 1831 tour.",
+   "text": "“Amongst the novel objects that attracted my attention during my stay in the United States, nothing struck me more forcibly than the general equality of conditions. . . . The more I advanced in the study of American society, the more I perceived that the equality of conditions is the fundamental fact from which all others seem to be derived.”"
   },
   {
    "n": 5,
-   "kind": "text",
-   "date": "1842",
-   "title": "Mill women defend their work",
-   "source": "Dignity of Labor, The Lowell Offering, 1842, abridged. Public domain.",
-   "sourcing": "An essay by the young women working in the Lowell textile mills, defending wage labor.",
-   "text": "\"From whence originated the idea, that it was derogatory to a lady's dignity, or a blot upon the female character, to labor? . . . To be able to earn one's own living by laboring with the hands, should be reckoned among female accomplishments.\""
+   "kind": "image",
+   "date": "1836",
+   "title": "General Jackson slaying the many headed monster",
+   "source": "Henry R. Robinson, “General Jackson Slaying the Many Headed Monster,” lithograph, 1836 (Library of Congress).",
+   "sourcing": "A pro-Jackson print celebrates his attack on the Bank of the United States.",
+   "figure": "u4/5s24-ch13-mcq-08.jpg",
+   "text": "The cartoon shows President Andrew Jackson, at left, raising a cane marked “VETO” against a many-headed serpent. The serpent's heads carry state names, and the largest head is Nicholas Biddle, president of the Second Bank of the United States. The caption reads “GENERAL JACKSON SLAYING THE MANY HEADED MONSTER.”"
   },
   {
    "n": 6,
-   "kind": "text",
-   "date": "1844",
-   "title": "The first telegraph message",
-   "source": "Samuel Morse, first telegraph message, May 24, 1844. Public domain.",
-   "sourcing": "The first message sent on the telegraph line from Washington, D.C., to Baltimore.",
-   "text": "Samuel Morse sent the first telegraph message in 1844: \"What hath God wrought?\" By 1850, telegraph lines, usually built alongside railroad tracks, connected the country, and a clothing maker in Massachusetts could send orders to Southern cotton growers in minutes."
+   "kind": "table",
+   "date": "1840",
+   "title": "Voter turnout, 1824-1840",
+   "source": "U.S. Bureau of the Census, Historical Statistics of the United States, Colonial Times to 1970.",
+   "sourcing": "Official turnout figures for presidential elections, compiled by the Census Bureau.",
+   "text": "Share of eligible voters who voted: 1824, 26.9%; 1828, 57.6%; 1832, 55.4%; 1836, 57.8%; 1840, 80.2%."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "1837",
-   "title": "The steel plow",
-   "source": "Account of John Deere's steel plow, 1837, paraphrased. Public domain.",
-   "sourcing": "A description of the plow Deere developed for prairie farming.",
-   "text": "John Deere's steel plow, developed in 1837, proved more durable and efficient than the cast-iron plow. It cut through the thick prairie soil that broke older plows, and it helped open the farms of the West to commercial grain growing."
+   "date": "1841",
+   "title": "The People's Convention in Rhode Island",
+   "source": "Account of the Dorr Rebellion, Rhode Island, 1841.",
+   "sourcing": "A description of the Dorr Rebellion from the reformers' point of view.",
+   "text": "Rhode Island held onto property qualifications for voting longer than any other state. In 1841, democratic reformers organized a People's Convention, wrote a new, more democratic state constitution, and held an unsanctioned statewide referendum on it, which passed overwhelmingly. They then tried to put the new constitution into effect and inaugurate Thomas Dorr as governor. President Tyler promised federal support and sent an observer, but no federal troops were sent; Dorr was briefly imprisoned, and the state militia quickly put the rebellion down."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the market revolution transformed the American economy, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "American politics became much more democratic between 1800 and 1848, because states dismantled most property qualifications, turnout rose to four-fifths of eligible voters, and mass parties converted elections into popular campaigns centered on candidates like Jackson, yet that democratization stopped at the color line and the household door, leaving women, enslaved people, and most Black Americans outside the electorate whose equality Tocqueville celebrated."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the cutoff of British imports during the Embargo and the War of 1812, or the growth of a national market after 1815.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Era of Good Feelings, the fall of property qualifications, or the rise of mass parties.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "In 1800 only five states chose presidential electors by popular vote and property rules excluded most men from ballots, while congressional caucuses effectively selected national nominees. During the 1820s state after state dropped property qualifications as the Era of Good Feelings collapsed into open competition. The disputed election of 1824 then convinced Jackson's supporters that elites had stolen the people's choice, giving mass organization a grievance around which to build."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 2, Jackson's 1825 insistence that how Adams reached office was an enquiry for the succeeding canvass, supports the claim that elections became popular contests because the loser appealed directly to voters against a House decision. Document 4's Tocqueville calling general equality of conditions the fundamental fact of American society shows a European observer struck by democratic social leveling. Document 6's turnout rising from 26.9 percent in 1824 to 80.2 percent in 1840 proves that leveling translated into mass voting behavior."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of the change.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 1's Webster arguing power follows property while Massachusetts kept a taxpayer rule shows democratization resisted; Document 2's Jackson demanding a canvass enquiry into Adams's election shows losers mobilizing voters; Document 3's King Andrew cartoon crowning Jackson over a torn Constitution shows popular presidency feared as monarchy; Document 5's Jackson slaying Biddle's monster with a veto cane shows the same presidency cheered as heroism; Document 6's turnout reaching 80.2 percent in 1840 shows mass participation; Document 7's Dorr constitution crushed by militia shows expansion denied where property survived."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Panic of 1819, the Tariff of 1816, or the Waltham-Lowell system.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the spoils system, the nominating convention, or the election of 1840.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "National nominating conventions replaced the congressional caucus in 1832, when Democratic delegates meeting in Baltimore nominated Jackson for reelection and Martin Van Buren for vice president. The convention proves democratization changed who chose candidates as well as who voted for them: party delegates claiming to speak for ordinary members, rather than congressmen in secret caucus, now manufactured the tickets mass electorates ratified."
   },
   {
    "points": 1,
-   "skill": "6.B",
+   "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Tocqueville toured in 1831 and wrote for European readers, Document 4's general equality of conditions is useful for showing how democratic white male society appeared to an outsider, though it cannot prove equality for women and Black Americans outside his central picture. Because Document 6 compiles Census Bureau turnout figures, its rise from 26.9 to 80.2 percent is useful for proving mass participation in counted behavior rather than campaign rhetoric, grounding expansion in votes actually cast."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the market revolution transformed the economy and where older ways persisted.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D",
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where politics became more democratic and where older limits held.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Democracy expanded by inclusion and exclusion together, because the decades that let most white men vote without property kept ballots from women and enslaved people and allowed Rhode Island to imprison Thomas Dorr for demanding broader suffrage. Jackson embodies the contradiction: cartoonists could crown him King Andrew for vetoing over a torn Constitution while supporters cast the identical veto as slaying Biddle's monster, so popular power democratized politics and concentrated it in a president at once."
   }
  ],
- "modelOutline": "Thesis: The market revolution transformed the American economy to a great extent: it replaced local self-sufficiency with a national market tied by canals, steam, and wire, but farming still employed most Americans, and the South's cotton wealth still rested on enslaved labor.\nContext: The Embargo Act of 1807 and the War of 1812 cut off British manufactured goods, forcing Americans to make their own. After 1815, peace, pride, and new machines carried that start into a full transformation.\nGrouping: Documents 1, 3, and 6 show transport and communication tying the country together; Documents 2, 4, and 7 show new manufacturing and farm machines; Document 5 shows the new wage labor that ran the mills.\nBeyond the documents: The cotton gin of 1793 and the growth of cotton to 58 percent of exports by 1860 tied the South's enslaved labor to Northern mills; the Panic of 1819 showed how a connected market could crash together.\nComplexity: The change was deep but uneven: the North industrialized on wage labor while the South grew richer on enslaved labor, so one market held two labor systems.",
+ "modelOutline": "Thesis: American politics became much more democratic between 1800 and 1848, as voting spread to most free white men and mass parties turned elections into popular contests, but the change stopped at the color line and the ballot box stayed closed to women and enslaved people.\nContext: In 1800 only five states let voters choose presidential electors directly, and property rules kept most men from voting. In the 1820s most states dropped those rules, and the Era of Good Feelings gave way to open party competition.\nGrouping: Documents 2, 4, and 6 show the expansion: Jackson's campaign, Tocqueville's equality, and turnout rising to 80.2 percent. Documents 1 and 7 show resistance: Webster's defense of property and the crushing of the Dorr Rebellion. Documents 3 and 5 show the new presidency that mass democracy produced, feared as a king by its enemies and cheered as a hero by its friends.\nSourcing: Document 4 is Alexis de Tocqueville, a French visitor writing Democracy in America after his 1831 tour for European readers, so his 'general equality of conditions' proves how democratic white male society looked to an outsider, not how it treated those excluded. Document 6 is Census Bureau turnout figures, rising from 26.9 percent in 1824 to 80.2 percent in 1840, so it proves mass participation in hard numbers. Together they ground democratic expansion in observation and counted behavior, within an electorate still excluding women and Black Americans.\nBeyond the documents: The spoils system put party loyalists in office, and nominating conventions replaced the congressional caucus, so ordinary party men, not congressmen, chose nominees.\nComplexity: The expansion was real but bounded: the same decades that opened voting to white men kept the vote from women and Black Americans, and a popular president could still look like a king to his critics.",
  "totalPoints": 7
 }

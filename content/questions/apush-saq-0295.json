@@ -1,92 +1,91 @@
 {
+ "id": "apush-saq-0295",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.2"
+ ],
+ "lesson": "apush-u8-l1",
+ "status": "final",
+ "pool": "test",
  "difficulty": 3,
- "figures": [],
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "skills": [
+  "1.B",
+  "5.A"
+ ],
+ "themes": [
+  "WOR",
+  "PCE"
+ ],
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "The Housing Crisis and the Great Recession"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.2 The Cold War from 1945 to 1980"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 30",
-    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001-2016)"
+    "chapter": "Chapter 25",
+    "section": "Origins of the Cold War (1945-1960)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Recent Trends"
+    "chapter": "Chapter 12",
+    "section": "Truman and the Beginning of the Cold War (1945-1953)"
    }
   ],
   "primary_sources": []
  },
- "id": "apush-saq-0295",
- "lesson": "apush-u9-l5",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Containment, 1947–1991",
+  "text": "After World War II, the United States and the Soviet Union emerged as the world's two superpowers, but their wartime alliance broke apart over the future of Europe. The United States answered Soviet expansion with containment: the Truman Doctrine promised aid to free peoples, the Marshall Plan rebuilt Western Europe, and NATO bound America to Europe's defense. Containment was tested in Berlin, where an airlift defeated a Soviet blockade, and in Korea, where American forces fought to restore the border between North and South. Over the next three decades, containment guided American policy through crises in Cuba and the Middle East, and it ended only when the Soviet Union itself collapsed."
+ },
+ "stimulus_set": null,
+ "source": "original; stimulus is an original secondary passage written for this question",
  "parts": [
   {
-   "modelAnswer": "Banks made risky subprime mortgages to borrowers with low credit ratings and bundled them into securities sold across the financial system. When the housing bubble burst, those loans went bad and the losses spread.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one cause of the Great Recession.",
+   "prompt": "Identify one way the United States tried to contain communism after World War II.",
+   "modelAnswer": "The United States offered military aid to Greece and Turkey under the Truman Doctrine, promising support to free peoples resisting Communist pressure. It also rebuilt Western Europe through the Marshall Plan, so that prosperity would keep war-weary voters from turning to communism.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one cause, such as subprime mortgages, the bundling of risky loans into securities, or the bursting of the housing bubble.",
      "points": 1,
-     "notEarned": "Naming something that did not cause the recession, or a vague answer with nothing identified, does not earn the point."
+     "criterion": "Earns the point for identifying one containment effort from the passage, such as Truman Doctrine aid, Marshall Plan rebuilding, or the NATO alliance.",
+     "notEarned": "Naming the Cold War without identifying a specific effort does not earn the point."
     }
    ]
   },
   {
-   "modelAnswer": "Banks had bundled risky mortgages into securities sold across the financial system, so the losses traveled far beyond housing. Banks holding those loans cut back on lending, businesses laid off workers, and unemployment more than doubled.",
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE way the housing crisis spread to the wider economy.",
+   "prompt": "Explain how the Berlin blockade or the Korean War tested containment.",
+   "modelAnswer": "In Berlin, the Soviet Union closed the roads into West Berlin to force the West out, and the airlift answered by flying in supplies for nearly a year. In Korea, North Korea invaded the South, and American forces fought to restore the border at the 38th parallel. Both crises asked whether the United States would hold the line it had drawn.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one way the crisis spread, such as bundled securities carrying the risk to banks and funds or the lending cutback leading to layoffs.",
      "points": 1,
-     "notEarned": "Naming a spread with no explanation, or describing a government response instead, does not earn the point."
+     "criterion": "Earns the point for explaining how Berlin or Korea tested containment, such as the airlift holding Berlin or the Korean fighting restoring the border.",
+     "notEarned": "Naming Berlin or Korea without explaining how it tested containment does not earn the point."
     }
    ]
   },
   {
-   "modelAnswer": "Congress passed the Troubled Asset Relief Program in 2008, giving the government up to 700 billion dollars to buy troubled mortgage assets from financial firms. The program aimed to strengthen the banks and restore confidence in the financial system.",
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE government response to the crisis.",
+   "prompt": "Explain one way containment changed between 1947 and 1980.",
+   "modelAnswer": "Early containment relied on aid and alliances in Europe, but later presidents changed its tools. Nixon pursued detente, negotiating arms limits and opening relations with China, while Carter answered the Soviet invasion of Afghanistan with sanctions and a military buildup. The goal of blocking expansion stayed, but the methods shifted from confrontation to negotiation and back.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one government response, such as the Troubled Asset Relief Program, the 2009 stimulus, or the Dodd-Frank Act.",
      "points": 1,
-     "notEarned": "Naming a response with no explanation, or describing a cause instead, does not earn the point."
+     "criterion": "Earns the point for explaining one change in containment, such as the shift to detente under Nixon or the return to confrontation after Afghanistan.",
+     "notEarned": "Describing containment without explaining a change over time does not earn the point."
     }
    ]
   }
- ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 1,
- "skills": [
-  "2.A",
-  "3.B"
- ],
- "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
- "source_notes": "Barron's Premium 2027 Ch. 11, The Housing Crisis and the Great Recession; 5 Steps 2024 Ch. 30; Princeton Review Ch. 13. Unemployment data: BLS Current Population Survey annual averages.",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Secondary account paraphrased from the grounding books (Barron's Premium 2027 Ch. 11; 5 Steps 2024 Ch. 30). Data: Bureau of Labor Statistics, Current Population Survey annual averages.",
-  "text": "Paraphrase of a secondary account: In the 2000s, banks made risky subprime mortgages to borrowers with low credit ratings, then bundled those mortgages into securities sold across the financial system. When the housing bubble burst in 2007, borrowers defaulted and foreclosures spread. Banks holding the bundled loans cut back on lending, businesses laid off workers, and unemployment rose from 4.6 percent in 2007 to 9.6 percent in 2010.\n\nIn 2008, Congress passed the Troubled Asset Relief Program, giving the government up to 700 billion dollars to buy troubled mortgage assets from financial firms."
- },
- "stimulus_set": null,
- "themes": [
-  "WXT"
- ],
- "topics": [
-  "9.6"
- ],
- "totalPoints": 3,
- "type": "saq",
- "unit": 9
+ ]
 }

@@ -1,1 +1,106 @@
-{"difficulty":3,"figures":[],"grounding":{"books":[{"book":"barrons-2027","chapter":"Chapter 3","section":"The Economic Impact of Conquest"},{"book":"princeton-25e","chapter":"Chapter 6","section":"Competition for Global Dominance"}],"primary_sources":[]},"id":"apush-saq-0031","lesson":"apush-u1-l5","parts":[{"modelAnswer":"American silver drove prices up in Spain and across Europe. More silver money chased the same goods, so prices rose.","part":"a","points":1,"prompt":"Identify one effect of American silver on Spain's economy.","scoring":[{"criterion":"Earns the point for identifying one accurate effect on Spain's economy, such as rising prices, higher taxes, or growing debt.","notEarned":"Naming silver mining without stating an effect on Spain's economy does not earn the point.","points":1}]},{"modelAnswer":"The crown spent the silver on armies, wars, and interest payments rather than investing it in farms or workshops. A tiny landowning class saw no reason to modernize, so the wealth passed through Spain instead of building its economy.","part":"b","points":1,"prompt":"Explain why the silver did not make Spain richer.","scoring":[{"criterion":"Earns the point for explaining one accurate reason the silver did not enrich Spain, such as spending on war, debt, inflation, or the landowning class's lack of investment.","notEarned":"Restating that Spain stayed poor, without explaining why, does not earn the point.","points":1}]},{"modelAnswer":"Silver set off a long wave of inflation across Western Europe, raising prices everywhere the money circulated. It also funded an arms race, as Spain's large army forced its rivals to multiply their own forces.","part":"c","points":1,"prompt":"Explain one effect of American silver on Europe beyond Spain.","scoring":[{"criterion":"Earns the point for explaining one accurate effect beyond Spain, such as inflation across Europe or the arms race among rival powers.","notEarned":"Naming an effect inside Spain only does not earn the point.","points":1}]}],"pool":"practice","reasoning":"causation","saq_slot":1,"skills":["1.A","1.B"],"source":"original","status": "final","stimulus":{"kind":"text","source_note":"Original secondary passage written for this question, from Barron's Premium 2027, Chapter 3, The Economic Impact of Conquest. Distinct angle from MCQ set silver-paradox.","text":"American silver flowed into Spain through the 1500s, yet the crown grew poorer rather than richer. Taxes rose more than fivefold to pay for armies and wars, and the crown borrowed heavily from European bankers. At the same time, prices rose across Europe as the supply of silver money grew. The silver arrived in Seville and left again, spent on soldiers, ships, and interest."},"stimulus_set":null,"themes":["WXT"],"topics":["1.7"],"totalPoints":3,"type":"saq","unit":1}
+{
+ "difficulty": 3,
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Topic 2.1 Contextualizing Period 2"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Topic 2.2 European Colonization"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 7",
+    "section": "Jamestown and the Chesapeake Colonies"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 7",
+    "section": "Massachusetts and the New England Colonies"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "The Early Colonial Era: Spain Colonizes the New World"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "The English Arrive"
+   }
+  ],
+  "primary_sources": []
+ },
+ "id": "apush-saq-0031",
+ "lesson": "apush-u2-l1",
+ "parts": [
+  {
+   "modelAnswer": "One way Period 2 differed from Period 1 is that Europeans came to stay: in the 1500s Spain conquered and mined, while in the 1600s England, France, and the Netherlands planted permanent settlements with families, farms, and trading posts. The goal shifted from taking wealth from the land to building colonies on it.",
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one way European activity in the Americas in Period 2 (1607-1754) differed from European activity in Period 1 (1491-1607).",
+   "scoring": [
+    {
+     "criterion": "Earns the point for naming one accurate difference, such as permanent settlement, family migration, farming or trading colonies, or the arrival of rival European powers.",
+     "notEarned": "Naming only that Europeans came to the Americas, with no difference from Period 1, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "One reason Europeans came to stay is that the land offered a living: tobacco made Virginia pay, beaver fur made New France pay, and the hope of a godly community drew Puritan families to Massachusetts Bay. Each colony promised something worth settling for, whether wealth, trade, or worship.",
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason Europeans came to stay in North America during Period 2.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate reason, such as a profitable crop or trade, land for farming, or the desire to build a religious community.",
+     "notEarned": "Stating only that Europeans wanted wealth, with no reason tied to settling and staying, does not earn the point.",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "modelAnswer": "One way Native peoples shaped the outcome is that their alliances and resistance decided which colonies survived: the French depended on Wendat allies for the fur trade, while Powhatan's peoples fought the English and nearly destroyed Jamestown. No colony succeeded without Native knowledge, trade, or opposition shaping its path.",
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way Native peoples shaped the outcome of European colonization in Period 2.",
+   "scoring": [
+    {
+     "criterion": "Earns the point for explaining one accurate way Native peoples shaped colonization, such as alliance, trade, resistance, warfare, or teaching settlers to survive.",
+     "notEarned": "Stating only that Native peoples lived in North America, with no effect on colonization explained, does not earn the point.",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "pool": "practice",
+ "reasoning": "continuity-change",
+ "saq_slot": 1,
+ "skills": [
+  "4.A",
+  "1.B"
+ ],
+ "source": "original; stimulus is an original secondary passage written for this question",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Four European empires in North America after 1607",
+  "text": "In the century before 1607, Spain built an empire of conquest in the Americas, taking silver from mines and labor from Indigenous peoples. After 1607, three new rivals crossed the Atlantic to stay: England planted settler colonies along the coast, France built a fur-trading empire along the St. Lawrence, and the Netherlands built a trading post on the Hudson. All four powers competed for land, trade, and Native allies, and none of them controlled the continent alone."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "GEO",
+  "MIG"
+ ],
+ "topics": [
+  "2.1"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
+}

@@ -1,11 +1,11 @@
 {
  "id": "apush-leq-0054",
  "type": "leq",
- "unit": 5,
+ "unit": 6,
  "topics": [
-  "5.11"
+  "6.5"
  ],
- "lesson": "apush-u5-l5",
+ "lesson": "apush-u6-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,81 +14,74 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
+  "WXT",
   "SOC"
  ],
- "reasoning": "continuity-change",
- "grounding": {
-  "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.11 Failure of Reconstruction"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 16",
-    "section": "Era of Reconstruction (1865–1877)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
-   }
-  ],
-  "primary_sources": [
-   "Thirteenth Amendment to the Constitution (ratified December 6, 1865)",
-   "Fourteenth Amendment to the Constitution (ratified 1868)",
-   "Fifteenth Amendment to the Constitution (ratified 1870)",
-   "Slaughter-House Cases, 83 U.S. 36 (1873)",
-   "United States v. Cruikshank, 92 U.S. 542 (1876)",
-   "United States v. Reese, 92 U.S. 214 (1876)",
-   "Amnesty Act of May 22, 1872, ch. 193, 17 Stat. 142",
-   "Rutherford B. Hayes, Inaugural Address, March 5, 1877"
-  ]
- },
- "source": "original; no stimulus",
- "stimulus": null,
+ "reasoning": "causation",
  "stimulus_set": null,
- "prompt": "Reconstruction promised Black Southerners citizenship, the vote, and a new start, yet by 1877 federal troops had left the South and white Democrats ruled every former Confederate state.\n\nEvaluate the extent to which Reconstruction changed the lives of African Americans between 1865 and 1877.\n\nYour argument must address continuity and change over time, and must be supported by specific evidence from the period 1865–1877.",
- "totalPoints": 6,
+ "prompt": "Evaluate the extent to which technological innovation caused economic and social change in the United States in the period from 1865 to 1898.",
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which Reconstruction changed the lives of African Americans between 1865 and 1877, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which technological innovation caused economic and social change between 1865 and 1898.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no causal claim, does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Civil War and emancipation, the destruction of slavery, or the debate over who would control Reconstruction.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as the Civil War's end, the settlement of the West, or the rise of industrial capitalism.",
+   "notEarned": "A context that is only background on one example, or one set outside the period, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (first point): earns the point for describing at least two specific and relevant pieces of evidence, such as the examples named in the outline.",
-   "notEarned": "General statements with no specific example do not earn the point."
+   "criterion": "Earns the point for supporting the argument with specific evidence about at least one technology, such as railroads, steel, electricity, or the telephone.",
+   "notEarned": "General claims about technology without specific examples do not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (second point): earns the point for using evidence to support the argument throughout, not as a list, showing how the evidence builds the claim step by step.",
-   "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point."
+   "criterion": "Earns the point for supporting the argument with specific evidence about a second technology or a second kind of change, such as daily life, work, or the growth of cities.",
+   "notEarned": "Repeating the same example, or adding examples without connecting them to the argument, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.C",
-   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how the evidence shows continuity and change over time, linking examples to the thesis.",
-   "notEarned": "Listing examples with no explanation of how they show continuity or change does not earn the point."
+   "criterion": "Earns the point for using historical reasoning to explain how the evidence connects, such as showing a chain from cheaper steel to more track to larger markets.",
+   "notEarned": "Listing evidence without explaining the links between the pieces does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by region or by group, or weighing change against continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Earns the point for a complex argument, such as showing that innovation transformed some parts of American life while leaving others unchanged, or that the same technology helped some Americans and hurt others.",
+   "notEarned": "A one-sided argument that ignores counter-evidence does not earn the point."
   }
  ],
- "modelOutline": "Thesis: Reconstruction changed the lives of African Americans to a great extent in law and politics, because it ended slavery and made them citizens and voters, but only to a small extent in daily life, because land, safety, and steady work stayed out of reach.\nEvidence bucket 1 — law and citizenship: the Thirteenth, Fourteenth, and Fifteenth Amendments; the Civil Rights Act of 1866; the Freedmen’s Bureau and its schools; Black officeholding, including Hiram Revels and Blanche K. Bruce in the Senate.\nEvidence bucket 2 — the undoing: the Panic of 1873 and the Democratic House of 1874; the Amnesty Act of 1872; the Slaughter-House Cases, Cruikshank, and Reese; the Mississippi Plan of 1875; the Compromise of 1877 and the withdrawal of troops.\nEvidence bucket 3 — daily life and continuity: sharecropping and debt replacing slavery’s labor system; the White League and the Ku Klux Klan; Black churches, schools, and colleges that endured.\nComplexity: the same era that rewrote the Constitution left land ownership almost untouched, so political citizenship changed faster than economic life, and the rights that needed federal troops faded when the troops left."
+ "modelOutline": "Thesis: Between 1865 and 1898 technological innovation was the main engine of economic and social change in the United States, remaking transport, production, communication, and daily life, though its gains went mostly to owners and cities while farmers and workers paid much of the cost.\nContext: The Civil War left a continent to settle, a government willing to grant land and patents, and an economy ready to industrialize.\nEvidence: Railroads grew from about 35,000 miles to more than 193,000, carrying settlers west and beef and grain east, and they set the nation's clocks with standard time in 1883. The Bessemer process cut the price of steel rails from about $160 to about $75 a ton, and steel output rose from 69 thousand tons in 1870 to over 10 million in 1900, building bridges and skyscrapers.\nEvidence continued: Bell's telephone reached almost 50,000 users by 1880, and Edison's Pearl Street station of 1882 brought electric light and longer working days. Farm machines doubled grain output while prices fell.\nComplexity: the same changes that lowered prices and shrank distance squeezed small farmers, exposed workers to dangerous machines, and helped dispossess Native peoples, so the transformation was real but uneven.",
+ "totalPoints": 6,
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Steel and the Bessemer Process"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "The Second Industrial Revolution"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "The Age of Invention and Economic Growth"
+   }
+  ],
+  "primary_sources": [
+   "U.S. Patent No. 174,465 (Bell, 1876)",
+   "Andrew Carnegie, \"Wealth,\" North American Review, June 1889"
+  ]
+ },
+ "source": "original"
 }

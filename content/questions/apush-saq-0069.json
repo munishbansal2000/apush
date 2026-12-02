@@ -2,89 +2,93 @@
  "id": "apush-saq-0069",
  "type": "saq",
  "unit": 3,
- "lesson": "apush-u3-l1",
+ "lesson": "apush-u3-l2",
  "status": "final",
  "pool": "practice",
- "saq_slot": 1,
  "difficulty": 3,
+ "topics": [
+  "3.4"
+ ],
  "skills": [
   "1.B",
-  "2.A"
+  "2.B"
  ],
  "themes": [
-  "WXT",
-  "PCE"
+  "PCE",
+  "SOC"
  ],
  "reasoning": "causation",
  "stimulus_set": null,
- "source": "original; paraphrase of Edmund S. Morgan's argument on the postwar fiscal crisis (see stimulus source_note)",
+ "source": "original; stimulus is Thomas Paine, Common Sense (1776), public domain",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "B. Debt and Taxation Following the French and Indian War"
+    "section": "B. Common Sense, the Declaration of Independence, and Republican Self-Government"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 9",
-    "section": "The British Need Money"
+    "chapter": "Chapter 10"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "The Seven Years' War (1754\u20131763)"
+    "section": "The Declaration of Independence"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Thomas Paine, Common Sense (1776)"
+  ]
  },
+ "saq_slot": 2,
  "stimulus": {
   "type": "text",
-  "text": "The Seven Years' War left Britain with a debt so large that the interest alone consumed more than half of the government's annual revenue. Ministers concluded that the American colonies, which had benefited most from the victory, should contribute to the cost of their own defense. The colonists, who had fought alongside British regulars and borne the war's frontier hardships, answered that they had already paid \u2014 in blood, in supplies, and in the taxes their own assemblies had levied.",
-  "source": "Paraphrase of Edmund S. Morgan's argument on the postwar fiscal crisis, as summarized in the lesson script. Original wording is the author's own; the figures (debt about \u00a3133 million, interest over \u00a34.4 million a year) follow the UK Parliament historical record.",
-  "rights": "Original paraphrase; no copyrighted text reproduced.",
-  "source_note": "Paraphrase of Edmund S. Morgan's argument on the postwar fiscal crisis. Original wording is the author's own; the figures (debt about \u00a3133 million, interest over \u00a34.4 million a year) follow the UK Parliament historical record."
+  "text": "Society in every state is a blessing, but government even in its best state is but a necessary evil; in its worst state an intolerable one. … Wherefore, security being the true design and end of government, it unanswerably follows that whatever form thereof appears most likely to ensure it to us, with the least expense and greatest benefit, is preferable to all others.",
+  "source": "Thomas Paine, Common Sense (1776). Public domain.",
+  "rights": "Public domain.",
+  "source_note": "Thomas Paine, Common Sense (1776), abridged."
  },
  "parts": [
   {
    "part": "a",
-   "modelAnswer": "The war left Britain deeply in debt, and ministers began to treat the colonies as a source of revenue rather than as self-governing communities that taxed themselves. Where earlier policy had left colonial taxation to the assemblies, after 1763 Parliament imposed its own revenue measures \u2014 the Sugar Act, the Stamp Act, and the Townshend duties \u2014 and the colonies answered by questioning Parliament's right to tax them at all.",
+   "prompt": "Identify Paine's view of government in this passage.",
+   "modelAnswer": "Paine views government as a necessary evil: even in its best state it is only a necessary evil, and in its worst state it is intolerable. Government is needed for security, but it is a burden, not a blessing.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific postwar change in the British-colonial relationship tied to the war's costs or to new revenue measures."
+     "criterion": "Names Paine's view, such as government being a necessary evil, needed for security but a burden at best.",
+     "notEarned": "Saying only that Paine disliked Britain, with no view of government as a necessary evil, does not earn the point."
     }
    ],
-   "prompt": "Identify ONE way in which the Seven Years' War changed the relationship between Britain and its American colonies.",
    "points": 1
   },
   {
    "part": "b",
-   "modelAnswer": "Ministers argued that the colonies had benefited most from the victory: the French threat was gone, and British troops would remain in North America to protect them. Since the colonies gained the security the war had bought, London reasoned it was only fair for them to share the expense of their own defense.",
+   "prompt": "Explain ONE reason Paine's pamphlet persuaded colonists whom Enlightenment treatises had not reached.",
+   "modelAnswer": "Paine wrote in plainspoken language that ordinary colonists could follow, while Enlightenment treatises spoke in lofty terms few readers used. Common Sense sold more than 100,000 copies in its first three months, carrying the argument for independence far beyond the learned few.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a ministerial reason for colonial contributions, such as the benefit of British protection or the removal of the French threat."
+     "criterion": "Explains why Paine persuaded ordinary readers, such as his plainspoken language or the pamphlet's enormous sales.",
+     "notEarned": "Stating only that the pamphlet was popular, with no reason such as Paine's plainspoken language reaching ordinary readers, does not earn the point."
     }
    ],
-   "prompt": "Explain ONE reason why British ministers believed the colonies should help pay the costs of the war.",
    "points": 1
   },
   {
    "part": "c",
-   "modelAnswer": "Colonists argued they had already paid for the war in blood and in supplies \u2014 about 24,000 provincials had served alongside British regulars \u2014 and that their own assemblies had taxed them throughout the conflict. More fundamentally, they held that only their elected assemblies could tax them, so a tax imposed by a Parliament in which they had no representation violated their rights as Englishmen.",
+   "prompt": "Explain ONE other factor, besides Paine's pamphlet, that moved colonists toward independence in 1775-1776.",
+   "modelAnswer": "The fighting itself moved colonists: after Lexington and Concord in April 1775 and Bunker Hill that June, reconciliation looked impossible, and the king's rejection of the Olive Branch Petition showed that the Crown would not settle. The war made independence seem necessary rather than merely desirable.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a colonial objection, such as prior wartime sacrifice, taxation by their own assemblies, or the principle of no taxation without representation."
+     "criterion": "Explains another factor moving colonists toward independence, such as the outbreak of fighting, the rejection of the Olive Branch Petition, or the Coercive Acts.",
+     "notEarned": "Naming Paine's pamphlet again, or a later event such as the Constitution, rather than a 1775-1776 factor such as Lexington and Concord, does not earn the point."
     }
    ],
-   "prompt": "Explain ONE reason why colonists objected to paying new taxes imposed by Parliament after the war.",
    "points": 1
   }
  ],
- "totalPoints": 3,
- "topics": [
-  "3.2"
- ]
+ "totalPoints": 3
 }

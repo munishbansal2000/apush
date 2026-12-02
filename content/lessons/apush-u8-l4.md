@@ -72,12 +72,12 @@ grounding:
   - Twenty-sixth Amendment, ratified July 1, 1971
   - Regents of the University of California v. Bakke (1978)
 questions:
-- apush-dbq-0095
-- apush-dbq-0096
-- apush-dbq-0097
-- apush-dbq-0098
-- apush-leq-0085
-- apush-leq-0086
+- apush-dbq-0085
+- apush-dbq-0086
+- apush-dbq-0087
+- apush-dbq-0088
+- apush-leq-0098
+- apush-leq-0078
 - apush-mcq-2682
 - apush-mcq-2683
 - apush-mcq-2684
@@ -164,13 +164,13 @@ questions:
 - apush-mcq-2765
 - apush-mcq-2766
 - apush-mcq-2767
-- apush-saq-0255
-- apush-saq-0256
-- apush-saq-0257
-- apush-saq-0258
-- apush-saq-0259
-- apush-saq-0260
-- apush-saq-0261
+- apush-saq-0229
+- apush-saq-0230
+- apush-saq-0297
+- apush-saq-0231
+- apush-saq-0232
+- apush-saq-0233
+- apush-saq-0234
 status: final
 ---
 The civil rights movement began with lawsuits and boycotts, and by the early 1960s it had become a mass movement of students, marchers, and voters. Then it widened: other groups claimed the same language of equality, and young people remade the culture around them. This lesson answers how the movement won its laws, how it split over what came next, and how its language spread to new causes.
@@ -188,7 +188,7 @@ Birmingham, Alabama, was the movement's hardest test. In the spring of 1963, Mar
 On August 28, 1963, more than 200,000 people marched on Washington for jobs and freedom. The photograph shows Martin Luther King Jr. in the crowd, wearing a button for the march. King closed the day with his dream speech, telling the crowd his children would be judged by their character and not by the color of their skin.
 
 ![King at the March on Washington, 1963](u8/barrons-2027-pt2-12.jpg)
-Figure 1: Martin Luther King Jr. at the March on Washington, August 28, 1963. Public domain (National Archives photograph).
+Figure 1: Martin Luther King Jr. at the March on Washington, August 28, 1963. (National Archives photograph).
 
 The march pushed Congress toward the **Civil Rights Act of 1964**, signed on July 2, 1964. Title II outlawed segregation in hotels, restaurants, and other public places. Title VII barred job discrimination and created the Equal Employment Opportunity Commission to enforce it. For the first time since Reconstruction, the federal government had real tools to enforce equality in daily life.
 
@@ -211,7 +211,7 @@ Farm workers claimed the movement's language next. In September 1965, Filipino w
 Native Americans claimed it too. In November 1969, a group calling itself the Indians of All Tribes occupied Alcatraz Island, a closed federal prison on unused federal land, saying the land belonged to them under an old treaty. The occupation lasted into 1971, and the federal government moved toward self-determination, letting tribes run their own affairs.
 
 ![Wall on Alcatraz painted WELCOME and INDIAN LAND, 1969](u8/alcatraz-welcome-indian-land-1969.jpg)
-Figure 2: The Alcatraz occupation, 1969. Public domain (National Park Service photograph).
+Figure 2: The Alcatraz occupation, 1969. (National Park Service photograph).
 
 Women and gay Americans organized as well. The **National Organization for Women**, founded in 1966, demanded equal pay and equal work. **Title IX**, passed in 1972, barred sex discrimination in schools receiving federal money, and girls playing high school sports rose from 294,015 in 1971-72 to more than 2,000,000 in 1977-78. In June 1969, a police raid on the **Stonewall** Inn in New York set off days of protest that started the gay rights movement.
 
@@ -224,12 +224,12 @@ Young people built their own politics. In 1962, the **Students for a Democratic 
 Mario Savio's speech about bodies upon the gears became the anthem of the **Free Speech Movement**. Berkeley became a model: the sit-in had forced the university to back down, other campuses copied it, and Berkeley veterans carried the tactic into the antiwar movement.
 
 ![Mario Savio speaking on Sproul Hall steps](u8/mario-savio-sproul-1966.jpg)
-Figure 3: Mario Savio speaks at Berkeley, 1966. Creative Commons Attribution-ShareAlike 3.0.
+Figure 3: Mario Savio speaks at Berkeley, 1966.
 
 Music carried the new culture further than politics did. On February 9, 1964, the Beatles played on the Ed Sullivan Show, Bob Dylan's electric set at Newport in 1965 told folk fans that the old acoustic sound was gone. Rock music had become the voice of a generation.
 
 ![Four portraits of the Beatles in dark suits](u8/beatles-ed-sullivan-1964.jpg)
-Figure 4: The Beatles in 1964. Public domain (Library of Congress photograph).
+Figure 4: The Beatles in 1964. (Library of Congress photograph).
 
 The **counterculture** went further still. Hippies gathered in San Francisco's Haight-Ashbury in 1967, rejecting materialism, careers, marriage, and the suburban routine. In August 1969, more than 400,000 people gathered at Woodstock, a festival the promoters had expected to draw 50,000. Four months later, a man was killed at Altamont, and the dream of a peaceful counterculture cracked.
 
@@ -237,15 +237,15 @@ The young also won political power. The 26th Amendment, ratified on July 1, 1971
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0255 (Topic 8.10)
+### Worked item 1 — apush-saq-0229 (Topic 8.10)
 
-The stimulus is a short secondary passage on the Birmingham campaign of 1963.
+Read this passage on the Birmingham campaign of 1963:
 
 > The Birmingham campaign of 1963 showed how a local protest could move the whole country. When police turned fire hoses and dogs on demonstrators, including schoolchildren, television and newspapers carried the pictures into homes across the United States. Public opinion shifted toward the movement, and President Kennedy sent a civil rights bill to Congress.
 
 > After Kennedy's assassination, President Johnson pressed Congress to pass the bill, and it became the Civil Rights Act of 1964. The act banned segregation in public places and discrimination in jobs. Yet the act did not end poverty or the everyday segregation that Black Americans faced in housing and in Northern cities.
 
-Source: Original secondary passage written for this question; facts from the grounding books.
+Source: Summary account of the Birmingham campaign of 1963.
 
 a. Identify one way the Birmingham campaign gained national attention, as described in the passage.
 
@@ -261,15 +261,15 @@ Model answer: The passage says the act did not end poverty or the everyday segre
 
 How to think about it: part a asks how Birmingham gained national attention, so name the television and newspaper pictures of police violence against demonstrators. Part b asks why Johnson was able to get the Civil Rights Act passed in 1964, so use sympathy after Kennedy's assassination, Johnson's skill in Congress, or the pressure of Birmingham and public opinion. Part c asks for one limit of the Act shown in the passage, so name what it did not end: poverty, or everyday segregation in housing and Northern cities.
 
-### Worked item 2 — apush-saq-0258 (Topic 8.11)
+### Worked item 2 — apush-saq-0231 (Topic 8.11)
 
-The stimulus is a short secondary passage on how other groups pressed their claims after the Black civil rights movement.
+Read this passage on how other groups pressed their claims after the Black civil rights movement:
 
 > The successes of the Black civil rights movement of the 1960s inspired other Americans to press their own claims. In California, farmworkers led by Cesar Chavez used strikes and a nationwide boycott of grapes to win union contracts in 1970.
 
 > On Alcatraz Island, Native activists occupied a closed federal prison from 1969 to 1971, demanding that the government honor its treaties. Women organized the National Organization for Women in 1966 and pressed the government to enforce the ban on sex discrimination in jobs. Each group borrowed tactics from the civil rights movement, such as marches, boycotts, and direct action, and each aimed them at a different injustice.
 
-Source: Original secondary passage written for this question; facts from the grounding books.
+Source: Summary account of how other groups pressed their claims after the Black civil rights movement.
 
 a. Identify one group described in the passage that pressed its own claims after the Black civil rights movement.
 
@@ -277,15 +277,15 @@ Model answer: The passage describes farmworkers led by Cesar Chavez, who used st
 
 b. Explain one reason the farmworkers' grape boycott helped win union contracts in 1970.
 
-Model answer: The boycott worked because shoppers across the country stopped buying California table grapes, which cost the growers sales they could not afford to lose. Background: The strikers alone could not shut down the harvest, but the boycott gave them allies among consumers, and the growers signed contracts in July 1970.
+Model answer: The boycott worked because shoppers across the country stopped buying California table grapes, which cost the growers sales they could not afford to lose. The strikers alone could not shut down the harvest, but the boycott gave them allies among consumers, and the growers signed contracts in July 1970.
 
 c. Explain one way the Native activists' goals on Alcatraz differed from the goals of the Black civil rights movement of the early 1960s.
 
-Model answer: The Native activists demanded that the government honor its treaties with Indian peoples, which was a claim about tribal sovereignty and past promises. Background: They also claimed the return of land taken from them. Background: The early Black civil rights movement instead sought integration into American life and an end to segregation in public places and voting.
+Model answer: The Native activists demanded that the government honor its treaties with Indian peoples, which was a claim about tribal sovereignty and past promises. They also claimed the return of land taken from them. The early Black civil rights movement instead sought integration into American life and an end to segregation in public places and voting.
 
 How to think about it: part a asks for one group described in the passage that pressed its own claims, so name the farmworkers, the Alcatraz activists, or the women of NOW. Part b asks why the grape boycott helped win contracts in 1970, so use shoppers refusing to buy grapes and the sales the growers could not afford to lose. Part c asks how the Native activists' goals differed from the Black movement's, so contrast treaty rights and tribal sovereignty with integration and an end to segregation.
 
-### Worked item 3 — apush-saq-0261 (Topic 8.12)
+### Worked item 3 — apush-saq-0234 (Topic 8.12)
 
 The stimulus is a paraphrase of Mario Savio's speech at the University of California, Berkeley, on December 2, 1964.
 
@@ -301,11 +301,11 @@ Model answer: Savio claims the university is run like a machine, and that its wo
 
 b. Explain one reason students protested at Berkeley in 1964.
 
-Model answer: Background: Students protested because the university banned political activity on campus, including tables, leaflets, and fundraising for off-campus causes. Background: Many of the protesters had worked in the civil rights movement in the South and refused to accept a campus where they could not speak for those causes.
+Model answer: Students protested because the university banned political activity on campus, including tables, leaflets, and fundraising for off-campus causes. Many of the protesters had worked in the civil rights movement in the South and refused to accept a campus where they could not speak for those causes.
 
 c. Explain one effect of the Free Speech Movement on student activism in the later 1960s.
 
-Model answer: Background: The Free Speech Movement showed students on other campuses that direct action could force a university to change its rules, and Berkeley-style protests spread across the country. Background: Veterans of the Berkeley protests went on to organize against the Vietnam War, carrying the sit-in tactic onto campuses nationwide.
+Model answer: The Free Speech Movement showed students on other campuses that direct action could force a university to change its rules, and Berkeley-style protests spread across the country. Veterans of the Berkeley protests went on to organize against the Vietnam War, carrying the sit-in tactic onto campuses nationwide.
 
 How to think about it: part a asks for one claim Savio makes about the university, so name his image of the university run like a machine. Part b asks why students protested at Berkeley in 1964, so use the ban on political activity on campus. Part c asks for one effect of the Free Speech Movement on later student activism, so use Berkeley-style protests spreading to other campuses, or FSM veterans carrying sit-in tactics into the antiwar movement.
 

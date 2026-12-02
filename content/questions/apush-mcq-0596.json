@@ -20,7 +20,7 @@
  "stimulus": {
   "kind": "text",
   "text": "| State | Total population, 1790 census | Enslaved people | Counted for representation (free people + three-fifths of enslaved people) |\n|---|---:|---:|---:|\n| Virginia | 747,610 | 292,627 | 630,559 |\n| North Carolina | 393,751 | 100,572 | 353,522 |\n| South Carolina | 249,073 | 107,094 | 206,235 |\n| Massachusetts | 378,787 | 0 | 378,787 |\n| Pennsylvania | 434,373 | 3,737 | 432,878 |",
-  "source_note": "Table drawn from the first United States census, 1790, as published. The counted column applies the Constitution's three-fifths rule: free people plus three-fifths of enslaved people."
+  "source_note": "State populations in the first United States census, 1790. The counted column applies the Constitution’s three-fifths rule: free people plus three-fifths of enslaved people."
  },
  "source": "original; table drawn from the first United States census, 1790, as published, with the counted column computed under the Constitution's three-fifths rule.",
  "grounding": {
@@ -28,7 +28,7 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, B. The Constitution and Slavery\u2014Compromise and Postponement"
+    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, B. The Constitution and Slavery—Compromise and Postponement"
    },
    {
     "book": "5steps-2024",
@@ -51,22 +51,22 @@
  "options": [
   {
    "key": "A",
-   "text": "South Carolina",
-   "misconception": "South Carolina had 107,094 enslaved people, fewer than Virginia's 292,627."
+   "text": "State of South Carolina",
+   "misconception": "Picks a smaller enslaved count over the largest."
   },
   {
    "key": "B",
-   "text": "North Carolina",
-   "misconception": "North Carolina had 100,572 enslaved people, fewer than Virginia's 292,627."
+   "text": "State of North Carolina",
+   "misconception": "Picks a smaller enslaved count over the largest."
   },
   {
    "key": "C",
-   "text": "Virginia"
+   "text": "State of Virginia"
   },
   {
    "key": "D",
-   "text": "Pennsylvania",
-   "misconception": "Pennsylvania had only 3,737 enslaved people, the fewest in the table except Massachusetts."
+   "text": "State of Pennsylvania",
+   "misconception": "Picks nearly the smallest enslaved count shown."
   }
  ],
  "answerKey": "C",
@@ -75,6 +75,6 @@
   "A": "South Carolina's 107,094 enslaved people are fewer than Virginia's 292,627.",
   "B": "North Carolina's 100,572 enslaved people are fewer than Virginia's 292,627.",
   "D": "Pennsylvania had only 3,737 enslaved people, far below Virginia.",
-  "general": "1. Read down the enslaved people column.\n2. Virginia shows 292,627, the largest number in the column.\n3. South Carolina and North Carolina are next, near 100,000 each, about a third of Virginia's number.\n4. Pennsylvania shows only 3,737, and Massachusetts shows none at all. Background: slavery had ended in Massachusetts.\nRemember: compare one column all the way down before you pick the largest number."
+  "general": "1. Read down the enslaved people column.\n2. Virginia shows 292,627, the largest number in the column.\n3. South Carolina and North Carolina are next, near 100,000 each, about a third of Virginia's number.\n4. Pennsylvania shows only 3,737, and Massachusetts shows none at all. Slavery had ended in Massachusetts.\nRemember: compare one column all the way down before you pick the largest number."
  }
 }

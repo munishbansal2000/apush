@@ -1,107 +1,90 @@
 {
-  "id": "apush-leq-0088",
-  "type": "leq",
-  "unit": 8,
-  "topics": [
-    "8.14"
+ "difficulty": 4,
+ "figures": [],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 11",
+    "section": "Topic 9.5 Migration and Immigration, 1980 to the Present"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 30",
+    "section": "Threat of Terrorism, Increase of Presidential Power, and Economic Crisis (2001–2016)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 13",
+    "section": "Changing Demographics"
+   }
   ],
-  "lesson": "apush-u8-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "PCE",
-    "SOC"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Topic 8.14 Society in Transition"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The Conservative Response to Rapid Social and Economic Change"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Christian Fundamentalism and the Religious Right"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Clashing Political Values"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 28",
-        "section": "The Carter Administration"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 28",
-        "section": "The Election of 1980"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 12"
-      }
-    ],
-    "primary_sources": []
+  "primary_sources": []
+ },
+ "id": "apush-leq-0088",
+ "lesson": "apush-u9-l4",
+ "modelOutline": "Thesis: Immigration policy changed deeply in who could enter, yet stayed the same in its core tension, since every reform after 1965 opened some doors while tightening enforcement at the border.\nContext: The 1920s national-origins quotas had favored northern and western Europe for forty years, and the 1965 act ended them, setting family reunification and skilled workers as the new priorities.\nEvidence of change: The 1965 act shifted the main sources from Europe to Latin America and Asia; the 1986 Immigration Reform and Control Act legalized about 2.7 million longtime residents and added employer penalties; in 2012, Obama created DACA by executive action for young people brought here as children.\nEvidence of continuity: Enforcement never went away, since the 1986 law added employer sanctions, the 1990s brought border fencing and the Prevention Through Deterrence strategy, and the 2016 campaign promised a border wall.\nEvidence of limits: Congress repeatedly failed to pass a broad reform, including the 2007 bill and the 2013 Senate bill, so policy moved by executive action instead, and DACA gave no path to citizenship.\nComplexity: The change was real but uneven, since the door opened wider for legal immigrants while closing harder for unauthorized ones, and the same Congress that legalized millions in 1986 could not agree on the next reform for thirty years.",
+ "pool": "practice",
+ "prompt": "Evaluate the extent to which United States immigration policy changed between 1965 and 2016.",
+ "reasoning": "continuity-change",
+ "rubric": [
+  {
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim does not earn the point.",
+   "points": 1,
+   "skill": "6.A"
   },
-  "source": "original; prompt written for this question",
-  "stimulus": {
-    "kind": "none",
-    "source_note": "No stimulus; LEQ prompt only."
+  {
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "points": 1,
+   "skill": "4.B"
   },
-  "stimulus_set": null,
-  "prompt": "Evaluate the extent to which social and political change in the 1960s and 1970s reshaped American politics from 1960 to 1980. In your response, analyze the continuities and changes in American politics and society.",
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which social and political change in the 1960s and 1970s reshaped American politics from 1960 to 1980, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the postwar economic boom, the Cold War, the civil rights movement, or the liberalism of the Great Society.",
-      "notEarned": "A sentence of background with no link to the argument does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of change, such as the Sharon Statement of 1960, the Goldwater campaign of 1964, the Moral Majority of 1979, or the election of Ronald Reagan in 1980.",
-      "notEarned": "Naming a change without a specific example does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of continuity or limits, such as the survival of the EPA and the Clean Air Act, the failure of the ERA, or Carter's loss in 1980 despite his energy program.",
-      "notEarned": "Naming a limit without a specific example does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Analysis (first point): earns the point for explaining how the evidence supports the argument about the extent of change, such as showing how stagflation and distrust turned voters toward conservatism.",
-      "notEarned": "Listing evidence without explaining how it supports the argument does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Analysis (second point): earns the point for showing a complex understanding, such as explaining both change and continuity, or qualifying the argument with evidence that cuts the other way.",
-      "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point."
-    }
-  ],
-  "totalPoints": 6,
-  "modelOutline": "Thesis: Social and political change in the 1960s and 1970s reshaped American politics greatly by 1980, replacing the liberal confidence of the 1960s with a conservatism built on limits, but the change stayed incomplete, since liberal laws and institutions survived.\nBackground: The 1960s opened with liberal triumphs, from the Civil Rights Act of 1964 to the Great Society, and with a young conservative movement writing the Sharon Statement in 1960.\nBackground: Goldwater lost badly in 1964, but his campaign spread the statement's ideas, and the Southern Strategy and the Sunbelt's growth moved House seats south and west.\nBackground: Stagflation, Watergate, and the fall of trust from 77 percent in 1964 to 25 percent in 1980 broke faith in Washington, and voters answered with tax limits such as Proposition 13 in 1978.\nBackground: The ERA fight ended three states short, Roe v. Wade in 1973 united evangelicals and Catholics, and Falwell's Moral Majority of 1979 turned believers into voters.\nBackground: Reagan's election in 1980 crowned the change, yet the EPA, the Clean Air Act, and Roe itself remained, so the new conservatism reshaped politics without erasing the liberal era."
+  {
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples supporting one side of the argument.",
+   "notEarned": "General statements with no specific example do not earn the point.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples supporting the other side of the argument or the limits of the first.",
+   "notEarned": "Repeating the same example, or naming a limit with no specific detail, does not earn the point.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Analysis and reasoning: earns the point for using historical reasoning to explain relationships among pieces of evidence, linking examples to the thesis rather than listing them.",
+   "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point.",
+   "points": 1,
+   "skill": "6.C"
+  },
+  {
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as corroborating, qualifying, or modifying the thesis with diverse evidence.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "points": 1,
+   "skill": "6.D"
+  }
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "source": "original; prompt written for this question",
+ "source_notes": "Barron's Premium 2027 Ch. 11, Topic 9.5; 5 Steps 2024 Ch. 29/30; Princeton Review Ch. 13.",
+ "status": "final",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "No stimulus; LEQ prompt only."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "MIG",
+  "PCE"
+ ],
+ "topics": [
+  "9.5"
+ ],
+ "totalPoints": 6,
+ "type": "leq",
+ "unit": 9
 }

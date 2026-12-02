@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 8,
  "topics": [
-  "8.2"
+  "8.10"
  ],
- "lesson": "apush-u8-l1",
+ "lesson": "apush-u8-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,166 +14,174 @@
   "6.B"
  ],
  "themes": [
-  "WOR",
-  "PCE"
+  "PCE",
+  "SOC"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 10",
-    "section": "Topic 8.2 The Cold War from 1945 to 1980"
+    "section": "Topic 8.10 The African-American Civil Rights Movement (1960s)"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 27",
-    "section": "America in an Era of Turmoil (1960-1975)"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 28",
-    "section": "Decline and Rebirth (1968-1988)"
+    "section": "The Civil Rights Movement in the 1960s: From Integration to Black Power"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 12",
-    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+    "section": "The Civil Rights Movement"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Civil Rights Act (1964)"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Selma to Montgomery March (1965)"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Voting Rights Act (1965)"
    }
   ],
   "primary_sources": [
-   "John F. Kennedy, inaugural address, January 20, 1961",
-   "Joint Communique of the United States and the People's Republic of China, February 28, 1972",
-   "Helsinki Final Act, August 1, 1975",
-   "Jimmy Carter, State of the Union address, January 23, 1980"
+   "Boynton v. Virginia, 364 U.S. 454 (1960) (paraphrased)",
+   "John F. Kennedy, address on civil rights, June 11, 1963 (paraphrased)",
+   "Martin Luther King Jr., address at the March on Washington, August 28, 1963 (paraphrased)",
+   "Lyndon B. Johnson, address to Congress, March 15, 1965 (paraphrased)",
+   "Voting Rights Act of 1965, Public Law 89-110 (paraphrased)"
   ]
  },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the photograph is public domain",
  "stimulus": {
   "kind": "none",
   "source_note": "DBQ: documents below are the stimulus."
  },
  "stimulus_set": null,
- "source": "original; documents are paraphrases of public sources (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which American Cold War policy changed between 1960 and 1980.",
+ "prompt": "Evaluate the extent to which the federal government advanced civil rights from 1960 to 1965.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "January 1961",
-   "title": "Kennedy's inaugural address",
-   "source": "John F. Kennedy, inaugural address, January 20, 1961. Paraphrased.",
-   "sourcing": "Kennedy, speaking at his inauguration at the height of the Cold War, setting out his foreign policy to the nation and the world. Paraphrased from the address.",
-   "text": "Kennedy promised that the United States would pay any price, bear any burden, and meet any hardship to defend liberty, and he called on Americans to ask what they could do for their country rather than what their country could do for them."
+   "date": "December 1960",
+   "title": "The Court speaks on bus terminals",
+   "source": "Paraphrase of Boynton v. Virginia, 364 U.S. 454, decided December 5, 1960.",
+   "sourcing": "The ruling is a Supreme Court decision, so it states the law, but it did not enforce itself in the South.",
+   "text": "Paraphrase of Boynton v. Virginia, decided December 5, 1960. The Supreme Court ruled that racial segregation in bus terminals serving interstate travel was unconstitutional. Southern states kept enforcing their own segregation rules in the terminals anyway."
   },
   {
    "n": 2,
    "kind": "text",
    "date": "June 1963",
-   "title": "Kennedy in West Berlin",
-   "source": "John F. Kennedy, address in West Berlin, June 26, 1963. Paraphrased.",
-   "sourcing": "Kennedy, speaking to a crowd in West Berlin two years after the Wall was built, showing American support for the divided city. Paraphrased from the address.",
-   "text": "Kennedy told the crowd that he was proud to stand with them in West Berlin, and he called the city a symbol of freedom standing behind a wall that divided it from the Communist East."
+   "title": "A moral issue",
+   "source": "Paraphrase of President John F. Kennedy, address on civil rights, June 11, 1963.",
+   "sourcing": "Kennedy speaks as president to the whole nation on television, so he frames civil rights as a moral question for the country, not a regional dispute.",
+   "text": "Paraphrase of President John F. Kennedy, address on civil rights, June 11, 1963. Kennedy called civil rights a moral issue and said the nation faced a choice between right and wrong. He promised to send Congress a civil rights bill that would end segregation in public places."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "February 1972",
-   "title": "The Shanghai Communique",
-   "source": "Joint Communique of the United States and the People's Republic of China (Shanghai Communique), February 28, 1972. Paraphrased.",
-   "sourcing": "The joint statement issued at the end of Nixon's visit to China, the first by an American president, setting out how the two governments would deal with each other. Paraphrased from the communique.",
-   "text": "The two sides agreed that neither should seek dominance in Asia and that both would work toward normal relations, despite their sharp differences over Taiwan and the future of the region."
+   "date": "August 1963",
+   "title": "A dream at the Memorial",
+   "source": "Paraphrase of Martin Luther King Jr., address at the March on Washington, August 28, 1963.",
+   "sourcing": "King speaks to more than 200,000 marchers and a television audience, so he states the movement's hopes in broad, public terms.",
+   "text": "Paraphrase of Martin Luther King Jr., address at the March on Washington, August 28, 1963. King told the marchers he dreamed that America would one day live out the promise that all men are created equal, and that his children would live in a nation where they were judged by the content of their character rather than the color of their skin."
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "May 1972",
-   "title": "SALT I limits nuclear arms",
-   "source": "Strategic Arms Limitation Talks, Interim Agreement and Anti-Ballistic Missile Treaty, May 26, 1972. Paraphrased.",
-   "sourcing": "The first arms-control agreements between the superpowers, signed in Moscow by Nixon and Brezhnev, setting limits on missiles and defenses. Paraphrased from the agreements.",
-   "text": "The agreements froze the number of long-range missile launchers each side could keep and sharply limited defenses against missiles, so that neither side could shield itself and strike first without fear of reply."
+   "kind": "image",
+   "date": "July 1964",
+   "title": "The bill becomes law",
+   "source": "Photograph: President Lyndon Johnson signing the Civil Rights Act, July 2, 1964 (official White House photograph via Wikimedia Commons).",
+   "sourcing": "The photograph shows the signing as a public ceremony, with King standing behind the president, so it presents the law as a shared victory.",
+   "figure": "u8/5s24-ch27-mcq-06.jpg"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "August 1975",
-   "title": "The Helsinki Final Act",
-   "source": "Helsinki Final Act, signed August 1, 1975, by the United States, the Soviet Union, and thirty-three other nations. Paraphrased.",
-   "sourcing": "The closing document of the Conference on Security and Cooperation in Europe, signed by President Ford among others, covering borders, trade, and human rights. Paraphrased from the act.",
-   "text": "The thirty-five nations recognized Europe's existing borders, promised to settle disputes peacefully, and pledged to respect human rights and fundamental freedoms, including the freedom of thought and religion."
+   "date": "August 1964",
+   "title": "A delegation refused",
+   "source": "Paraphrase of Fannie Lou Hamer's testimony to the Democratic National Convention credentials committee, Atlantic City, August 22, 1964.",
+   "sourcing": "Hamer testifies as a sharecropper who was beaten for trying to register to vote, so her words carry the authority of her own experience against the regular party.",
+   "text": "Paraphrase of Fannie Lou Hamer, testimony at the Democratic National Convention, Atlantic City, August 22, 1964. Hamer described being beaten for trying to register to vote in Mississippi and asked whether the nation was ready for that. The Mississippi Freedom Democratic Party asked to be seated as the state's true delegation; the convention offered it two at-large seats instead."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "January 1980",
-   "title": "The Carter Doctrine",
-   "source": "Jimmy Carter, State of the Union address, January 23, 1980. Paraphrased.",
-   "sourcing": "Carter, speaking to Congress weeks after the Soviet invasion of Afghanistan, declaring a new American commitment in the Persian Gulf. Paraphrased from the address.",
-   "text": "Carter declared that any outside attempt to gain control of the Persian Gulf region would be treated as an attack on the vital interests of the United States, and that it would be repelled by any means necessary, including military force."
+   "date": "March 1965",
+   "title": "We shall overcome",
+   "source": "Paraphrase of President Lyndon Johnson, address to a joint session of Congress, March 15, 1965.",
+   "sourcing": "Johnson speaks to Congress eight days after Bloody Sunday, so he uses the moment to ask for a voting rights law.",
+   "text": "Paraphrase of President Lyndon Johnson, address to Congress, March 15, 1965. Johnson said the struggle in Selma was an American problem, not a Negro problem or a Southern problem. He promised to send Congress a voting rights bill, and he closed by saying, \"We shall overcome.\""
   },
   {
    "n": 7,
-   "kind": "image",
-   "date": "July 1969",
-   "title": "Apollo 11: Aldrin on the Moon",
-   "source": "NASA photograph, Apollo 11, July 20, 1969. Public domain (PD-USGov-NASA), via Wikimedia Commons.",
-   "sourcing": "A NASA photograph from the Apollo 11 Moon landing, taken by Neil Armstrong, showing the space race's most famous image at the height of the Cold War.",
-   "figure": "u8/pr25e-ch12-q04.jpg"
+   "kind": "text",
+   "date": "August 1965",
+   "title": "The vote protected",
+   "source": "Paraphrase of the Voting Rights Act of 1965, Public Law 89-110, signed August 6, 1965.",
+   "sourcing": "The act is a law, so its provisions show what the federal government would now do itself, rather than leave to the states or the courts.",
+   "text": "Paraphrase of the Voting Rights Act of 1965, signed August 6, 1965. The act outlawed literacy tests and authorized federal examiners to register voters in places where few Black citizens were registered. It required places with a history of discrimination to get federal approval before changing their voting laws."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which American Cold War policy changed between 1960 and 1980, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or of federal advance, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The federal government advanced civil rights greatly from 1960 to 1965, moving from court rulings and presidential speeches to the Civil Rights Act and the Voting Rights Act. The advance was largely reactive, however, because Washington moved furthest after marches, violence, and televised crises forced the issue, and even then it refused some movement demands."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as containment under Truman and Eisenhower, the arms race, or the Vietnam War and its costs.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Jim Crow South, the Cold War pressure on American democracy, or the postwar growth of federal power.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Jim Crow segregation still structured Southern life in 1960, and earlier federal victories such as Brown had shown that court rulings alone did not change local practice. The Cold War added pressure, since segregation undermined American claims to lead the free world, while Black protest increasingly forced national leaders to choose between enforcement and embarrassment."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in Cold War policy.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific examples from at least three documents that support the argument.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Boynton's ruling that segregation in interstate bus terminals was unconstitutional, shows the Court declaring a right that Southern states still ignored. Document 2, Kennedy calling civil rights a moral issue and promising a bill to end segregation in public places, shows the presidency taking up the cause. Document 7, the Voting Rights Act outlawing literacy tests and sending federal examiners, shows Washington finally enforcing the vote itself."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for using the content of at least six documents to support the argument.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "Document 1, Boynton's bus-terminal ruling defied by Southern states, shows law without enforcement. Document 2, Kennedy's moral-issue address promising legislation, shows presidential commitment forming. Document 3, King's dream of judgment by character rather than skin color, shows movement pressure stated nationally. Document 4, Johnson signing the Civil Rights Act with King behind him, shows that pressure becoming law. Document 5, Hamer's beating and the Freedom Democratic Party offered only two at-large seats, shows federal welcome limited. Document 6, Johnson's 'We shall overcome' address after Selma, shows voting legislation demanded."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Cuban Missile Crisis of 1962, the opening of relations with China in 1979, or the Soviet invasion of Afghanistan in 1979.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence (outside evidence): earns the point for describing at least one specific piece of evidence beyond the documents that supports the argument.",
+   "notEarned": "Repeating a document's content as outside evidence does not earn the point.",
+   "workedExample": "The Interstate Commerce Commission's 1961 order turned a court principle into federal enforcement. After Freedom Riders were attacked for testing bus-terminal desegregation, the commission ordered segregation ended in interstate bus terminals effective November 1, 1961. The order supports the argument because an executive agency turned a Supreme Court principle into an enforceable rule, showing federal advance arriving through regulation after protest exposed noncompliance."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the point of view, purpose, historical situation, or audience of at least two documents shapes what it says.",
+   "notEarned": "Naming a document's author without explaining how that shapes the document does not earn the point.",
+   "workedExample": "Because Kennedy addressed the whole nation on television in June 1963, Document 2 frames civil rights as a moral choice between right and wrong rather than a regional dispute, making it useful for showing the presidency claiming national responsibility after movement pressure intensified. Because Hamer testified in Document 5 as a sharecropper beaten for trying to register, her account carries firsthand authority against the regular Mississippi delegation, making it useful for showing the limits of federal welcome from the perspective of those still excluded."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why change was uneven, or connecting the 1960s and 1970s to the Cold War's end.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining both change and continuity, or qualifying the argument with evidence that cuts the other way.",
+   "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point.",
+   "workedExample": "The government moved furthest when the movement forced its hand, which qualifies the advance it claims. Document 4 shows Johnson signing the Civil Rights Act in 1964, yet Document 5 shows the Democratic convention that same summer refusing to seat the Mississippi Freedom Democratic Party as the state's true delegation. Federal power therefore dismantled legal segregation while party institutions still protected white Southern regulars, so legislative triumph and political exclusion advanced together."
   }
  ],
- "modelOutline": "Thesis: American Cold War policy changed greatly between 1960 and 1980, moving from Kennedy's pledge to bear any burden against communism to Nixon's negotiation with Communist powers and Carter's return to confrontation, though the goal of blocking Soviet expansion never changed.\nContext: By 1960 containment was settled policy, tested in Korea and Berlin, and both superpowers held nuclear arsenals that could destroy each other. The Vietnam War then strained American power and public support for the Cold War consensus.\nEvidence: Documents 1-2 show the early 1960s stance, Kennedy's pledge and his stand in Berlin. Documents 3-5 show detente, the China opening, SALT I limits, and the Helsinki promises. Document 6 shows the turn back, Carter's warning over the Persian Gulf. Document 7 shows the space race, a contest that ran through the whole period.\nBeyond the documents: The Cuban Missile Crisis of 1962 showed the early policy at its most dangerous, while the Soviet invasion of Afghanistan in 1979 ended detente and brought sanctions and a military buildup.\nSourcing: Kennedy's inaugural is a public pledge meant to rally the nation, so its boldness is partly performance. The Carter Doctrine is a warning spoken to Congress after an invasion, so its force comes from the crisis behind it.\nComplexity: The change was in method, not in goal. Negotiation replaced confrontation for a decade, then confrontation returned, and the same presidents who negotiated also kept the alliances and the arsenals that made negotiation possible.",
- "totalPoints": 7,
- "figures": [
-  {
-   "id": "fig-apush-dbq-0086",
-   "file": "u8/pr25e-ch12-q04.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Aldrin_Apollo_11.jpg",
-   "license": "Public domain (NASA photograph, PD-USGov-NASA)",
-   "caption": "Astronaut Buzz Aldrin on the surface of the Moon, Apollo 11, July 1969.",
-   "alt": "A color photograph of astronaut Buzz Aldrin in a white spacesuit standing on the gray lunar surface, with bootprints in the dust around him."
-  }
- ]
+ "modelOutline": "Thesis: The federal government advanced civil rights greatly from 1960 to 1965, but mostly by following the movement's pressure, so the advance was real and reactive.\nGrouping: Documents 1-3 show the government speaking before acting (Boynton ruling, Kennedy address, King's pressure); Documents 4 and 7 show laws passed (Civil Rights Act, Voting Rights Act); Document 5 shows the limits of federal welcome (MFDP refused).\nSourcing: Document 2 is President John F. Kennedy's televised national address in June 1963, framing civil rights as a moral issue. Speaking nationally after the movement forced the issue, Kennedy proves the federal government taking up the cause publicly — this outline's reactive pattern. Document 5 is Fannie Lou Hamer testifying to the Democratic convention credentials committee in August 1964, a sharecropper beaten trying to register. Her experience authorizes testimony against the regular party, proving federal welcome's limit from the side meeting it, even amid greatest legislative gains.\nOutside evidence: The Interstate Commerce Commission ordered segregation ended in interstate bus terminals in September 1961, effective November 1, 1961, after the Freedom Rides; federal marshals protected the Freedom Riders in 1961.\nComplexity: The government moved furthest when the movement forced its hand, and the MFDP's refusal shows that federal support had limits even at its high point, so the argument qualifies the advance it claims.",
+ "totalPoints": 7
 }

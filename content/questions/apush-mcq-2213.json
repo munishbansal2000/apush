@@ -43,7 +43,7 @@
  "stimulus": {
   "kind": "text",
   "text": "Paraphrase of Representative Robert H. Clancy, speaking in the House of Representatives in 1924 against the immigration bill: Clancy said that newcomers had always faced bitter complaints, from the Irish and Germans of the 1840s to the Italians, Poles, Jews, Greeks, and Russians of his own day. He called the bill's use of the 1890 census “racial discrimination at its worst,” a deliberate attempt to aim a blow at the peoples of eastern and southern Europe.",
-  "source_note": "Paraphrase of Robert H. Clancy, Congressional Record, 68th Congress, 1st Session, 1924 (public domain, U.S. government). The quoted phrase “racial discrimination at its worst” is Clancy's own wording."
+  "source_note": "Robert H. Clancy, Congressional Record, 68th Congress, 1st Session, 1924 (U.S. government). The quoted phrase “racial discrimination at its worst” is Clancy's own wording."
  },
  "stimulus_set": "clancy-1924",
  "source": "original; stimulus paraphrased from Robert H. Clancy, Congressional Record, 1924, public domain",
@@ -52,7 +52,7 @@
   {
    "key": "A",
    "text": "let too many immigrants enter the country",
-   "misconception": "Clancy defended immigrants against the bill. He wanted fewer limits, not tighter ones."
+   "misconception": "Turns immigrant defender into restrictionist."
   },
   {
    "key": "B",
@@ -61,16 +61,16 @@
   {
    "key": "C",
    "text": "gave too much power to the president",
-   "misconception": "Clancy never mentions the president's power. His complaint is about how the bill picks its targets."
+   "misconception": "Centers Clancy complaint on presidential power speech never mentions."
   },
   {
    "key": "D",
-   "text": "ignored the needs of American workers",
-   "misconception": "Clancy argues about fairness to newcomers, not about jobs. Workers' needs never enter his speech."
+   "text": "ignored the needs of American workers entirely",
+   "misconception": "Makes ethnic fairness speech a jobs argument."
   }
  ],
  "rationales": {
-  "A": "Clancy defended immigrants against the bill. He wanted fewer limits, not tighter ones.",
+  "A": "Clancy defended immigrants from eastern Europe against the bill. He wanted fewer limits, not tighter ones.",
   "B": "Clancy says the bill goes back to the 1890 census on purpose, so that it aims a blow at eastern and southern Europeans. The discrimination is the design, not an accident.",
   "C": "Clancy never mentions the president's power. His complaint is about how the bill picks its targets.",
   "D": "Clancy argues about fairness to newcomers, not about jobs. Workers' needs never enter his speech.",

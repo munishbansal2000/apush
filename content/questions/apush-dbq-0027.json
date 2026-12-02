@@ -3,19 +3,19 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.8"
+  "4.11"
  ],
- "lesson": "apush-u4-l4",
+ "lesson": "apush-u4-l5",
  "status": "final",
- "pool": "test",
+ "pool": "practice",
  "difficulty": 4,
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "SOC",
+  "ARC"
  ],
  "reasoning": "continuity-change",
  "grounding": {
@@ -23,154 +23,155 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
+    "section": "Topic 4.11 An Age of Reform, A. Reform Movements in the Antebellum Period"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, B. Contention Between Whites and American Indians over Western Lands"
+    "section": "Topic 4.11 An Age of Reform, B. Debating the Future of Slavery in America"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.11 An Age of Reform, D. The Women's Rights Movement"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "The Bank War"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "The Nullification Controversy"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "The Jackson Presidency and Jacksonian Democracy"
+    "section": "An Age of Reform"
    }
   ],
   "primary_sources": [
-   "Daniel Webster, Second Reply to Hayne, January 26, 1830",
-   "Andrew Jackson, veto message, July 10, 1832",
-   "Andrew Jackson, Proclamation on Nullification, December 10, 1832"
+   "Lyman Beecher, Six Sermons on Intemperance, 1827",
+   "William Lloyd Garrison, \"To the Public,\" The Liberator, 1831",
+   "Dorothea Dix, Memorial to the Legislature of Massachusetts, 1843",
+   "Frederick Douglass, Narrative of the Life of Frederick Douglass, 1845",
+   "Declaration of Sentiments, Seneca Falls, 1848"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1830-1840. See documents."
+  "source_note": "Seven documents, 1827-1860. See documents."
  },
  "stimulus_set": null,
  "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which Andrew Jackson's presidency changed the power of the presidency in the period 1829-1841.",
+ "prompt": "Evaluate the extent to which reform movements changed how Americans lived their daily lives in the period 1820–1860.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1830",
-   "title": "Webster closes the debate",
-   "source": "Daniel Webster, Second Reply to Hayne, January 26, 1830. Public domain.",
-   "sourcing": "A Massachusetts senator closes a Senate debate on nullification with a defense of the Union.",
-   "text": "\"Liberty and Union, now and forever, one and inseparable!\""
+   "date": "1827",
+   "title": "Beecher preaches temperance",
+   "source": "Paraphrase of Lyman Beecher, Six Sermons on the Nature, Occasions, Signs, Evils, and Remedy of Intemperance (1827).",
+   "sourcing": "A leading Congregational minister preaches against drink as a national sin.",
+   "text": "Beecher called intemperance the sin of the land, destroying health, families, and souls. He urged Americans to abstain from distilled spirits entirely, arguing that no one could drink moderately once the habit had taken hold."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1832",
-   "title": "Jackson vetoes the Bank",
-   "source": "Andrew Jackson, veto message, July 10, 1832. Public domain.",
-   "sourcing": "The president returns the Bank recharter bill to the Senate with his objections.",
-   "text": "\"It is to be regretted that the rich and powerful too often bend the acts of government to their selfish purposes. ... [W]hen the laws undertake to add to these natural and just advantages artificial distinctions, to grant titles, gratuities, and exclusive privileges, to make the rich richer and the potent more powerful, the humble members of society — the farmers, mechanics, and laborers — have a right to complain of the injustice of their government.\""
+   "date": "1831",
+   "title": "Garrison's vow",
+   "source": "William Lloyd Garrison, \"To the Public,\" The Liberator, January 1, 1831.",
+   "sourcing": "An abolitionist editor announces his paper's uncompromising program.",
+   "text": "\"On this subject, I do not wish to think, or speak, or write, with moderation. . . . I am in earnest—I will not equivocate—I will not excuse—I will not retreat a single inch—AND I WILL BE HEARD.\""
   },
   {
    "n": 3,
-   "kind": "image",
-   "date": "1832",
-   "title": "King Andrew the First",
-   "source": "Political cartoon \"King Andrew the First,\" published 1832, artist unknown (Library of Congress). Public domain.",
-   "sourcing": "Jackson's opponents publish a cartoon attacking his use of presidential power.",
-   "text": "The cartoon shows President Andrew Jackson in a crown and royal robes, holding a scepter and a scroll labeled \"VETO.\" He stands on torn papers, including one labeled \"CONSTITUTION of the UNITED STATES.\" The caption reads \"KING ANDREW THE FIRST.\"",
-   "figure": "u4/pr25e-test2-q27.jpg"
+   "kind": "text",
+   "date": "1842",
+   "title": "A mill girl defends her labor",
+   "source": "\"Dignity of Labor,\" Lowell Offering, 1842.",
+   "sourcing": "A factory worker answers the charge that wage labor disgraces a woman.",
+   "text": "\"From whence originated the idea, that it was derogatory to a lady's dignity, or a blot upon the female character, to labor? . . . To be able to earn one's own living by laboring with the hands, should be reckoned among female accomplishments.\""
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1832",
-   "title": "Jackson answers nullification",
-   "source": "Andrew Jackson, Proclamation on Nullification, December 10, 1832. Public domain.",
-   "sourcing": "The president answers South Carolina's nullification ordinance.",
-   "text": "\"The Constitution of the United States forms a government, not a league... I consider the power to annul a law of the United States incompatible with the existence of the Union, contradicted expressly by the letter of the Constitution, and destructive of the great object for which it was formed.\""
+   "date": "1843",
+   "title": "Dix's memorial",
+   "source": "Dorothea Dix, Memorial to the Legislature of Massachusetts, 1843.",
+   "sourcing": "A reformer reports what she saw in the state's jails and almshouses.",
+   "text": "\"I proceed, Gentlemen, briefly to call your attention to the present state of Insane Persons confined within this Commonwealth, in cages, closets, cellars, stalls, pens! Chained, naked, beaten with rods, and lashed into obedience!\""
   },
   {
    "n": 5,
-   "kind": "image",
-   "date": "1836",
-   "title": "General Jackson slaying the many headed monster",
-   "source": "Henry R. Robinson, \"General Jackson Slaying the Many Headed Monster,\" lithograph, 1836 (Library of Congress). Public domain.",
-   "sourcing": "A pro-Jackson print celebrates his attack on the Bank of the United States.",
-   "text": "The lithograph shows President Andrew Jackson, at right, striking with a cane at a many-headed serpent. The serpent's heads carry state names, and the largest head is Nicholas Biddle, president of the Second Bank of the United States. The caption reads \"GENERAL JACKSON SLAYING THE MANY HEADED MONSTER.\"",
-   "figure": "u4/5s24-ch13-mcq-08.jpg"
+   "kind": "text",
+   "date": "1845",
+   "title": "Douglass on reading",
+   "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, 1845.",
+   "sourcing": "A formerly enslaved man explains what literacy did to him.",
+   "text": "\"The more I read, the more I was led to abhor and detest my enslavers. I could regard them in no other light than a band of successful robbers, who had left their homes, and gone to Africa, and stolen us from our homes, and in a strange land reduced us to slavery.\""
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1836",
-   "title": "The Specie Circular",
-   "source": "Paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.8 A. Public domain.",
-   "sourcing": "A textbook account of Jackson's order on land sales and its effects.",
-   "text": "In 1836 Jackson ordered that federal land be sold only for gold or silver coin, not paper money. Land prices fell, and the order, together with the destruction of the Bank, helped bring on the Panic of 1837."
+   "date": "1848",
+   "title": "Seneca Falls declares equality",
+   "source": "Declaration of Sentiments, Seneca Falls, New York, 1848.",
+   "sourcing": "A women's rights convention rewrites the Declaration of Independence for women.",
+   "text": "\"We hold these truths to be self-evident: that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness. . . . He has never permitted her to exercise her inalienable right to the elective franchise.\""
   },
   {
    "n": 7,
-   "kind": "image",
-   "date": "1840",
-   "title": "General Wm. H. Harrison",
-   "source": "Campaign lithograph, published 1840 (Library of Congress). Public domain.",
-   "sourcing": "The Whigs present their candidate as a military hero in the mold of Jackson.",
-   "text": "The lithograph shows General William Henry Harrison in military uniform with a sword. A wreath names his victories: 'Tippecanoe, Fort Meigs and the Thames.' The caption reads 'GENERAL WM. H. HARRISON.'",
-   "figure": "u4/barrons-2027-ch06-09.jpg"
+   "kind": "table",
+   "date": "1860",
+   "title": "Temperance in numbers",
+   "source": "Figures from W. J. Rorabaugh's research on American alcohol consumption and the American Temperance Society, as reported by the National Archives.",
+   "sourcing": "A later table shows what the temperance campaigns achieved.",
+   "text": "| Year | Gallons of absolute alcohol per person aged 15 and older |\n| --- | --- |\n| 1830 | 7.1 |\n| 1840–1860 | about 3.5 |\n\nThe American Temperance Society, founded in 1826, claimed 1.5 million members by 1835."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which reform movements changed American society, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1820 and 1860 reform movements changed daily life to a considerable extent by reshaping drinking, schooling, work, and care for the vulnerable, and by giving women and Black Americans new public voices. Their reach stopped short of ending slavery or winning women the vote, however, because the cotton economy rewarded the very institution abolitionists attacked and most white Northerners never joined them."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the expansion of white male suffrage, the fall of the congressional caucus, or the rise of mass parties.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Second Great Awakening, the market revolution, or the expansion of white male democracy.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Second Great Awakening taught that individuals could perfect themselves and then perfect society, just as the market revolution was moving work into factories, towns, and wage labor. Reformers therefore treated drunkenness, ignorance, and cruelty not as private failings but as social problems that organized campaigns, print, and law could fix, which explains why so many movements attacked everyday habits at once."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Lyman Beecher's temperance sermons, supports the claim that reform targeted daily habits because he called intemperance a national sin destroying health and families and demanded total abstinence. Document 4, Dorothea Dix's report of insane persons kept in 'cages, closets, cellars, stalls, pens,' shows reform exposing hidden suffering to demand public care. Document 3, a Lowell mill woman's defense of earning her own living, shows wage work being redefined as respectable female accomplishment rather than disgrace."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Read together, the documents show reform remaking both habits and who could speak in public. Document 1 attacks drink, Document 7 shows consumption falling from 7.1 gallons per person in 1830 to about 3.5 after 1840, and Document 4 demands humane asylums. Document 2, Garrison's refusal to 'retreat a single inch,' Document 5, Douglass's account of reading turning him against his enslavers, and Document 6, Seneca Falls demanding women's elective franchise, show print and convention giving excluded people a platform."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the spoils system, the removal of federal deposits to pet banks, or Tyler's vetoes of Whig bank bills.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Female Moral Reform Society, the Liberty Party, the gag rule, or the Lovejoy murder.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "Horace Mann's common-school campaign in Massachusetts after 1837 built tax-supported public schools with trained teachers and standardized textbooks, drawing poor and immigrant children into shared classrooms. That reform supports the argument that daily life changed because childhood itself was reorganized around public schooling rather than family labor alone, even though Southern states and many rural districts lagged far behind Massachusetts."
   },
   {
    "points": 1,
    "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Dorothea Dix wrote Document 4 as an eyewitness memorial to Massachusetts lawmakers, her graphic list of chained and beaten patients is useful for proving both the conditions she documented and the persuasion strategy she used to win asylums. Because Frederick Douglass wrote Document 5 as a formerly enslaved author addressing Northern readers, his claim that reading made him 'abhor' his enslavers proves reform print gave an excluded man a public voice, which is central to the argument."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where presidential power grew and where it met limits, such as the Panic of 1837 or the Whig victory of 1840.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where reform changed society and where its reach stopped, or who it included and left out.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Reform changed society most where it created new public voices and least where it confronted slavery's profits, because Garrison's uncompromising paper in Document 2 reached a committed minority while cotton made slavery richer through the 1850s. Women gained a convention and a declaration in Document 6 but not the vote, and temperance cut drinking in Document 7 without ending the saloon, so change was real, uneven, and resisted."
   }
  ],
- "modelOutline": "Thesis: Jackson's presidency changed the presidency to a great extent, turning the veto into a popular weapon and the president into the voice of the people, yet the new power was bounded by Congress, the courts, and the economy.\nContext: In the 1820s most states dropped property qualifications, and mass parties turned elections into popular contests. Jackson won in 1828 as the people's candidate against the elites.\nGrouping: Documents 2, 4, and 6 show the new presidency in action: the Bank veto, the nullification proclamation, and the Specie Circular, all issued by Jackson's will. Documents 3 and 5 show how the new presidency looked to its time, feared as a king by its enemies and cheered as a hero by its friends. Documents 1 and 7 show the limits and the legacy: Webster's defense of the Union and the Whigs copying Jackson's own heroic style to beat his successor.\nBeyond the documents: Jackson vetoed 12 bills, more than all his predecessors combined, and moved federal deposits to state pet banks, using the presidency against Congress and the Bank alike.\nComplexity: The presidency grew stronger in Jackson's hands, but the growth was uneven: he defended the Union against South Carolina while letting Georgia defy the Court, and his economic policies helped cause the Panic that cost his party the White House.",
+ "modelOutline": "Thesis: Reform movements changed how Americans lived their daily lives to a considerable extent between 1820 and 1860, remaking how they drank, learned, worked, and treated the vulnerable, yet their deepest change was the public voice they gave to women and Black Americans, while slavery itself survived them.\nContext: The Second Great Awakening taught that people could perfect themselves and society, and the market revolution was remaking work, towns, and daily life at the same time.\nEvidence for change: Temperance cut drinking by about half; Dix's memorial won asylums; Mann's common schools spread; mill women defended their labor in print; Seneca Falls claimed equality for women.\nEvidence for limits: Garrison's paper reached a minority, most white Northerners were not abolitionists, and slavery grew richer on cotton even as reformers attacked it.\nSourcing: Document 4 is Dorothea Dix's 1843 Memorial to the Massachusetts legislature, a reformer's eyewitness report of insane persons in cages and pens written to move lawmakers, so its graphic cases prove both documented conditions and her persuasion strategy. Document 5 is Frederick Douglass's Narrative of 1845, a formerly enslaved author explaining to Northern readers what literacy did to him, so it proves reform gave an excluded man a public print voice. Together they support reform changing daily life most where it created new public voices.\nComplexity: Reform changed society most where it gave excluded people a voice of their own, and least where it faced an institution, slavery, that the economy rewarded.",
  "totalPoints": 7
 }

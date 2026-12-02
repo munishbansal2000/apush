@@ -42,8 +42,8 @@
  },
  "stimulus": {
   "kind": "text",
-  "text": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron’s Premium 2027, Chapter 9, Topic 7.9: President Hoover believed Americans should meet the Depression through voluntarism, with neighbors helping neighbors, and he feared direct federal payments would foster dependence. Yet he acted: he signed the Agricultural Marketing Act of 1929, backed public works including the dam on the Colorado River later named for him, and in 1932 supported the Reconstruction Finance Corporation, which lent federal money to banks, railroads, and other businesses. He still refused direct federal relief to individuals.",
-  "source_note": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron’s Premium 2027, Chapter 9, Topic 7.9."
+  "text": "President Hoover believed Americans should meet the Depression through voluntarism, with neighbors helping neighbors, and he feared direct federal payments would foster dependence. Yet he acted: he signed the Agricultural Marketing Act of 1929, backed public works including the dam on the Colorado River later named for him, and in 1932 supported the Reconstruction Finance Corporation, which lent federal money to banks, railroads, and other businesses. He still refused direct federal relief to individuals.",
+  "source_note": "Hoover's response to the Depression: voluntarism and the RFC"
  },
  "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.9",
  "stem": "The Reconstruction Finance Corporation was created to",
@@ -51,17 +51,17 @@
   {
    "key": "A",
    "text": "pay pensions to retired workers",
-   "misconception": "Pensions for retired workers came with the Social Security Act of 1935. The Reconstruction Finance Corporation had nothing to do with pensions."
+   "misconception": "Confuses business lending with retirement pensions."
   },
   {
    "key": "B",
    "text": "insure individual bank deposits",
-   "misconception": "Insuring deposits was the job of the Federal Deposit Insurance Corporation, created in 1933."
+   "misconception": "Confuses business lending with deposit insurance."
   },
   {
    "key": "C",
    "text": "give direct relief payments to the unemployed",
-   "misconception": "Hoover refused direct federal relief. The Corporation lent to banks and businesses, not to unemployed people."
+   "misconception": "Turns institutional lending into direct unemployment relief."
   },
   {
    "key": "D",
@@ -69,10 +69,10 @@
   }
  ],
  "rationales": {
-  "A": "Background from the books: the Social Security Act of 1935 provided pensions for workers reaching retirement age, not the Reconstruction Finance Corporation.",
-  "B": "Background from the books: the Federal Deposit Insurance Corporation, created by the Banking Act of 1933, insured individual bank deposits.",
-  "C": "Background from the books: Hoover refused to extend direct relief to individuals, fearing it would foster dependence on government.",
-  "D": "Background from the books: the Reconstruction Finance Corporation provided federal credit to banks, which could in turn lend to railroads and other businesses.",
+  "A": "The Social Security Act of 1935 provided pensions for workers reaching retirement age, not the Reconstruction Finance Corporation.",
+  "B": "The Federal Deposit Insurance Corporation, created by the Banking Act of 1933, insured individual bank deposits.",
+  "C": "Hoover refused to extend direct relief to individuals, fearing it would foster dependence on government.",
+  "D": "The Reconstruction Finance Corporation provided federal credit to banks, which could in turn lend to railroads and other businesses.",
   "general": "1. Name the agency: the Reconstruction Finance Corporation, created in 1932.\n2. Ask who it lent to: banks, railroads, and other businesses.\n3. Ask who it did not help directly: unemployed people, since Hoover refused direct relief.\n4. It was created to lend federal money to banks and businesses.\nRemember: an agency's name tells you little, so ask who received its money."
  },
  "stimulus_set": "hoover-response-rfc"

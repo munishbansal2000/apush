@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Figures from the Provost Marshal General’s report, as summarized in the 1956 report Veterans in Our Society (U.S. Government Printing Office). Figures are rounded.",
+  "source_note": "Results of the four drafts under the Enrollment Act of 1863. Figures: Provost Marshal General’s report, as summarized in Veterans in Our Society (U.S. Government Printing Office, 1956). Figures are rounded.",
   "text": "Results of the four drafts under the Enrollment Act of 1863.\n\n| Outcome | Men |\n| Names drawn | 776,829 |\n| Men who furnished substitutes | 73,607 |\n| Men who paid $300 commutation | 86,724 |\n| Men exempted | 315,509 |\n| Men who failed to report | 161,244 |\n| Men who entered the army as draftees | 46,347 |\n\nAltogether 119,954 men entered the army under the act: 46,347 draftees plus 73,607 hired substitutes. The rows overlap, so they do not add to the total drawn."
  },
  "stimulus_set": "union-draft-1863-1865",
@@ -49,18 +49,18 @@
  "options": [
   {
    "key": "A",
-   "text": "drafted enslaved men into the Confederate army as soldiers in 1862.",
-   "misconception": "Background: the Twenty Negro Law exempted white overseers; it did not draft enslaved men, who were not enlisted as soldiers until 1865."
+   "text": "drafted enslaved men into the Confederate army as soldiers in 1862 from the plantations.",
+   "misconception": "Turns white overseer exemption into drafting enslaved soldiers."
   },
   {
    "key": "B",
    "text": "freed twenty enslaved people for every white soldier who served.",
-   "misconception": "Background: the law freed no one; it kept white men at home to oversee enslaved laborers."
+   "misconception": "Turns keeping overseers home into freeing twenty people."
   },
   {
    "key": "C",
    "text": "banned hiring substitutes anywhere in the Confederacy at all.",
-   "misconception": "Background: the first Confederate conscription act allowed substitutes; the ban came only at the end of 1863."
+   "misconception": "Prohibits hired replacements years before any such ban."
   },
   {
    "key": "D",
@@ -68,9 +68,9 @@
   }
  ],
  "rationales": {
-  "A": "Background: the Twenty Negro Law exempted white overseers; it did not draft enslaved men, who were not enlisted as soldiers until 1865.",
-  "B": "Background: the law freed no one; it kept white men at home to oversee enslaved laborers.",
-  "C": "Background: the first Confederate conscription act allowed substitutes; the ban came only at the end of 1863.",
+  "A": "The Twenty Negro Law exempted white overseers; it did not draft enslaved men, who were not enlisted as soldiers until 1865.",
+  "B": "The law freed no one; it kept white men at home to oversee enslaved laborers.",
+  "C": "The first Confederate conscription act allowed substitutes; the ban came only at the end of 1863.",
   "D": "The Twenty Negro Law let one white man stay home for every twenty enslaved people, shielding large slaveholders while ordinary men were drafted.",
   "general": "1. The Confederacy drafted first, and its draft reached ordinary white men.\n2. Then came the exemption: one white man home for every twenty enslaved people.\n3. Only large slaveholders held twenty enslaved people, so only they could use it.\n4. The poor saw the pattern plainly, and named it a rich man’s war.\nRemember: an exemption tells you whose interests a draft protects, and whose it does not."
  }

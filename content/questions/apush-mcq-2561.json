@@ -32,7 +32,7 @@
  "source": "original; stimulus paraphrased from Life magazine, profile of Jackson Pollock, August 1949",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of the Life magazine profile of Jackson Pollock, August 1949. Paraphrased, not quoted.",
+  "source_note": "The Life magazine profile of Jackson Pollock, August 1949.",
   "text": "Paraphrase of the profile of Jackson Pollock in Life magazine, August 1949, which asked whether he was the greatest living painter in the United States. Pollock painted by splattering, pouring, and dripping paint onto large canvases laid on the floor. His work showed no recognizable people, places, or objects."
  },
  "stimulus_set": "pollock-abstract-expressionism",
@@ -40,13 +40,13 @@
  "options": [
   {
    "key": "A",
-   "text": "The paintings were too small to see clearly from a distance",
-   "misconception": "Pollock painted on large canvases, so small size was not the problem."
+   "text": "The paintings were too small to see clearly from a distance in galleries",
+   "misconception": "Blames small size on large floor canvases."
   },
   {
    "key": "B",
    "text": "The paintings copied photographs too closely to enjoy",
-   "misconception": "The paintings showed no recognizable objects, so they did not copy photographs."
+   "misconception": "Blames photographic copying on objectless paintings."
   },
   {
    "key": "C",
@@ -55,12 +55,12 @@
   {
    "key": "D",
    "text": "The paintings used only black paint and white paint",
-   "misconception": "Pollock's paintings used many colors, so a lack of color was not the problem."
+   "misconception": "Blames missing color on many-colored paintings."
   }
  ],
  "answerKey": "C",
  "rationales": {
-  "A": "Pollock painted on large canvases, so small size was not the problem.",
+  "A": "Pollock painted on large canvases for galleries, so small size was not the problem.",
   "B": "The paintings showed no recognizable objects, so they did not copy photographs.",
   "C": "Viewers look for something they know in a picture, and Pollock's work gave them nothing to recognize.",
   "D": "Pollock's paintings used many colors, so a lack of color was not the problem.",

@@ -1,29 +1,33 @@
 {
  "id": "apush-dbq-0049",
  "type": "dbq",
- "unit": 5,
- "topics": [
-  "5.11"
- ],
- "lesson": "apush-u5-l5",
- "status": "final",
  "pool": "practice",
- "difficulty": 4,
+ "unit": 6,
+ "topics": [
+  "6.4"
+ ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
   "PCE",
-  "SOC"
+  "SOC",
+  "WXT"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
+ "difficulty": 4,
+ "status": "final",
+ "lesson": "apush-u6-l2",
+ "totalPoints": 7,
+ "stimulus_set": null,
+ "source": "original; documents are public-domain primary sources (see each document’s sourcing note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.11 Failure of Reconstruction"
+    "chapter": "Chapter 8",
+    "section": "Topic 6.4 The “New South”"
    },
    {
     "book": "5steps-2024",
@@ -31,143 +35,142 @@
     "section": "Era of Reconstruction (1865–1877)"
    },
    {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "America Transformed into the Industrial Giant"
+   },
+   {
     "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
+    "chapter": "Chapter 10"
    }
   ],
   "primary_sources": [
-   "Amnesty Act of May 22, 1872, ch. 193, 17 Stat. 142",
-   "Slaughter-House Cases, 83 U.S. 36 (1873)",
-   "Thomas Nast, Harper’s Weekly, October 24, 1874",
-   "United States v. Cruikshank, 92 U.S. 542 (1876)",
-   "Rutherford B. Hayes, Inaugural Address, March 5, 1877"
+   "Henry W. Grady, “The New South” (1886)",
+   "Udo J. Keppler, “The New South — The Triumph of Free Labor,” Puck (1895)",
+   "Booker T. Washington, address at the Atlanta Cotton States and International Exposition (1895)",
+   "Plessy v. Ferguson, 163 U.S. 537 (1896)",
+   "Ida B. Wells, Southern Horrors (1892)",
+   "W. E. B. Du Bois, “Strivings of the Negro People” (1897)"
   ]
  },
- "source": "original; documents are public-domain primary sources and real data (see each document’s sourcing note)",
- "stimulus": null,
- "stimulus_set": null,
- "prompt": "Evaluate the extent to which Reconstruction had failed by 1877.",
- "totalPoints": 7,
+ "prompt": "Evaluate the extent to which the South changed in the period 1865–1898.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "May 22, 1872",
-   "title": "Amnesty Act restores former Confederates to office",
-   "source": "Amnesty Act of May 22, 1872, ch. 193, 17 Stat. 142. Public domain.",
-   "sourcing": "Congress, voting by the two-thirds the Fourteenth Amendment required, lifting the officeholding ban on former Confederates.",
-   "text": "“That all political disabilities imposed by the third section of the fourteenth article of amendments of the Constitution of the United States are hereby removed from all persons whomsoever, except Senators and Representatives of the thirty-sixth and thirty-seventh Congresses, officers in the judicial, military, and naval service of the United States, heads of departments, and foreign ministers of the United States.”"
+   "date": "December 1886",
+   "title": "Grady’s “New South”",
+   "source": "Henry W. Grady, “The New South,” address to the New England Society of New York, December 1886.",
+   "text": "“There was a South of slavery and secession — that South is dead. There is a South of union and freedom — that South, thank God, is living, breathing, growing every hour.” . . . “The old South rested everything on slavery and agriculture, unconscious that these could neither give nor maintain healthy growth. The new South presents a perfect democracy, the oligarchs leading in the popular movement; a social system compact and closely knitted, less splendid on the surface, but stronger at the core; a hundred farms for every plantation, fifty homes for every palace; and a diversified industry that meets the complex needs of this complex age.”",
+   "sourcing": "Grady, an Atlanta editor, speaking to Northern businessmen; his purpose is to win their investment by promising a reconciled, industrial South."
   },
   {
    "n": 2,
-   "kind": "text",
-   "date": "1870",
-   "title": "The Fifteenth Amendment: the vote in the Constitution",
-   "source": "Fifteenth Amendment to the Constitution, ratified February 3, 1870. Public domain.",
-   "sourcing": "The amendment as ratified, putting Black men’s suffrage in the Constitution.",
-   "text": "“Section 1. The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude. Section 2. The Congress shall have power to enforce this article by appropriate legislation.”"
+   "kind": "image",
+   "date": "October 23, 1895",
+   "title": "The New South — The Triumph of Free Labor",
+   "source": "Udo J. Keppler, “The New South — The Triumph of Free Labor,” Puck magazine, October 23, 1895 (Library of Congress).",
+   "text": "A large Black worker wearing a sash reading “FREE LABOR” stands with a hammer in one hand and a plow at his feet. Behind him, a crowd of Black and white Southerners, including Civil War veterans, walks past a statue of Abraham Lincoln toward a bright fairground. A flag reads “ATLANTA EXPOSITION,” and the word “PROSPERITY” shines in the sky above the fairground.",
+   "sourcing": "A Northern magazine cartoon celebrating the Atlanta Exposition; its purpose is to sell the New South as free labor’s triumph to a national audience.",
+   "figure": "u6/original-u6-newsouth-05.jpg"
   },
   {
    "n": 3,
    "kind": "image",
-   "date": "October 24, 1874",
-   "title": "Nast: “The Lost Cause, Worse than Slavery”",
-   "source": "Thomas Nast, “The Union as It Was — The Lost Cause, Worse than Slavery,” Harper’s Weekly, October 24, 1874 (Library of Congress, LCCN2001696840). Public domain.",
-   "sourcing": "Thomas Nast, a pro-Reconstruction Northern cartoonist, drawing for the readers of Harper’s Weekly.",
-   "text": "A man marked “White League,” a rifle on his back, shakes hands with a hooded Klansman marked “K.K.” over a shield. Above them an eagle carries the words “The Union as It Was” and “This Is a White Man’s Government.” Inside the shield, a Black mother and father crouch over their baby in grief, while behind them a freedman hangs from a tree and a schoolhouse burns. A child’s primer lies dropped on the ground.",
-   "figure": "u5/5s24-exam2-mcq-17.jpg"
+   "date": "1867",
+   "title": "A sharecropping contract",
+   "source": "Sharecropping contract, De Soto County, Mississippi, 1867. Salisbury University, Nabb Research Center.",
+   "text": "The title page of a sharecropping contract from De Soto County, Mississippi, dated 1867. Sharecropping contracts bound freedmen to work a landowner’s fields for a year and pay rent with a share of the crop, while buying supplies on credit from the landowner.",
+   "sourcing": "A labor contract between a landowner and freedmen, showing the terms on which freedpeople worked the land after emancipation.",
+   "figure": "u6/original-u6-newsouth-08.jpg"
   },
   {
    "n": 4,
-   "kind": "table",
-   "date": "1872 and 1874",
-   "title": "House seats swing to the Democrats",
-   "source": "Office of the House Historian, “Majority Changes in the House of Representatives, 1856 to Present” (history.house.gov).",
-   "sourcing": "The House Historian’s count of seats after the 1872 and 1874 elections (initial division of seats).",
-   "text": "| House election | Democrats | Republicans | Others |\n| 1872 | 88 | 199 | 5 |\n| 1874 | 182 | 103 | 8 |"
+   "kind": "text",
+   "date": "September 18, 1895",
+   "title": "The Atlanta Compromise",
+   "source": "Booker T. Washington, address at the Atlanta Cotton States and International Exposition, September 18, 1895.",
+   "text": "“Cast down your bucket where you are.” . . . “In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress.”",
+   "sourcing": "Washington, the leading Black spokesman of the day, addressing a mostly white Southern audience; his purpose is to offer a bargain of economic cooperation in exchange for tolerance."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1876",
-   "title": "Cruikshank: the amendment binds states, not private men",
-   "source": "United States v. Cruikshank, 92 U.S. 542 (1876), majority opinion of Chief Justice Morrison Waite. Public domain.",
-   "sourcing": "Chief Justice Waite, overturning the federal convictions from the Colfax Massacre prosecutions.",
-   "text": "“The fourteenth amendment prohibits a State from depriving any person of life, liberty, or property, without due process of law; but this adds nothing to the rights of one citizen as against another. . . . The fourteenth amendment prohibits a State from denying to any person within its jurisdiction the equal protection of the laws; but this provision does not, any more than the one which precedes it, and which we have just considered, add any thing to the rights which one citizen has under the Constitution against another.”"
+   "date": "1896",
+   "title": "Plessy v. Ferguson",
+   "source": "Plessy v. Ferguson, 163 U.S. 537 (1896). Majority opinion by Justice Henry Billings Brown.",
+   "text": "“We consider the underlying fallacy of the plaintiff’s argument to consist in the assumption that the enforced separation of the two races stamps the colored race with a badge of inferiority. If this be so, it is not by reason of anything found in the act, but solely because the colored race chooses to put that construction upon it.”",
+   "sourcing": "The Supreme Court majority ruling on Louisiana’s Separate Car Act; its reasoning gave segregation the cover of law."
   },
   {
    "n": 6,
-   "kind": "table",
-   "date": "1876",
-   "title": "The disputed presidential election",
-   "source": "Rutherford B. Hayes Presidential Library & Museums, “Frequently Asked Questions on the 1876 Election.”",
-   "sourcing": "The Hayes Presidential Library’s figures for the disputed election of 1876.",
-   "text": "| 1876 presidential election | Samuel J. Tilden (Democrat) | Rutherford B. Hayes (Republican) |\n| Popular vote | 4,288,546 | 4,034,311 |\n| Electoral votes, first count | 184 | 165 |\n\nTwenty electoral votes were disputed: Florida (4), Louisiana (8), South Carolina (7), and one from Oregon. A candidate needed 185 electoral votes to win."
+   "kind": "text",
+   "date": "1892",
+   "title": "Southern Horrors",
+   "source": "Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (1892), quoting her editorial in the Memphis Free Speech, May 21, 1892.",
+   "text": "“Eight negroes lynched since last issue of the Free Speech, one at Little Rock, Ark., . . . and five on the same old racket — the new alarm about raping white women. The same programme of hanging, then shooting bullets into the lifeless bodies was carried out to the letter. Nobody in this section of the country believes the old thread-bare lie that Negro men rape white women.”",
+   "sourcing": "Wells, a Black journalist whose Memphis newspaper was destroyed for this editorial; her purpose is to expose lynching as terror, not punishment."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "March 5, 1877",
-   "title": "Hayes promises local self-government",
-   "source": "Rutherford B. Hayes, Inaugural Address, March 5, 1877. Public domain.",
-   "sourcing": "President Hayes, days after the disputed election was settled, telling the country his policy for the South.",
-   "text": "“The evils which afflict the Southern States can only be removed or remedied by the united and harmonious efforts of both races, actuated by motives of mutual sympathy and regard; and while in duty bound and fully determined to protect the rights of all by every constitutional means at the disposal of my Administration, I am sincerely anxious to use every legitimate influence in favor of honest and efficient local self-government as the true resource of those States for the promotion of the contentment and prosperity of their citizens.”"
+   "date": "August 1897",
+   "title": "Strivings of the Negro People",
+   "source": "W. E. B. Du Bois, “Strivings of the Negro People,” Atlantic Monthly, August 1897.",
+   "text": "“It is a peculiar sensation, this double-consciousness, this sense of always looking at one’s self through the eyes of others, of measuring one’s soul by the tape of a world that looks on in amused contempt and pity. One ever feels his two-ness, — an American, a Negro; two souls, two thoughts, two unreconciled strivings; two warring ideals in one dark body, whose dogged strength alone keeps it from being torn asunder.”",
+   "sourcing": "Du Bois, a young Black scholar writing for a Northern magazine audience; his purpose is to describe what it feels like to be Black in a Jim Crow nation."
   }
  ],
+ "modelOutline": "Thesis: The South changed in real ways between 1865 and 1898 — new mills, cities, and a free-labor economy replaced slavery — but the change was partial, because white supremacy was rebuilt through sharecropping, segregation, disenfranchisement, and terror, so the New South was new in its industry and old in its racial order.\n\nEconomic change: Grady’s promise of diversified industry (Doc 1) and the Keppler cartoon’s celebration of free labor (Doc 2) show a South selling itself as industrial and modern.\n\nEconomic continuity: the sharecropping contract (Doc 3) shows freedpeople still working white-owned land and paying rent with the crop, so the labor system echoed slavery’s dependence.\n\nRacial order: Washington’s bargain of economic cooperation (Doc 4), the Plessy ruling blessing separation (Doc 5), Wells’s account of lynching as terror (Doc 6), and Du Bois’s double-consciousness (Doc 7) show Black Southerners negotiating, enduring, and naming a system built to keep them second-class.\n\nSourcing: Document 1 is Grady, an Atlanta editor, addressing Northern businessmen in 1886 to win investment, promising a reconciled industrial South. Selling the region to outside capital, he proves the New South as promoters wanted it seen, not how far mills had spread. Document 6 is Wells, a Black journalist whose Memphis paper was destroyed for the editorial behind Southern Horrors (1892), exposing lynching as terror, not punishment. Outside white press excusing lynching, Wells proves the racial order from the enduring side; her paper's destruction shows the cost.\n\nOutside evidence: the Compromise of 1877 and the withdrawal of federal troops, the Mississippi constitution of 1890 and the collapse of Black voter registration, and the growth of Southern textile mills and Birmingham steel.\n\nComplexity: change and continuity ran together — the economy industrialized in pockets while the racial order hardened, so the New South was both a real break from the plantation past and a rebuilding of white supremacy in new forms.",
  "rubric": [
   {
    "points": 1,
-   "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which Reconstruction failed by 1877, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the South changed between 1865 and 1898, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1865 and 1898 the South changed to a considerable extent in its economy and public image, replacing slavery with free labor, mills, cities, and diversified farming promoted as the New South. Change remained partial because white supremacy was rebuilt through sharecropping, segregation, disenfranchisement, and lynching, so the region became new in industry while preserving racial hierarchy in altered legal and economic forms.",
+   "skill": "6.A"
   },
   {
    "points": 1,
-   "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as emancipation during the Civil War, the Reconstruction Acts, or the debate over who would control Reconstruction.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Civil War and emancipation, Reconstruction and its end in 1877, or the rise of industrial America.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Civil War emancipation destroyed slavery and Reconstruction briefly empowered Black voters and officeholders before federal troops withdrew in 1877, leaving Southern whites to reconstruct labor and politics without slavery's formal ownership. Industrial America simultaneously offered Northern capital, railroads, and textile markets that Southern promoters courted, so economic modernization and racial reaction developed together rather than as alternatives.",
+   "skill": "4.B"
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in the South.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1, Henry Grady declaring the South of slavery and secession dead and promising 'a hundred farms for every plantation' with diversified industry, supports the claim that promoters envisioned real economic change because he contrasts plantation agriculture with farms and industry. Document 3, an 1867 De Soto County sharecropping contract binding freedpeople for a year to pay rent in crop shares while buying supplies on credit, shows labor dependence surviving emancipation. Document 5, Plessy rejecting the claim that separation stamps Black citizens with inferiority, shows segregation receiving constitutional cover.",
+   "skill": "6.B"
   },
   {
    "points": 1,
-   "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Together the documents show modernization and hierarchy advancing side by side. Document 1 promises union, freedom, and diversified industry, Document 2, Keppler's 'FREE LABOR' worker before the Atlanta Exposition, celebrates that promise, and Document 3 binds freed families through crop rent and credit. Document 4, Washington urging Black Southerners to cast down their bucket, separate as fingers yet one as the hand, negotiates cooperation, Document 5 blesses separate cars, and Document 6, Wells exposing lynching's rape lie, reveals terror enforcing the order.",
+   "skill": "6.B"
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Panic of 1873, the Mississippi Plan of 1875, the Exodus of 1879, sharecropping, or the Civil Rights Cases of 1883.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the convict-lease system, the Mississippi constitution of 1890, the collapse of Black voter registration, or the growth of Southern textile mills.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "Mississippi's constitution of 1890 imposed poll taxes, literacy tests, and an understanding clause administered by white registrars, collapsing Black voter registration from a Reconstruction-era majority of the electorate to a small fraction within a few years. That disenfranchisement supports the partial-change argument because the New South's claimed democracy in Grady's speech rested on removing Black citizens from politics while inviting Northern investment in mills and railroads.",
+   "skill": "6.B"
   },
   {
    "points": 1,
-   "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least three documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing fewer than three documents, does not earn the point.",
+   "workedExample": "Because Grady addressed Northern businessmen in Document 1 to win investment, his reconciled industrial South proves the region as promoters wanted capital to see it, not how far mills had spread. Because Washington addressed a mostly white exposition audience in Document 4, his separate-fingers bargain proves a survival strategy offered under Jim Crow constraints. Because Wells wrote Document 6 after her Memphis paper was destroyed for exposing lynching, her account proves terror from the enduring side and the cost of naming it.",
+   "skill": "3.B"
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of the claim, showing how the same development pulled in opposite directions, or weighing change against continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
-  }
- ],
- "modelOutline": "Thesis: Reconstruction had failed to a great extent by 1877, because the federal government gave up the tools that protected Black rights, though the amendments and Black institutions survived its end.\nGrouping 1 — the North steps back: the Amnesty Act (Doc 1) restores former Confederates to office, and the 1874 House swing (Doc 4) shows Northern voters turning from Reconstruction to hard times.\nGrouping 2 — what survived: the Fifteenth Amendment (Doc 2) put the vote in the Constitution, so the failure was of enforcement, not of every gain.\nGrouping 3 — the end on the ground: Nast (Doc 3) shows terror undoing freedom, Cruikshank (Doc 5) leaves that terror unpunished by the federal courts, the disputed election (Doc 6) forces a bargain, and Hayes (Doc 7) announces local self-government as the troops leave.\nOutside evidence: the Panic of 1873; the Mississippi Plan of 1875; the Slaughter-House Cases (1873); United States v. Reese (1876); the Exodus of 1879.\nComplexity: the same five years that ended federal enforcement left the amendments in the Constitution and Black churches and schools standing, so the failure was of enforcement, not of every gain.",
- "figures": [
-  {
-   "id": "fig-apush-dbq-0049",
-   "file": "u5/5s24-exam2-mcq-17.jpg",
-   "caption": "Thomas Nast, “The Union as It Was — The Lost Cause, Worse than Slavery,” Harper’s Weekly, October 24, 1874",
-   "alt": "Nast cartoon from 1874: a White League man and a hooded Klansman shake hands over a shield showing a grieving Black family, with a lynched man and a burning schoolhouse behind them",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_Union_as_it_was_The_lost_cause%2C_worse_than_slavery_-_-_Th._Nast._LCCN2001696840.jpg",
-   "license": "Public domain"
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why change was uneven, or showing that different groups experienced the New South differently.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Change and continuity ran together because textile mills and exposition prosperity in Documents 1 and 2 coexisted with sharecropper credit in Document 3 and lynching in Document 6. Washington's bargain in Document 4 sought economic space within segregation, while Du Bois in Document 7 named double-consciousness as living through white contempt and pity, so Black Southerners experienced the New South as both new opportunity and rebuilt subordination rather than simple progress.",
+   "skill": "6.D"
   }
  ]
 }

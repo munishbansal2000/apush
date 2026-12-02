@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Jefferson Davis, Inaugural Address as provisional president of the Confederate States of America, Montgomery, Alabama, February 18, 1861. Public domain. Wording verified against The Papers of Jefferson Davis, vol. 7 (jeffersondavis.rice.edu) and the Avalon Project (avalon.law.yale.edu/19th_century/csa_csainau.asp). Passages appear in this order; '. . .' marks omitted text.",
+  "source_note": "Jefferson Davis, Inaugural Address as provisional president of the Confederate States of America, Montgomery, Alabama, February 18, 1861.",
   "text": "Jefferson Davis, inaugurated as provisional president of the Confederate States of America at Montgomery, Alabama, on February 18, 1861, declared:\n\n. . . Our present condition, achieved in a manner unprecedented in the history of nations, illustrates the American idea that governments rest upon the consent of the governed, and that it is the right of the people to alter or abolish governments whenever they become destructive of the ends for which they were established. . . . We have changed the constituent parts, but not the system of our Government. The Constitution formed by our fathers is that of these Confederate States, in their exposition of it, and in the judicial construction it has received, we have a light which reveals its true meaning."
  },
  "stimulus_set": "davis-montgomery-1861",
@@ -51,18 +51,18 @@
  "options": [
   {
    "key": "A",
-   "text": "Northerners had never heard of the consent of the governed.",
-   "misconception": "Background: the consent of the governed was a familiar American idea; Northerners knew it well."
+   "text": "Northerners had never heard of the consent-of-the-governed idea before.",
+   "misconception": "Treats a founding commonplace as unknown in the North."
   },
   {
    "key": "B",
    "text": "Davis delivered the address in secret.",
-   "misconception": "Background: Davis delivered the address publicly at Montgomery on February 18, 1861."
+   "misconception": "Makes a public inauguration into a secret speech."
   },
   {
    "key": "C",
-   "text": "The Confederacy had no constitution at all.",
-   "misconception": "Background: the Confederacy adopted a provisional constitution on February 8, 1861."
+   "text": "The Confederacy had no constitution at all in Montgomery.",
+   "misconception": "Denies the provisional constitution adopted days earlier."
   },
   {
    "key": "D",
@@ -70,10 +70,10 @@
   }
  ],
  "rationales": {
-  "A": "Background: the consent of the governed was a familiar American idea; Northerners knew it well.",
-  "B": "Background: Davis delivered the address publicly at Montgomery on February 18, 1861.",
-  "C": "Background: the Confederacy adopted a provisional constitution on February 8, 1861.",
-  "D": "Davis claims a right to alter or abolish a government, but Lincoln's inaugural answered that no state can lawfully leave the Union on its own. Background: the two sides read the same Constitution and reached opposite verdicts on secession.",
-  "general": "1. Davis argues from consent: a people may alter its government.\n2. The North argued from perpetuity: the Union cannot be unmade by one party.\n3. Background: Lincoln's inaugural made the same point, calling secession ordinances legally void.\n4. The same book gave both sides their text.\nRemember: when two sides quote the same founding words, the argument is about which words count most."
+  "A": "The consent of the governed was a familiar American idea; Northerners knew it well.",
+  "B": "Davis delivered the address publicly at Montgomery on February 18, 1861.",
+  "C": "The Confederacy adopted a provisional constitution on February 8, 1861.",
+  "D": "Davis claims a right to alter or abolish a government, but Lincoln's inaugural answered that no state can lawfully leave the Union on its own. The two sides read the same Constitution and reached opposite verdicts on secession.",
+  "general": "1. Davis argues from consent: a people may alter its government.\n2. The North argued from perpetuity: the Union cannot be unmade by one party.\n3. Lincoln's inaugural made the same point, calling secession ordinances legally void.\n4. The same book gave both sides their text.\nRemember: when two sides quote the same founding words, the argument is about which words count most."
  }
 }

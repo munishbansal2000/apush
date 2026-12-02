@@ -34,7 +34,7 @@
  "source": "original; stimulus is a data table from the U.S. Census Bureau, table HS-42",
  "stimulus": {
   "kind": "table",
-  "source_note": "Data table from U.S. Census Bureau, Statistical Abstract of the United States, table HS-42 (Selected Communications Media, 1920 to 2001).",
+  "source_note": "Households owning a television, 1950–1960. Figures: U.S. Census Bureau, Statistical Abstract of the United States, table HS-42 (Selected Communications Media, 1920 to 2001).",
   "text": "| Year | Share of American households owning a television |\n| 1950 | 9.0% |\n| 1955 | 64.5% |\n| 1960 | 87.1% |\n\nSource: U.S. Census Bureau, Statistical Abstract, table HS-42. The table gives the share of households owning at least one television set."
  },
  "stimulus_set": "tv-ownership-1950-1960",
@@ -42,18 +42,18 @@
  "options": [
   {
    "key": "A",
-   "text": "Television sets were too costly for most families to buy",
-   "misconception": "The table shows the opposite: by 1960 nearly nine in ten homes owned a set."
+   "text": "Television sets were too costly for most families to buy in 1960 that year",
+   "misconception": "Reads near-universal 1960 ownership as sets remaining unaffordable."
   },
   {
    "key": "B",
    "text": "Television reached only a small share of homes by 1960",
-   "misconception": "The table shows 87.1 percent of homes owned a set in 1960, a large share, not a small one."
+   "misconception": "Shrinks near-universal ownership into minority."
   },
   {
    "key": "C",
-   "text": "Television programs varied widely from one region to another",
-   "misconception": "Background from the books: three national networks fed most sets, so programs were much the same everywhere."
+   "text": "Television programs varied widely from one region to another in America",
+   "misconception": "Regionalizes programs three national networks standardized."
   },
   {
    "key": "D",
@@ -64,8 +64,8 @@
  "rationales": {
   "A": "The table shows nearly nine in ten homes owned a set by 1960, so cost had stopped being a barrier.",
   "B": "The table shows 87.1 percent of homes owned a set in 1960, a large share, not a small one.",
-  "C": "Background from the books: three national networks fed most sets, so programs were much the same everywhere.",
-  "D": "Background from the books: with a set in nearly every home and only three national networks, the same few programs reached almost everyone.",
-  "general": "1. Whyte's worry was that Americans would think and live more alike.\n2. The table shows the means for that: a set in nearly nine of ten homes by 1960.\n3. Background from the books: only three national networks fed most of those sets, so the same few programs reached almost everyone.\nRemember: Conformity grows when one message reaches nearly everyone at once."
+  "C": "Three national networks fed most sets, so programs were much the same everywhere.",
+  "D": "With a set in nearly every home and only three national networks, the same few programs reached almost everyone.",
+  "general": "1. Whyte's worry was that Americans would think and live more alike.\n2. The table shows the means for that: a set in nearly nine of ten homes by 1960. Ownership jumped from 9 percent in 1950 to 87.1 percent in 1960, within one decade.\n3. Only three national networks fed most of those sets, so the same few programs reached almost everyone.\nRemember: Conformity grows when one message reaches nearly everyone at once."
  }
 }

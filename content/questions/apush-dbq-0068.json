@@ -1,163 +1,176 @@
 {
-  "id": "apush-dbq-0068",
-  "lesson": "apush-u6-l5",
-  "type": "dbq",
-  "pool": "practice",
-  "unit": 6,
-  "topics": [
-    "6.13"
+ "id": "apush-dbq-0068",
+ "type": "dbq",
+ "unit": 7,
+ "topics": [
+  "7.9"
+ ],
+ "lesson": "apush-u7-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "PCE",
+  "NAT"
+ ],
+ "reasoning": "continuity-change",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "Topic 7.9 The Great Depression"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 23",
+    "section": "Great Depression and the New Deal (1929-1939)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 11",
+    "section": "Jazz Age and Great Depression (1920-1933)"
+   }
   ],
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "PCE",
-    "WXT"
-  ],
-  "reasoning": "continuity-change",
-  "difficulty": 4,
-  "source": "original; documents are public-domain primary sources or data from cited histories (see each document's sourcing note)",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Topic 6.13 Politics in the Gilded Age"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "Gilded Age Politics"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "National Politics"
-      }
-    ],
-    "primary_sources": [
-      "Thomas Nast, 'The Brains,' Harper's Weekly, October 21, 1871",
-      "Rutherford B. Hayes, inaugural address, March 5, 1877",
-      "Pendleton Civil Service Reform Act, January 16, 1883",
-      "Grover Cleveland, annual message to Congress, December 6, 1887",
-      "Sherman Silver Purchase Act, July 14, 1890",
-      "People's Party, Omaha Platform, July 4, 1892",
-      "Presidential election returns, 1876-1896 (American Presidency Project)"
-    ]
+  "primary_sources": [
+   "Calvin Coolidge, address “Economy in the Interest of All,” June 30, 1924",
+   "Herbert Hoover, address accepting the Republican presidential nomination, August 11, 1928"
+  ]
+ },
+ "source": "original; documents drawn from public-domain sources, paraphrases, and book-grounded data",
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which the Great Depression changed the role of the federal government in American life from 1929 to 1933.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "1924",
+   "title": "Coolidge on taxes and freedom",
+   "source": "Calvin Coolidge, address “Economy in the Interest of All,” June 30, 1924, abridged.",
+   "text": "“One of the rights which the freeman has always guarded with most jealous care is that of enjoying the rewards of his own industry. . . . A government which lays taxes on the people not required by urgent public necessity and sound public policy is not a protector of liberty, but an instrument of tyranny.” — President Calvin Coolidge, June 30, 1924.",
+   "sourcing": "A president defending limited government in a boom year. A statement of principle, not a report on the economy."
   },
-  "status": "final",
-  "stimulus_set": null,
-  "prompt": "Evaluate the extent to which the major political parties addressed the economic concerns of farmers and workers in the period 1871–1896.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "image",
-      "date": "1871",
-      "title": "Nast on Boss Tweed",
-      "source": "Thomas Nast, “The Brains,” Harper’s Weekly, October 21, 1871. Public domain.",
-      "sourcing": "A cartoonist attacking the Tammany Hall machine, drawing for a middle-class magazine readership.",
-      "figure": "u6/5s24-ch03-mcq-20.jpg"
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "1877",
-      "title": "Hayes on Party and Country",
-      "source": "Rutherford B. Hayes, inaugural address, March 5, 1877. Public domain.",
-      "sourcing": "A new president speaking after a disputed election, promising to serve the country above his party.",
-      "text": "“The President of the United States of necessity owes his election to office to the suffrage and zealous labors of a political party, the members of which cherish with ardor and regard as of essential importance the principles of their party organization; but he should strive to be always mindful of the fact that he serves his party best who serves the country best.”"
-    },
-    {
-      "n": 3,
-      "kind": "text",
-      "date": "1883",
-      "title": "The Pendleton Act Creates a Civil Service Commission",
-      "source": "Pendleton Civil Service Reform Act, January 16, 1883, Section 1. Public domain.",
-      "sourcing": "A federal law written after Garfield's assassination, setting up merit hiring for some federal jobs.",
-      "text": "“That the President is authorized to appoint, by and with the advice and consent of the Senate, three persons, not more than two of whom shall be adherents of the same party, as Civil Service Commissioners, and said three commissioners shall constitute the United States Civil Service Commission.”"
-    },
-    {
-      "n": 4,
-      "kind": "text",
-      "date": "1887",
-      "title": "Cleveland on the Tariff",
-      "source": "Grover Cleveland, annual message to Congress, December 6, 1887. Public domain.",
-      "sourcing": "A Democratic president devoting his whole annual message to the tariff, arguing for lower rates.",
-      "text": "“When we consider that the theory of our institutions guarantees to every citizen the full enjoyment of all the fruits of his industry and enterprise, with only such deduction as may be his share toward the careful and economical maintenance of the Government which protects him, it is plain that the exaction of more than this is indefensible extortion and a culpable betrayal of American fairness and justice.”"
-    },
-    {
-      "n": 5,
-      "kind": "text",
-      "date": "1890",
-      "title": "The Sherman Silver Purchase Act Orders Silver Buying",
-      "source": "Sherman Silver Purchase Act, July 14, 1890, Section 1. Public domain.",
-      "sourcing": "A federal law passed as a bargain between western silver interests and eastern protectionists.",
-      "text": "“That the Secretary of the Treasury is hereby directed to purchase, from time to time, silver bullion to the aggregate amount of four million five hundred thousand ounces, or so much thereof as may be offered in each month, at the market price thereof, not exceeding one dollar for three hundred and seventy-one and twenty-five hundredths grains of pure silver, and to issue in payment for such purchases of silver bullion Treasury notes of the United States to be prepared by the Secretary of the Treasury, in such form and of such denominations, not less than one dollar nor more than one thousand dollars, as he may prescribe.”"
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "1892",
-      "title": "The Omaha Platform Demands Free Silver",
-      "source": "People’s Party, Omaha Platform, July 4, 1892. Public domain.",
-      "sourcing": "A new third party's founding statement, written to indict the old parties and rally farmers and workers.",
-      "text": "“We demand free and unlimited coinage of silver and gold at the present legal ratio of 16 to 1.”"
-    },
-    {
-      "n": 7,
-      "kind": "table",
-      "date": "1876–1896",
-      "title": "Presidential Election Results, 1876–1896",
-      "source": "Presidential election returns, 1876–1896, American Presidency Project. Public data.",
-      "sourcing": "Official returns compiled after each election, showing how close the contests ran and where a third party broke through.",
-      "text": "Presidential elections, 1876–1896. Popular vote shares and electoral votes for the leading candidates.\n\n| Year | Candidate | Party | Popular vote | Electoral votes |\n|---|---|---|---|---:|\n| 1876 | Rutherford B. Hayes | Republican | 48.0% | 185 |\n| 1876 | Samuel J. Tilden | Democratic | 51.0% | 184 |\n| 1880 | James A. Garfield | Republican | 48.3% | 214 |\n| 1880 | Winfield S. Hancock | Democratic | 48.2% | 155 |\n| 1884 | Grover Cleveland | Democratic | 48.9% | 219 |\n| 1884 | James G. Blaine | Republican | 48.3% | 182 |\n| 1888 | Benjamin Harrison | Republican | 47.8% | 233 |\n| 1888 | Grover Cleveland | Democratic | 48.6% | 168 |\n| 1892 | Grover Cleveland | Democratic | 46.0% | 277 |\n| 1892 | Benjamin Harrison | Republican | 43.0% | 145 |\n| 1892 | James B. Weaver | People’s Party | 8.5% | 22 |\n| 1896 | William McKinley | Republican | 51.0% | 271 |\n| 1896 | William Jennings Bryan | Democratic | 46.7% | 176 |\n\nIn 1896 the People’s Party also nominated Bryan."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the major parties addressed the economic concerns of farmers and workers between 1871 and 1896, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as industrialization building giant corporations and crowded cities, or farmers facing falling prices and railroad rates they could not control.",
-      "notEarned": "A sentence of background with no link to the argument does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-      "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-      "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Interstate Commerce Act of 1887, the Panic of 1893, Coxey's Army of 1894, or the election of 1896.",
-      "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
-      "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, showing that the parties answered some demands while guarding business interests, or explaining why one reform succeeded while another stalled.",
-      "notEarned": "A second example with no qualification or weighing does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: Between 1871 and 1896 the major parties addressed farmers' and workers' economic concerns only slightly, offering tariff debate, civil-service reform, and a silver-purchase law while leaving the deeper demands for cheap money, fair railroad rates, and government ownership unmet, so that farmers built a third party of their own.\nContext: Industrialization built giant corporations and crowded cities, while farmers faced falling crop prices, heavy debts, and railroad rates they could not control, and the older American suspicion of strong government still shaped how presidents and judges answered new demands.\nEvidence: Documents 3 and 5 show the parties responding in part, as the Pendleton Act put some federal jobs under merit rules and the Sherman Silver Purchase Act ordered the Treasury to buy silver each month. Document 4 shows the Democrats answering through the tariff, as Cleveland attacked high rates as extortion.\nEvidence continued: Documents 1 and 6 show the demands the parties failed to meet, as Nast's cartoon charges Tweed's machine with ruling by money and the Omaha Platform demands free silver at 16 to 1. Document 2 shows Hayes promising that serving the country serves the party best, a promise the record tests.\nEvidence continued: Document 7 shows why the parties finally listened, as Weaver's 22 electoral votes in 1892 proved that farmers could carry states outside the two-party hold, and McKinley's 51 percent in 1896 shows the major parties winning back the country by absorbing the silver issue.\nBeyond the documents: The Interstate Commerce Act of 1887 created the first federal railroad regulator after the Wabash decision, and the Panic of 1893 threw millions out of work while Coxey's Army marched on Washington asking for federal jobs, which Cleveland ignored.\nSourcing: Nast draws for a middle-class magazine readership to expose corruption, so his cartoon is an attack, not a neutral report, while the Omaha Platform is a new party's own program, so its demands show what farmers wanted rather than what government did.\nComplexity: The parties answered some demands in law while guarding the interests of business, so the same years produced both the first railroad regulator and a tariff that raised farmers' costs, and the Populists gained votes precisely because the answers fell short.",
-  "totalPoints": 7
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1928",
+   "title": "Hoover promises an end to poverty",
+   "source": "Herbert Hoover, address accepting the Republican presidential nomination, August 11, 1928, abridged.",
+   "text": "“We in America today are nearer to the final triumph over poverty than ever before in the history of any land. The poorhouse is vanishing from among us. We have not yet reached the goal, but, given a chance to go forward with the policies of the last 8 years, we shall soon with the help of God be in sight of the day when poverty will be banished from this Nation.” — Herbert Hoover, August 11, 1928.",
+   "sourcing": "A presidential candidate accepting his party's nomination in a boom year. A campaign promise, so it shows the confidence of 1928 rather than a measured report."
+  },
+  {
+   "n": 3,
+   "kind": "table",
+   "date": "1933",
+   "title": "Unemployment, 1929-1933",
+   "source": "Table built from the U.S. Bureau of Labor Statistics historical series (Economic Report of the President, Table B-22).",
+   "text": "| Year | Unemployment rate |\n| 1929 | 3.2% |\n| 1930 | 8.7% |\n| 1931 | 15.9% |\n| 1932 | 23.6% |\n| 1933 | 24.9% |",
+   "sourcing": "A table built from government statistics, counting joblessness rather than arguing a case. Numbers that show how far the Depression spread."
+  },
+  {
+   "n": 4,
+   "kind": "table",
+   "date": "1933",
+   "title": "Bank suspensions, 1929-1933",
+   "source": "Table built from the Federal Reserve Bulletin, September 1937, Table 1.",
+   "text": "| Year | Banks that closed |\n| 1929 | 659 |\n| 1930 | 1,350 |\n| 1931 | 2,293 |\n| 1932 | 1,453 |\n| 1933 | 4,000 |\nThe 1933 figure counts banks closed in the banking crisis and not licensed to reopen after the March 1933 bank holiday.",
+   "sourcing": "A table built from Federal Reserve figures, counting closures rather than arguing a case. Numbers that show the banking system collapsing."
+  },
+  {
+   "n": 5,
+   "kind": "image",
+   "date": "1929",
+   "title": "The crowd outside the Stock Exchange",
+   "source": "Photograph taken October 29, 1929, outside the New York Stock Exchange (Wikimedia Commons).",
+   "figure": "u7/5s24-ch23-mcq-01.jpg",
+   "text": "The photograph shows a large crowd of men in suits and hats filling the street outside the New York Stock Exchange on October 29, 1929, with automobiles stopped among them and tall buildings on both sides.",
+   "sourcing": "A news photograph taken on the day of the crash. A picture of panic, not a count of losses."
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "1932",
+   "title": "The Bonus Army is driven out",
+   "source": "Account of the Bonus Army's expulsion from Washington, 1932.",
+   "text": "In the summer of 1932 thousands of unemployed World War I veterans marched on Washington to demand early payment of bonuses legally due them in 1945. After clashes with police left two veterans dead, President Hoover ordered federal troops to clear the veterans from downtown Washington. General Douglas MacArthur went further than his orders, storming the veterans' camp with fixed bayonets and tear gas, and the shelters were burned.",
+   "sourcing": "An account of the episode, written long after the event. A summary of what happened, not a voice from 1932."
+  },
+  {
+   "n": 7,
+   "kind": "text",
+   "date": "1932",
+   "title": "Roosevelt promises a New Deal",
+   "source": "Account of Franklin Roosevelt as governor of New York and as a presidential candidate, 1932.",
+   "text": "As governor of New York, Roosevelt set up an extensive relief program and said government relief was a matter of social duty, not charity. In the 1932 campaign he promised the American people a “New Deal,” offering a president who seemed to care about their troubles and an alternative to the care-worn incumbent.",
+   "sourcing": "A summary of Roosevelt's own words as governor and candidate. A promise of change, made before he held federal power."
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Depression changed the federal government's role from 1929 to 1933, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the change does not earn the point.",
+   "workedExample": "From 1929 to 1933, the Great Depression changed the federal government's role in American life a great deal, but the change came in two steps: President Hoover already stretched the old limits on federal action, and Franklin Roosevelt then broke through them by treating relief as a duty of government."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the prosperity and limited government of the 1920s, the Progressive era's earlier expansion of federal power, or the Panics of 1893 and 1907.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The 1920s ran on limited government and confidence in business, with President Coolidge cutting taxes and Herbert Hoover promising the end of poverty. Earlier panics in 1893 and 1907 had already shown the economy could collapse, and the Progressive era had shown federal power could grow, but neither lesson had made direct federal relief respectable."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the federal government's role from 1929 to 1933.",
+   "notEarned": "Naming documents without describing their content does not earn the point.",
+   "workedExample": "Document 1 supports the claim that the old limits were stated as principle, because President Coolidge declared in 1924 that a government taxing beyond urgent necessity was 'not a protector of liberty, but an instrument of tyranny.' Document 3 shows the crisis that broke that principle, with unemployment climbing from 3.2 percent in 1929 to 24.9 percent in 1933. Document 7 shows the new principle arriving, as Roosevelt called government relief 'a matter of social duty, not charity' and promised a New Deal."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about the federal government's role from 1929 to 1933.",
+   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point.",
+   "workedExample": "Confidence, collapse, and redefinition followed one another. Document 2 shows Hoover in 1928 promising that poverty would soon be 'banished from this Nation,' Document 3 counts unemployment reaching 24.9 percent by 1933, and Document 4 counts 4,000 banks closed in 1933 alone. Document 6 shows federal troops driving the Bonus Army veterans out of Washington in 1932, Document 1 shows Coolidge calling heavy taxation tyranny, and Document 7 shows Roosevelt redefining relief as social duty and promising a New Deal."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Agricultural Marketing Act and Farm Board of 1929, the Hawley-Smoot Tariff of 1930, Hoovervilles, or the election of 1932.",
+   "notEarned": "A vague reference to the Depression with no specific example does not earn the point.",
+   "workedExample": "Hoover backed the Reconstruction Finance Corporation in 1932, lending federal money to banks, railroads, and other large institutions to keep credit moving. That lending supports the argument that the federal role was already expanding under Hoover, even though he refused to give direct relief to the unemployed themselves."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as Coolidge defending limited government in 1924, Hoover promising prosperity as a candidate in 1928, or Roosevelt redefining relief as social duty.",
+   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point.",
+   "workedExample": "Document 2 is Herbert Hoover accepting the Republican nomination in August 1928, promising that 'poverty will be banished from this Nation.' Because Hoover spoke as a candidate in a boom year, his promise proves the confidence of 1928, not a measured report on the economy he was about to inherit. Document 7 is Franklin Roosevelt as governor and candidate in 1932, calling relief 'a matter of social duty, not charity' and promising a New Deal. Because Roosevelt spoke before holding federal power, his words prove the definition of government's duty was being rewritten in the campaign, not yet that the new definition would govern."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the change by showing Hoover already expanded federal action before Roosevelt, or weighing how far the federal role actually changed by 1933.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was real but uneven. Hoover expanded federal lending to institutions while refusing direct relief to people, and he sent troops against veterans asking for help, so the federal role grew before Roosevelt took office, yet even in 1933 direct relief remained new, improvised, and contested."
+  }
+ ],
+ "modelOutline": "Thesis: The Depression changed the federal government's role a great deal by 1933, but the change came in two steps: Hoover already stretched the old limits, and Roosevelt then broke through them.\nContext: The 1920s ran on limited government and confidence in business, with Coolidge cutting taxes and Hoover promising the end of poverty, while earlier panics in 1893 and 1907 had already shown the economy could collapse.\nEvidence: Documents 1-2 show the old view: Coolidge calls heavy taxation tyranny and Hoover promises poverty will soon be banished.\nEvidence: Documents 3-5 show the old view failing: unemployment rises to 24.9 percent, 4,000 banks close in 1933, and a panicked crowd fills Wall Street.\nEvidence: Documents 6-7 show the turn: troops drive out the Bonus Army, confirming Hoover as a symbol of hard times, while Roosevelt calls relief a social duty and promises a New Deal.\nBeyond the documents: Hoover signed the Agricultural Marketing Act and backed the Reconstruction Finance Corporation in 1932, and the Hawley-Smoot Tariff of 1930 deepened the crisis, while voters gave Roosevelt 472 electoral votes in 1932.\nSourcing: Document 2, Herbert Hoover accepting the Republican nomination in August 1928, promised 'poverty will be banished from this Nation,' a boom-year promise proving 1928 confidence, not a measured report on the economy he'd inherit. Document 7 summarizes Franklin Roosevelt, New York governor and 1932 candidate, calling relief 'a matter of social duty, not charity' and promising a New Deal; words before federal power prove government's duty rewritten in campaign, not yet governing. Together they frame two-step change: Hoover's stretched limits giving way to Roosevelt's promised breakthrough.\nComplexity: The change was real but uneven: Hoover expanded federal lending while refusing direct relief, so the federal role grew before Roosevelt, and even in 1933 direct relief remained new and contested.",
+ "totalPoints": 7,
+ "figures": [
+  {
+   "id": "fig-apush-dbq-0076",
+   "file": "u7/5s24-ch23-mcq-01.jpg",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Crowd_outside_nyse.jpg",
+   "license": "Public domain (photograph taken October 29, 1929; pre-1930)",
+   "caption": "A crowd gathers outside the New York Stock Exchange on October 29, 1929.",
+   "alt": "A large crowd of men in suits and hats fills a street between tall buildings, with automobiles stopped among them."
+  }
+ ]
 }

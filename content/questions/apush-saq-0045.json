@@ -5,85 +5,86 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "C. The Lower South and the West Indies"
+    "section": "Topic 2.5 Interactions Between American Indians and Europeans"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 7",
-    "section": "The Southern Colonies"
+    "chapter": "Chapter 8",
+    "section": "Part of an Empire"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "Other Early Colonies"
+    "section": "French Colonization of North America"
    }
   ],
   "primary_sources": []
  },
  "id": "apush-saq-0045",
- "lesson": "apush-u2-l2",
+ "lesson": "apush-u2-l3",
  "parts": [
   {
-   "modelAnswer": "Georgia was founded as a colony for the 'deserving poor' \u2014 debtors and others who had fallen on hard times. It was also meant as a military buffer between South Carolina and Spanish Florida.",
+   "modelAnswer": "One way contact changed Native societies is that the fur trade created new inequalities: villages that trapped beaver grew rich on European goods while villages that did not fell behind. Trade made some villages wealthy and others poor, changing old relationships between neighbors.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one purpose for which Georgia was founded.",
+   "prompt": "Identify one way contact with Europeans changed Native societies in the fur-trading regions.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one accurate purpose, such as a home for the deserving poor or a buffer against Spanish Florida.",
-     "notEarned": "Naming a purpose Georgia did not serve, or a purpose with no link to the passage, does not earn the point.",
+     "criterion": "Earns the point for naming one accurate change, such as new wealth or inequality from the fur trade, dependence on European goods, or the spread of disease along trade routes.",
+     "notEarned": "Naming only that Europeans arrived in North America, with no change to Native societies, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Georgia had no assembly at first, while other colonies had elected assemblies. Its settlers were also expected to serve as soldiers, a military duty other colonies did not impose.",
+   "modelAnswer": "One cause of the Beaver Wars was the decline of beaver populations near Iroquois territory as European demand for furs kept growing. The Iroquois needed new hunting grounds, so they pushed into Huron territory to control the beaver trade.",
    "part": "b",
    "points": 1,
-   "prompt": "Describe one way Georgia differed from other English colonies at its founding.",
+   "prompt": "Explain one cause of the Beaver Wars.",
    "scoring": [
     {
-     "criterion": "Earns the point for describing one accurate difference, such as having no assembly or requiring military service.",
-     "notEarned": "Stating only that Georgia was different, with no difference named, does not earn the point.",
+     "criterion": "Earns the point for explaining one accurate cause, such as declining beaver populations, growing European demand for furs, or competition for hunting territory.",
+     "notEarned": "Stating only that the Iroquois fought the Huron, with no cause explained, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Georgia struggled under the trustees' rules, and its military buffer role needed the Crown's support. The trustees ceded Georgia to the Crown in 1752, and it became a royal colony.",
+   "modelAnswer": "One effect of epidemic disease was the collapse of the Huron: measles and smallpox killed between half and two-thirds of their people after 1634. The loss left Huron villages too weak to defend themselves when the Iroquois attacked in 1649.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one reason Georgia became a royal colony in 1752.",
+   "prompt": "Explain one effect of epidemic disease on Native peoples in the fur-trading regions.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one accurate reason, such as the trustees' struggles or the need for Crown support.",
-     "notEarned": "Naming the year with no reason, or a reason that does not explain the change, does not earn the point.",
+     "criterion": "Earns the point for explaining one accurate effect, such as the collapse of the Huron, the loss of population that left villages unable to defend themselves, or the disruption of trade networks.",
+     "notEarned": "Stating only that disease killed Native peoples, with no effect on their societies explained, does not earn the point.",
      "points": 1
     }
    ]
   }
  ],
  "pool": "practice",
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "saq_slot": 1,
  "skills": [
   "1.B",
-  "4.B"
+  "5.B"
  ],
- "source": "original; passage drawn from Barron's Premium 2027, Chapter 4",
+ "source": "original; stimulus is an original secondary passage written for this question",
  "status": "final",
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage, drawn from Barron's Premium 2027, Chapter 4.",
-  "text": "Georgia was founded in 1732 as a colony for the 'deserving poor' \u2014 debtors and others who had fallen on hard times in England. Its founder, James Oglethorpe, meant it as a buffer between South Carolina and Spanish Florida, and its settlers were expected to serve as soldiers. Georgia had no assembly at first, and in 1752 it was ceded to the Crown."
+  "source_note": "The fur trade, disease, and the Beaver Wars",
+  "text": "The fur trade remade Native societies in the North. Beaver pelts bought European kettles, guns, and cloth, and villages that trapped furs grew rich while villages that did not fell behind. But the trade also carried disease along its routes: after 1634, measles and smallpox killed between half and two-thirds of the Huron people. And as beaver grew scarce, the Iroquois — armed with Dutch guns — pushed into Huron territory, burning their villages in 1649. Trade, disease, and war arrived together, and no Native people in the fur country escaped all three."
  },
- "stimulus_set": "saq-georgia-colony",
+ "stimulus_set": null,
  "themes": [
+  "WXT",
   "SOC",
-  "PCE"
+  "GEO"
  ],
  "topics": [
-  "2.3"
+  "2.5"
  ],
  "totalPoints": 3,
  "type": "saq",

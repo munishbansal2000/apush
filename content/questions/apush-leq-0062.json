@@ -1,84 +1,87 @@
 {
  "id": "apush-leq-0062",
- "lesson": "apush-u6-l4",
  "type": "leq",
- "pool": "practice",
- "unit": 6,
+ "unit": 7,
  "topics": [
-  "6.8"
+  "7.3"
  ],
+ "lesson": "apush-u7-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "MIG",
-  "SOC"
+  "WXT",
+  "PCE"
  ],
  "reasoning": "causation",
- "difficulty": 4,
- "stimulus": null,
- "stimulus_set": null,
- "source": "original",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.8 Immigration and Migration in the Gilded Age"
+    "chapter": "Chapter 9",
+    "section": "Topic 7.3 The Spanish-American War and Its Aftermath"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 18",
-    "section": "The New Immigration"
+    "chapter": "Chapter 19",
+    "section": "The Spanish-American War"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "Factories and City Life"
+    "chapter": "Chapter 11",
+    "section": "Unit 7: The Early 20th Century (1890-1945)"
    }
   ]
  },
- "status": "final",
- "prompt": "Evaluate the extent to which immigration changed the United States in the period from 1865 to 1898.",
+ "source": "original; prompt written for this question",
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "none",
+  "source_note": "No stimulus; LEQ prompt only."
+ },
+ "prompt": "Evaluate the extent to which economic interests, rather than humanitarian concern for the Cuban people, caused the United States to go to war with Spain in 1898.",
  "rubric": [
   {
-   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which immigration changed the United States between 1865 and 1898.",
-   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
    "points": 1,
-   "skill": "6.A"
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which economic interests, rather than humanitarian concern, caused the war in 1898, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the economic cause does not earn the point."
   },
   {
-   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as the Civil War’s end, the growth of factories and railroads, or the flood of immigrants into industrial work.",
-   "notEarned": "A context that is only background on one example, or one set outside the period, does not earn the point.",
    "points": 1,
-   "skill": "4.B"
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the search for markets after the Panic of 1893, the closing of the frontier, or the growth of the yellow press and mass newspapers.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
   },
   {
-   "criterion": "Earns the point for supporting the argument with specific evidence about at least one immigrant group, such as the Chinese, the Irish, the Germans, or the new immigrants from southern and eastern Europe.",
-   "notEarned": "General claims about immigrants without specific groups or examples do not earn the point.",
    "points": 1,
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of economic interests pushing toward war, such as American sugar investments in Cuba, the interruption of the sugar harvest, or the search for markets and coaling stations.",
+   "notEarned": "General statements about economics with no specific example do not earn the point."
   },
   {
-   "criterion": "Earns the point for supporting the argument with specific evidence about a second part of the story, such as the growth of cities, the Chinese Exclusion Act, or the settlement house movement.",
-   "notEarned": "Repeating the same example, or adding examples without connecting them to the argument, does not earn the point.",
    "points": 1,
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of humanitarian concern pushing toward war, such as reconcentration, the suffering reported in the press, or McKinley's first reason in his war message.",
+   "notEarned": "Repeating an economic example, or naming a humanitarian concern with no specific detail, does not earn the point."
   },
   {
-   "criterion": "Earns the point for using historical reasoning to explain how the evidence connects, such as showing a chain from a panic to nativist demands to a restriction law.",
-   "notEarned": "Listing evidence without explaining the links between the pieces does not earn the point.",
    "points": 1,
-   "skill": "6.C"
+   "skill": "6.B",
+   "criterion": "Analysis and reasoning (causation): earns the point for explaining how the evidence shows which cause mattered more and how the causes worked together, linking examples to the thesis rather than listing them.",
+   "notEarned": "Listing examples with no explanation of how they show the relative weight of the causes does not earn the point."
   },
   {
-   "criterion": "Earns the point for a complex argument, such as showing that immigration changed some parts of American life while leaving others unchanged, or that the same arrivals were welcomed as workers and feared as strangers.",
-   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
    "points": 1,
-   "skill": "6.D"
+   "skill": "6.B",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by group or by moment, explaining why different Americans wanted war for different reasons, or weighing the Maine and the de Lôme letter against the deeper causes.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point."
   }
  ],
- "modelOutline": "Thesis: Between 1865 and 1898 immigration changed the United States profoundly but unevenly, supplying the labor that built industrial America, remaking the cities into crowded immigrant worlds, and forcing a national debate over who counted as American, while exclusion laws and nativist resistance limited how far that change could go.\nContext: The Civil War ended with factories, railroads, and mines growing fast, and with the 1880s bringing the largest immigration wave yet, mostly from southern and eastern Europe, on top of older Irish, German, and Chinese arrivals.\nEvidence: The new immigrants crowded into the tenements of New York, Chicago, and other industrial cities, where three-fourths of New Yorkers lived in tenements by 1890, and they built ethnic neighborhoods with their own churches, newspapers, and shops. Chinese workers had helped build the transcontinental railroad, and up to 12,000 of them made up most of its workforce.\nEvidence continued: The backlash was just as real: the Workingmen’s Party blamed Chinese laborers for low wages after the Panic of 1873, Congress passed the Chinese Exclusion Act of 1882, the first federal ban on one nationality, and the Immigration Restriction League demanded a literacy test in 1894. Settlement houses answered differently: Jane Addams opened Hull House in Chicago in 1889 to teach English, run a kindergarten, and aid immigrant families.\nComplexity: the same immigration that filled the factories also filled the tenements and fed the nativism that tried to shut the door, so immigration both built industrial America and divided it over what America should be.",
+ "modelOutline": "Thesis: Economic interests were a real cause of the war, but they were not the deciding one: humanitarian outrage and the politics of the Maine did more to move the country, while business interests mostly wanted the fighting in Cuba to stop, whichever way it ended.\nContext: After the Panic of 1893, American factories produced more than Americans could buy, and by 1894 some 90 percent of Cuba's exports went to the United States, so the Cuban war hit American wallets directly.\nEvidence for economics: American businessmen owned sugar plantations in Cuba and were angered when the fighting interrupted the sugar harvest; naval thinkers wanted coaling stations and bases to protect trade; McKinley himself cited injury to American commerce as his third reason for war.\nEvidence for humanitarian concern: Spain's reconcentration camps killed hundreds of thousands of Cuban civilians; the yellow press spread lurid accounts of that suffering; McKinley put humanity first in his war message, ahead of trade.\nComplexity: The causes split by group — humanitarians wanted to end suffering, businessmen wanted the disruption to end, and expansionists wanted the empire that followed — and the Maine explosion turned all three into a single political demand for war.",
  "totalPoints": 6
 }

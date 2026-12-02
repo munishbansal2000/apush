@@ -1,98 +1,106 @@
 {
- "id": "apush-saq-0060",
- "lesson": "apush-u2-l5",
- "type": "saq",
- "pool": "practice",
- "unit": 2,
- "topics": [
-  "2.7"
- ],
- "skills": [
-  "1.B",
-  "3.A"
- ],
- "themes": [
-  "MIG",
-  "SOC"
- ],
- "reasoning": "causation",
  "difficulty": 3,
- "stimulus_set": null,
- "stimulus": {
-  "kind": "text",
-  "text": "\"Why should Pennsylvania, founded by the English, become a Colony of Aliens, who will shortly be so numerous as to Germanize us instead of our Anglifying them, and will never adopt our Language or Customs, any more than they can acquire our Complexion.\" — Benjamin Franklin, \"Observations Concerning the Increase of Mankind,\" 1751.",
-  "source_note": "Benjamin Franklin, \"Observations Concerning the Increase of Mankind,\" 1751; public domain."
- },
- "source": "original; stimulus is a verbatim public-domain primary source",
+ "figures": [
+  {
+   "alt": "Painting of figures around an open book on a ship deck, with a rainbow, lettering on a sail, and armor in the foreground",
+   "caption": "Robert W. Weir, painting, 1843",
+   "file": "u2/5s24-ch07-mcq-07.jpg",
+   "id": "fig-apush-saq-0066",
+   "license": "Public domain",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Embarkation_of_the_Pilgrims.jpg"
+  }
+ ],
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "Topic 2.7 Colonial Society and Culture"
+    "section": "Topic 2.8 Subject to Debate"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "D. The Middle Colonies"
+    "section": "Plymouth and the Mayflower Compact"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "Other Early Colonies"
+    "section": "The Pilgrims and the Massachusetts Bay Company"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 7",
-    "section": "The Middle Colonies"
+    "section": "English Interest in America"
    }
   ],
-  "primary_sources": [
-   "Franklin, \"Observations Concerning the Increase of Mankind\" (1751)"
-  ]
+  "primary_sources": []
  },
- "status": "final",
- "saq_slot": 2,
- "totalPoints": 3,
+ "id": "apush-saq-0060",
+ "lesson": "apush-u2-l5",
  "parts": [
   {
+   "modelAnswer": "The painting shows a group of Pilgrims praying on the deck of the ship Speedwell in 1620, gathered around an open Bible. A rainbow arches behind them and the sail above reads 'God with us.'",
    "part": "a",
    "points": 1,
-   "prompt": "Identify the group Franklin worried was “Germanizing” Pennsylvania.",
-   "modelAnswer": "Franklin worried about German immigrants, who were arriving in Pennsylvania in large numbers in the early 1700s. He feared they would soon be so numerous as to make the colony German rather than English.",
+   "prompt": "Identify what the painting shows.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying German immigrants as the group Franklin feared.",
-     "notEarned": "Stating only that Franklin worried about immigrants, with no group named, does not earn the point."
+     "criterion": "Earns the point for identifying what the painting shows, such as Pilgrims praying on the Speedwell in 1620 around an open Bible.",
+     "notEarned": "Naming only the artist or the date, with no description of the scene, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The painting presents the Pilgrims as a solemn, prayerful band of families chosen by God — the open Bible, the rainbow, and the words 'God with us' all mark them as a holy founding. That is how 19th-century Americans liked to remember them, as the pious founders of the nation.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain why Franklin feared German immigration would weaken Pennsylvania's English character.",
-   "modelAnswer": "Franklin believed the Germans would never adopt English language or customs, so a colony founded by the English would become a colony of aliens. If the newcomers kept their own tongue and ways, Pennsylvania would stop being English.",
+   "prompt": "Explain how the painting reflects the way 19th-century Americans remembered the Pilgrims.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining Franklin's fear: Germans keeping their language and customs would displace English character.",
-     "notEarned": "Stating only that Franklin disliked Germans, with no explanation of the fear, does not earn the point."
+     "criterion": "Earns the point for explaining how the painting reflects 19th-century memory, such as the Pilgrims as pious, God-chosen founders of the nation.",
+     "notEarned": "Describing the scene without connecting it to 19th-century memory does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Weir painted it in 1843, more than two hundred years after the event, so he never saw the departure and imagined the scene. The painting is a 19th-century idea of the Pilgrims, not a record of what the departure actually looked like.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way Pennsylvania's diversity shaped the colony.",
-   "modelAnswer": "Pennsylvania's diversity shaped it into a patchwork of peoples: Welsh, German, Scots-Irish, and English settlers lived in their own townships, as Holme's 1687 map shows. The colony became known for religious toleration and for many languages and faiths living side by side.",
+   "prompt": "Explain one limitation of the painting as evidence about the Pilgrims' departure.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining a shaping effect of diversity, such as distinct ethnic townships, religious toleration, or many languages and faiths.",
-     "notEarned": "Stating only that Pennsylvania was diverse, with no effect explained, does not earn the point."
+     "criterion": "Earns the point for explaining one limitation, such as the painting being made in 1843, over two hundred years after the event, by an artist who imagined the scene rather than recording it.",
+     "notEarned": "Stating only that the painting is old, with no limitation explained, does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "continuity-change",
+ "saq_slot": 3,
+ "skills": [
+  "2.C",
+  "1.B"
+ ],
+ "source": "original; stimulus image from the shared pool, Robert W. Weir, Embarkation of the Pilgrims (1843), public domain",
+ "status": "final",
+ "stimulus": {
+  "kind": "image",
+  "source_note": "Painting by Robert W. Weir, 1843. The painting hangs in the Rotunda of the United States Capitol.",
+  "text": "A painting by Robert W. Weir, 1843. On a ship deck, figures kneel and stand around an open book, with a rainbow behind, lettering on a sail above, and armor and a musket on the deck in the foreground; a uniformed figure kneels at the right. The painting hangs in the Rotunda of the United States Capitol."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "SOC",
+  "ARC"
+ ],
+ "topics": [
+  "2.8"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
 }

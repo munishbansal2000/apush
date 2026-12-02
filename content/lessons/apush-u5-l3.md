@@ -94,14 +94,14 @@ questions:
   - apush-mcq-1599
   - apush-mcq-1600
   - apush-mcq-1601
-  - apush-saq-0145
-  - apush-saq-0146
-  - apush-saq-0147
-  - apush-saq-0148
-  - apush-dbq-0040
-  - apush-dbq-0041
-  - apush-leq-0047
-  - apush-leq-0048
+  - apush-saq-0131
+  - apush-saq-0285
+  - apush-saq-0132
+  - apush-saq-0133
+  - apush-dbq-0095
+  - apush-dbq-0036
+  - apush-leq-0043
+  - apush-leq-0044
   - apush-mcq-1351
   - apush-mcq-1352
   - apush-mcq-1353
@@ -140,12 +140,12 @@ questions:
   - apush-mcq-1386
   - apush-mcq-1387
   - apush-mcq-1388
-  - apush-saq-0149
-  - apush-saq-0150
-  - apush-saq-0151
-  - apush-dbq-0042
-  - apush-dbq-0043
-  - apush-leq-0049
+  - apush-saq-0134
+  - apush-saq-0135
+  - apush-saq-0136
+  - apush-dbq-0037
+  - apush-dbq-0038
+  - apush-leq-0045
 status: final
 ---
 
@@ -160,7 +160,7 @@ The North also grew by immigration. Large numbers of Irish and German immigrants
 Many native-born Americans resented the newcomers. **Nativism**, hostility to immigrants, found political form in the **Know-Nothing Party**, formally the American Party, which tried to limit immigrants' rights and keep them from voting. Look at the print. "Uncle Sam's Youngest Son, Citizen Know Nothing," published in 1854, shows a young man framed by the American flag, as if the newest American were the truest one. The party won elections in several states before splitting over slavery.
 
 ![Uncle Sam's Youngest Son, Citizen Know Nothing, Sarony and Co., 1854](u5/5s24-ch14-mcq-05.jpg)
-Figure 1: "Uncle Sam's Youngest Son, Citizen Know Nothing," 1854. A young man framed by the flag. Public domain.
+Figure 1: "Uncle Sam's Youngest Son, Citizen Know Nothing," 1854. A young man framed by the flag.
 
 The sections also differed in what they believed about work. The North's free-labor idea said that a person who worked hard could rise and own property. The South's slave system said that labor belonged to an owner, and that a small class of planters should rule. Those two ideas could not both govern the same territories.
 
@@ -199,7 +199,7 @@ Look at the map. Reynolds's Political Map of the United States, published in New
 The map also draws the Missouri Compromise line across the middle. Its tables compare the sections from the census of 1850 by population, wealth, manufactures, and railroads, and in nearly every column the free states lead.
 
 ![Reynolds's Political Map of the United States, 1856](u5/pr25e-ch09-q02.jpg)
-Figure 2: Reynolds's Political Map, 1856. Free states are pink, slave states dark gray, open territories green. Public domain.
+Figure 2: Reynolds's Political Map, 1856. Free states are pink, slave states dark gray, open territories green.
 
 ## Violence in the Senate and the Court
 
@@ -208,7 +208,7 @@ In May 1856 Senator Charles Sumner of Massachusetts gave a speech, "The Crime Ag
 Look at the cartoon. John L. Magee's Southern Chivalry, published in 1856, shows Brooks raising his cane over Sumner, who clutches a paper marked "Kansas." The title mocks the South's claim to chivalry: argument versus clubs. Northerners saw the beating as proof of Southern barbarity. Southerners sent Brooks new canes and made him a hero.
 
 ![Southern Chivalry: Preston Brooks beats Charles Sumner, John L. Magee, 1856](u5/southern-chivalry-magee-1856.jpg)
-Figure 3: Magee's Southern Chivalry, 1856. Brooks beats Sumner, who holds a paper marked "Kansas." Public domain.
+Figure 3: Magee's Southern Chivalry, 1856. Brooks beats Sumner, who holds a paper marked "Kansas."
 
 A year later the Supreme Court spoke. Dred Scott, an enslaved man whose owner had taken him to live in Illinois and Wisconsin Territory, sued for his freedom. In the **Dred Scott decision** of 1857, Chief Justice Roger Taney ruled that Scott was still a slave, that Black people could not be citizens, and that Congress could not ban slavery in the territories. The decision struck down the Missouri Compromise.
 
@@ -228,7 +228,7 @@ In October 1859 John Brown attacked the federal arsenal at Harpers Ferry, Virgin
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0146 (Topic 5.5)
+### Worked item 1 — apush-saq-0285 (Topic 5.5)
 
 The stimulus is the Declaration of Sentiments, from the Seneca Falls Convention of July 1848:
 
@@ -248,9 +248,9 @@ Model answer: Even among reformers, the vote seemed a step too far in 1848, so t
 
 How to think about it: part a asks for one grievance, so take it straight from the quoted lines. Part b asks how the convention grew from abolitionism, so name the organizers and the London meeting that excluded them. Part c asks why suffrage was the most controversial demand, so name who objected and who saved it.
 
-### Worked item 2 — apush-saq-0149 (Topic 5.6)
+### Worked item 2 — apush-saq-0134 (Topic 5.6)
 
-The stimulus is a short secondary passage:
+Read this passage:
 
 > By the late 1850s, every attempt to settle the slavery question had left the sections angrier than before. The Missouri Compromise had drawn a line, the Compromise of 1850 had patched the Union together, and the Kansas-Nebraska Act had let the settlers vote — yet each settlement became a new quarrel. In Kansas, settlers fought with rifles as well as ballots, and in Washington, a senator was beaten at his desk for a speech about Kansas.
 
@@ -268,7 +268,7 @@ Model answer: The Court ruled that Congress could not bar slavery from the terri
 
 How to think about it: part a asks for one development, so name an event from the passage and say what it showed. Part b asks how the act deepened hostility, so name what it repealed and what it set in motion. Part c asks for one reason the decision deepened hostility, so name a ruling and what it told Northerners.
 
-### Worked item 3 — apush-saq-0151 (Topic 5.6)
+### Worked item 3 — apush-saq-0136 (Topic 5.6)
 
 The stimulus is the map shown as Figure 2 above: Reynolds’s Political Map of the United States, published in New York in 1856. Frémont and Dayton stand at the top corners, the free states are pink, the slave states dark gray, and the open territories green, with Kansas left pale in the middle. Tables at the foot compare the free and slave states from the census of 1850.
 

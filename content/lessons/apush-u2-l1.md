@@ -78,10 +78,10 @@ questions:
   - apush-mcq-0164
   - apush-mcq-0165
   - apush-mcq-0166
-  - apush-saq-0034
-  - apush-saq-0035
-  - apush-saq-0036
-  - apush-leq-0012
+  - apush-saq-0031
+  - apush-saq-0032
+  - apush-saq-0033
+  - apush-leq-0011
   - apush-mcq-0167
   - apush-mcq-0168
   - apush-mcq-0169
@@ -112,13 +112,13 @@ questions:
   - apush-mcq-0194
   - apush-mcq-0195
   - apush-mcq-0196
+  - apush-saq-0274
+  - apush-saq-0034
+  - apush-saq-0035
+  - apush-saq-0036
   - apush-saq-0037
-  - apush-saq-0038
-  - apush-saq-0039
-  - apush-saq-0040
-  - apush-saq-0041
-  - apush-leq-0013
-  - apush-leq-0014
+  - apush-leq-0092
+  - apush-leq-0012
 status: final
 ---
 
@@ -153,7 +153,7 @@ John Smith's map of Virginia, published in 1612, was practical knowledge for set
 Look at the map. Powhatan sits in the upper left, in the pose of a ruler receiving a prisoner, with a note explaining that Smith was delivered to him in 1607. A Native man with a bow stands at the right. The royal arms of England sit at the center. The map records what Smith learned from Native peoples — and it also claims the land for the king whose arms it carries.
 
 ![Smith's map of Virginia, 1612](u2/5s24-ch03-mcq-23.jpg)
-Figure 1: Smith's map of Virginia, published in 1612. Native towns and peoples are named across the Chesapeake, with Powhatan at the upper left. Library of Congress, public domain.
+Figure 1: Smith's map of Virginia, published in 1612. Native towns and peoples are named across the Chesapeake, with Powhatan at the upper left. Library of Congress.
 
 The French built differently. Champlain's Habitation at Quebec, drawn in 1613, shows a small fortified trading post: walls, cannons, storehouses, and dwellings on a riverbank, with gardens outside the walls. It was a place to trade furs with Native partners, not a town of farmers. The drawing's size tells the story — France's empire in North America was a trading post, not a settlement.
 
@@ -176,7 +176,7 @@ William Penn held Pennsylvania as a personal grant, and he sold the land himself
 Look at Thomas Holme's map of Pennsylvania, drawn in 1687. It shows surveyed parcels with owners' names along the Delaware River, and in the upper right, the grid plan of Philadelphia. This is a colony drawn for sale: every parcel has a buyer, and the city's straight streets were laid out before anyone lived in them. Penn's **Holy Experiment** was a town planned on paper and a colony sold lot by lot.
 
 ![Holme's map of Pennsylvania, 1687](u2/5s24-exam2-mcq-45.jpg)
-Figure 2: Thomas Holme's map of Pennsylvania, 1687. Surveyed parcels with owners' names line the Delaware, and Philadelphia's grid sits at the upper right. Public domain.
+Figure 2: Thomas Holme's map of Pennsylvania, 1687. Surveyed parcels with owners' names line the Delaware, and Philadelphia's grid sits at the upper right.
 
 Penn went further in 1701. His Charter of Privileges gave Pennsylvania toleration and a representative government that could not easily be taken back. Pennsylvania grew faster than any colony in the region, because persecuted people came for the freedom he promised — and stayed because the land they bought was theirs.
 
@@ -185,7 +185,7 @@ Penn went further in 1701. His Charter of Privileges gave Pennsylvania toleratio
 The Dutch built for trade, not settlement. The Castello Plan shows New Amsterdam in 1660 as a fortified trading port: a fort at the tip of Manhattan, a wall across the town, canals, gardens, and ships in the harbor. England took the town in 1664 and renamed it New York, but the Dutch pattern — a commercial port full of traders — stayed.
 
 ![The Castello Plan of New Amsterdam, 1660, redrawn 1916](u2/original-ctx-u2-07.jpg)
-Figure 3: New Amsterdam in 1660, redrawn in 1916. The fort guards Manhattan's tip, and a wall crosses the town. Public domain.
+Figure 3: New Amsterdam in 1660, redrawn in 1916. The fort guards Manhattan's tip, and a wall crosses the town.
 
 England tried to tighten its grip in 1686, when James II joined the northern colonies into the **Dominion of New England** and revoked their charters. The Dominion collapsed three years later, when the Glorious Revolution drove James from the throne in 1689. Colonists who had governed themselves for sixty years were not about to stop.
 
@@ -193,9 +193,9 @@ After 1689, England mostly left the colonies alone. From the 1720s, under Robert
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0034 (Topic 2.1)
+### Worked item 1 — apush-saq-0031 (Topic 2.1)
 
-The stimulus is a short secondary passage: in the century before 1607, Spain built an empire of conquest in the Americas, taking silver from mines and labor from Indigenous peoples. After 1607, three new rivals crossed the Atlantic to stay: England planted settler colonies along the coast, France built a fur-trading empire along the St. Lawrence, and the Netherlands built a trading post on the Hudson.
+Read this passage: In the century before 1607, Spain built an empire of conquest in the Americas, taking silver from mines and labor from Indigenous peoples. After 1607, three new rivals crossed the Atlantic to stay: England planted settler colonies along the coast, France built a fur-trading empire along the St. Lawrence, and the Netherlands built a trading post on the Hudson.
 
 a. Identify one way European activity in the Americas in Period 2 (1607-1754) differed from European activity in Period 1 (1491-1607).
 
@@ -211,9 +211,9 @@ Model answer: One way Native peoples shaped the outcome is that their alliances 
 
 How to think about it: part a asks for a difference between the two periods, so name what changed — conquest became settlement. Part b asks for a reason, so link each colony to what it promised. Part c asks for an effect, so name an alliance or a resistance and the colony it decided.
 
-### Worked item 2 — apush-saq-0037 (Topic 2.2)
+### Worked item 2 — apush-saq-0274 (Topic 2.2)
 
-The stimulus is a short secondary passage: English colonies in North America were founded for many reasons at once. Virginia began as a business venture in tobacco, Plymouth as a refuge for Separatists, Maryland as a refuge for Catholics, and Pennsylvania as a refuge for Quakers. Behind them all stood England itself: a crowded country where enclosure had fenced common land, where religious quarrels divided neighbors, and where younger sons with no inheritance looked across the ocean for land of their own.
+Read this passage: English colonies in North America were founded for many reasons at once. Virginia began as a business venture in tobacco, Plymouth as a refuge for Separatists, Maryland as a refuge for Catholics, and Pennsylvania as a refuge for Quakers. Behind them all stood England itself: a crowded country where enclosure had fenced common land, where religious quarrels divided neighbors, and where younger sons with no inheritance looked across the ocean for land of their own.
 
 a. Identify one motive for English colonization named in the passage.
 
@@ -229,7 +229,7 @@ Model answer: One difference is who did the founding. English colonies were foun
 
 How to think about it: part a asks for one motive from the passage, so take it straight from the text. Part b asks how the motive shaped its colony, so follow the money to the plantation. Part c asks for a comparison, so name who founded each empire's colonies.
 
-### Worked item 3 — apush-saq-0041 (Topic 2.2)
+### Worked item 3 — apush-saq-0037 (Topic 2.2)
 
 The stimulus is William Penn's own words, from the preface to Pennsylvania's Frame of Government (1682):
 

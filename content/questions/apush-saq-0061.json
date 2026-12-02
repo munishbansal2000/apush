@@ -1,101 +1,96 @@
 {
  "id": "apush-saq-0061",
- "lesson": "apush-u2-l5",
  "type": "saq",
- "pool": "practice",
- "unit": 2,
+ "unit": 3,
  "topics": [
-  "2.7"
+  "3.1"
  ],
+ "lesson": "apush-u3-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "saq_slot": 1,
+ "totalPoints": 3,
  "skills": [
-  "1.A",
-  "3.A"
+  "1.B",
+  "5.A"
  ],
  "themes": [
-  "SOC",
-  "ARC"
+  "PCE",
+  "NAT"
  ],
- "reasoning": "causation",
- "difficulty": 3,
- "stimulus_set": null,
- "stimulus": {
-  "kind": "image",
-  "text": "Howard Pyle's \"Arresting a Witch,\" published 1883. An older woman in a shawl is led away along a snowy path by men carrying muskets, one of them holding a paper warrant.",
-  "source_note": "Howard Pyle, \"Arresting a Witch,\" 1883; public domain (pre-1930 publication). The image is a 19th-century imagining, not a 17th-century record."
- },
- "source": "original; stimulus is a real historical image from the shared pool",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Topic 2.7 Colonial Society and Culture"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 8",
-    "section": "British Empire in America: Growth and Conflict (1650-1750)"
+    "chapter": "Chapter 5",
+    "section": "Topic 3.1 Contextualizing Period 3"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 6",
-    "section": "Massachusetts Bay"
+    "chapter": "Chapter 7",
+    "section": "Causes of the Revolution"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 9",
+    "section": "Resistance, Rebellion, and Revolution (1750–1775)"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 11",
+    "section": "Establishment of New Political Systems (1787–1800)"
    }
   ],
   "primary_sources": []
  },
- "status": "final",
- "saq_slot": 3,
- "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "From empire to republic, 1754–1800",
+  "text": "Between 1754 and 1800, the British colonies in North America passed through three great changes. First came an imperial crisis: after the Seven Years' War, Britain tried to rule its colonies more tightly, taxing them for revenue and restricting their movement west. The colonies resisted, and resistance became revolution.\n\nSecond came independence and the building of a republic: the new United States wrote a Constitution that created a stronger national government than the Articles of Confederation had allowed. Third came the shaping of that republic: political parties formed, and the election of 1800 passed power peacefully from one party to another. Through all three changes, some things held steady. Enslaved people remained in bondage, and settlers kept pushing west onto Native peoples' lands."
+ },
+ "stimulus_set": null,
+ "source": "original; stimulus is an original secondary passage written for this question",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify what the image shows happening.",
-   "modelAnswer": "The image shows the arrest of an accused witch: an older woman in a shawl is led away along a snowy path by armed men, one of them holding a paper warrant. The arrest is staged outdoors, in public, before the community.",
+   "prompt": "Identify one way Britain tried to tighten its control over the colonies after the Seven Years' War.",
+   "modelAnswer": "After the war, Britain taxed the colonies for revenue with measures such as the Stamp Act. It also restricted western settlement with the Proclamation of 1763.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying the arrest of an accused witch, led away by armed men with a warrant.",
-     "notEarned": "Stating only that the image shows a woman and some men, with no arrest identified, does not earn the point."
+     "criterion": "Earns the point for identifying one tightening measure from the passage, such as taxing for revenue or restricting western settlement.",
+     "notEarned": "Naming a British policy that is not in the passage, or a vague answer with no measure identified, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain what the image's date, 1883, means for its use as evidence about Salem.",
-   "modelAnswer": "Because the painting was made in 1883, nearly two centuries after the Salem trials of 1692, it cannot show what an arrest actually looked like. It is evidence of how 19th-century Americans imagined the trials, not of the trials themselves.",
+   "prompt": "Explain one way the new republic's government under the Constitution differed from the government under the Articles of Confederation.",
+   "modelAnswer": "Under the Articles, the national government could not tax or enforce its laws, and the states kept most power. The Constitution created a stronger federal government with the power to tax, raise an army, and regulate trade.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that the 1883 date limits the image to evidence of later memory, not of the 1692 event.",
-     "notEarned": "Stating only the date, with no explanation of what it limits, does not earn the point."
+     "criterion": "Earns the point for explaining one difference, such as the power to tax, to enforce laws, or to regulate trade under the Constitution.",
+     "notEarned": "Restating that the Constitution was stronger, with no specific difference explained, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one factor that made witchcraft accusations plausible in Puritan New England.",
-   "modelAnswer": "Witchcraft was plausible because Puritans lived inside an active cosmic struggle: God and Satan contended daily, and Satan's agents worked real mischief in ordinary life. Inside that worldview, a neighbor's sickness or a bad harvest could be the Devil's work.",
+   "prompt": "Explain one continuity in American life across the period 1754–1800.",
+   "modelAnswer": "Slavery continued through the Revolution and the founding of the republic, even though the Declaration proclaimed that all men are created equal. Settlers also kept pushing west onto Native peoples' lands throughout the period, before and after independence.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining a factor that made accusations plausible, such as the cosmic-struggle worldview or daily supernatural activity.",
-     "notEarned": "Stating only that Puritans believed in witches, with no factor explained, does not earn the point."
+     "criterion": "Earns the point for explaining one continuity, such as slavery continuing or westward expansion onto Native lands.",
+     "notEarned": "Naming a change instead of a continuity, or giving a continuity with no explanation, does not earn the point."
     }
    ]
-  }
- ],
- "figures": [
-  {
-   "id": "fig-apush-saq-0061",
-   "file": "u2/5s24-ch03-mcq-34.jpg",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/ArrestingAWitch-Pyle.jpg",
-   "license": "Public domain",
-   "caption": "Arresting a Witch, Howard Pyle, 1883",
-   "alt": "Howard Pyle's 1883 painting of an older woman in a shawl being led away by armed men along a snowy path"
   }
  ]
 }

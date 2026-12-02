@@ -1,159 +1,177 @@
 {
-  "id": "apush-dbq-0082",
-  "type": "dbq",
-  "unit": 7,
-  "topics": [
-    "7.13"
+ "id": "apush-dbq-0082",
+ "type": "dbq",
+ "unit": 8,
+ "topics": [
+  "8.7"
+ ],
+ "lesson": "apush-u8-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "WOR",
+  "PCE"
+ ],
+ "reasoning": "continuity-change",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.7 America as a World Power"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.2 The Cold War from 1945 to 1980"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 25",
+    "section": "Cold War (1945-1960)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "WOR",
-    "PCE"
-  ],
-  "reasoning": "causation",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.13 World War II: Military"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": [
-      "Agreement reached by President Roosevelt and Prime Minister Churchill at the Washington conference, December 1941-January 1942",
-      "General Dwight D. Eisenhower's Order of the Day, June 6, 1944",
-      "President Harry S. Truman's announcement of the atomic bombing of Hiroshima, August 6, 1945"
-    ]
+  "primary_sources": [
+   "Harry S. Truman, address to Congress, March 12, 1947 (paraphrased)",
+   "John Foster Dulles, speech to the Council on Foreign Relations, January 12, 1954 (paraphrased)",
+   "Dwight D. Eisenhower, address, October 31, 1956 (paraphrased)",
+   "Dwight D. Eisenhower, Farewell Address, January 17, 1961 (paraphrased)"
+  ]
+ },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the photograph is a public-domain U.S. Marine Corps photograph viewed before writing",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "DBQ: documents below are the stimulus."
+ },
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which the United States acted as a world power through the policy of containment from 1947 to 1961.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "March 1947",
+   "title": "Aid to Greece and Turkey",
+   "source": "Paraphrase of President Harry S. Truman's address to Congress, March 12, 1947.",
+   "sourcing": "Truman is asking Congress for money and for a public commitment, so he frames aid as a defense of freedom, not only as help to two countries.",
+   "text": "Paraphrase of President Harry S. Truman's address to Congress, March 12, 1947. Truman asked Congress for 400 million dollars in aid to Greece and Turkey. He said the United States must support free peoples who were resisting subjugation by armed minorities or by outside pressures. He warned that if Greece fell, confusion and disorder might spread through the whole Middle East."
   },
-  "stimulus_set": null,
-  "source": "original; documents drawn from paraphrases of public-domain federal documents and commanders' orders, book-grounded battle figures, and a description of a wartime photograph",
-  "prompt": "Evaluate the extent to which American military strategy contributed to the Allied victory in World War II between 1941 and 1945.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "1941",
-      "title": "The Europe-first decision",
-      "source": "Paraphrase of the agreement reached by President Roosevelt and Prime Minister Churchill at the Washington conference, December 1941-January 1942.",
-      "text": "Paraphrase: The United States and Britain agreed that Germany would be defeated first, even though Japan had attacked the United States directly. Germany, with its armies and industry in Europe, was judged the greater danger to Britain and the Soviet Union.",
-      "sourcing": "An agreement between two allied leaders, made before American troops had fought a major battle. It states a priority, not a report of what happened."
-    },
-    {
-      "n": 2,
-      "kind": "table",
-      "date": "1942",
-      "title": "Aircraft carriers lost at Coral Sea and Midway",
-      "source": "Table compiled in 1942 from U.S. Navy battle reports.",
-      "text": "| Battle | Date | Japanese carriers lost | American carriers lost |\n| Coral Sea | May 1942 | 1 | 1 |\n| Midway | June 1942 | 4 | 1 |",
-      "sourcing": "A table of battle losses compiled from navy reports. The numbers show a turning point, not anyone's opinion."
-    },
-    {
-      "n": 3,
-      "kind": "text",
-      "date": "1942",
-      "title": "The fight for Guadalcanal",
-      "source": "Paraphrase of U.S. Marine Corps accounts of the Guadalcanal campaign, August 1942-February 1943.",
-      "text": "Paraphrase: Marines landed on Guadalcanal in August 1942, the first American offensive in the Pacific. Months of jungle fighting followed, and the Japanese fought fiercely for the island before withdrawing in February 1943.",
-      "sourcing": "An account written from the Marines' side of the fighting. It describes what the campaign cost, not what it proved."
-    },
-    {
-      "n": 4,
-      "kind": "text",
-      "date": "1943",
-      "title": "The landings in Sicily",
-      "source": "Paraphrase of Allied reports on the invasion of Sicily, July 1943.",
-      "text": "Paraphrase: Allied troops landed in Sicily in July 1943 and took the island within weeks. The landing led the Italian king to dismiss Mussolini, and a new Italian government left the Axis, but German troops kept fighting up the Italian peninsula.",
-      "sourcing": "An Allied report on a successful landing. It records both the gain and the limit: Italy left the Axis, but German resistance continued."
-    },
-    {
-      "n": 5,
-      "kind": "text",
-      "date": "1944",
-      "title": "Eisenhower's order for D-Day",
-      "source": "Paraphrase of General Dwight D. Eisenhower's Order of the Day to the troops, June 6, 1944.",
-      "text": "Paraphrase: On June 6, 1944, General Eisenhower told the troops landing in Normandy that they were beginning a great crusade to destroy German tyranny and free the peoples of Europe. He said the eyes of the world were upon them, and the hopes of liberty-loving people everywhere marched with them.",
-      "sourcing": "A commander's message to his troops on the morning of the invasion. It was written to inspire, not to report facts."
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "1945",
-      "title": "The cloud over Nagasaki",
-      "source": "Description of the photograph of the mushroom cloud over Nagasaki, taken from the air on August 9, 1945.",
-      "text": "Description: The photograph shows a huge white mushroom-shaped cloud rising above smaller clouds, with a dark column of smoke beneath it, over the city of Nagasaki, Japan, on August 9, 1945.",
-      "sourcing": "A photograph taken by an American airman hours after the second atomic bomb was dropped. It shows the weapon's scale, not its human cost."
-    },
-    {
-      "n": 7,
-      "kind": "text",
-      "date": "1945",
-      "title": "The Japanese surrender",
-      "source": "Paraphrase of the surrender ceremony aboard the battleship USS Missouri in Tokyo Bay, September 2, 1945.",
-      "text": "Paraphrase: On September 2, 1945, Japanese representatives signed the surrender aboard the battleship USS Missouri in Tokyo Bay, in the presence of General Douglas MacArthur and Allied officers. The signing ended World War II.",
-      "sourcing": "A formal ceremony staged for the world to see. It marks the end of the war, not the fighting that led to it."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which American military strategy contributed to the Allied victory between 1941 and 1945, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the attack on Pearl Harbor, the Europe-first decision, or the Soviet Union carrying most of the fighting against Germany before 1944.",
-      "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-      "notEarned": "Naming documents without describing their content does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
-      "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Battle of the Bulge, the island-hopping campaign, the Battle of the Atlantic, or the Manhattan Project.",
-      "notEarned": "A vague reference to military strategy with no specific example does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a commander's order written to inspire troops, a photograph that shows scale but not human cost, or an agreement that states a priority rather than a result.",
-      "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the claim by theater, showing that strategy mattered more in one theater than the other, or weighing strategy against industrial production and Soviet sacrifice.",
-      "notEarned": "A second example with no qualification or weighing does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: American military strategy contributed to the Allied victory to a great extent, because Europe-first set the priorities, Midway and island hopping broke Japanese naval power, and D-Day opened the second front, but strategy alone did not win the war: it worked only with American industrial production and Soviet sacrifice.\nContext: Japan attacked Pearl Harbor on December 7, 1941, bringing the United States into a two-front war, while the Soviet Union had already been carrying most of the fighting against Germany since June 1941.\nEvidence: Documents 1 and 5 show the European strategy: the 1941 Europe-first agreement ranked Germany the greater danger, and Eisenhower's D-Day order opened the second front Stalin had demanded.\nEvidence: Documents 2, 3, and 4 show the Pacific and Mediterranean strategy: the carrier table marks Midway as the turning point, Guadalcanal opened the island campaign, and the Sicily landings broke Italy from the Axis.\nEvidence: Documents 6 and 7 show the end: the Nagasaki photograph marks the atomic bombings that forced Japan's surrender, signed aboard the Missouri in September 1945.\nBeyond the documents: the Battle of the Bulge showed German strategy failing in its last gamble, the Battle of the Atlantic kept Britain supplied, and the Manhattan Project built the weapon that ended the Pacific war.\nSourcing: the Europe-first agreement states a plan, not a result; Eisenhower's order was written to inspire troops; the photograph shows the bomb's scale, not its human cost.\nComplexity: Strategy mattered most where it matched resources: in the Pacific, island hopping worked because American shipbuilding replaced losses Japan could not, while in Europe the second front mattered because Soviet armies had already bled Germany for three years.",
-  "totalPoints": 7
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "January 1954",
+   "title": "Massive retaliation",
+   "source": "Paraphrase of Secretary of State John Foster Dulles's speech to the Council on Foreign Relations, January 12, 1954.",
+   "sourcing": "Dulles is explaining a new administration's policy to a foreign-policy audience, so he stresses deterrence and low cost, not the risks of the threat.",
+   "text": "Paraphrase of Secretary of State John Foster Dulles's speech, January 12, 1954. Dulles said the United States would depend more on nuclear weapons and air power than on large ground armies. If a Communist power attacked the free world, the United States would retaliate instantly, with means and places of its own choosing. The threat of such massive retaliation would deter aggression at far lower cost."
+  },
+  {
+   "n": 3,
+   "kind": "text",
+   "date": "June 1954",
+   "title": "A government falls in Guatemala",
+   "source": "Paraphrase of the Central Intelligence Agency's declassified account of the 1954 operation in Guatemala.",
+   "sourcing": "The account comes from the agency that ran the operation, so it describes the coup as a success and says little about the Guatemalans who lost their government.",
+   "text": "Paraphrase of the Central Intelligence Agency's account of the 1954 operation in Guatemala. President Jacobo Arbenz had taken unused land from the United Fruit Company for redistribution to peasants. The agency trained and armed an opposition force, which drove Arbenz from office in June 1954 and installed a military government in his place."
+  },
+  {
+   "n": 4,
+   "kind": "image",
+   "date": "December 1950",
+   "title": "Winter war in Korea",
+   "source": "Photograph: U.S. Marine Corps, Korean War, winter 1950-1951 (Wikimedia Commons).",
+   "sourcing": "A U.S. Marine Corps photograph of American troops in the winter fighting, showing the war as the soldiers themselves endured it.",
+   "figure": "u8/pr25e-ch12-q06.jpg",
+   "text": "The photograph shows United States Marines resting in deep snow beside a jeep during the Korean War. The men wear heavy winter clothing covered in snow, and several sit or lie exhausted along a snowy roadside."
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "October 1956",
+   "title": "Eisenhower on Suez",
+   "source": "Paraphrase of President Dwight D. Eisenhower's radio and television address, October 31, 1956.",
+   "sourcing": "Eisenhower is speaking to the American public during an election week, so he presents the United States as a peacemaker standing apart from its own allies.",
+   "text": "Paraphrase of President Dwight D. Eisenhower's address, October 31, 1956. Eisenhower said the United States would not join Britain, France, and Israel in their attack on Egypt. He said there could be no peace without law, and he called on the United Nations to arrange a cease-fire and a withdrawal of the invading forces."
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "October 1957",
+   "title": "A satellite crosses the sky",
+   "source": "Paraphrase of the Soviet announcement of the Sputnik launch, October 4, 1957, as reported in the American press.",
+   "sourcing": "The announcement is Soviet, so it celebrates the achievement; the American press reports add the alarm the launch caused in the United States.",
+   "text": "Paraphrase of the Soviet announcement of the Sputnik launch, October 4, 1957. The Soviet Union announced that it had placed the first artificial satellite into orbit around the Earth. The satellite circled the planet, sending out a radio signal that listeners in many countries could hear. American newspapers reported the news with alarm, warning that the rockets that carried Sputnik could also carry weapons across oceans."
+  },
+  {
+   "n": 7,
+   "kind": "text",
+   "date": "January 1961",
+   "title": "A farewell warning",
+   "source": "Paraphrase of President Dwight D. Eisenhower's Farewell Address, January 17, 1961.",
+   "sourcing": "Eisenhower speaks as a departing president and a former general, so his warning about the military carries the weight of a man who built the forces he criticizes.",
+   "text": "Paraphrase of President Dwight D. Eisenhower's Farewell Address, January 17, 1961. Eisenhower warned Americans about the growth of a military-industrial complex, the close ties among the armed forces, the arms industry, and government. He said the United States needed a strong military, but he warned that this combination of interests could gain influence over public policy and endanger liberty."
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the United States acted as a world power through containment from 1947 to 1961, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of American action does not earn the point.",
+   "workedExample": "From 1947 to 1961 the United States acted as a world power to a great extent through containment, using aid, nuclear threats, covert action, and open war to block Communist expansion. Its power had limits, however, because it relied heavily on threats and secret operations, fought Korea to stalemate, and could not prevent every Soviet advance."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the wartime alliance with the Soviet Union giving way to rivalry, or the United States emerging from World War II as the world's strongest economy.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The United States emerged from World War II as the world's strongest economy and a military superpower, while its wartime alliance with the Soviet Union collapsed into rivalry over Eastern Europe and Germany's future. That combination of unmatched strength and a new ideological rival pushed Washington toward permanent global commitments it had avoided before the war."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant content from at least three documents, such as the Truman Doctrine, massive retaliation, and the Guatemala coup.",
+   "notEarned": "Quoting or naming documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Truman's request for 400 million dollars for Greece and Turkey and his pledge to support free peoples resisting subjugation, shows containment beginning as aid backed by a universal claim. Document 2, Dulles's promise of instant massive retaliation at places of America's choosing, shows containment hardening into nuclear deterrence. Document 3, the CIA's training and arming of the force that drove Arbenz from office in Guatemala, shows containment operating covertly against a government Washington distrusted."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including the Korean War photograph and the farewell warning.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, Truman's aid pledge for Greece and Turkey, shows containment funded openly. Document 2, Dulles's massive-retaliation threat, shows deterrence by nuclear punishment. Document 3, the CIA-backed overthrow of Arbenz, shows secret intervention. Document 4, Marines exhausted in Korean snow, shows containment costing a major ground war. Document 5, Eisenhower refusing to join the attack on Egypt and demanding a United Nations cease-fire, shows Washington disciplining its own allies. Document 7, Eisenhower's farewell warning about a military-industrial complex, shows containment's domestic price."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example outside the documents, such as the Marshall Plan, NATO, the Berlin Airlift, or the U-2 incident of 1960.",
+   "notEarned": "Naming an outside example with no specific detail, or repeating a document's content, does not earn the point.",
+   "workedExample": "The Marshall Plan practiced containment as economic statecraft. Between 1948 and 1952 the United States sent about 13 billion dollars to rebuild Western Europe, helping restore production and stable non-Communist governments. The plan supports the argument because American power worked by financing recovery and tying Europe to Washington, not only by threatening force, which made containment a world-order policy rather than a series of military reactions."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation for at least two documents, such as Dulles speaking to a foreign-policy audience or the CIA describing its own operation.",
+   "notEarned": "Restating a document's sourcing note without explaining why it matters does not earn the point.",
+   "workedExample": "Because Dulles delivered Document 2 to a foreign-policy audience to explain a new administration's strategy, his stress on deterrence at far lower cost is useful for showing how massive retaliation was sold as economical strength, though it understated the danger of threatening nuclear war over local attacks. Because Document 3 comes from the CIA, the agency that ran the Guatemala operation, its account presents the coup as a success while saying little about Guatemalans who lost their government, making it useful for American methods but limited for the operation's legitimacy."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the thesis by showing that containment made the United States a world power and also limited it, or weighing open war against covert action and nuclear threats.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Containment made the United States a world power while also boxing it in. Document 4 shows open war in Korea demanding exhausted Marines in winter combat without a decisive victory, while Document 6 shows Sputnik alarming Americans that Soviet rockets could cross oceans. Washington could overthrow Arbenz secretly and threaten massive retaliation, yet it still faced stalemate on the ground and vulnerability from space, so its power was expansive and constrained at once."
+  }
+ ],
+ "modelOutline": "Thesis: From 1947 to 1961 the United States acted as a world power to a great extent through containment, building alliances, sending aid, fighting a limited war, and threatening nuclear retaliation, but its power had limits, since it relied on secret action and threats rather than open control, and it could not stop every Communist advance.\nContext: The United States came out of World War II as the world's strongest economy, while its wartime alliance with the Soviet Union broke down into rivalry over Eastern Europe and the future of Germany.\nEvidence: Documents 1 and 2 show containment stated as policy, first as aid to free peoples and then as massive retaliation. Document 3 shows covert action in Guatemala, and Document 4 shows the open war in Korea, where American troops fought in bitter winter conditions. Document 5 shows the United States acting against its own allies at Suez, and Document 6 shows the Soviet challenge in space. Document 7 shows Eisenhower warning that the military power built for containment could itself endanger liberty.\nSourcing: Document 3 is the 1954 Guatemala coup account from the agency that ran it. Describing its covert action as success, saying little about Guatemalans who lost their government, it proves containment by secret means as Washington recorded it, not how Guatemalans experienced it. Document 7 is President Eisenhower's January 1961 farewell warning, as departing president and former general. That double position weights his warning on military power: containment's builder cautions its forces could endanger liberty — this outline's limit on American power.\nOutside evidence: The Marshall Plan sent about 13 billion dollars to Western Europe, NATO bound the United States to Europe's defense in 1949, and the U-2 incident of 1960 exposed American spying over the Soviet Union.\nComplexity: Containment made the United States a world power, but it also boxed the country in: open war in Korea ended in stalemate, covert coups bred resentment, and the nuclear threat that deterred war also left the country living under the fear of it.",
+ "totalPoints": 7
 }

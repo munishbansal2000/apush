@@ -1,89 +1,86 @@
 {
  "id": "apush-saq-0218",
  "type": "saq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.9"
+  "8.4"
  ],
- "lesson": "apush-u7-l3",
+ "lesson": "apush-u8-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.A",
-  "3.A"
+  "3.A",
+  "4.A"
  ],
  "themes": [
-  "WXT",
-  "PCE"
+  "PCE",
+  "WXT"
  ],
  "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.9 The Great Depression"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.4 The Economy After 1945"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 23",
-    "section": "Great Depression and the New Deal (1929-1939)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "Jazz Age and Great Depression (1920-1933)"
+    "chapter": "Chapter 26",
+    "section": "The Return of Prosperity"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Dwight D. Eisenhower, Farewell Address, January 17, 1961"
+  ]
  },
- "source": "original; stimulus paraphrased from 5 Steps to a 5 2024, Chapter 23, and Barron's Premium 2027, Chapter 9, Topic 7.9",
+ "source": "original; stimulus paraphrased from Dwight D. Eisenhower, Farewell Address, January 17, 1961 (public domain, U.S. government)",
+ "saq_slot": 2,
+ "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "text": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron’s Premium 2027, Chapter 9, Topic 7.9: The Depression had many roots in the 1920s. Farmers overproduced while prices fell, factories turned out more goods than buyers could afford, wealth piled up at the top while most families earned little, and investors bought stocks with borrowed money. When the market crashed in 1929, bank failures, factory closings, and unemployment followed.",
-  "source_note": "Paraphrase of 5 Steps to a 5 2024, Chapter 23, and Barron’s Premium 2027, Chapter 9, Topic 7.9."
+  "source_note": "After Dwight D. Eisenhower, Farewell Address, January 17, 1961.",
+  "text": "Eisenhower warned that the United States had built a large military establishment and a huge arms industry. He said their combined influence, economic, political, and even spiritual, was felt in every city, every statehouse, and every federal office, and he warned Americans to guard against the acquisition of unwarranted influence by what he called the military-industrial complex."
  },
  "stimulus_set": null,
- "saq_slot": 1,
- "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly explain ONE cause of the Great Depression rooted in the economy of the 1920s.",
-   "modelAnswer": "Farmers expanded production during World War I and never cut back, so overproduction drove crop prices down through the 1920s. Falling prices left farmers in debt, and thousands of rural banks failed when farmers could not repay their loans.",
+   "prompt": "Identify one part of the military-industrial complex Eisenhower names.",
+   "modelAnswer": "Eisenhower names a large military establishment, the armed forces built up during the Cold War. He also names a huge arms industry, the factories that made the weapons the military bought.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific 1920s cause, such as farm overproduction and falling prices, installment buying, maldistribution of wealth, or buying stocks on margin.",
-     "notEarned": "A vague statement that the economy was weak, with no specific cause named."
+     "criterion": "Earns the point for identifying one part Eisenhower names, such as the large military establishment or the huge arms industry.",
+     "notEarned": "Naming something Eisenhower does not name, such as the interstate highways, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain a SECOND cause of the Great Depression rooted in the economy of the 1920s.",
-   "modelAnswer": "Most families earned too little to keep buying what factories produced, while wealth piled up at the top. By 1929 most Americans could no longer sustain the consumer boom, inventories grew, and factories began laying workers off.",
+   "prompt": "Explain one reason defense spending grew after World War II.",
+   "modelAnswer": "Defense spending grew because the Cold War turned the Soviet Union into a rival that the United States felt it must match. The Korean War and the arms race that followed kept military budgets high through the 1950s.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a second, different 1920s cause, such as underconsumption, the gap in wealth, overproduction by factories, or speculation on margin.",
-     "notEarned": "Repeating the part (a) cause, or naming a cause with no explanation of how it worked."
+     "criterion": "Earns the point for explaining one reason defense spending grew, such as the Cold War rivalry, the Korean War, or the arms race.",
+     "notEarned": "Naming a war or a rival without explaining how it raised defense spending does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE way the stock market crash of 1929 turned into a wider economic depression.",
-   "modelAnswer": "The crash froze credit, and lenders called in loans to protect themselves. Rumors set off runs on banks, banks failed, and depositors lost their savings, which cut spending further and forced factories to close.",
+   "prompt": "Explain one way the military-industrial complex affected the postwar economy.",
+   "modelAnswer": "Defense spending stimulated the economy by pouring billions of dollars into weapons systems and technological research. That spending created jobs and new industries, which is why Eisenhower called the complex's influence economic as well as political.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific mechanism, such as bank runs and failures, the credit crunch, or the circle of falling spending and factory closings.",
-     "notEarned": "A vague statement that the crash made things worse, with no mechanism explained."
+     "criterion": "Earns the point for explaining one economic effect, such as billions spent on weapons and research or jobs and new industries created by defense spending.",
+     "notEarned": "Restating Eisenhower's warning without explaining an economic effect does not earn the point."
     }
    ]
   }

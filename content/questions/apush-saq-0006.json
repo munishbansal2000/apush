@@ -8,84 +8,77 @@
   "1.2"
  ],
  "skills": [
-  "2.C",
-  "3.A"
+  "1.B",
+  "5.B"
  ],
  "themes": [
   "GEO",
-  "ARC"
+  "WXT"
  ],
- "reasoning": "comparison",
+ "reasoning": "causation",
  "difficulty": 3,
  "stimulus_set": null,
  "stimulus": {
-  "kind": "image",
-  "text": "The image is a hand-colored lithograph by George Catlin, made in the 1830s and 1840s from his travels on the Great Plains. It shows Native hunters on horseback chasing bison across grassland.",
-  "source_note": "Image from the shared image pool; George Catlin, Buffalo Hunt, public domain."
+  "kind": "text",
+  "text": "Maize was first grown in Mesoamerica, in what is now Mexico, thousands of years before Europeans arrived. Over time, maize farming spread north into the American Southwest and then into the river valleys of the Southeast and Midwest, and east into the Northeast woodlands. As maize spread, new towns and chiefdoms grew where farming could feed them. Trade networks carried maize seed, copper, shells, and stone across long distances, linking peoples who lived far apart.",
+  "source_note": "The spread of maize and Native trade networks"
  },
- "source": "original; stimulus image by George Catlin (1830s-1840s), public domain",
+ "source": "original; secondary passage written for this question from the grounding books",
  "status": "final",
- "saq_slot": 3,
+ "saq_slot": 1,
  "totalPoints": 3,
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 3",
-    "section": "Societies of the Great Basin and Great Plains"
+    "section": "Topic 1.2 Native American Societies Before European Contact"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 6",
+    "section": "Native America"
    }
   ],
-  "primary_sources": [
-   "George Catlin, Buffalo Hunt (hand-colored lithograph, 1830s-1840s)"
-  ]
+  "primary_sources": []
  },
- "figures": [
-  {
-   "id": "fig-apush-saq-0006",
-   "file": "u1/u1-catlin-buffalo-hunt.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:George_Catlin_-_Buffalo_hunt.jpg",
-   "license": "Public domain",
-   "caption": "George Catlin, Buffalo Hunt, hand-colored lithograph from his travels on the Great Plains",
-   "alt": "Native hunters on horseback chase a herd of bison across open grassland beneath a large hill"
-  }
- ],
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one feature of Plains life shown in the image.",
-   "modelAnswer": "The image shows hunters on horseback chasing bison, the animal that supplied meat, hides, and other goods for Plains peoples. Bison mattered so much because one animal gave food, clothing, and tools, so the hunt sat at the center of Plains life.",
+   "prompt": "Identify one way the spread of maize changed Native societies in North America.",
+   "modelAnswer": "As maize farming spread north and east, new towns and chiefdoms grew in places where farming could feed dense populations. Farming gave a steady surplus, and a surplus could feed more people in one place, so towns grew where the crop grew well.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for naming one feature shown in the image, such as horseback hunting, bison, or grassland.",
-     "notEarned": "Naming a feature the image does not show, such as farming or a town, does not earn the point."
+     "criterion": "Earns the point for naming one change from the passage, such as new towns or chiefdoms growing where maize farming spread.",
+     "notEarned": "Naming a change the passage does not describe, such as the spread of writing, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how one element of the image reflects change after European contact.",
-   "modelAnswer": "The hunters ride horses, and horses reached the Americas only with Europeans, so horseback hunting shows a Plains way of life reshaped by contact. Before horses, hunters chased bison on foot, so the horse changed how fast they could travel and how they hunted.",
+   "prompt": "Explain how trade networks connected Native societies before European contact.",
+   "modelAnswer": "Trade carried maize seed, copper, shells, and stone across long distances, so peoples who lived far apart exchanged goods and ideas. Goods from far away only reach a town through exchange, so the copper and shells in Cahokia prove its traders linked distant peoples.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining that horses came with Europeans, so horseback hunting reflects change after contact.",
-     "notEarned": "Stating only that the hunters use horses, with no link to European contact, does not earn the point."
+     "criterion": "Earns the point for explaining that trade moved goods across long distances and linked distant peoples.",
+     "notEarned": "Stating only that trade existed, with no goods or distances named, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one limitation of this image as evidence about Plains life before European contact.",
-   "modelAnswer": "Catlin painted in the 1800s, centuries after contact, and he shows horseback hunting, so the image cannot show how Plains peoples hunted before horses arrived. A source made after a change cannot show life before that change, so historians need earlier evidence for the time before horses.",
+   "prompt": "Explain one similarity between the Mississippian chiefdoms and the societies of Mesoamerica.",
+   "modelAnswer": "Both built on maize farming: Mesoamerican peoples first grew maize and built cities like Tenochtitlan, and Mississippian chiefdoms used the same crop to feed towns like Cahokia. The same crop fed both, so both could support dense towns and the leaders and builders who ran them.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limitation, such as the late date or the horses, that keeps the image from showing pre-contact life.",
-     "notEarned": "Stating only that the image is a painting, with no limitation explained, does not earn the point."
+     "criterion": "Earns the point for naming a similarity with specifics for both groups, such as maize farming feeding large towns or cities.",
+     "notEarned": "Naming a similarity for one group only, with no detail on the other, does not earn the point."
     }
    ]
   }

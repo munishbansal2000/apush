@@ -1,102 +1,92 @@
 {
  "id": "apush-saq-0088",
- "lesson": "apush-u3-l4",
+ "lesson": "apush-u3-l5",
  "type": "saq",
- "pool": "test",
+ "pool": "practice",
  "unit": 3,
  "topics": [
-  "3.8"
+  "3.12"
  ],
  "skills": [
-  "2.B",
-  "3.A"
+  "1.B",
+  "4.B"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "NAT",
+  "GEO"
  ],
  "reasoning": "continuity-change",
  "difficulty": 3,
- "stimulus_set": null,
- "source": "original; stimulus viewed before writing \u2014 Amos Doolittle, Federal Hall, New York, at Washington's inauguration, April 30, 1789, engraving, 1790, public domain.",
+ "status": "final",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, C. Federalists, Anti-Federalists, and the Adoption of the Bill of Rights"
+    "section": "Topic 3.7 The Articles of Confederation"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 11",
-    "section": "The Ratification Battle"
+    "section": "Establishment of New Political Systems (1787-1800)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "A New Constitution"
+    "section": "Unit 3: Conflict and American Independence (1754-1800)"
    }
   ],
   "primary_sources": [
-   "Amos Doolittle, Federal Hall, New York, at Washington's inauguration, April 30, 1789 (engraving, 1790)"
+   "Northwest Ordinance, July 13, 1787"
   ]
  },
- "status": "final",
- "saq_slot": 3,
+ "source": "original; stimulus is an original secondary summary of the Northwest Ordinance's plan for new states.",
+ "stimulus_set": null,
  "stimulus": {
-  "type": "image",
-  "text": "The engraving shows Federal Hall in New York City, with a crowd standing on its balcony under red, white, and blue bunting. The building's pediment carries an eagle holding a shield, and thirteen stars run along the frieze below the roof. The scene is George Washington's inauguration as the first president under the Constitution, April 30, 1789.",
-  "source": "Amos Doolittle, Federal Hall, New York, at Washington's inauguration, April 30, 1789. Engraving, 1790. Public domain.",
-  "rights": "Public domain.",
-  "source_note": "Amos Doolittle engraving, 1790, Library of Congress. Public domain."
+  "type": "text",
+  "text": "The Northwest Ordinance of 1787 gave the United States a plan for turning western land into states. In the first stage, Congress named a governor and three judges to rule the territory. When 5,000 free adult men lived there, voters could elect an assembly. When a part of the territory held 60,000 free inhabitants, it could write a republican constitution and join the Union on an equal footing with the original states. The Ordinance also banned slavery in the territory, protected religious freedom, and promised that schools would be encouraged.",
+  "source": "The Northwest Ordinance of 1787",
+  "rights": "Original prose.",
+  "source_note": "The Northwest Ordinance of 1787"
  },
- "figures": [
-  {
-   "id": "fig-apush-saq-0088",
-   "file": "u3/federal-hall-inauguration-1789.jpg",
-   "caption": "Amos Doolittle, Federal Hall at Washington's inauguration, April 30, 1789",
-   "alt": "Engraving of Federal Hall in New York with a crowd on its balcony under red, white, and blue bunting, an eagle with a shield in the pediment, and thirteen stars along the frieze",
-   "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Federal_Hall,_N.Y._1789_ppmsca.15703.jpg"
-  }
- ],
+ "saq_slot": 1,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE detail in the engraving that shows the new national government at work.",
-   "modelAnswer": "One detail is the crowd on the balcony of Federal Hall for Washington's inauguration as the first president. The ceremony shows the new government taking office under the Constitution, with a president, a capital, and a public oath.",
+   "prompt": "Identify ONE stage in the Northwest Ordinance's path from territory to statehood.",
+   "modelAnswer": "In the first stage, Congress named a governor and three judges to rule the territory, with no elected assembly. A later stage let voters elect an assembly once 5,000 free adult men lived there.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one detail showing the new national government at work, such as the inauguration crowd on the balcony, the eagle and shield in the pediment, or the thirteen stars along the frieze.",
-     "notEarned": "Describing the building without connecting a detail to the new national government does not earn the point."
+     "criterion": "Names one stage in the Ordinance's path, such as the governor-and-judges first stage, the elected assembly at 5,000 free adult men, or statehood at 60,000 free inhabitants.",
+     "notEarned": "Naming only that the Ordinance organized the territory, with no stage, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE way the image reflects the outcome of the debates over ratification.",
-   "modelAnswer": "The image shows the debates settled in the Federalists' favor: the Constitution was ratified, a president was chosen, and the new government began in New York. The thirteen stars on the building stand for all thirteen states.",
+   "prompt": "Explain ONE way the Ordinance's plan shaped how the United States grew.",
+   "modelAnswer": "The Ordinance set a clear path for new states to join on an equal footing, so the West grew by adding states rather than by staying a colony. Background: that pattern later guided settlement all the way to the Pacific.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the image reflects the outcome of ratification, such as the Constitution taking effect, Washington taking office, or the states joining under the new government.",
-     "notEarned": "Saying only that Washington became president, without linking the image to the ratification outcome, does not earn the point."
+     "criterion": "Explains one way the Ordinance's plan shaped growth, such as new states joining as equals, or the plan serving as a model for later territories.",
+     "notEarned": "Saying only that the Ordinance organized the West, with no effect on growth, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE limit of the engraving as evidence about how ordinary Americans viewed the new government.",
-   "modelAnswer": "The engraving shows a formal ceremony in New York, not ordinary life, and it was made to celebrate the inauguration. It cannot show what farmers, laborers, or enslaved people thought of the new government, or whether they welcomed it at all.",
+   "prompt": "Explain ONE limit of the Ordinance's plan.",
+   "modelAnswer": "Its first stage gave settlers no elected government, since a governor and judges ruled alone. The plan also let only free adult men vote for the assembly, leaving women and enslaved people without a voice.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit of the engraving as evidence, such as its ceremonial setting, its celebratory purpose, or its silence about ordinary Americans, including farmers, laborers, and enslaved people.",
-     "notEarned": "Saying only that one image cannot show everything, with no specific limit, does not earn the point."
+     "criterion": "Explains one limit of the Ordinance's plan, such as ruling the first stage without an elected assembly, or letting only free adult men vote for the assembly.",
+     "notEarned": "Saying only that the plan was imperfect, with no specific limit, does not earn the point."
     }
    ]
   }

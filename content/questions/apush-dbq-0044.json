@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 5,
  "topics": [
-  "5.7"
+  "5.11"
  ],
- "lesson": "apush-u5-l4",
+ "lesson": "apush-u5-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -15,7 +15,7 @@
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "SOC"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -23,12 +23,12 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.7 Election of 1860 and Secession"
+    "section": "Topic 5.11 Failure of Reconstruction"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 15",
-    "section": "Union Divided: The Civil War (1861–1865)"
+    "chapter": "Chapter 16",
+    "section": "Era of Reconstruction (1865–1877)"
    },
    {
     "book": "princeton-25e",
@@ -37,126 +37,144 @@
    }
   ],
   "primary_sources": [
-   "South Carolina, Declaration of the Immediate Causes of Secession (December 24, 1860)",
-   "Mississippi, Declaration of the Immediate Causes of Secession (January 9, 1861)",
-   "Crittenden Compromise, proposed Article 1 (December 18, 1860)",
-   "Corwin Amendment (March 2, 1861)",
-   "James Buchanan, Fourth Annual Message to Congress (December 3, 1860)",
-   "Jefferson Davis, Inaugural Address (February 18, 1861)"
+   "Amnesty Act of May 22, 1872, ch. 193, 17 Stat. 142",
+   "Slaughter-House Cases, 83 U.S. 36 (1873)",
+   "Thomas Nast, Harper’s Weekly, October 24, 1874",
+   "United States v. Cruikshank, 92 U.S. 542 (1876)",
+   "Rutherford B. Hayes, Inaugural Address, March 5, 1877"
   ]
  },
- "source": "original; documents are public-domain primary sources and real data (see each document's sourcing note)",
+ "source": "original; documents are public-domain primary sources and real data (see each document’s sourcing note)",
+ "stimulus": null,
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which the election of 1860 and the secession crisis made the Civil War unavoidable in the period 1860–1861.",
+ "prompt": "Evaluate the extent to which Reconstruction had failed by 1877.",
  "totalPoints": 7,
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "December 24, 1860",
-   "title": "South Carolina: the compact is broken",
-   "source": "South Carolina, Declaration of the Immediate Causes Which Induce and Justify the Secession of South Carolina from the Federal Union, December 24, 1860. Public domain.",
-   "sourcing": "South Carolina's convention, explaining to the world why the state left the Union — a legal case for secession, written after the ordinance of December 20, 1860.",
-   "text": ". . . We assert that fourteen of the States have deliberately refused for years past to fulfil their constitutional obligations, and we refer to their own Statutes for the proof. . . . Thus the constitutional compact has been deliberately broken and disregarded by the non-slaveholding States, and the consequence follows that South Carolina is released from her obligation. . . . A geographical line has been drawn across the Union, and all the States north of that line have united in the election of a man to the high office of President of the United States whose opinions and purposes are hostile to Slavery."
+   "date": "May 22, 1872",
+   "title": "Amnesty Act restores former Confederates to office",
+   "source": "Amnesty Act of May 22, 1872, ch. 193, 17 Stat. 142.",
+   "sourcing": "Congress, voting by the two-thirds the Fourteenth Amendment required, lifting the officeholding ban on former Confederates.",
+   "text": "“That all political disabilities imposed by the third section of the fourteenth article of amendments of the Constitution of the United States are hereby removed from all persons whomsoever, except Senators and Representatives of the thirty-sixth and thirty-seventh Congresses, officers in the judicial, military, and naval service of the United States, heads of departments, and foreign ministers of the United States.”"
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "January 9, 1861",
-   "title": "Mississippi: slavery is the cause",
-   "source": "Mississippi, A Declaration of the Immediate Causes Which Induce and Justify the Secession of the State of Mississippi from the Federal Union, January 9, 1861. Public domain.",
-   "sourcing": "Mississippi's convention, naming slavery as the state's whole position — the frankest of the secession declarations.",
-   "text": ". . . Our position is thoroughly identified with the institution of slavery—the greatest material interest of the world. Its labor supplies the product which constitutes by far the largest and most important portions of the commerce of the earth. . . . That blow has been long aimed at the institution, and was at the point of reaching its consummation. There was no choice left us but submission to the mandates of abolition, or a dissolution of the Union, whose principles had been subverted to work out our ruin."
+   "date": "1870",
+   "title": "The Fifteenth Amendment: the vote in the Constitution",
+   "source": "Fifteenth Amendment to the Constitution, ratified February 3, 1870.",
+   "sourcing": "The amendment as ratified, putting Black men’s suffrage in the Constitution.",
+   "text": "“Section 1. The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude. Section 2. The Congress shall have power to enforce this article by appropriate legislation.”"
   },
   {
    "n": 3,
-   "kind": "text",
-   "date": "December 18, 1860",
-   "title": "Crittenden: a line to save the Union",
-   "source": "Senator John J. Crittenden, proposed amendments to the Constitution (S. No. 50), Article 1, introduced December 18, 1860. Public domain.",
-   "sourcing": "Senator John J. Crittenden of Kentucky, proposing constitutional amendments to settle the crisis — the last major compromise effort.",
-   "text": ". . . In all the territory of the United States now held, or hereafter acquired, situate north of 36 degrees 30 minutes, slavery or involuntary servitude, except as a punishment for crime, is prohibited while such territory shall remain under territorial government. In all the territory south of said line of latitude, slavery of the African race is hereby recognized as existing, and shall not be interfered with by Congress, but shall be protected as property by all the departments of the territorial government during its continuance."
+   "kind": "image",
+   "date": "October 24, 1874",
+   "title": "Nast: “The Lost Cause, Worse than Slavery”",
+   "source": "Thomas Nast, “The Union as It Was — The Lost Cause, Worse than Slavery,” Harper’s Weekly, October 24, 1874 (Library of Congress, LCCN2001696840).",
+   "sourcing": "Thomas Nast, a pro-Reconstruction Northern cartoonist, drawing for the readers of Harper’s Weekly.",
+   "text": "A man marked “White League,” a rifle on his back, shakes hands with a hooded Klansman marked “K.K.” over a shield. Above them an eagle carries the words “The Union as It Was” and “This Is a White Man’s Government.” Inside the shield, a Black mother and father crouch over their baby in grief, while behind them a freedman hangs from a tree and a schoolhouse burns. A child’s primer lies dropped on the ground.",
+   "figure": "u5/5s24-exam2-mcq-17.jpg"
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "March 2, 1861",
-   "title": "Corwin: slavery protected forever",
-   "source": "Corwin Amendment, proposed amendment to the Constitution, passed by Congress March 2, 1861. Public domain.",
-   "sourcing": "Congress, proposing an amendment that would have barred any future amendment touching slavery in the states — passed two days before Lincoln's inauguration.",
-   "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State."
+   "kind": "table",
+   "date": "1872 and 1874",
+   "title": "House seats swing to the Democrats",
+   "source": "Office of the House Historian, “Majority Changes in the House of Representatives, 1856 to Present” (history.house.gov).",
+   "sourcing": "The House Historian’s count of seats after the 1872 and 1874 elections (initial division of seats).",
+   "text": "| House election | Democrats | Republicans | Others |\n| 1872 | 88 | 199 | 5 |\n| 1874 | 182 | 103 | 8 |"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "December 3, 1860",
-   "title": "Buchanan: secession is revolution",
-   "source": "President James Buchanan, Fourth Annual Message to Congress, December 3, 1860. Public domain.",
-   "sourcing": "President James Buchanan, in his last annual message — denying secession's legality while holding that the government could not coerce a state.",
-   "text": ". . . In order to justify secession as a constitutional remedy, it must be on the principle that the Federal Government is a mere voluntary association of States, to be dissolved at pleasure by any one of the contracting parties. If this be so, the Confederacy is a rope of sand, to be penetrated and dissolved by the first adverse wave of public opinion in any of the States. . . . secession is neither more nor less than revolution."
+   "date": "1876",
+   "title": "Cruikshank: the amendment binds states, not private men",
+   "source": "United States v. Cruikshank, 92 U.S. 542 (1876), majority opinion of Chief Justice Morrison Waite.",
+   "sourcing": "Chief Justice Waite, overturning the federal convictions from the Colfax Massacre prosecutions.",
+   "text": "“The fourteenth amendment prohibits a State from depriving any person of life, liberty, or property, without due process of law; but this adds nothing to the rights of one citizen as against another. . . . The fourteenth amendment prohibits a State from denying to any person within its jurisdiction the equal protection of the laws; but this provision does not, any more than the one which precedes it, and which we have just considered, add any thing to the rights which one citizen has under the Constitution against another.”"
   },
   {
    "n": 6,
-   "kind": "text",
-   "date": "February 18, 1861",
-   "title": "Davis: consent of the governed",
-   "source": "Jefferson Davis, Inaugural Address as provisional president of the Confederate States of America, Montgomery, Alabama, February 18, 1861. Public domain.",
-   "sourcing": "Jefferson Davis, inaugurated as provisional president of the Confederacy at Montgomery — claiming the new government rests on the consent of the governed.",
-   "text": ". . . Our present condition, achieved in a manner unprecedented in the history of nations, illustrates the American idea that governments rest upon the consent of the governed, and that it is the right of the people to alter or abolish governments whenever they become destructive of the ends for which they were established. . . . We have changed the constituent parts, but not the system of our Government. The Constitution formed by our fathers is that of these Confederate States, in their exposition of it, and in the judicial construction it has received, we have a light which reveals its true meaning."
+   "kind": "table",
+   "date": "1876",
+   "title": "The disputed presidential election",
+   "source": "Rutherford B. Hayes Presidential Library & Museums, “Frequently Asked Questions on the 1876 Election.”",
+   "sourcing": "The Hayes Presidential Library’s figures for the disputed election of 1876.",
+   "text": "| 1876 presidential election | Samuel J. Tilden (Democrat) | Rutherford B. Hayes (Republican) |\n| Popular vote | 4,288,546 | 4,034,311 |\n| Electoral votes, first count | 184 | 165 |\n\nTwenty electoral votes were disputed: Florida (4), Louisiana (8), South Carolina (7), and one from Oregon. A candidate needed 185 electoral votes to win."
   },
   {
    "n": 7,
-   "kind": "table",
-   "date": "November 6, 1860",
-   "title": "The election of 1860, in numbers",
-   "source": "Returns of the presidential election of November 6, 1860, as published by the Library of Congress (guides.loc.gov/presidential-election-1860) and the American Presidency Project.",
-   "sourcing": "The returns of the presidential election of November 6, 1860 — the numbers behind the crisis.",
-   "text": "| Candidate | Party | Popular votes | Share | Electoral votes |\n| Abraham Lincoln | Republican | 1,865,908 | 39.8% | 180 |\n| Stephen A. Douglas | Democratic | 1,380,202 | 29.5% | 12 |\n| John C. Breckinridge | Southern Democratic | 848,019 | 18.1% | 72 |\n| John Bell | Constitutional Union | 590,901 | 12.6% | 39 |"
+   "kind": "text",
+   "date": "March 5, 1877",
+   "title": "Hayes promises local self-government",
+   "source": "Rutherford B. Hayes, Inaugural Address, March 5, 1877.",
+   "sourcing": "President Hayes, days after the disputed election was settled, telling the country his policy for the South.",
+   "text": "“The evils which afflict the Southern States can only be removed or remedied by the united and harmonious efforts of both races, actuated by motives of mutual sympathy and regard; and while in duty bound and fully determined to protect the rights of all by every constitutional means at the disposal of my Administration, I am sincerely anxious to use every legitimate influence in favor of honest and efficient local self-government as the true resource of those States for the promotion of the contentment and prosperity of their citizens.”"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the election of 1860 and the secession crisis made the Civil War unavoidable, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which Reconstruction failed by 1877, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "By 1877 Reconstruction had failed to a great extent as a system for protecting Black rights because Northern voters, federal courts, and the Hayes administration withdrew the enforcement that had made citizenship and suffrage meaningful. The failure was not total, however, because the Thirteenth, Fourteenth, and Fifteenth Amendments remained in the Constitution and Black schools, churches, and political experience survived federal retreat."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the failure of compromise in the 1850s, the Kansas-Nebraska Act, the Dred Scott decision, or the rise of the Republican Party.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as emancipation during the Civil War, the Reconstruction Acts, or the debate over who would control Reconstruction.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "Reconstruction began after emancipation with Congress imposing military districts, Black male suffrage, and new Southern constitutions, but its survival required sustained Northern willingness to fund troops and override white resistance. The Panic of 1873, corruption scandals, and Democratic revival shifted Northern priorities toward economy and reconciliation, leaving Southern Republicans exposed to paramilitary violence that federal policy increasingly tolerated."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 3, Nast's image of a White League man and hooded Klansman shaking hands over a grieving Black family while a freedman hangs and a schoolhouse burns, supports the claim that terror undid freedom on the ground because organized white violence targeted family, life, and education together. Document 5, Cruikshank holding the Fourteenth Amendment adds nothing to rights 'one citizen has against another,' shows courts refusing federal punishment for that terror. Document 7, Hayes promising 'honest and efficient local self-government,' announces the federal withdrawal that left terror unanswered."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "The documents together show retreat in politics, law, and executive policy. Document 1 restores officeholding to most former Confederates in 1872, Document 4 records Democrats leaping from eighty-eight House seats in 1872 to one hundred eighty-two in 1874, and Document 3 visualizes White League and Klan terror. Document 5 overturns Colfax prosecutions by limiting the Fourteenth Amendment to state action, Document 6 leaves twenty electoral votes disputed after Tilden won the popular vote, and Document 7 converts that bargain into local self-government, so enforcement collapsed from several directions at once."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Democratic split at Charleston and Baltimore, the firing on Fort Sumter, Lincoln's call for 75,000 volunteers, or the secession of the Upper South.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Panic of 1873, the Mississippi Plan of 1875, the Exodus of 1879, sharecropping, or the Civil Rights Cases of 1883.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Mississippi Plan of 1875 coordinated Democratic clubs, armed rifle companies, and economic intimidation to suppress Black voting and overthrow Mississippi's Republican government without provoking decisive federal intervention. That campaign supports the failure argument because white Southerners learned organized violence plus fraud could redeem a state while Washington debated, a model other states copied as Reconstruction governments fell before 1877."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Because Thomas Nast drew Document 3 for Harper's Weekly readers as a pro-Reconstruction Northern cartoonist, his burning schoolhouse and handshake of terror are useful for proving how the Northern public sustaining Reconstruction was shown its collapse, not for measuring how far violence had spread county by county. Because Rutherford B. Hayes spoke in Document 7 days after the disputed election was settled in his favor, his praise of local self-government proves abandonment was official policy chosen to secure the presidency, not merely Southern defiance."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of the claim, showing how the same development pulled in opposite directions, or weighing change against continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Reconstruction failed as enforcement while succeeding as constitutional text, because Document 2 still forbids denying the vote on account of race even as Cruikshank in Document 5 and Hayes in Document 7 removed federal tools to punish violations. Black institutions built since 1865 endured that retreat, so 1877 marks the end of federally protected Reconstruction rather than the erasure of every gain freedpeople had made."
   }
  ],
- "modelOutline": "Thesis: The election of 1860 and the secession crisis made the Civil War unavoidable to a great extent, because the election broke the party system that had managed the slavery question, and every effort to repair it failed on the one point neither side could surrender — slavery in the territories — though war still needed the Fort Sumter crisis to turn a political break into shooting.\nGrouping 1 — the election as a sectional verdict: the returns (Doc 7) show Lincoln winning 180 electoral votes with under 40 percent of the popular vote, and South Carolina (Doc 1) reads the result as a Northern line drawn across the Union.\nGrouping 2 — slavery as the cause, in the seceders' own words: Mississippi (Doc 2) ties its whole position to slavery, and Davis (Doc 6) claims the consent of the governed for a new government built on the old Constitution.\nGrouping 3 — the last efforts fail: Crittenden (Doc 3) offers a permanent line at 36 degrees 30 minutes, and Corwin (Doc 4) offers to shield slavery in the states forever, yet the compromise dies on the territories; Buchanan (Doc 5) calls secession revolution but claims no power to stop it.\nOutside evidence: the Democratic split at Charleston and Baltimore, which put two Democrats on the ballot; the firing on Fort Sumter on April 12, 1861, and Lincoln's call for 75,000 volunteers, which brought Virginia, Arkansas, Tennessee, and North Carolina into the Confederacy.\nComplexity: the war was unavoidable in the sense that no compromise could hold once the election made the territories the test, yet it was not foreordained in its timing — the Upper South waited five months, and only Sumter and the troop call turned secession into war."
+ "modelOutline": "Thesis: Reconstruction had failed to a great extent by 1877, because the federal government gave up the tools that protected Black rights, though the amendments and Black institutions survived its end.\nGrouping 1 — the North steps back: the Amnesty Act (Doc 1) restores former Confederates to office, and the 1874 House swing (Doc 4) shows Northern voters turning from Reconstruction to hard times.\nGrouping 2 — what survived: the Fifteenth Amendment (Doc 2) put the vote in the Constitution, so the failure was of enforcement, not of every gain.\nGrouping 3 — the end on the ground: Nast (Doc 3) shows terror undoing freedom, Cruikshank (Doc 5) leaves that terror unpunished by the federal courts, the disputed election (Doc 6) forces a bargain, and Hayes (Doc 7) announces local self-government as the troops leave.\nSourcing: Document 3 is Thomas Nast, a pro-Reconstruction Northern cartoonist drawing for Harper's Weekly readers in 1874. His image of terror undoing freedom proves how the Northern public sustaining Reconstruction was shown its collapse, not how far terror had gone in the South. Document 7 is President Hayes announcing local self-government on March 5, 1877, days after the disputed election was settled. Because Hayes announced withdrawing federal protection, his words prove abandonment was official and deliberate — a failure of enforcement by 1877.\nOutside evidence: the Panic of 1873; the Mississippi Plan of 1875; the Slaughter-House Cases (1873); United States v. Reese (1876); the Exodus of 1879.\nComplexity: the same five years that ended federal enforcement left the amendments in the Constitution and Black churches and schools standing, so the failure was of enforcement, not of every gain.",
+ "figures": [
+  {
+   "id": "fig-apush-dbq-0049",
+   "file": "u5/5s24-exam2-mcq-17.jpg",
+   "caption": "Thomas Nast, “The Union as It Was — The Lost Cause, Worse than Slavery,” Harper’s Weekly, October 24, 1874",
+   "alt": "Nast cartoon from 1874: a White League man and a hooded Klansman shake hands over a shield showing a grieving Black family, with a lynched man and a burning schoolhouse behind them",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_Union_as_it_was_The_lost_cause%2C_worse_than_slavery_-_-_Th._Nast._LCCN2001696840.jpg",
+   "license": "Public domain"
+  }
+ ]
 }

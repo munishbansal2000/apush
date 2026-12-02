@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "map",
-  "source_note": "Map of the United States, the Area of Freedom and Slavery, published by G. W. Elliott, New York, 1856; public domain.",
+  "source_note": "Map of the United States, the Area of Freedom and Slavery, published by G. W. Elliott, New York, 1856.",
   "text": "A wall map printed in New York in 1856 is titled “Map of the United States, the Area of Freedom and Slavery, and the Territories Whose Destiny Is Yet to Be Decided.” It colors the free states pink and the slave states gray, draws the Missouri Compromise line at 36°30′ across the West, and shows portraits of John C. Frémont (left) and William L. Dayton (right) at the top. Below the map, tables compare the free states and the slave states using figures from the United States census of 1850."
  },
  "stimulus_set": "freedom-slavery-map-1856",
@@ -50,12 +50,12 @@
   {
    "key": "A",
    "text": "the Missouri Compromise line still governed every territory shown on the map, from Kansas to California and Oregon.",
-   "misconception": "Kansas-Nebraska repealed the line in 1854, so it no longer governed the territories."
+   "misconception": "Treats a drawn but repealed line as still governing."
   },
   {
    "key": "B",
    "text": "the map’s makers believed the slavery question had been settled long ago by drawing a line across the West.",
-   "misconception": "The map calls the territories “yet to be decided,” so its makers thought the question was open."
+   "misconception": "Reads an undecided label as proof the question was settled."
   },
   {
    "key": "C",
@@ -64,13 +64,13 @@
   {
    "key": "D",
    "text": "the free and slave states had agreed to divide all future territory evenly between them forever, in a lasting bargain.",
-   "misconception": "Nothing on the map shows such an agreement; the map presents a contest, not a deal."
+   "misconception": "Invents a lasting territorial bargain where the map shows contest."
   }
  ],
  "rationales": {
   "A": "The line is drawn on the map, but the Kansas-Nebraska Act had already repealed it two years earlier.",
   "B": "A settled question would not be labeled “yet to be decided” in the map’s own title.",
-  "C": "The 1820 compromise drew the 36°30′ line to settle where slavery could go, but the map still draws the line while calling the territories undecided. Background: the Kansas-Nebraska Act of 1854 repealed the line and let settlers vote, so by 1856 no line settled the question.",
+  "C": "The 1820 compromise drew the 36°30′ line to settle where slavery could go, but the map still draws the line while calling the territories undecided. The Kansas-Nebraska Act of 1854 repealed the line and let settlers vote, so by 1856 no line settled the question.",
   "D": "The map shows two sections in competition, with portraits of one side’s candidates, not a signed division.",
   "general": "1. Recall the old answer. In 1820 the Missouri Compromise drew a line at 36°30′ to settle where slavery could go.\n2. Read this map’s title. The territories are “yet to be decided,” even though the line is still drawn on the map.\n3. Ask what changed between 1820 and 1856. The Kansas-Nebraska Act of 1854 repealed the line and let settlers vote on slavery.\n4. Draw the conclusion. A line on a map could no longer settle the question, so the fight moved into politics.\nRemember: when an old solution stops working, look for the law or event that broke it."
  },

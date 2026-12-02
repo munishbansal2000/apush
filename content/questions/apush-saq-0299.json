@@ -1,99 +1,92 @@
 {
+ "id": "apush-saq-0299",
+ "type": "saq",
+ "pool": "test",
+ "unit": 9,
+ "topics": [
+  "9.4"
+ ],
+ "skills": [
+  "2.B",
+  "3.B"
+ ],
+ "themes": [
+  "PCE"
+ ],
+ "reasoning": "causation",
  "difficulty": 3,
- "figures": [],
+ "status": "final",
+ "lesson": "apush-u9-l3",
+ "source": "original; stimulus from the shared image pool or paraphrased from the grounding books",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 11",
-    "section": "Changes in the Welfare System"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "The Democratic Party From Johnson to Clinton"
+    "section": "A. The Ascendancy of the New Right"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 29",
-    "section": "Prosperity and a New World Order (1988-2000)"
+    "chapter": "Chapter 28",
+    "section": "Decline and Rebirth (1968-1988)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 13",
-    "section": "The Clinton Presidency (1993-2001)"
+    "section": "Military Spending and Budget Deficits"
    }
   ],
   "primary_sources": [
-   "Clinton, statement on signing the Personal Responsibility and Work Opportunity Reconciliation Act, August 22, 1996 (paraphrased)"
+   "President Ronald Reagan, address to a joint session of Congress on the Program for Economic Recovery, February 18, 1981 (paraphrased)"
   ]
  },
- "id": "apush-saq-0299",
- "lesson": "apush-u9-l5",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "After President Ronald Reagan's address to a joint session of Congress, February 18, 1981.",
+  "text": "Reagan told Congress that taxes and regulations had grown so heavy that they were strangling American enterprise. He proposed deep cuts in taxes and federal spending, arguing that freeing businesses from the tax burden would unleash investment, create jobs, and restore growth."
+ },
+ "stimulus_set": null,
+ "saq_slot": 2,
  "parts": [
   {
-   "modelAnswer": "The law replaced open-ended federal aid with time-limited help tied to work requirements. It also gave states block grants to run their own welfare programs.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one change the 1996 law made to welfare.",
+   "prompt": "Briefly describe Reagan's view of the problem facing the American economy, as shown in the passage.",
+   "modelAnswer": "Reagan believed that high taxes and heavy regulation were strangling American enterprise. He argued that the tax burden was so large that businesses could not invest, hire, or grow.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying one change the law made, such as time-limited aid tied to work or block grants to the states.",
-     "notEarned": "Naming a change with no link to the statement, or describing the old system only, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for describing Reagan's view that taxes and regulation were strangling enterprise and blocking investment and growth.",
+     "notEarned": "Naming taxes or regulation with no description of Reagan's view does not earn the point."
     }
    ]
   },
   {
-   "modelAnswer": "The Republican victory in the 1994 elections put welfare reform at the center of national politics through the Contract with America. Clinton, seeking reelection, adopted the issue and moved his party toward the center.",
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain one cause of the welfare reform law of 1996.",
+   "prompt": "Briefly explain ONE reason Reagan proposed tax cuts in 1981.",
+   "modelAnswer": "The 1970s had brought stagflation, with inflation and unemployment rising together, and many Americans had lost faith in government management of the economy. Reagan offered tax cuts as a new answer after the old Keynesian playbook failed.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one cause of the law, such as the 1994 Republican victory, the Contract with America, or Clinton's move toward the center.",
-     "notEarned": "Naming a cause with no explanation, or describing an effect of the law instead, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for explaining one reason, such as stagflation, the failure of 1970s economic policy, or the conservative turn against big government.",
+     "notEarned": "Naming a reason with no explanation, or describing a later effect of the cuts, does not earn the point."
     }
    ]
   },
   {
-   "modelAnswer": "The law showed that a Democratic president could adopt a conservative priority, which confirmed the rightward shift of the party. It also left the parties still divided, since critics said the law cut help for the poor while supporters said it moved people into work.",
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain one effect of the 1996 law on American politics.",
+   "prompt": "Briefly explain ONE effect of Reagan's economic program.",
+   "modelAnswer": "The tax cuts plus the military buildup left the government spending far more than it collected, and the national debt more than doubled between 1980 and 1986. Growth returned, but so did huge deficits and wider inequality.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one political effect of the law, such as confirming the Democratic Party's rightward shift or deepening the debate over welfare.",
-     "notEarned": "Naming an effect with no explanation, or describing a cause of the law instead, does not earn the point.",
-     "points": 1
+     "points": 1,
+     "criterion": "Earns the point for explaining one effect, such as the growing debt and deficits, the return of growth, or widening inequality.",
+     "notEarned": "Naming an effect with no explanation, or describing a policy from another presidency, does not earn the point."
     }
    ]
   }
  ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 2,
- "skills": [
-  "2.B",
-  "3.B"
- ],
- "source": "original; stimulus from the shared image pool, paraphrased from the grounding books, or drawn from cited public data",
- "source_notes": "Barron's Premium 2027 Ch. 11, Changes in the Welfare System and The Democratic Party From Johnson to Clinton; 5 Steps 2024 Ch. 29; Princeton Review Ch. 13.",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Primary source paraphrased: President Bill Clinton's statement on signing the Personal Responsibility and Work Opportunity Reconciliation Act, August 22, 1996.",
-  "text": "Paraphrase of President Bill Clinton's statement on signing the welfare reform law, August 1996: The president said the law would end welfare as it had been known. It replaced open-ended federal aid with time-limited help tied to work, and it gave the states block grants to run their own programs. He argued that the old system had trapped families in dependence, and that work requirements would move people from welfare to jobs."
- },
- "stimulus_set": null,
- "themes": [
-  "PCE"
- ],
- "topics": [
-  "9.7"
- ],
- "totalPoints": 3,
- "type": "saq",
- "unit": 9
+ "totalPoints": 3
 }

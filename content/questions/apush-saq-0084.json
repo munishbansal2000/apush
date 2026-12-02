@@ -1,90 +1,95 @@
 {
  "id": "apush-saq-0084",
+ "lesson": "apush-u3-l5",
  "type": "saq",
- "unit": 3,
- "lesson": "apush-u3-l4",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 3,
  "topics": [
-  "3.7"
+  "3.10"
  ],
  "skills": [
   "2.A",
   "3.A"
  ],
  "themes": [
-  "PCE"
+  "PCE",
+  "WOR"
  ],
  "reasoning": "causation",
- "stimulus_set": null,
- "source": "original; original secondary passage written for this question, facts from the grounding books.",
+ "difficulty": 3,
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.7 The Articles of Confederation, B. The Articles of Confederation and the Critical Period"
+    "section": "Topic 3.10 Shaping the New Republic, G. The Struggle for Neutrality in the 1790s"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 11"
+    "chapter": "Chapter 11",
+    "section": "Establishment of New Political Systems (1787-1800)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "The Articles of Confederation"
+    "section": "Unit 3: Conflict and American Independence (1754-1800)"
    }
+  ],
+  "primary_sources": [
+   "George Washington, Farewell Address (published September 19, 1796)"
   ]
  },
- "saq_slot": 1,
- "totalPoints": 3,
+ "status": "final",
+ "saq_slot": 2,
+ "stimulus_set": null,
+ "source": "original; stimulus quotes George Washington, Farewell Address, published September 19, 1796, public domain.",
  "stimulus": {
   "type": "text",
-  "text": "The Articles of Confederation gave Congress the job of running a war and paying for it, but almost none of the tools. Congress could ask the states for money and men, but it could not tax citizens, regulate trade, or raise an army of its own. When the states paid late or not at all, Congress could not pay its debts, and its paper money lost value.\n\nThe 1780s showed the cost of that design. Shays's Rebellion in Massachusetts alarmed national leaders because Congress could do nothing to stop it. Yet the Articles also produced the Northwest Ordinance of 1787, which organized the western lands and banned slavery north of the Ohio River. Historians still argue over the balance: some, following Charles Beard's 1913 study, stress that wealthy leaders wanted a stronger government to protect their property; others stress that ordinary farmers feared any distant power.",
-  "source": "Original secondary passage written for this question; facts from the grounding books.",
-  "rights": "Original text.",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books."
+  "text": "George Washington, Farewell Address, published September 19, 1796: “It is our true policy to steer clear of permanent alliances with any portion of the foreign world.” Washington asked: “Why, by interweaving our destiny with that of any part of Europe, entangle our peace and prosperity in the toils of European ambition, rivalship, interest, humor, or caprice?” Washington also warned, in the most solemn manner, against “the baneful effects of the spirit of party generally,” saying it “serves always to distract the public councils and enfeeble the public administration.”",
+  "source": "George Washington, Farewell Address, published September 19, 1796. Public domain.",
+  "rights": "Public domain.",
+  "source_note": "George Washington, Farewell Address, published September 19, 1796."
  },
  "parts": [
   {
    "part": "a",
-   "prompt": "Identify ONE power that Congress lacked under the Articles of Confederation.",
-   "modelAnswer": "One power Congress lacked was the power to tax citizens directly. Under the Articles, Congress could only ask the states for money, and the states laid and levied the taxes themselves.",
+   "points": 1,
+   "prompt": "Identify ONE warning Washington gives in the Farewell Address.",
+   "modelAnswer": "One warning is against permanent alliances with any foreign nation. Washington also warns against the spirit of party, which he says distracts public councils and weakens the administration.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one power Congress lacked, such as taxing citizens, regulating trade between the states, or raising an army of its own.",
-     "notEarned": "Naming a power Congress held, such as making treaties or coining money, does not earn the point."
+     "criterion": "Names one warning from the address, such as avoiding permanent alliances or guarding against the spirit of party.",
+     "notEarned": "Naming a topic Washington discussed without stating the warning does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "b",
-   "prompt": "Explain ONE way the events of the 1780s showed the weakness of the government under the Articles of Confederation.",
-   "modelAnswer": "Shays's Rebellion showed the weakness because Congress could do nothing to stop it. The rebellion was put down by a Massachusetts militia, which proved the national government had no army of its own and could not keep order.",
+   "points": 1,
+   "prompt": "Explain ONE reason Washington gives for avoiding permanent alliances.",
+   "modelAnswer": "Washington says permanent alliances would entangle American peace and prosperity in Europe’s ambition and rivalry, dragging the young nation into wars not its own. He warns against tying the nation’s fate to one side in Europe’s endless conflicts.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one 1780s event showing the weakness, such as Shays's Rebellion, unpaid war debts, or states ignoring requisitions.",
-     "notEarned": "Naming an event without explaining how it showed weakness does not earn the point."
+     "criterion": "Explains one reason Washington gives for avoiding permanent alliances, such as entangling American peace and prosperity in Europe’s ambition and rivalry, or being dragged into Europe’s wars.",
+     "notEarned": "Restating the warning without giving a reason does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "c",
-   "prompt": "Explain ONE limit of using Beard's argument alone to explain why the Constitution replaced the Articles of Confederation.",
-   "modelAnswer": "One limit is that Beard stresses only the property interests of wealthy leaders. That leaves out other motives, such as the fear of disorder after Shays's Rebellion, the need for a common trade policy, and the wish to keep the republic from falling apart.",
+   "points": 1,
+   "prompt": "Explain ONE way the Farewell Address reflects the political divisions of the 1790s.",
+   "modelAnswer": "The address reflects the split between Federalists, who leaned toward Britain, and Democratic-Republicans, who leaned toward France. Washington warned against both foreign attachments and party spirit because each side accused the other of serving a foreign power.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit of Beard's argument, such as its focus on property interests alone or its neglect of other motives like disorder, trade, or foreign weakness.",
-     "notEarned": "Restating Beard's argument without explaining a limit does not earn the point."
+     "criterion": "Explains one way the address reflects the divisions of the 1790s, such as the Federalist and Democratic-Republican split over France and Britain, or the way foreign attachments fed party hatred.",
+     "notEarned": "Naming the parties without linking them to the address does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   }
- ]
+ ],
+ "totalPoints": 3
 }

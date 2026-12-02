@@ -1,20 +1,20 @@
 {
  "id": "apush-leq-0018",
- "lesson": "apush-u2-l4",
+ "lesson": "apush-u2-l5",
  "type": "leq",
  "pool": "practice",
  "unit": 2,
  "topics": [
-  "2.6"
+  "2.7"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "WXT",
+  "ARC",
   "SOC",
-  "GEO"
+  "PCE"
  ],
  "reasoning": "comparison",
  "difficulty": 3,
@@ -29,66 +29,61 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "Topic 2.6 Slavery in the British Colonies"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 4",
-    "section": "Slavery in the North and South"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 8",
-    "section": "Growth of Slavery"
+    "section": "Topic 2.7 Colonial Society and Culture"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "Slavery in the Early Colonies"
+    "section": "The First Great Awakening"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 8",
+    "section": "The First Great Awakening"
    }
   ],
   "primary_sources": []
  },
  "status": "final",
  "totalPoints": 6,
- "prompt": "Evaluate the extent to which slavery in the British colonies differed between the Chesapeake and the Lower South from 1607 to 1754.",
+ "prompt": "Compare the challenges the Great Awakening and the Enlightenment posed to established authority in the colonies from 1700 to 1754.",
  "rubric": [
   {
    "points": 1,
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of difference between Chesapeake and Lower South slavery, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of difference does not earn the point.",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, comparing the challenges the Awakening and the Enlightenment posed to established authority, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no comparison of the two challenges does not earn the point.",
    "skill": "6.A"
   },
   {
    "points": 1,
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as tobacco and rice economies, the shift from indentured servants to enslaved labor, or the growth of the Atlantic slave trade.",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the settled churches and declining conversions before the revivals, or the growth of print culture and scientific thinking.",
    "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
    "skill": "4.B"
   },
   {
    "points": 1,
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of Chesapeake slavery, such as tobacco on smaller farms, the 1662 partus law, the 1705 code, or about 40 percent of Virginia's population enslaved by 1740.",
-   "notEarned": "General statements about Chesapeake slavery with no specific example do not earn the point.",
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant evidence of the Awakening's challenge, such as Edwards's sermons on depravity, Whitefield's itinerant preaching, or the New Light–Old Light split.",
+   "notEarned": "General statements about the revival with no specific example do not earn the point.",
    "skill": "6.B"
   },
   {
    "points": 1,
-   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of Lower South slavery, such as rice plantations on a large scale, enslaved people outnumbering free whites, about 70 percent of South Carolina's population enslaved by 1740, or the Stono Rebellion of 1739.",
-   "notEarned": "General statements about Lower South slavery with no specific example do not earn the point.",
+   "criterion": "Evidence (second point): earns the point for describing specific and relevant evidence of the Enlightenment's challenge, such as Franklin's experiments and measurements, Locke's ideas on toleration, or Deist belief in a distant creator.",
+   "notEarned": "General statements about the Enlightenment with no specific example do not earn the point.",
    "skill": "6.B"
   },
   {
    "points": 1,
-   "criterion": "Analysis and reasoning (comparison): earns the point for explaining how the evidence shows the differences between the regions \u2014 scale, demography, work, and resistance \u2014 linking examples to the thesis rather than listing them.",
-   "notEarned": "Listing examples with no explanation of how they show difference does not earn the point.",
+   "criterion": "Analysis and reasoning (comparison): earns the point for explaining a similarity or difference between the two challenges — for example, that the Awakening challenged authority through emotion and conversion while the Enlightenment challenged it through reason and experiment.",
+   "notEarned": "Describing the two movements side by side with no comparison drawn does not earn the point.",
    "skill": "6.B"
   },
   {
    "points": 1,
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by noting that both regions built the same system of hereditary, race-based bondage, so the difference was one of degree rather than of kind.",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the comparison by noting the two movements overlapped and sometimes reinforced each other, or that both were resisted by established churches and ministers.",
    "notEarned": "A second example with no qualification or weighing does not earn the point.",
    "skill": "6.B"
   }
  ],
- "modelOutline": "Thesis: slavery differed sharply between the Chesapeake and the Lower South in scale and demography \u2014 the Lower South's rice economy made it the most slave-dependent region on the mainland \u2014 yet both regions built the same system of hereditary, race-based bondage, so the difference was one of degree, not of kind.\nContext: tobacco in the Chesapeake and rice in the Lower South both demanded large labor forces; planters shifted from indentured servants to enslaved Africans after Bacon's Rebellion, and the slave trade fed both regions.\nEvidence \u2014 Chesapeake: tobacco worked on smaller farms early, most enslaved people in groups of two or three; the 1662 partus law and the 1705 code made slavery hereditary and defined enslaved people as property; about 40 percent of Virginia's population enslaved by 1740.\nEvidence \u2014 Lower South: rice plantations on a large scale from the 1730s; enslaved people outnumbered free whites by the early 1700s, about 70 percent of South Carolina's population by 1740; the Stono Rebellion of 1739, the largest mainland uprising before the Revolution.\nComplexity: the two regions differed in scale, demography, and the size of workforces, but both relied on enslaved labor, both wrote slave codes, and both made slavery hereditary and racial \u2014 so the contrast is real but bounded."
+ "modelOutline": "Thesis: The Awakening and the Enlightenment both challenged established authority, but they did so by opposite means — the Awakening through emotional conversion that bypassed the minister, the Enlightenment through reason and experiment that bypassed tradition.\nContext: By 1700, New England churches were settled and formal, conversions were falling, and the founders' grandchildren were drifting; meanwhile print culture and scientific thinking were spreading through the colonies.\nEvidence of the Awakening's challenge: Edwards preached total depravity to crowds in a flat voice while Whitefield performed to thousands outdoors; converts trusted their own experience over the minister's word, splitting churches into New Lights and Old Lights.\nEvidence of the Enlightenment's challenge: Franklin measured Whitefield's voice with geometry instead of accepting crowd reports, and Locke argued the magistrate's power was only outward force, so government could not compel belief.\nComplexity: the two movements overlapped and sometimes reinforced each other — Franklin printed revival sermons even as he measured them — and both were resisted by established ministers who saw their authority slipping."
 }

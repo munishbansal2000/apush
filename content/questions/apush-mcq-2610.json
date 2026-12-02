@@ -40,7 +40,7 @@
  "source": "original; stimulus is an original secondary passage written for this question, facts from the grounding books",
  "stimulus": {
   "kind": "text",
-  "source_note": "Original secondary passage written for this question; facts from the grounding books.",
+  "source_note": "CIA covert action: Iran (1953) and Guatemala (1954)",
   "text": "In the early 1950s, the Central Intelligence Agency helped remove two elected leaders. In Iran in 1953, Prime Minister Mohammad Mosaddegh had nationalized the oil industry; the CIA backed a coup that restored the Shah to power. In Guatemala in 1954, President Jacobo Arbenz had taken unused land from the United Fruit Company for redistribution to peasants; the CIA armed an opposition force that drove him from office."
  },
  "stimulus_set": "covert-action-iran-guatemala",
@@ -49,12 +49,12 @@
   {
    "key": "A",
    "text": "Both operations were carried out openly by the United States Congress",
-   "misconception": "The passage says the operations were carried out by the CIA in secret, not openly by Congress."
+   "misconception": "Recasts secret CIA coups as open action by Congress."
   },
   {
    "key": "B",
    "text": "Both countries welcomed American rule and asked to become American territories",
-   "misconception": "Background from the books: neither country became an American territory, and both coups left bitter resentment behind."
+   "misconception": "Imagines territorial welcome where coups bred resentment."
   },
   {
    "key": "C",
@@ -62,16 +62,16 @@
   },
   {
    "key": "D",
-   "text": "Both operations ended the Cold War in the Middle East and Latin America",
-   "misconception": "Background from the books: the Cold War continued in both regions for decades after the coups."
+   "text": "Both operations ended the Cold War in both regions for good",
+   "misconception": "Ends regional Cold Wars that continued for decades."
   }
  ],
  "answerKey": "C",
  "rationales": {
   "A": "The passage describes CIA action, not open action by Congress, and secrecy is part of the historian's point.",
-  "B": "Background from the books: neither country became an American territory, and the coups left bitter resentment in both places.",
-  "C": "Background from the books: removing elected leaders and installing American-backed rulers bred resentment that outlasted the coups, in Iran into the revolution of 1979.",
-  "D": "Background from the books: the Cold War continued in both regions for decades after the coups.",
-  "general": "1. The historian's claim is about long-run damage to American standing.\n2. Damage to standing comes from how others see the action, not from its secrecy alone.\n3. Background from the books: removing elected leaders and installing American-backed rulers looked like imperialism to many abroad.\n4. That perception, not the short-run success, is what lasted.\nRemember: a policy can succeed at once and still cost standing over time."
+  "B": "Neither country became an American territory, and the coups left bitter resentment in both places.",
+  "C": "Removing elected leaders and installing American-backed rulers bred resentment that outlasted the coups, in Iran into the revolution of 1979.",
+  "D": "The Cold War continued in both regions for decades after the coups.",
+  "general": "1. The historian's claim is about long-run damage to American standing.\n2. Damage to standing comes from how others see the action, not from its secrecy alone.\n3. Removing elected leaders and installing American-backed rulers looked like imperialism to many abroad.\n4. That perception, not the short-run success, is what lasted.\nRemember: a policy can succeed at once and still cost standing over time."
  }
 }

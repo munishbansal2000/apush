@@ -2,175 +2,185 @@
  "id": "apush-dbq-0009",
  "type": "dbq",
  "unit": 3,
- "lesson": "apush-u3-l3",
+ "lesson": "apush-u3-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
  "topics": [
-  "3.6"
+  "3.7"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "SOC",
   "PCE"
  ],
  "reasoning": "continuity-change",
  "stimulus_set": null,
- "source": "original; documents viewed before writing \u2014 all pre-1930 public-domain sources or paraphrases of public record.",
+ "source": "original; documents viewed before writing — all pre-1930 public-domain sources or tables drawn from public record.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.6 The Influence of Revolutionary Ideals, A. The Call for Egalitarianism"
+    "section": "Topic 3.7 The Articles of Confederation, B. The Articles of Confederation and the Critical Period"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 5",
+    "section": "Topic 3.7 The Articles of Confederation, C. Organizing the Northwest Territory"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 10"
+    "chapter": "Chapter 11"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 7"
+    "chapter": "Chapter 7",
+    "section": "The Articles of Confederation"
    }
   ],
   "primary_sources": [
-   "Virginia Declaration of Rights (1776)",
-   "Abigail Adams to John Adams (1776)",
-   "Petition of Paul Cuffe and others (1780)",
-   "Phillis Wheatley (1773)",
-   "Pennsylvania Gradual Abolition Act (1780)",
-   "Virginia Convention declaration (1775)",
-   "The Old Plantation, attributed to John Rose (c. 1780s)"
+   "Articles of Confederation, Articles III and VIII (1777)",
+   "Northwest Ordinance, Article VI (July 13, 1787)",
+   "George Washington to Henry Lee, Jr. (October 31, 1786)",
+   "Report of the Commissioners to Remedy Defects of the Federal Government (Annapolis, September 14, 1786)",
+   "C. Kendrick, Shays's forces fleeing troops at Springfield (c. 1902)"
   ]
  },
+ "totalPoints": 7,
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1773-1780s. See documents."
+  "source_note": "Seven documents, 1777-1902. See documents."
  },
- "prompt": "Evaluate the extent to which the ideals of the American Revolution changed American society in the period 1775-1800.",
+ "prompt": "Evaluate the extent to which the government under the Articles of Confederation was effective in addressing the challenges facing the United States in the period 1781-1789.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "June 1776",
-   "title": "Virginia Declaration of Rights, Section 1",
-   "source": "Virginia Declaration of Rights, Section 1, adopted June 12, 1776. Public domain.",
-   "sourcing": "George Mason's Virginia Declaration, adopted weeks before the Declaration of Independence, stating the natural-rights philosophy the new states claimed.",
-   "text": "\u201cThat all men are by nature equally free and independent, and have certain inherent rights, of which, when they enter into a state of society, they cannot, by any compact, deprive or divest their posterity; namely, the enjoyment of life and liberty, with the means of acquiring and possessing property, and pursuing and obtaining happiness and safety.\u201d"
+   "date": "November 1777",
+   "title": "Articles of Confederation, Article III",
+   "source": "Articles of Confederation, Article III, adopted by Congress November 15, 1777.",
+   "sourcing": "The frame of government itself, written as the states broke from Britain and wary of any distant authority.",
+   "text": "“The said States hereby severally enter into a firm league of friendship with each other, for their common defence, the security of their Liberties, and their mutual and general welfare, binding themselves to assist each other, against all force offered to, or attacks made upon them, or any of them, on account of religion, sovereignty, trade, or any other pretence whatever.”"
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "March 1776",
-   "title": "Abigail Adams on the ladies",
-   "source": "Abigail Adams to John Adams, March 31, 1776 (abridged). Public domain.",
-   "sourcing": "A private letter from Abigail Adams to her husband John, then in Congress, asking that the new laws treat wives fairly.",
-   "text": "\u201cI have sometimes been ready to think that the passion for Liberty cannot be Eaquelly Strong in the Breasts of those who have been accustomed to deprive their fellow Creatures of theirs. . . . If perticuliar care and attention is not paid to the Laidies we are determined to foment a Rebelion, and will not hold ourselves bound by any Laws in which we have no voice, or Representation.\u201d"
+   "date": "November 1777",
+   "title": "Articles of Confederation, Article VIII",
+   "source": "Articles of Confederation, Article VIII, adopted by Congress November 15, 1777 (abridged).",
+   "sourcing": "The revenue article of the same frame of government, showing how Congress was meant to pay for itself.",
+   "text": "“All charges of war, and all other expenses that shall be incurred for the common defense or general welfare, and allowed by the United States in Congress assembled, shall be defrayed out of a common treasury, which shall be supplied by the several States in proportion to the value of all land within each State. . . . The taxes for paying that proportion shall be laid and levied by the authority and direction of the legislatures of the several States within the time agreed upon by the United States in Congress assembled.”"
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "February 1780",
-   "title": "Paul Cuffe and others petition Massachusetts",
-   "source": "Petition of Paul Cuffe, John Cuffe, and others to the Massachusetts General Court, February 10, 1780 (abridged). Public domain.",
-   "sourcing": "Free Black men of Dartmouth, Massachusetts, petitioning the legislature after refusing to pay taxes they had no vote in levying.",
-   "text": "\u201cThat we being chiefly of the African extract, and by reason of long bondage and hard slavery, we have been deprived of enjoying the profits of our labor. . . . Your petitioners further show, that we apprehend ourselves to be aggrieved, in that, while we are not allowed the privilege of freemen of the State, having no vote or influence in the election of those that tax us, yet many of our colour (as is well known) have cheerfully entered the field of battle in the defence of the common cause.\u201d"
+   "date": "July 13, 1787",
+   "title": "Northwest Ordinance, Article VI",
+   "source": "Northwest Ordinance, Article VI, July 13, 1787.",
+   "sourcing": "A law passed by the Confederation Congress itself, two months before the Constitution was signed.",
+   "text": "“There shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes, whereof the party shall have been duly convicted: Provided, always, That any person escaping into the same, from whom labor or service is lawfully claimed in any one of the original States, such fugitive may be lawfully reclaimed, and conveyed to the person claiming his or her labor or service as aforesaid.”"
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "1773",
-   "title": "Phillis Wheatley on Black spiritual equality",
-   "source": "Phillis Wheatley, \u201cOn Being Brought from Africa to America,\u201d in Poems on Various Subjects, Religious and Moral (London, 1773). Public domain.",
-   "sourcing": "An enslaved Boston poet, published in London, addressing white Christian readers in the language of their own faith.",
-   "text": "\u201cSome view our sable race with scornful eye, / \u2018Their colour is a diabolic die.\u2019 / Remember, Christians, Negroes, black as Cain, / May be refin'd, and join th' angelic train.\u201d"
+   "kind": "image",
+   "date": "c. 1902",
+   "title": "Shays's forces fleeing troops at Springfield",
+   "source": "C. Kendrick, Shays's forces fleeing troops at Springfield, c. 1902.",
+   "sourcing": "An engraving made about a century after the event, picturing how the rebellion ended at Springfield in 1787.",
+   "figure": "u3/barrons-2027-ch05-07.jpg",
+   "text": "The engraving shows armed farmers fleeing through a village street in Springfield, Massachusetts, as uniformed troops with a cannon advance behind them. The farmers, many carrying muskets, run past bare winter trees and a white house."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "March 1780",
-   "title": "Pennsylvania's Gradual Abolition Act",
-   "source": "An Act for the Gradual Abolition of Slavery, Pennsylvania, March 1, 1780 (paraphrased). Public record.",
-   "sourcing": "The Pennsylvania legislature's gradual abolition law, the first of its kind, written to end slavery slowly while protecting owners' property.",
-   "text": "Every child born in Pennsylvania after March 1, 1780, shall be free upon reaching twenty-eight years of age. Any enslaved person not registered by their owner before November 1, 1780, shall be free at once. No enslaved person living in Pennsylvania in 1780 is freed outright by this act."
+   "date": "October 31, 1786",
+   "title": "George Washington on the tumults in Massachusetts",
+   "source": "George Washington to Henry Lee, Jr., Mount Vernon, October 31, 1786.",
+   "sourcing": "A private letter from the most respected American, written at the height of Shays's Rebellion to a member of Congress.",
+   "text": "“You talk, my good Sir, of employing influence to appease the present tumults in Massachusetts. I know not where that influence is to be found, or, if attainable, that it would be a proper remedy for the disorders. Influence is no government. Let us have one by which our lives, liberties, and properties will be secured, or let us know the worst at once.”"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "December 1775",
-   "title": "Virginia answers Dunmore's Proclamation",
-   "source": "Virginia Convention declaration, December 14, 1775 (abridged). Public domain.",
-   "sourcing": "Virginia's Patriot government answering Dunmore's offer of freedom with threats of punishment and an offer of pardon for return.",
-   "text": "\u201cWe think it proper to declare, that all slaves who have been, or shall be seduced, by his lordship's proclamation, or other arts, to desert their masters' service, and take up arms against the inhabitants of this colony, shall be liable to such punishment as shall hereafter be directed by the General Convention. . . . we hereby promise pardon to them, they surrendering themselves to Col. William Woodford, or any other commander of our troops, and not appearing in arms after the publication hereof.\u201d"
+   "date": "September 14, 1786",
+   "title": "Report of the Annapolis Convention",
+   "source": "Report of the Commissioners to Remedy Defects of the Federal Government, Annapolis, September 14, 1786 (abridged).",
+   "sourcing": "The report of commissioners from five states who met to discuss trade and found they could not act.",
+   "text": "“Your Commissioners did not conceive it advisable to proceed on the business of their mission, under the Circumstance of so partial and defective a representation. . . . Your Commissioners, with the most respectful deference, beg leave to suggest their unanimous conviction, that it may essentially tend to advance the interests of the union, if the States . . . would themselves concur, and use their endeavours to procure the concurrence of the other States, in the appointment of Commissioners, to meet at Philadelphia on the second Monday in May next, to take into consideration the situation of the United States, to devise such further provisions as shall appear to them necessary to render the constitution of the Federal Government adequate to the exigencies of the Union.”"
   },
   {
    "n": 7,
-   "kind": "image",
-   "date": "c. 1780s",
-   "title": "Enslaved people dancing in South Carolina (The Old Plantation)",
-   "source": "The Old Plantation, attributed to John Rose, South Carolina, c. 1780s. Public domain.",
-   "sourcing": "A watercolor of enslaved people's community life in South Carolina, painted in the 1780s, when slavery was growing stronger in the South.",
-   "figure": "u3/old-plantation-banjo-1780s.jpg",
-   "text": "The watercolor shows enslaved people in South Carolina dancing to banjo music outside their houses, dressed in bright clothes, with a row of cabins behind them."
+   "kind": "table",
+   "date": "1781-1787",
+   "title": "Western land cessions to the national government",
+   "source": "Table compiled from the Journals of the Continental Congress: New York, March 1, 1781; Virginia, March 1, 1784; Massachusetts, April 19, 1785; Connecticut, September 13-14, 1786; South Carolina, August 9, 1787.",
+   "sourcing": "A table drawn from the Journals of the Continental Congress, recording each state's cession of its western claims.",
+   "text": "| State | Date of cession |\n|---|---|\n| New York | March 1, 1781 |\n| Virginia | March 1, 1784 |\n| Massachusetts | April 19, 1785 |\n| Connecticut | September 13-14, 1786 |\n| South Carolina | August 9, 1787 |"
+  }
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-dbq-0010",
+   "file": "u3/barrons-2027-ch05-07.jpg",
+   "caption": "Shays's forces fleeing troops at Springfield, C. Kendrick, c. 1902",
+   "alt": "Engraving of armed farmers fleeing through a Springfield street as uniformed troops with a cannon advance behind them",
+   "license": "Public domain",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Shays_forces_flee_Continental_troops%2C_Springfield.jpg"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the ideals of the American Revolution changed American society in 1775-1800, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the government under the Articles was effective in addressing the challenges of 1781-1789, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The government under the Articles of Confederation was effective only narrowly between 1781 and 1789, because it organized the western lands and held the states in a league through the war's aftermath, but it failed to raise reliable revenue, suppress disorder with its own authority, or regulate trade, and those failures convinced national leaders that the Union required a stronger constitution."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the war for independence, the writing of new state constitutions, or the Enlightenment ideas the Patriots drew on.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the war for independence and its debts, the fear of distant authority after British rule, or the writing of new state constitutions.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The United States emerged from independence burdened by war debts, unpaid soldiers, and deep suspicion of distant authority after British rule. The Articles therefore created a firm league of sovereign states rather than a national government with independent taxing power. That design reflected revolutionary fears faithfully, but it left Congress dependent on the very state legislatures whose cooperation it needed to pay debts, defend frontiers, and keep order."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about how revolutionary ideals changed or failed to change American society.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about how effective the Articles government was.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 2, Article VIII supplying the common treasury through taxes laid by state legislatures, supports the claim that Congress lacked effective fiscal power because it could request money but not compel payment. Document 5's Washington insisting during Shays's Rebellion that influence is no government shows that weakness becoming disorder. Document 3's Northwest Ordinance banning slavery north of the Ohio and setting terms for new states shows the contrasting case in which Confederation Congress legislated successfully for territory the states had surrendered."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both change and limits.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both effectiveness and failure.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 2's Article VIII funding Congress through state-laid taxes shows revenue depending on state cooperation; Document 3's Northwest Ordinance banning slavery in the territory shows effective western legislation; Document 4's Kendrick engraving showing Shays's farmers fleeing troops at Springfield shows order restored beyond Congress; Document 5's Washington calling influence no government shows elite alarm; Document 6's Annapolis report calling representation partial and defective shows reformers seeking a Philadelphia convention; Document 7's cessions from New York in 1781 to South Carolina in 1787 show states creating a national domain."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as Vermont's 1777 constitution, Rhode Island's 1778 enlistment act, the Northwest Ordinance of 1787, or the cotton gin of 1793.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the failure of Robert Morris's 5 percent impost, Britain keeping its western forts, Spain closing the Mississippi to American trade, or the Land Ordinance of 1785.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "Congress proposed Robert Morris's five percent impost on imports in 1781 to give the Confederation independent revenue, but Rhode Island's refusal blocked the amendment because the Articles required unanimous state approval. The episode proves fiscal failure was structural rather than accidental: even a modest national tax supported by most states could die by one legislature's veto, leaving war debts unpaid and Congress begging for requisitions it could not enforce."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Adams's private letter or Virginia's threatening declaration.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Washington's private alarm, the Annapolis report's call for a new convention, or the Kendrick engraving as a later picture of the rebellion.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Washington wrote privately to Henry Lee Jr. during Shays's Rebellion, Document 5's demand for a government securing lives, liberties, and properties is useful for showing how alarming disorder appeared to a national leader, though it cannot prove Massachusetts farmers' grievances. Because the Northwest Ordinance was an enacted law of Confederation Congress, Document 3's slavery ban is useful for proving the government could act decisively where states had ceded land, supporting a verdict of narrow rather than total failure."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by group or region, showing where the ideals changed society and where they left it standing.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D",
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by challenge, showing where the Articles government succeeded with western lands and where it failed with money, order, and trade.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The Articles succeeded precisely where success required states to give something up and failed where government had to act on its own. Cessions let Congress survey land, ban slavery in the Northwest, and promise equal statehood, yet requisitions, Shays's Rebellion, and the Annapolis meeting exposed a center without money, troops, or commercial authority — effectiveness in the West therefore confirms, rather than contradicts, weakness at the core."
   }
  ],
- "modelOutline": "Thesis: The Revolution's ideals changed American society unevenly \u2014 they gave women, free Black people, and enslaved people a language to claim rights with, and they moved northern states toward emancipation, but they left slavery standing in the South and women's legal standing nearly untouched.\nContext: The war was fought for independence from Britain, and the new states wrote constitutions promising natural rights. Those promises were published to the world, so anyone who read them could ask whether they applied to them.\nEvidence of change: Document 1 states the promise in Virginia's own words. Document 3 shows free Black men claiming it, and Document 4 shows an enslaved poet claiming it. Document 5 shows the promise becoming law, in gradual form, in Pennsylvania.\nEvidence of limits: Document 2 shows a woman claiming the promise in a private letter to her husband. Document 6 shows Virginia's Patriots threatening punishment for enslaved people who sought freedom, and offering pardon only for return. Document 7 shows enslaved community life continuing in the South.\nBeyond the documents: Vermont banned slavery in its 1777 constitution, and Rhode Island let enslaved men win freedom by enlisting in 1778. The Northwest Ordinance of 1787 banned slavery in the territory, while the cotton gin of 1793 made southern slavery more profitable.\nSourcing: Adams wrote a private letter to her husband, so her plea shows what women asked for, not what Congress granted. Virginia's Convention wrote to frighten enslaved people back, so its threats show what the Patriots feared, not what they believed.\nComplexity: The ideals changed society most where they were claimed by the people they left out, and least where they threatened property and power \u2014 the same words that ended slavery in the North left it standing in the South.",
- "totalPoints": 7,
- "figures": [
-  {
-   "id": "fig-apush-dbq-0009",
-   "file": "u3/old-plantation-banjo-1780s.jpg",
-   "caption": "The Old Plantation, attributed to John Rose, South Carolina, c. 1780s",
-   "alt": "Watercolor of enslaved people in South Carolina dancing to banjo music outside their houses, with a row of cabins behind them",
-   "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Slave_dance_to_banjo,_1780s.jpg"
-  }
- ]
+ "modelOutline": "Thesis: The government under the Articles was effective at only one of its great challenges: it organized the western lands, but it failed at money, order, and trade, so its effectiveness was narrow and its failures forced its replacement.\nContext: The United States came out of the war for independence in debt and wary of distant authority. The Articles were written to keep power close to home, with a league of sovereign states and no power to tax.\nEvidence of failure: Document 2 shows the revenue system depended on the states, and the states paid late or not at all. Document 5 shows Washington calling influence no government during Shays's Rebellion. Document 4 shows the rebellion put down by force outside Congress's power. Document 6 shows reformers at Annapolis unable to act on trade and calling for a new convention.\nEvidence of effectiveness: Document 7 shows the states ceding their western claims to create a national domain. Document 3 shows the Northwest Ordinance banning slavery north of the Ohio and setting a path to statehood. Document 1 shows the league the states agreed to, which held them together through the war.\nSourcing: Document 5 is George Washington writing privately to Henry Lee, Jr., a member of Congress, during Shays's Rebellion, so it proves how alarming the crisis looked to a national leader, not what Massachusetts farmers wanted. Document 3 is the Northwest Ordinance, a law Confederation Congress passed in July 1787, so it proves government could act effectively where states had ceded land. Together they support a narrow verdict: failure appears through elite alarm at disorder, success through an actual statute organizing the West.\nBeyond the documents: Robert Morris's 5 percent impost failed because amendments needed all thirteen states, and Britain kept its western forts while Spain closed the Mississippi to American trade.\nComplexity: The Articles succeeded exactly where the states agreed to give up something, the western lands, and failed everywhere the government needed to act on its own, with money, troops, and trade."
 }

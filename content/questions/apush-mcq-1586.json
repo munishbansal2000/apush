@@ -51,7 +51,7 @@
  "stimulus": {
   "kind": "mixed",
   "text": "Source 1: The painting shows President Lincoln reading the Emancipation Proclamation to his cabinet in 1862. It was painted by Francis Bicknell Carpenter in 1864.\n\nSource 2: The Emancipation Proclamation, January 1, 1863:\n“And by virtue of the power, and for the purpose aforesaid, I do order and declare that all persons held as slaves within said designated States, and parts of States, are, and henceforward shall be free; and that the Executive government of the United States, including the military and naval authorities thereof, will recognize and maintain the freedom of said persons.”\n\nSource 3: Thirteenth Amendment, Section 1 (ratified 1865):\n“Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.”",
-  "source_note": "Painting: Francis Bicknell Carpenter, First Reading of the Emancipation Proclamation of President Lincoln, 1864, U.S. Capitol collection (public domain). Proclamation: final Emancipation Proclamation, January 1, 1863, quoted verbatim (National Archives transcription). Amendment: U.S. Constitution, Amendment XIII, Section 1 (Constitution Annotated, Library of Congress)."
+  "source_note": "Painting: Francis Bicknell Carpenter, First Reading of the Emancipation Proclamation of President Lincoln, 1864, U.S. Capitol collection. Proclamation: final Emancipation Proclamation, January 1, 1863 (National Archives transcription). Amendment: U.S. Constitution, Amendment XIII, Section 1 (Constitution Annotated, Library of Congress)."
  },
  "stimulus_set": "emancipation-two-steps",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -60,12 +60,12 @@
   {
    "key": "A",
    "text": "Lincoln wrote the Proclamation alone, without consulting anyone.",
-   "misconception": "The painting shows Lincoln reading it to his cabinet, a room full of advisers."
+   "misconception": "Erases the cabinet gathered around the reading."
   },
   {
    "key": "B",
    "text": "The Proclamation was issued the day Lincoln was inaugurated.",
-   "misconception": "Background: the Proclamation came in January 1863, nearly two years after the inauguration of March 1861."
+   "misconception": "Backdates the Proclamation to inauguration day."
   },
   {
    "key": "C",
@@ -73,15 +73,15 @@
   },
   {
    "key": "D",
-   "text": "The cabinet voted the Proclamation down and Lincoln issued it anyway.",
-   "misconception": "Background: the painting shows a reading to the cabinet, not a vote, and the Proclamation was issued."
+   "text": "The cabinet voted the Proclamation down in 1862 and Lincoln issued it anyway over objections",
+   "misconception": "Reads a cabinet reading as a cabinet vote."
   }
  ],
  "rationales": {
   "A": "The painting shows seven cabinet members gathered around the table, listening as Lincoln reads.",
-  "B": "Background: the Proclamation is dated January 1, 1863; Lincoln took office in March 1861.",
+  "B": "The Proclamation is dated January 1, 1863; Lincoln took office in March 1861.",
   "C": "Lincoln reads the draft aloud to his advisers in 1862, months before it took effect, which is how a major war measure is prepared.",
-  "D": "Background: the image shows a reading, not a vote, and nothing in it shows the cabinet rejecting the plan.",
+  "D": "The image shows a reading in 1862, not a vote, and nothing in it shows the cabinet rejecting the plan or Lincoln overriding objections in 1863.",
   "general": "1. Look at the scene: Lincoln sits at a table reading a paper, and his cabinet listens.\n2. The painting is dated 1864 and shows a meeting in 1862, months before the Proclamation took effect.\n3. A president reading a draft to his advisers is deliberating, not acting on impulse.\n4. So the painting shows emancipation as a considered war measure, not a sudden stroke.\nRemember: a scene of deliberation is evidence about how a decision was made."
  },
  "figures": [

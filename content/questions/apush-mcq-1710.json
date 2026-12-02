@@ -20,7 +20,7 @@
  "stem": "What process is shown in the image?",
  "stimulus": {
   "kind": "image",
-  "source_note": "Nineteenth-century engraving of a Bessemer converter in operation, Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Bessemer_process.jpg",
+  "source_note": "Nineteenth-century engraving of a Bessemer converter in operation (Wikimedia Commons).",
   "text": "The image shows a Bessemer converter at work inside a steel mill. A large pear-shaped vessel throws off a shower of white-hot sparks as air blasts through molten iron. A ladle and tools lie in the foreground. The converter is the tall upright vessel in the center."
  },
  "stimulus_set": "bessemer-converter",
@@ -32,25 +32,25 @@
   {
    "key": "B",
    "text": "The open-hearth process, which melted scrap iron in a furnace",
-   "misconception": "Background: the open-hearth process came later and used a shallow furnace, not a pear-shaped converter that blows air through molten iron."
+   "misconception": "Confuses a shallow open-hearth furnace with an air-blast converter."
   },
   {
    "key": "C",
    "text": "The puddling process, which stirred molten iron by hand",
-   "misconception": "Background: puddling was an older, slower way of working iron by hand; it did not use a converter vessel like the one shown."
+   "misconception": "Confuses hand-stirred puddling with converter steelmaking."
   },
   {
    "key": "D",
    "text": "The smelting of copper ore in a blast furnace",
-   "misconception": "Background: the converter shown worked iron into steel; copper smelting used different furnaces and ores."
+   "misconception": "Mistakes an iron-to-steel converter for copper smelting."
   }
  ],
  "rationales": {
-  "A": "Background from the books: the Bessemer process blew air into molten iron, burning out impurities and leaving steel. The upright vessel throwing off sparks is the converter itself.",
-  "B": "Background: the open-hearth process used a wide, shallow furnace, not a converter. It grew important later, after Bessemer steel was already common.",
-  "C": "Background: puddling made wrought iron by stirring molten iron by hand. It was slow, costly work, and it never used a converter vessel.",
-  "D": "Background: copper smelting turned ore into copper, not iron into steel. The vessel and the sparks point to steelmaking, not copper.",
-  "general": "Look at the vessel first, then name what it does.\n1. The pear-shaped vessel is a converter, throwing off a shower of sparks as air blasts through molten iron.\n2. Background: blowing air through molten iron in that vessel burned out impurities and left steel, and that is the Bessemer process.\n3. The other choices name real metalworking methods, but none of them uses a converter like this one.\nRemember: name a process by the tool that does the work."
+  "A": "The Bessemer process blew air into molten iron, burning out impurities and leaving steel. The upright vessel throwing off sparks is the converter itself.",
+  "B": "The open-hearth process used a wide, shallow furnace, not a converter. It grew important later, after Bessemer steel was already common.",
+  "C": "Puddling made wrought iron by stirring molten iron by hand. It was slow, costly work, and it never used a converter vessel.",
+  "D": "Copper smelting turned ore into copper, not iron into steel. The vessel and the sparks point to steelmaking, not copper.",
+  "general": "Look at the vessel first, then name what it does.\n1. The pear-shaped vessel is a converter, throwing off a shower of sparks as air blasts through molten iron.\n2. Blowing air through molten iron in that vessel burned out impurities and left steel, and that is the Bessemer process.\n3. The other choices name real metalworking methods, but none of them uses a converter like this one.\nRemember: name a process by the tool that does the work."
  },
  "grounding": {
   "books": [

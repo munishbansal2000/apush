@@ -42,8 +42,8 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Figures: battle deaths (385) and total deaths (2,446) per Barron's Premium 2027, Chapter 9, and 5 Steps to a 5 2024, Chapter 19; disease deaths (2,061) are the total minus the battle deaths.",
-  "text": "| Cause of death | American deaths in the Spanish-American War, 1898 |\n| Killed in battle | 385 |\n| Died of disease | 2,061 |\n| Total | 2,446 |\nSource: battle deaths (385) and total deaths (2,446) per Barron's Premium 2027, Chapter 9, and 5 Steps to a 5 2024, Chapter 19; disease deaths (2,061) are the total minus the battle deaths."
+  "source_note": "American deaths in the Spanish-American War, 1898",
+  "text": "| Cause of death | American deaths in the Spanish-American War, 1898 |\n| Killed in battle | 385 |\n| Died of disease | 2,061 |\n| Total | 2,446 |\nDisease deaths (2,061) are the total deaths minus the battle deaths."
  },
  "stimulus_set": "two-wars-table",
  "source": "original; stimulus is a data table drawn from the course books",
@@ -51,13 +51,13 @@
  "options": [
   {
    "key": "A",
-   "text": "The label is wrong because the war lasted three years, not four months",
-   "misconception": "The Spanish-American War lasted about four months; the three-year war was the Philippine-American War."
+   "text": "The label is wrong because the war lasted three whole years, not four months",
+   "misconception": "Confuses this short war with the longer Philippine war."
   },
   {
    "key": "B",
    "text": "The label is right because no Americans died",
-   "misconception": "The table shows 2,446 American deaths; the war was not bloodless."
+   "misconception": "Calls a war with thousands dead bloodless."
   },
   {
    "key": "C",
@@ -66,7 +66,7 @@
   {
    "key": "D",
    "text": "The label fits because the Philippines cost few lives",
-   "misconception": "The table covers the Spanish-American War only, and the Philippines war cost far more lives."
+   "misconception": "Judges this war's label by another war's cost."
   }
  ],
  "rationales": {

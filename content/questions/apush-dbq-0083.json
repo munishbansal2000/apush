@@ -1,161 +1,187 @@
 {
-  "id": "apush-dbq-0083",
-  "type": "dbq",
-  "unit": 7,
-  "topics": [
-    "7.14"
+ "id": "apush-dbq-0083",
+ "type": "dbq",
+ "unit": 8,
+ "topics": [
+  "8.8"
+ ],
+ "lesson": "apush-u8-l3",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "WOR",
+  "PCE"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.8 The Vietnam War"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Background to American Involvement in Vietnam"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The “Domino Theory”"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Gulf of Tonkin Resolution"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "“Vietnamization” of the Vietnam War"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The Nature of the Vietnam War"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "WOR",
-    "PCE"
-  ],
-  "reasoning": "causation",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.14 Postwar Diplomacy"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": [
-      "Paraphrase of the Atlantic Charter, August 1941",
-      "Paraphrase of the Declaration on Liberated Europe, Yalta, February 1945",
-      "Paraphrase of the Potsdam Protocol's decisions on Germany, August 1945",
-      "Paraphrase of the United Nations Charter, signed June 26, 1945",
-      "Description of the photograph of the Allied leaders at Potsdam, 1945"
-    ]
+  "primary_sources": [
+   "Geneva Accords, Final Declaration of the Geneva Conference, July 21, 1954 (paraphrased)",
+   "Dwight D. Eisenhower, news conference, April 7, 1954 (paraphrased)",
+   "Gulf of Tonkin Resolution, Public Law 88-408, August 7, 1964 (paraphrased)",
+   "Paris Peace Accords, January 27, 1973 (public record)"
+  ]
+ },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the photograph is a public-domain U.S. Army photograph viewed before writing",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "DBQ: documents below are the stimulus."
+ },
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which American involvement in Vietnam from 1954 to 1973 was driven by the policy of containment.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "July 1954",
+   "title": "Divided until the elections",
+   "source": "Paraphrase of the Final Declaration of the Geneva Conference, July 21, 1954.",
+   "sourcing": "The accords were written by the powers settling the French war, so they treat the division as a temporary regrouping, not a permanent border — the promised elections are the point the argument turns on.",
+   "text": "Paraphrase of the Final Declaration of the Geneva Conference, July 21, 1954. The accords ended the French war in Indochina and divided Vietnam at the 17th parallel into a Communist North and a non-Communist South. The division was temporary: general elections were to be held in July 1956, under international supervision, to reunify the country. The elections were never held."
   },
-  "stimulus_set": null,
-  "source": "original; documents drawn from paraphrases of 1941-1945 conference declarations and charters, a table of the occupation zones, and a description of a 1945 photograph",
-  "prompt": "Evaluate the extent to which the wartime conferences of 1943-1945 laid the foundations for the Cold War.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "1941",
-      "title": "The Atlantic Charter",
-      "source": "Paraphrase of the Atlantic Charter, the joint statement by President Roosevelt and Prime Minister Churchill, August 1941.",
-      "text": "Paraphrase: The two leaders said neither nation sought new territory, all peoples had the right to choose their own form of government, trade should be open, and all nations should be free from fear and want. They called for disarming aggressor nations and building a wider system of general security after the war.",
-      "sourcing": "A joint statement of war aims issued before the United States entered the war. It states hopes, not agreements with the Soviet Union."
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "1943",
-      "title": "The Tehran Conference",
-      "source": "Paraphrase of the agreements reached at Tehran, Iran, November-December 1943, as described in Barron's Chapter 9.",
-      "text": "Paraphrase: Roosevelt, Churchill, and Stalin agreed that the invasion of France would go forward in 1944, timed with a major Soviet offensive. Stalin promised that the Soviet Union would join the war against Japan once Germany was defeated. The leaders agreed in principle to form a new international organization to keep the peace.",
-      "sourcing": "An account of a wartime meeting of the three leaders. It records military agreements, not a settlement of postwar Europe."
-    },
-    {
-      "n": 3,
-      "kind": "text",
-      "date": "1945",
-      "title": "The Declaration on Liberated Europe",
-      "source": "Paraphrase of the Declaration on Liberated Europe, agreed at Yalta, February 1945.",
-      "text": "Paraphrase: The three leaders declared that the peoples freed from German rule had the right to choose their own governments through free elections. The Allied governments promised to help those peoples form democratic governments and to hold free elections as soon as possible.",
-      "sourcing": "A promise made by all three leaders, including Stalin. Students should weigh the promise against what followed in Eastern Europe."
-    },
-    {
-      "n": 4,
-      "kind": "table",
-      "date": "1945",
-      "title": "Germany's occupation zones",
-      "source": "Table of the four occupation zones agreed at Yalta and confirmed at Potsdam, 1945.",
-      "text": "| Zone | Occupying power |\n| Southern Germany | United States |\n| Northwestern Germany | Britain |\n| Southwestern Germany | France |\n| Eastern Germany | Soviet Union |\n\nBerlin, inside the Soviet zone, was divided into four sectors.",
-      "sourcing": "A table of the agreed division. The zones were meant to be temporary, but they became the lines of the Cold War."
-    },
-    {
-      "n": 5,
-      "kind": "text",
-      "date": "1945",
-      "title": "The Potsdam decisions on Germany",
-      "source": "Paraphrase of the Potsdam Protocol's decisions on Germany, August 1945.",
-      "text": "Paraphrase: The leaders agreed to strip Germany of its military power, remove Nazis from public life, and rebuild German life on a democratic basis. Each occupying power would take reparations mainly from its own zone, and the Soviet Union would also receive part of the industrial equipment removed from the western zones.",
-      "sourcing": "A protocol agreed by the three powers after Germany's surrender. Its reparations rule let each power treat its own zone as it chose."
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "1945",
-      "title": "The United Nations Charter",
-      "source": "Paraphrase of the purposes set out in the United Nations Charter, signed at San Francisco, June 26, 1945.",
-      "text": "Paraphrase: The Charter said the United Nations would keep the peace, settle disputes without war, and encourage cooperation among nations. In the Security Council, five permanent members, the United States, the Soviet Union, Britain, France, and China, could each block a decision by veto.",
-      "sourcing": "A founding document signed by 50 nations. It shows the Allies still building shared institutions even as they disagreed over Europe."
-    },
-    {
-      "n": 7,
-      "kind": "image",
-      "date": "1945",
-      "title": "The new leaders at Potsdam",
-      "source": "Description of the photograph of the Allied leaders at Potsdam, circa July 28 to August 1, 1945 (USA C-1860).",
-      "text": "Description: The photograph shows three men seated in wicker chairs outdoors: British Prime Minister Clement Attlee, President Harry S. Truman, and Soviet leader Joseph Stalin. Four advisers stand behind them. Two of the seated men differ from the leaders photographed at Yalta five months earlier.",
-      "sourcing": "A photograph taken during the conference. It shows new faces, but the Soviet leader, Stalin, is the one face that did not change."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the wartime conferences of 1943-1945 laid the foundations for the Cold War, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the wartime alliance against Germany and Japan, the failure of the League of Nations, or the Soviet Union carrying most of the fighting against Germany before 1944.",
-      "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-      "notEarned": "Naming documents without describing their content does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
-      "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Soviet installation of a Communist government in Poland, the division of Berlin, the atomic monopoly, or the Potsdam Declaration's demand for Japan's unconditional surrender.",
-      "notEarned": "A vague reference to the Cold War with no specific example does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a promise made by all three leaders that later failed, a protocol agreed after Germany's surrender, or a photograph that shows new faces but the same Soviet leader.",
-      "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.C",
-      "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining that the conferences both built shared institutions and left the disputes that split the alliance, or weighing cooperation against conflict across the documents.",
-      "notEarned": "A one-sided argument that treats the conferences as only cooperative or only divisive does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: the conferences laid the foundations for the Cold War to a large extent, because they settled how to win the war while leaving the shape of postwar Europe open, and the open questions were then settled by armies on the ground rather than by agreement.\n\nGroup 1, cooperation: Documents 1, 2, and 6, the Atlantic Charter, Tehran, and the United Nations Charter, show the Allies building shared aims and institutions. Group 2, promises that failed: Documents 3 and 4, the Declaration on Liberated Europe and the occupation zones, promised free elections and temporary zones, but Soviet-backed governments took power and the zones hardened into borders. Group 3, new tensions: Documents 5 and 7, the Potsdam reparations rule and the photograph of new leaders, show the powers drifting apart once Germany was gone.\n\nOutside evidence: the Soviet installation of a Communist government in Poland, the division of Berlin, and the American atomic monopoly. Complexity: the same conferences that built the United Nations also drew the lines the Cold War followed, so cooperation and conflict came from the same meetings.",
-  "totalPoints": 7
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "April 1954",
+   "title": "Falling dominoes",
+   "source": "Paraphrase of President Dwight D. Eisenhower's news conference, April 7, 1954.",
+   "sourcing": "Eisenhower is explaining to reporters why Indochina matters, so he stresses the spread of communism and the loss of raw materials, not Vietnamese nationalism.",
+   "text": "Paraphrase of President Dwight D. Eisenhower's news conference, April 7, 1954. Eisenhower said that if one country in Southeast Asia fell to communism, the countries around it would follow, like a row of dominoes. He argued that losing Indochina would cost the free world tin, tungsten, and rubber, and would put Japan's trade at risk."
+  },
+  {
+   "n": 3,
+   "kind": "text",
+   "date": "August 1964",
+   "title": "Power to make war",
+   "source": "Paraphrase of the Gulf of Tonkin Resolution, Public Law 88-408, passed August 7, 1964.",
+   "sourcing": "Congress is handing the president broad war powers on the strength of his report, so the resolution shows containment turning into open war.",
+   "text": "Paraphrase of the Gulf of Tonkin Resolution, passed August 7, 1964. After reports that North Vietnamese boats had fired on American destroyers, Congress gave President Lyndon Johnson power to take all necessary steps, including the use of armed force, to prevent further aggression in Southeast Asia. The House voted 416 to 0. The Senate voted 88 to 2."
+  },
+  {
+   "n": 4,
+   "kind": "image",
+   "date": "1965-1968",
+   "title": "Patrol in the jungle",
+   "source": "Photograph: U.S. Army troops on patrol in the Vietnam War. U.S. Army photograph, via Wikimedia Commons.",
+   "sourcing": "An Army photograph of soldiers on patrol, showing the war as the troops themselves fought it, in dense cover against a hidden enemy.",
+   "figure": "u8/pr25e-test3-q42.jpg",
+   "text": "The photograph shows three American soldiers resting during a patrol in Vietnam. They wear helmets and mud-covered uniforms and sit among dense green vegetation, with rifles and ammunition belts across their chests."
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "April 1967",
+   "title": "Promises shot down",
+   "source": "Paraphrase of Martin Luther King Jr., \"Beyond Vietnam,\" Riverside Church, New York, April 4, 1967.",
+   "sourcing": "King is speaking as a moral leader to a church audience, so he judges the war by what it cost the poor at home, not by Cold War strategy.",
+   "text": "Paraphrase of Martin Luther King Jr., \"Beyond Vietnam,\" April 4, 1967. King said the war was draining money and attention from the poor at home. He said, \"The promises of the Great Society have been shot down on the battlefield of Vietnam.\" His stand against the war broke his close ties with President Johnson."
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "November 1969",
+   "title": "Peace with honor",
+   "source": "Paraphrase of President Richard Nixon's policy of Vietnamization, announced November 3, 1969.",
+   "sourcing": "Nixon is speaking to the nation to defend a policy of withdrawal without defeat, so he stresses honor and a gradual handover, not a change of aim.",
+   "text": "Paraphrase of President Richard Nixon's policy of Vietnamization, announced November 3, 1969. Nixon promised \"peace with honor.\" Starting in 1969, his policy replaced American troops with South Vietnamese troops, while American bombing continued. At the same time, Nixon widened the war into Cambodia and Laos."
+  },
+  {
+   "n": 7,
+   "kind": "text",
+   "date": "January 1973",
+   "title": "The war ends for America",
+   "source": "Paraphrase of the Paris Peace Accords, signed January 27, 1973.",
+   "sourcing": "The accords are a negotiated settlement, so they show the limits of containment: the United States left without the victory it had sought.",
+   "text": "Paraphrase of the Paris Peace Accords, signed January 27, 1973. The accords ended direct American fighting in Vietnam, and American troops left. Fighting between North and South Vietnam continued, and in April 1975 North Vietnamese forces took Saigon. In 1976 Vietnam was reunited as one Communist country."
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which American involvement in Vietnam from 1954 to 1973 was driven by the policy of containment, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of containment's role does not earn the point.",
+   "workedExample": "Containment drove American involvement in Vietnam to a great extent, from Eisenhower's domino theory through the Tonkin Resolution to Nixon's Vietnamization, because each step aimed to keep South Vietnam from falling to communism. Containment was not the whole story, however, since Vietnamese nationalism, American credibility, and domestic politics also shaped the war and helped explain why containment failed."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Cold War rivalry with the Soviet Union, the Truman Doctrine, or the Korean War as an earlier containment war.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The United States left World War II committed to stopping Communist expansion, a commitment stated in the Truman Doctrine for Greece and Turkey and tested by war in Korea. By the 1950s that logic reached Southeast Asia, where French defeat in Indochina raised the question of whether Washington would treat Vietnam as another front in the same global contest."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant content from at least three documents, such as the domino theory, the Tonkin Resolution, and Vietnamization.",
+   "notEarned": "Quoting or naming documents without describing what they show does not earn the point.",
+   "workedExample": "Document 2, Eisenhower's warning that Southeast Asian countries would fall like dominoes and cost the free world tin, tungsten, and rubber, shows containment supplying the reason for involvement. Document 3, Congress giving Johnson power to take all necessary steps including armed force, shows containment becoming open war. Document 6, Nixon's Vietnamization replacing American troops with South Vietnamese troops while bombing continued, shows containment pursued by handover rather than abandonment."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including the Geneva Accords and the Paris Peace Accords.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, the Geneva division at the 17th parallel with elections promised for 1956, shows Vietnam partitioned rather than settled. Document 2, Eisenhower's domino theory, shows why Washington feared that partition collapsing. Document 3, the Tonkin Resolution's grant of armed-force authority, shows escalation authorized. Document 4, mud-covered soldiers resting on jungle patrol, shows the guerrilla war containment required. Document 5, King's charge that Great Society promises were shot down in Vietnam, shows domestic cost. Document 7, the Paris Accords ending American fighting before Saigon fell, shows containment failing."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example outside the documents, such as the advisory buildup under Kennedy, the Tet Offensive, or the War Powers Resolution.",
+   "notEarned": "Naming an outside example with no specific detail, or repeating a document's content, does not earn the point.",
+   "workedExample": "The Tet Offensive exposed containment's credibility problem. In January 1968 North Vietnamese and Viet Cong forces attacked cities across South Vietnam, including Saigon, despite American claims that the war was being won. Tet supports the argument because a Communist offensive that was militarily repelled still shattered public trust in official progress reports, revealing how a policy meant to prove resolve instead exposed the gap between Washington's aims and Vietnam's realities."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation for at least two documents, such as Eisenhower warning reporters about falling dominoes or the Geneva Accords treating the division as temporary.",
+   "notEarned": "Restating a document's sourcing note without explaining why it matters does not earn the point.",
+   "workedExample": "Because Eisenhower explained the domino theory to reporters in April 1954, Document 2 stresses falling countries and lost raw materials to justify concern for Indochina, making it useful for containment as official rationale while its silence on Vietnamese nationalism shows what that rationale left out. Because King addressed a church audience in 1967 as a moral leader, Document 5 judges the war by money drained from the poor rather than by Cold War strategy, making it useful for showing containment contested at home even while it still drove policy."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the thesis by showing that containment drove the involvement and also that Vietnamese nationalism limited what containment could achieve, or weighing containment against other motives such as credibility and domestic politics.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Containment explains why the United States entered and stayed, but Vietnamese nationalism explains why containment could not win. Document 1 frames the conflict as a postponed reunification, since elections promised for 1956 were never held, while Document 7 ends with American withdrawal and a reunited Communist Vietnam in 1976. Washington treated the war as stopping an external ideology, yet many Vietnamese treated it as deciding their own nation's future, so the policy drove involvement and set its limit."
+  }
+ ],
+ "modelOutline": "Thesis: Containment drove American involvement in Vietnam to a great extent, from Eisenhower's domino theory through the Tonkin Resolution to Nixon's Vietnamization, but it was not the whole story, since Vietnamese nationalism and the search for credibility also shaped the war, and containment itself failed to achieve its aim.\nContext: The United States came out of World War II committed to stopping the spread of communism, first in Greece and Turkey, then in Korea, and by the 1950s in Southeast Asia.\nEvidence: Document 1 shows the Geneva Accords dividing Vietnam pending elections that were never held, which frames the war as a fight over reunification as well as containment. Document 2 shows Eisenhower's domino theory. Document 3 shows containment turning into war powers. Document 4 shows the guerrilla war American troops actually fought. Document 5 shows King arguing the war drained the Great Society. Document 6 shows Nixon handing the war to Saigon's army. Document 7 shows the United States leaving without victory.\nSourcing: Document 2 is President Eisenhower explaining the domino theory to reporters in April 1954, stressing communism's spread, raw-materials loss. Justifying Indochina to the press, he proves containment as official rationale; silence on Vietnamese nationalism shows what it left out. Document 5 is King, a moral leader addressing a church audience in April 1967, judging the war by its cost to the poor, not Cold War strategy. His audience and purpose explain his frame: containment contested domestically even as it drove the war — explaining involvement, not all.\nOutside evidence: Kennedy raised the advisor count from about 700 to about 16,000, the Tet Offensive shook public trust in 1968, and the War Powers Resolution of 1973 limited the president.\nComplexity: Containment explains why the United States entered and stayed, but the war's nature as a Vietnamese struggle for independence explains why containment could not win it, so the policy drove the involvement and also set its limit.",
+ "totalPoints": 7
 }

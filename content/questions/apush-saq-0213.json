@@ -1,93 +1,91 @@
 {
  "id": "apush-saq-0213",
  "type": "saq",
- "unit": 7,
+ "unit": 8,
  "topics": [
-  "7.6"
+  "8.2"
  ],
- "lesson": "apush-u7-l2",
+ "lesson": "apush-u8-l1",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
+ "saq_slot": 2,
+ "totalPoints": 3,
  "skills": [
-  "1.B",
-  "3.B"
+  "1.A",
+  "2.A"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "WOR",
+  "PCE"
  ],
  "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 9",
-    "section": "Topic 7.6 World War I: Home Front"
+    "chapter": "Chapter 10",
+    "section": "Topic 8.2 The Cold War from 1945 to 1980"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 21",
-    "section": "United States and World War I (1914-1921)"
+    "chapter": "Chapter 25",
+    "section": "Origins of the Cold War (1945-1960)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 11",
-    "section": "The Progressive Era and World War I (1900-1920)"
+    "chapter": "Chapter 12",
+    "section": "Truman and the Beginning of the Cold War (1945-1953)"
    }
   ],
   "primary_sources": [
-   "Espionage Act, June 15, 1917",
-   "Schenck v. United States, 249 U.S. 47 (1919)",
-   "Debs v. United States, 249 U.S. 211 (1919)"
+   "Harry S. Truman, address to a joint session of Congress, March 12, 1947"
   ]
  },
- "source": "original; stimulus quoted verbatim from the Espionage Act, June 15, 1917",
  "stimulus": {
   "kind": "text",
-  "source_note": "Verbatim excerpt from the Espionage Act, June 15, 1917, Section 3 (public domain).",
-  "text": "Espionage Act, June 15, 1917, Section 3 (verbatim excerpt):\n\n\"Whoever, when the United States is at war, shall willfully cause or attempt to cause insubordination, disloyalty, mutiny, or refusal of duty, in the military or naval forces of the United States, or shall willfully obstruct the recruiting or enlistment service of the United States, to the injury of the service of the United States, shall be punished by a fine of not more than $10,000 or imprisonment for not more than twenty years, or both.\""
+  "source_note": "After President Harry S. Truman, address to a joint session of Congress, March 12, 1947.",
+  "text": "President Truman told Congress in March 1947 that Greece needed aid against a Communist-led rebellion and that Turkey needed support against Soviet pressure on the straits to the Mediterranean. He said the United States must support free peoples who were resisting attempted subjugation by armed minorities or by outside pressures, and he warned that the fall of Greece would spread disorder through the whole Middle East."
  },
  "stimulus_set": null,
- "saq_slot": 2,
- "totalPoints": 3,
+ "source": "original; stimulus paraphrased from President Truman's address to Congress, March 12, 1947; survivor 5s24-ch25-saq-01 rewritten against the books (two overseas efforts kept, domestic part reframed as a later consequence)",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one action the Espionage Act made a crime.",
-   "modelAnswer": "One crime was willfully obstructing the recruiting or enlistment service of the United States. The act also made it a crime to cause insubordination, disloyalty, mutiny, or refusal of duty among soldiers and sailors.",
+   "prompt": "Identify one country Truman says the United States should aid, and the reason he gives.",
+   "modelAnswer": "Truman says the United States should aid Greece, which faced a Communist-led rebellion that threatened its government. He also names Turkey, which faced Soviet pressure for control of the straits to the Mediterranean.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names a specific crime from the act, such as obstructing recruiting, or causing insubordination, disloyalty, mutiny, or refusal of duty.",
-     "notEarned": "A vague statement that the act 'limited speech' without naming a specific crime."
+     "criterion": "Earns the point for identifying Greece or Turkey with the reason Truman gives, such as the rebellion in Greece or Soviet pressure on Turkey.",
+     "notEarned": "Naming a country without giving Truman's reason does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how the government used the Espionage Act against critics of the war.",
-   "modelAnswer": "The government charged thousands of Americans under the act, and more than 1,000 were convicted. The Socialist leader Eugene Debs was sentenced to ten years in prison for his Canton speech, and the government used the law to break up radical groups such as the Industrial Workers of the World.",
+   "prompt": "Explain how the Truman Doctrine applied the policy of containment.",
+   "modelAnswer": "Containment meant holding the line against Communist expansion, and the Doctrine did that by sending aid to governments still free rather than attacking Communist states. Truman stated the rule behind the aid, that the United States would support free peoples resisting subjugation, which turned one request into a standing policy. Later aid and alliances followed the same rule wherever communism threatened to spread.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific use of the act against critics, such as the Debs prosecution, the convictions of antiwar speakers, or the breaking up of radical organizations.",
-     "notEarned": "Names a critic without explaining how the act was used against that person or group."
+     "criterion": "Earns the point for explaining how the Doctrine applied containment, such as aiding free governments to hold the line instead of rolling back communism.",
+     "notEarned": "Restating Truman's words without explaining the link to containment does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the Supreme Court responded to a challenge to the Espionage Act.",
-   "modelAnswer": "In Schenck v. United States in 1919, the Court upheld the Espionage Act and affirmed Schenck's conviction. Justice Holmes wrote that speech creating a clear and present danger could be punished, so wartime limits on antiwar speech stood.",
+   "prompt": "Explain one later American action that followed from the Truman Doctrine.",
+   "modelAnswer": "The Marshall Plan followed the Doctrine by rebuilding Western Europe's economies, so that prosperity would block Communist appeals to voters. NATO followed as well, binding the United States to Europe's defense in a peacetime alliance. The Korean War also followed, when American forces fought to restore the border after North Korea invaded the South.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains a specific Supreme Court response, such as upholding the act in Schenck, affirming a conviction, or stating the clear and present danger test.",
-     "notEarned": "A vague statement that the Court 'ruled on the act' without naming the decision or its result."
+     "criterion": "Earns the point for explaining one later action following from the Doctrine, such as the Marshall Plan, NATO, or the Korean War, with the link to the Doctrine stated.",
+     "notEarned": "Naming a later event without explaining how it followed from the Doctrine does not earn the point."
     }
    ]
   }

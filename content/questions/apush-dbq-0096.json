@@ -1,180 +1,167 @@
 {
-  "id": "apush-dbq-0096",
-  "type": "dbq",
-  "unit": 8,
-  "topics": [
-    "8.10"
-  ],
-  "lesson": "apush-u8-l4",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "PCE",
-    "SOC"
-  ],
-  "reasoning": "causation",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "Topic 8.10 The African-American Civil Rights Movement (1960s)"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 27",
-        "section": "The Civil Rights Movement in the 1960s: From Integration to Black Power"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 12",
-        "section": "The Civil Rights Movement"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The Civil Rights Act (1964)"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The Selma to Montgomery March (1965)"
-      },
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 10",
-        "section": "The Voting Rights Act (1965)"
-      }
-    ],
-    "primary_sources": [
-      "Boynton v. Virginia, 364 U.S. 454 (1960) (paraphrased)",
-      "John F. Kennedy, address on civil rights, June 11, 1963 (paraphrased)",
-      "Martin Luther King Jr., address at the March on Washington, August 28, 1963 (paraphrased)",
-      "Lyndon B. Johnson, address to Congress, March 15, 1965 (paraphrased)",
-      "Voting Rights Act of 1965, Public Law 89-110 (paraphrased)"
-    ]
+ "difficulty": 4,
+ "documents": [
+  {
+   "date": "January 1, 1863",
+   "kind": "text",
+   "n": 1,
+   "source": "Abraham Lincoln, Emancipation Proclamation, January 1, 1863.",
+   "sourcing": "Lincoln, as commander in chief, issuing a wartime order that freed enslaved people in designated Confederate-held areas.",
+   "text": "And by virtue of the power, and for the purpose aforesaid, I do order and declare that all persons held as slaves within said designated States, and parts of States, are, and henceforward shall be free; and that the Executive government of the United States, including the military and naval authorities thereof, will recognize and maintain the freedom of said persons.",
+   "title": "Emancipation Proclamation"
   },
-  "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the photograph is public domain",
-  "stimulus": {
-    "kind": "none",
-    "source_note": "DBQ: documents below are the stimulus."
+  {
+   "date": "1865–1866",
+   "kind": "text",
+   "n": 2,
+   "source": "Freedmen’s Bureau Act and report, 1865–1866. Paraphrased.",
+   "sourcing": "A federal agency created to assist formerly enslaved people, reporting on its own work; its account stresses what freedpeople wanted most.",
+   "text": "The Bureau has issued rations to destitute freedmen and refugees. Schools have been established in nearly every Southern state. Freedmen seek above all things land and education as the foundations of freedom.",
+   "title": "The Freedmen’s Bureau at work"
   },
-  "stimulus_set": null,
-  "prompt": "Evaluate the extent to which the federal government advanced civil rights from 1960 to 1965.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "December 1960",
-      "title": "The Court speaks on bus terminals",
-      "source": "Paraphrase of Boynton v. Virginia, 364 U.S. 454, decided December 5, 1960.",
-      "sourcing": "The ruling is a Supreme Court decision, so it states the law, but it did not enforce itself in the South.",
-      "text": "Paraphrase of Boynton v. Virginia, decided December 5, 1960. The Supreme Court ruled that racial segregation in bus terminals serving interstate travel was unconstitutional. Southern states kept enforcing their own segregation rules in the terminals anyway."
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "June 1963",
-      "title": "A moral issue",
-      "source": "Paraphrase of President John F. Kennedy, address on civil rights, June 11, 1963.",
-      "sourcing": "Kennedy speaks as president to the whole nation on television, so he frames civil rights as a moral question for the country, not a regional dispute.",
-      "text": "Paraphrase of President John F. Kennedy, address on civil rights, June 11, 1963. Kennedy called civil rights a moral issue and said the nation faced a choice between right and wrong. He promised to send Congress a civil rights bill that would end segregation in public places."
-    },
-    {
-      "n": 3,
-      "kind": "text",
-      "date": "August 1963",
-      "title": "A dream at the Memorial",
-      "source": "Paraphrase of Martin Luther King Jr., address at the March on Washington, August 28, 1963.",
-      "sourcing": "King speaks to more than 200,000 marchers and a television audience, so he states the movement's hopes in broad, public terms.",
-      "text": "Paraphrase of Martin Luther King Jr., address at the March on Washington, August 28, 1963. King told the marchers he dreamed that America would one day live out the promise that all men are created equal, and that his children would live in a nation where they were judged by the content of their character rather than the color of their skin."
-    },
-    {
-      "n": 4,
-      "kind": "image",
-      "date": "July 1964",
-      "title": "The bill becomes law",
-      "source": "Photograph: President Lyndon Johnson signing the Civil Rights Act, July 2, 1964, public domain (official White House photograph via Wikimedia Commons).",
-      "sourcing": "The photograph shows the signing as a public ceremony, with King standing behind the president, so it presents the law as a shared victory.",
-      "figure": "u8/5s24-ch27-mcq-06.jpg"
-    },
-    {
-      "n": 5,
-      "kind": "text",
-      "date": "August 1964",
-      "title": "A delegation refused",
-      "source": "Paraphrase of Fannie Lou Hamer's testimony to the Democratic National Convention credentials committee, Atlantic City, August 22, 1964.",
-      "sourcing": "Hamer testifies as a sharecropper who was beaten for trying to register to vote, so her words carry the authority of her own experience against the regular party.",
-      "text": "Paraphrase of Fannie Lou Hamer, testimony at the Democratic National Convention, Atlantic City, August 22, 1964. Hamer described being beaten for trying to register to vote in Mississippi and asked whether the nation was ready for that. The Mississippi Freedom Democratic Party asked to be seated as the state's true delegation; the convention offered it two at-large seats instead."
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "March 1965",
-      "title": "We shall overcome",
-      "source": "Paraphrase of President Lyndon Johnson, address to a joint session of Congress, March 15, 1965.",
-      "sourcing": "Johnson speaks to Congress eight days after Bloody Sunday, so he uses the moment to ask for a voting rights law.",
-      "text": "Paraphrase of President Lyndon Johnson, address to Congress, March 15, 1965. Johnson said the struggle in Selma was an American problem, not a Negro problem or a Southern problem. He promised to send Congress a voting rights bill, and he closed by saying, \"We shall overcome.\""
-    },
-    {
-      "n": 7,
-      "kind": "text",
-      "date": "August 1965",
-      "title": "The vote protected",
-      "source": "Paraphrase of the Voting Rights Act of 1965, Public Law 89-110, signed August 6, 1965.",
-      "sourcing": "The act is a law, so its provisions show what the federal government would now do itself, rather than leave to the states or the courts.",
-      "text": "Paraphrase of the Voting Rights Act of 1965, signed August 6, 1965. The act outlawed literacy tests and authorized federal examiners to register voters in places where few Black citizens were registered. It required places with a history of discrimination to get federal approval before changing their voting laws."
-    }
+  {
+   "date": "November 1865",
+   "kind": "text",
+   "n": 3,
+   "source": "Mississippi Black Code, November 1865.",
+   "sourcing": "A Southern state legislature writing a law to define freedpeople’s rights and control their labor.",
+   "text": "Be it enacted . . . that . . . all . . . freedmen, free negroes and mulattoes . . . shall . . . have . . . the . . . right . . . to . . . acquire . . . personal property . . . [but] . . . if . . . any . . . freedman . . . shall . . . be . . . found . . . without . . . lawful . . . employment . . . he . . . shall . . . be . . . deemed . . . a . . . vagrant . . . and . . . fined . . . and . . . hired . . . out . . . to . . . labor.",
+   "title": "Mississippi Black Code"
+  },
+  {
+   "date": "1868",
+   "kind": "text",
+   "n": 4,
+   "source": "Fourteenth Amendment to the U.S. Constitution, ratified 1868.",
+   "sourcing": "A constitutional amendment defining citizenship and limiting what states may do to any person.",
+   "text": "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.",
+   "title": "Fourteenth Amendment"
+  },
+  {
+   "date": "1867",
+   "kind": "text",
+   "n": 5,
+   "source": "Sharecropping contract, Georgia, 1867. Paraphrased from contemporary contracts.",
+   "sourcing": "A labor contract between a landowner and freedmen, showing the terms on which freedpeople worked the land.",
+   "text": "The said freedmen agree to work on the plantation for one year and to receive one-half of the crop after debts for supplies are paid. The landowner shall furnish tools, seed, and housing.",
+   "title": "Sharecropping contract"
+  },
+  {
+   "date": "November 16, 1867",
+   "figure": "pt01/waud-first-vote-1867.jpg",
+   "kind": "image",
+   "n": 6,
+   "source": "Alfred R. Waud, “The First Vote,” Harper’s Weekly, November 16, 1867.",
+   "sourcing": "A Northern illustrated magazine presenting Black voting as orderly and dignified, to persuade Northern readers that Reconstruction is working.",
+   "text": "A Black man in formal clothing places a ballot in a box. Other men, Black and white, stand nearby. The scene is calm and orderly, emphasizing citizenship and participation.",
+   "title": "The First Vote"
+  },
+  {
+   "date": "1871",
+   "kind": "text",
+   "n": 7,
+   "source": "Testimony of a formerly enslaved woman before a congressional committee investigating violence in the South, 1871. Paraphrased.",
+   "sourcing": "A formerly enslaved woman testifying to Congress about night violence; her purpose is to document terror and seek federal protection.",
+   "text": "They came at night in disguise and told us we must not vote or hold meetings. We had thought freedom meant we could live without fear and make our own choices.",
+   "title": "Testimony before a congressional committee"
+  }
+ ],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 7",
+    "section": "Topic 5.10 Reconstruction"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 16",
+    "section": "Era of Reconstruction (1865–1877)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 9"
+   }
   ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or of federal advance, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Jim Crow South, the Cold War pressure on American democracy, or the postwar growth of federal power.",
-      "notEarned": "A sentence of background with no link to the argument does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (first point): earns the point for describing specific examples from at least three documents that support the argument.",
-      "notEarned": "Quoting documents without describing what they show does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (second point): earns the point for using the content of at least six documents to support the argument.",
-      "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence (outside evidence): earns the point for describing at least one specific piece of evidence beyond the documents that supports the argument.",
-      "notEarned": "Repeating a document's content as outside evidence does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining how the point of view, purpose, historical situation, or audience of at least one document shapes what it says.",
-      "notEarned": "Naming a document's author without explaining how that shapes the document does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining both change and continuity, or qualifying the argument with evidence that cuts the other way.",
-      "notEarned": "A one-sided argument with no qualification or counter-evidence does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: The federal government advanced civil rights greatly from 1960 to 1965, but mostly by following the movement's pressure, so the advance was real and reactive.\nGrouping: Documents 1-3 show the government speaking before acting (Boynton ruling, Kennedy address, King's pressure); Documents 4 and 7 show laws passed (Civil Rights Act, Voting Rights Act); Document 5 shows the limits of federal welcome (MFDP refused).\nOutside evidence: The Interstate Commerce Commission ordered segregation ended in interstate bus terminals in September 1961, effective November 1, 1961, after the Freedom Rides; federal marshals protected the Freedom Riders in 1961.\nComplexity: The government moved furthest when the movement forced its hand, and the MFDP's refusal shows that federal support had limits even at its high point, so the argument qualifies the advance it claims.",
-  "totalPoints": 7
+  "primary_sources": [
+   "Abraham Lincoln, Emancipation Proclamation (1863)",
+   "Fourteenth Amendment to the U.S. Constitution (1868)",
+   "Mississippi Black Code (1865)"
+  ]
+ },
+ "id": "apush-dbq-0096",
+ "lesson": "apush-u5-l5",
+ "modelOutline": "Thesis: The Civil War and Reconstruction fundamentally redefined freedom for African Americans from a condition of enslavement to a claim to citizenship, political participation, and economic autonomy, but that redefinition remained incomplete because white violence, Black Codes, and sharecropping limited how fully freedom could be exercised.\n\nLegal change: the Emancipation Proclamation (Doc 1) and the Fourteenth Amendment (Doc 4) moved freedom from a wartime measure to constitutional citizenship.\n\nInstitutional support: the Freedmen’s Bureau (Doc 2) and voting (Doc 6) show new schools, contracts, and political participation.\n\nLimits: Black Codes (Doc 3), sharecropping (Doc 5), and night violence (Doc 7) show freedom constrained by law, debt, and terror.\n\nSourcing: Document 2 is the Freedmen's Bureau reporting its own work in 1865–1866, stressing what freedpeople wanted most. A federal agency presenting its own record proves support institutions existed and what they claimed to do, not how fully they reached freedpeople. Document 7 is a formerly enslaved woman testifying to a congressional committee in 1871 about night violence, seeking federal protection. Her firsthand testimony proves terror as freedpeople lived it; seeking protection explains why it stresses violence that paper citizenship had not stopped.\n\nOutside evidence: the Thirteenth and Fifteenth Amendments, the Ku Klux Klan and the Enforcement Acts, and the Compromise of 1877 with the withdrawal of federal troops.\n\nComplexity: freedom expanded legally and politically but was constrained economically and by violence, so the change was profound but incomplete.",
+ "pool": "test",
+ "prompt": "Evaluate the extent to which the Civil War and Reconstruction changed the meaning of freedom for African Americans in the United States in the period 1861–1877.",
+ "reasoning": "continuity-change",
+ "rubric": [
+  {
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Civil War and Reconstruction changed the meaning of freedom for African Americans, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "The Civil War and Reconstruction fundamentally changed the meaning of freedom for African Americans between 1861 and 1877, redefining it from release from enslavement into claims to citizenship, voting, education, and economic autonomy. The redefinition remained incomplete because Black Codes, sharecropping debt, and white violence limited how fully freedpeople could exercise the rights the law now promised.",
+   "points": 1,
+   "skill": "6.A"
+  },
+  {
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as antebellum slavery, the sectional crisis, or the war’s transformation of federal power.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Antebellum slavery had defined Black Americans in slave states as property denied citizenship, education, family security, and control over their labor. The sectional crisis and Civil War then transformed federal power, forcing the national government to decide whether emancipation would mean only the end of ownership or also membership in the republic.",
+   "points": 1,
+   "skill": "4.B"
+  },
+  {
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the meaning of freedom.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1, Lincoln declaring enslaved people in designated Confederate areas henceforward free, shows freedom beginning as a wartime emancipation. Document 4, the Fourteenth Amendment making all persons born in the United States citizens entitled to equal protection, shows freedom becoming constitutional membership. Document 2, freedpeople seeking land and education above all things, shows freedom understood by freedpeople themselves as material foundations, not legal status alone.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, the Emancipation Proclamation's henceforward-free declaration, shows bondage ended by federal order. Document 4, Fourteenth Amendment citizenship and equal protection, shows rights nationalized. Document 6, a Black man calmly placing a ballot in a box, shows political participation enacted. Document 2, Bureau schools and rations, shows institutions supporting transition. Document 3, Mississippi deeming the unemployed freedman a vagrant to be fined and hired out, shows labor controlled by law. Document 7, night riders forbidding voting and meetings, shows freedom terrorized.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Thirteenth and Fifteenth Amendments, the Freedmen’s Bureau schools, the Ku Klux Klan and the Enforcement Acts, or the Compromise of 1877.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Fifteenth Amendment, ratified in 1870, expanded freedom's political meaning. It prohibited denying the vote on account of race, color, or previous condition of servitude, giving Black men a constitutional claim to the ballot that the Fourteenth Amendment had not directly supplied. The amendment supports the argument because freedom now included formal political power, even though violence and later disfranchisement showed how contested that power remained.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least three documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing fewer than three documents, does not earn the point.",
+   "workedExample": "Because the Freedmen's Bureau reported its own work in Document 2, its emphasis on rations, schools, and freedpeople seeking land and education is useful for showing what the agency claimed to provide, though a self-report cannot prove how fully it reached freedpeople. Because a formerly enslaved woman testified to Congress in Document 7 to document night violence and seek protection, her account is useful for freedom as lived under terror. Because Mississippi legislators wrote Document 3 to control freedpeople's labor, its vagrancy fines show freedom narrowed by the very lawmakers defining it.",
+   "points": 1,
+   "skill": "3.B"
+  },
+  {
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why change was uneven, or showing that different groups defined freedom differently.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Freedom expanded legally and politically while contracting economically and physically, so its meaning split by domain. Document 4 guaranteed citizenship and equal protection, and Document 6 shows orderly Black voting, yet Document 5 binds freedmen to a year of plantation labor for half the crop after supply debts, and Document 7 shows voting punished by disguised night violence. Reconstruction therefore made African Americans citizens in law before it made them secure or economically independent in life.",
+   "points": 1,
+   "skill": "6.B"
+  }
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document’s sourcing note)",
+ "status": "final",
+ "stimulus_set": null,
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "topics": [
+  "5.10",
+  "5.9"
+ ],
+ "totalPoints": 7,
+ "type": "dbq",
+ "unit": 5
 }

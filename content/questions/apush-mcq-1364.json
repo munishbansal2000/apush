@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Chief Justice Roger B. Taney, majority opinion in Dred Scott v. Sandford, 60 U.S. 393 (1857), decided March 6, 1857. Public domain. Wording verified against the full opinion (UMKC Famous Trials; SAGE). The two passages appear in this order in the opinion; the omission between them is marked.",
+  "source_note": "Chief Justice Roger B. Taney, majority opinion in Dred Scott v. Sandford, 60 U.S. 393 (1857), decided March 6, 1857.",
   "text": "They had for more than a century before been regarded as beings of an inferior order, and altogether unfit to associate with the white race, either in social or political relations; and so far inferior, that they had no rights which the white man was bound to respect; and that the negro might justly and lawfully be reduced to slavery for his benefit. . . . the right of property in a slave is distinctly and expressly affirmed in the Constitution."
  },
  "stimulus_set": "dred-scott-1857",
@@ -51,21 +51,21 @@
   {
    "key": "A",
    "text": "admit new states to the Union at all.",
-   "misconception": "Taney says nothing about admitting states; his ruling is about Congress and the territories."
+   "misconception": "Extends a territories ruling to state admissions."
   },
   {
    "key": "B",
-   "text": "bar slaveholders from carrying enslaved people into the territories."
+   "text": "bar slaveholders from bringing enslaved people into territories."
   },
   {
    "key": "C",
-   "text": "tax the property that settlers held in the territories.",
-   "misconception": "Taney protects slave property, he does not give Congress a new power to tax it."
+   "text": "tax slave property that settlers held throughout the territories legally.",
+   "misconception": "Reads property protection as a new taxing power."
   },
   {
    "key": "D",
    "text": "regulate trade between the states of the Union.",
-   "misconception": "The ruling concerns the territories, not trade between the states."
+   "misconception": "Moves a territorial ruling onto interstate commerce."
   }
  ],
  "rationales": {

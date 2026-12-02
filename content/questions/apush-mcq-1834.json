@@ -19,8 +19,8 @@
  "stimulus_set": "exodusters-west",
  "stimulus": {
   "kind": "text",
-  "text": "Original secondary passage, written for this question from the grounding books:\n\nAfter Reconstruction ended, many African Americans left the rural South. Starting in the late 1870s, about 40,000 Black migrants known as Exodusters crossed the Mississippi River to settle in Kansas, with smaller numbers going on to Oklahoma and Colorado. They left behind Jim Crow laws and Ku Klux Klan violence, and they hoped to find land of their own and a fair chance to vote. At the same time, farm families across the country were leaving the countryside: machines let fewer hands farm more land, so younger sons and daughters moved to the cities for factory work.",
-  "source_note": "Original secondary passage, written for this question from Barron’s Premium 2027 Chapter 8 (Topic 6.8), 5 Steps to a 5, 2024, Chapter 18, and Princeton Review, Chapter 10."
+  "text": "After Reconstruction ended, many African Americans left the rural South. Starting in the late 1870s, about 40,000 Black migrants known as Exodusters crossed the Mississippi River to settle in Kansas, with smaller numbers going on to Oklahoma and Colorado. They left behind Jim Crow laws and Ku Klux Klan violence, and they hoped to find land of their own and a fair chance to vote. At the same time, farm families across the country were leaving the countryside: machines let fewer hands farm more land, so younger sons and daughters moved to the cities for factory work.",
+  "source_note": "The Exodusters and the flight from the rural South"
  },
  "source": "original; stimulus verified against its source (see source_note)",
  "grounding": {
@@ -47,11 +47,11 @@
  "options": [
   {
    "key": "A",
-   "text": "Jim Crow laws and Ku Klux Klan violence"
+   "text": "Segregation statutes and organized white terror"
   },
   {
    "key": "B",
-   "text": "The opening of Ellis Island and the Chinese Exclusion Act",
+   "text": "Ellis Island's opening and the Chinese Exclusion Act",
    "misconception": "Confuses immigration policy with the Southern push factors."
   },
   {
@@ -67,10 +67,10 @@
  ],
  "answerKey": "A",
  "rationales": {
-  "A": "The passage says the Exodusters left behind Jim Crow laws and Ku Klux Klan violence.",
+  "A": "The passage says the Exodusters fled segregation laws and organized white violence, the Jim Crow statutes and Ku Klux Klan terror that pushed them out.",
   "B": "Ellis Island and the Exclusion Act concern immigrants from abroad, not Black migrants leaving the South.",
   "C": "Factory wages and tenements pulled people to cities. They did not push Exodusters from the South.",
   "D": "The Homestead Act and the railroad pulled settlers west. They did not push Exodusters out of the South.",
-  "general": "Find what the Exodusters left behind.\n1. The passage says they left behind Jim Crow laws.\n2. It also says they left behind Ku Klux Klan violence.\n3. Those are the things that pushed them out.\n4. Ellis Island, wages, and railroads belong to other migrations.\n5. The push is in what they fled, not in what drew others on.\nRemember: a push factor is what people flee, not what draws them on."
+  "general": "Find what the Exodusters left behind.\n1. The passage says they fled segregation statutes.\n2. It also says they fled organized white terror.\n3. Those are the things that pushed them out.\n4. Ellis Island, wages, and railroads belong to other migrations.\n5. The push is in what they fled, not in what drew others on.\nRemember: a push factor is what people flee, not what draws them on."
  }
 }

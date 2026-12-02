@@ -39,8 +39,8 @@
  },
  "stimulus": {
   "kind": "text",
-  "text": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10: The Securities and Exchange Commission, created in 1934, was set up to oversee the stock market after the 1929 crash shook public confidence. It monitored stock transactions, licensed brokers, limited buying on margin, and prohibited insider trading.",
-  "source_note": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10."
+  "text": "The Securities and Exchange Commission, created in 1934, was set up to oversee the stock market after the 1929 crash shook public confidence. It monitored stock transactions, licensed brokers, limited buying on margin, and prohibited insider trading.",
+  "source_note": "The Securities and Exchange Commission, 1934"
  },
  "stimulus_set": null,
  "source": "original; stimulus paraphrased from Barron's Premium 2027, Chapter 9, Topic 7.10",
@@ -49,17 +49,17 @@
   {
    "key": "A",
    "text": "Insure deposits in banks that had already failed",
-   "misconception": "Insuring bank deposits was the FDIC's job under the Banking Act of 1933."
+   "misconception": "Confuses market regulation with deposit insurance."
   },
   {
    "key": "B",
    "text": "Guarantee retirement pensions for older American workers",
-   "misconception": "Pensions for retired workers came from the Social Security Act of 1935."
+   "misconception": "Confuses market regulation with retirement pensions."
   },
   {
    "key": "C",
    "text": "Lend money to farmers who faced foreclosure",
-   "misconception": "Loans to farmers came from the Farm Credit Act, not from the SEC."
+   "misconception": "Confuses market regulation with farm foreclosure loans."
   },
   {
    "key": "D",
@@ -68,10 +68,10 @@
  ],
  "answerKey": "D",
  "rationales": {
-  "A": "Background from the books: the FDIC insured bank deposits; the SEC oversaw the stock market, a different part of the financial system.",
-  "B": "Background from the books: retirement pensions were the Social Security Act's work, not the SEC's.",
-  "C": "Background from the books: farm credit came from the Farm Credit Act; the SEC licensed brokers and limited margin buying.",
-  "D": "Background from the books: the SEC monitored transactions, licensed brokers, limited buying on margin, and barred insider trading to rebuild trust after the crash.",
+  "A": "The FDIC insured bank deposits; the SEC oversaw the stock market, a different part of the financial system.",
+  "B": "Retirement pensions were the Social Security Act's work, not the SEC's.",
+  "C": "Farm credit came from the Farm Credit Act; the SEC licensed brokers and limited margin buying.",
+  "D": "The SEC monitored transactions, licensed brokers, limited buying on margin, and barred insider trading to rebuild trust after the crash.",
   "general": "1. The passage says the 1929 crash shook public confidence in the stock market.\n2. The SEC was created in 1934 to oversee that market.\n3. Its tools were licensing brokers, limiting margin buying, and barring insider trading.\n4. Each tool aimed at the same goal: making investors trust the market again.\nRemember: a regulator's tools tell you which abuse it was built to stop."
  }
 }

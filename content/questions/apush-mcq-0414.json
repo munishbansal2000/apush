@@ -20,9 +20,9 @@
  "stimulus": {
   "kind": "table",
   "text": "| Measure | Duty on foreign molasses | How it was enforced |\n| Molasses Act, 1733 | 6 pence per gallon | Rarely collected; smuggling was widespread |\n| Sugar Act, 1764 | 3 pence per gallon | Strictly enforced; violators tried in admiralty courts without juries |",
-  "source_note": "Figures from Barron's Premium 2027, Chapter 5, and Princeton Review, Chapter 7. The duty was halved, but collection was enforced for the first time."
+  "source_note": "Duties on foreign molasses: the Molasses Act of 1733 and the Sugar Act of 1764."
  },
- "source": "original; stimulus viewed before writing \u2014 figures from Barron's Premium 2027, Chapter 5, and Princeton Review, Chapter 7.",
+ "source": "original; stimulus viewed before writing — figures from Barron's Premium 2027, Chapter 5, and Princeton Review, Chapter 7.",
  "grounding": {
   "books": [
    {
@@ -49,17 +49,17 @@
   {
    "key": "A",
    "text": "It raised the duty on foreign molasses",
-   "misconception": "The table shows the duty fell, from 6 pence to 3 pence per gallon \u2014 the change was in enforcement, not in the rate."
+   "misconception": "Reverses the rate change, missing the enforcement shift."
   },
   {
    "key": "B",
-   "text": "It banned the import of molasses from the French West Indies",
-   "misconception": "Nothing in the table bans molasses \u2014 the Sugar Act still allowed the trade, but now it collected the duty on it."
+   "text": "It banned the import of molasses from the French West Indies entirely",
+   "misconception": "Treats stricter collection as an outright import ban."
   },
   {
    "key": "C",
-   "text": "It gave colonial assemblies control over customs collection",
-   "misconception": "The assemblies gained nothing \u2014 enforcement moved to British admiralty courts, away from local juries."
+   "text": "It gave colonial assemblies control over customs collection in colonial ports",
+   "misconception": "Hands customs enforcement to assemblies that lost ground."
   },
   {
    "key": "D",
@@ -69,9 +69,9 @@
  "answerKey": "D",
  "rationales": {
   "D": "The table's story is in the second column: the duty fell from 6 pence to 3 pence, but the enforcement changed from 'rarely collected' to 'strictly enforced.' The lower rate was real; so was the new collection.",
-  "A": "The rate went down, not up \u2014 6 pence became 3 pence. The change that mattered was enforcement.",
+  "A": "The rate went down, not up — 6 pence became 3 pence. The change that mattered was enforcement.",
   "B": "The trade was not banned. Molasses still flowed from the French West Indies; now the duty on it was actually collected.",
-  "C": "The assemblies lost ground, not gained it \u2014 smuggling cases moved from local juries to British admiralty courts.",
-  "general": "1. Compare the two rows, rate first. The duty fell by half, from 6 pence to 3 pence per gallon.\n2. Compare the enforcement column next. The old duty was rarely collected; the new one was strictly enforced, with violators tried without juries.\n3. Put the two together. A tax that is actually collected costs more than a higher tax that nobody pays \u2014 and a trial without a jury cost the colonists a right they prized.\nRemember: a tax is not its rate on paper \u2014 it is what the government actually takes, and how."
+  "C": "The assemblies lost ground, not gained it — smuggling cases moved from local juries to British admiralty courts.",
+  "general": "1. Compare the two rows, rate first. The duty fell by half, from 6 pence to 3 pence per gallon.\n2. Compare the enforcement column next. The old duty was rarely collected; the new one was strictly enforced, with violators tried without juries.\n3. Put the two together. A tax that is actually collected costs more than a higher tax that nobody pays — and a trial without a jury cost the colonists a right they prized.\nRemember: a tax is not its rate on paper — it is what the government actually takes, and how."
  }
 }

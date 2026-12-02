@@ -45,11 +45,11 @@ grounding:
     - Abigail Adams to John Adams (1776)
     - Phillis Wheatley, "On Being Brought from Africa to America" (1773)
 questions:
+  - apush-dbq-0091
   - apush-dbq-0006
   - apush-dbq-0007
-  - apush-dbq-0008
-  - apush-leq-0026
-  - apush-leq-0027
+  - apush-leq-0093
+  - apush-leq-0024
   - apush-mcq-0481
   - apush-mcq-0482
   - apush-mcq-0483
@@ -88,12 +88,12 @@ questions:
   - apush-mcq-0516
   - apush-mcq-0517
   - apush-mcq-0518
-  - apush-saq-0077
-  - apush-saq-0078
-  - apush-saq-0079
-  - apush-saq-0080
-  - apush-dbq-0009
-  - apush-leq-0028
+  - apush-saq-0070
+  - apush-saq-0071
+  - apush-saq-0072
+  - apush-saq-0073
+  - apush-dbq-0008
+  - apush-leq-0025
   - apush-mcq-0519
   - apush-mcq-0520
   - apush-mcq-0521
@@ -126,10 +126,10 @@ questions:
   - apush-mcq-0548
   - apush-mcq-0549
   - apush-mcq-0550
-  - apush-saq-0081
-  - apush-saq-0082
-  - apush-saq-0083
-  - apush-saq-0100
+  - apush-saq-0074
+  - apush-saq-0075
+  - apush-saq-0076
+  - apush-saq-0280
 status: final
 ---
 
@@ -146,7 +146,7 @@ Two months later, on June 17, 1775, came the Battle of Bunker Hill. The British 
 Trumbull painted the battle in 1834. In the center, General Joseph Warren lies dying, held by a fellow officer, while militiamen in plain clothes fight hand to hand with British regulars. A Black soldier stands at the far right, evidence that Black men fought in the Patriot ranks from the start.
 
 ![John Trumbull, The Death of General Warren at the Battle of Bunker's Hill, 1834](u3/death-general-warren-bunker-hill-trumbull.jpg)
-Figure 1: John Trumbull, "The Death of General Warren at the Battle of Bunker's Hill," 1834. Public domain.
+Figure 1: John Trumbull, "The Death of General Warren at the Battle of Bunker's Hill," 1834.
 
 Even then, most delegates still hoped for reconciliation. In July 1775 the Second Continental Congress sent the Olive Branch Petition to King George III, blaming the troubles on Parliament. The king refused to read it and declared the colonies in rebellion. The petition's failure closed the door on reconciliation, and the Declaration's list of the king's abuses was aimed at persuading foreign powers, especially France, that the cause was just.
 
@@ -157,7 +157,7 @@ The **Continental Army**'s gravest danger in the winter of 1777–1778 was not a
 Look at William Trego's painting of the march to Valley Forge, made in 1883, more than a century after the event. Washington rides a white horse through the snow, leading ragged Continentals in thin coats. The painting is not a record of that December day — it is how later Americans remembered the winter: a test of endurance that made the army, rather than broke it.
 
 ![William B. T. Trego, The March to Valley Forge, December 19, 1777, painted 1883](u3/march-to-valley-forge-trego.jpg)
-Figure 2: William B. T. Trego, "The March to Valley Forge," December 19, 1777, painted 1883. Washington leads ragged Continentals through snow. Public domain.
+Figure 2: William B. T. Trego, "The March to Valley Forge," December 19, 1777, painted 1883. Washington leads ragged Continentals through snow.
 
 The army that marched out of Valley Forge in June 1778 differed from the army that marched in, mainly because Baron von Steuben had drilled it into a disciplined professional force. Steuben, a Prussian officer who had volunteered for the American cause, taught the men to march, load, and fight in formation. Endurance and drill, not a single great victory, kept the army alive through the hardest winter of the war.
 
@@ -166,7 +166,7 @@ The army that marched out of Valley Forge in June 1778 differed from the army th
 The victory that changed the war came at **Saratoga**. Burgoyne's army marched south from Canada in 1777, expecting General Howe to march up the Hudson to meet him. Howe marched to Philadelphia instead, and Burgoyne's army was surrounded and forced to surrender on October 17, 1777. Look at Trumbull's painting: Burgoyne, in a red coat, hands his sword to the American general Horatio Gates, who stands with his arm outstretched, American officers and soldiers around them.
 
 ![John Trumbull, Surrender of General Burgoyne, 1821](u3/surrender-burgoyne-saratoga-trumbull.jpg)
-Figure 3: John Trumbull, "Surrender of General Burgoyne," December 1821. Burgoyne hands his sword to Gates at Saratoga, October 17, 1777. Public domain.
+Figure 3: John Trumbull, "Surrender of General Burgoyne," December 1821. Burgoyne hands his sword to Gates at Saratoga, October 17, 1777.
 
 The surrender mattered most because it convinced France to ally openly with the United States. France signed the **Treaty of Alliance** on February 6, 1778, whose stated purpose was to maintain the absolute and unlimited independence of the United States. France had waited until Saratoga proved the Americans could win; after it, the rebellion became a war on two fronts that Britain could not afford.
 
@@ -201,7 +201,7 @@ Phillis Wheatley, enslaved in Boston, published her Poems on Various Subjects in
 The frontispiece, attributed to Scipio Moorhead, an enslaved Boston artist, shows Wheatley at a desk with quill and book, while the caption names her as the Negro servant of John Wheatley of Boston. In "On Being Brought from Africa to America," she credits her enslavers' faith, then turns it against white scorn: "Remember, Christians, Negroes, black as Cain, / May be refin'd, and join th' angelic train."
 
 ![Frontispiece to Phillis Wheatley's Poems on Various Subjects, 1773](u3/wheatley-frontispiece-1773.jpg)
-Figure 4: Frontispiece to Phillis Wheatley, "Poems on Various Subjects," 1773, attributed to Scipio Moorhead. Wheatley at a desk with quill and book. Public domain.
+Figure 4: Frontispiece to Phillis Wheatley, "Poems on Various Subjects," 1773, attributed to Scipio Moorhead. Wheatley at a desk with quill and book.
 
 After independence, the northern states began to end slavery, but slowly and on their own terms. Vermont's constitution of 1777 banned slavery outright, and Massachusetts courts ended it in 1783. Most northern states chose **gradual emancipation** instead: Pennsylvania's law of 1780 freed children born after that date only at twenty-eight, and Connecticut and Rhode Island passed similar laws in 1784.
 
@@ -213,9 +213,9 @@ In France, the Declaration of the Rights of Man and of the Citizen of 1789 echoe
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0077 (Topic 3.5)
+### Worked item 1 — apush-saq-0070 (Topic 3.5)
 
-The stimulus is a short secondary passage: historian Gordon Wood argues the Americans won less because their army was better than because the British never found a way to hold the country they marched through, and the Americans only had to outlast them.
+Read this passage: Historian Gordon Wood argues the Americans won less because their army was better than because the British never found a way to hold the country they marched through, and the Americans only had to outlast them.
 
 a. Identify ONE reason Wood gives for the American victory in the Revolutionary War.
 
@@ -231,9 +231,9 @@ Model answer: A second reason is the French alliance: after Saratoga, France sen
 
 How to think about it: Part a asks for one reason Wood gives, so name what the British could not do. Part b asks how British strategy failed, so ask what taking cities assumes about where a rebellion lives. Part c asks for another reason not in the passage, so name the French alliance and what it did at Yorktown.
 
-### Worked item 2 — apush-saq-0080 (Topic 3.5)
+### Worked item 2 — apush-saq-0073 (Topic 3.5)
 
-The stimulus is a short secondary passage: when Nathanael Greene took command in the South in December 1780 the cause looked lost, so he divided his small army, kept it moving, and forced the British to chase him across the Carolinas.
+Read this passage: When Nathanael Greene took command in the South in December 1780 the cause looked lost, so he divided his small army, kept it moving, and forced the British to chase him across the Carolinas.
 
 a. Identify ONE strategy Greene used in the southern campaign.
 
@@ -249,9 +249,9 @@ Model answer: The southern campaign drove Cornwallis north into Virginia, where 
 
 How to think about it: Part a asks for one strategy, so name what Greene did with his small army. Part b asks why it worked without a pitched victory, so count the cost of chasing: hunger, desertion, and small fights. Part c asks for the campaign's contribution, so follow Cornwallis north to where the chase ended.
 
-### Worked item 3 — apush-saq-0081 (Topic 3.6)
+### Worked item 3 — apush-saq-0074 (Topic 3.6)
 
-The stimulus is a short secondary passage: after independence the northern states ended slavery slowly — Vermont banned it outright in 1777, Massachusetts courts ended it in 1783, and Pennsylvania, Connecticut, and Rhode Island chose gradual laws — while no southern state followed.
+Read this passage: After independence the northern states ended slavery slowly — Vermont banned it outright in 1777, Massachusetts courts ended it in 1783, and Pennsylvania, Connecticut, and Rhode Island chose gradual laws — while no southern state followed.
 
 a. Identify ONE way northern states ended slavery after independence.
 

@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 5,
  "topics": [
-  "5.3"
+  "5.6"
  ],
- "lesson": "apush-u5-l2",
+ "lesson": "apush-u5-l3",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -23,7 +23,7 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 7",
-    "section": "Topic 5.3 The Mexican-American War"
+    "section": "Topic 5.6 Failure to compromise"
    },
    {
     "book": "5steps-2024",
@@ -37,127 +37,133 @@
    }
   ],
   "primary_sources": [
-   "James K. Polk, Special Message to Congress, May 11, 1846",
+   "James K. Polk, war message to Congress, May 11, 1846",
    "Wilmot Proviso, August 8, 1846",
-   "David Wilmot, speech, February 8, 1847",
-   "John C. Calhoun, Senate resolutions, February 19, 1847",
-   "Free-Soil Party platform, August 9, 1848",
-   "Constitution of the State of California, Article I, Section 18, 1849",
-   "Reynolds's Political Map of the United States, 1856"
+   "Kansas-Nebraska Act, Section 14 (May 30, 1854)",
+   "Map of the United States, the Area of Freedom and Slavery (G. W. Elliott, 1856)",
+   "Dred Scott v. Sandford, 60 U.S. 393 (1857)",
+   "Abraham Lincoln, “A House Divided” speech (June 16, 1858)"
   ]
  },
+ "source": "original; prompt rewritten from the staged seed princeton dbq-test3; documents are public-domain primary sources and real data (see each document’s sourcing note)",
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources (see each document's sourcing note)",
- "prompt": "Evaluate the extent to which the Mexican-American War changed the debate over slavery in the United States in the period 1846–1856.",
+ "prompt": "Evaluate the extent to which slavery challenged American national unity in the period from 1844 to 1861.",
+ "totalPoints": 7,
  "documents": [
   {
    "n": 1,
    "kind": "text",
    "date": "May 11, 1846",
-   "title": "Polk asks Congress for war",
-   "source": "James K. Polk, Special Message to Congress, May 11, 1846. Public domain.",
-   "sourcing": "Polk, the Democratic president, asking Congress to declare war on Mexico two days before it did so.",
-   "text": "Mexico has passed the boundary of the United States, has invaded our territory and shed American blood upon the American soil. She has proclaimed that hostilities have commenced, and that the two nations are now at war. As war exists, and, notwithstanding all our efforts to avoid it, exists by the act of Mexico herself, we are called upon by every consideration of duty and patriotism to vindicate with decision the honor, the rights, and the interests of our country."
+   "title": "Polk asks Congress for war with Mexico",
+   "source": "James K. Polk, message to Congress, May 11, 1846.",
+   "sourcing": "Polk, the Democratic president, asking Congress to declare war on Mexico after fighting on the Rio Grande.",
+   "text": "As war exists, and, notwithstanding all our efforts to avoid it, exists by the act of Mexico herself, we are called upon by every consideration of duty and patriotism to vindicate with decision the honor, the rights, and the interests of our country."
   },
   {
    "n": 2,
    "kind": "text",
    "date": "August 8, 1846",
-   "title": "The Wilmot Proviso",
-   "source": "Wilmot Proviso, amendment offered by David Wilmot (D-PA) to an appropriations bill, August 8, 1846. Public domain.",
-   "sourcing": "Wilmot, a Democratic congressman from Pennsylvania, offering his amendment during the war itself.",
+   "title": "The Wilmot Proviso bars slavery from new territory",
+   "source": "Wilmot Proviso, introduced in the House of Representatives by David Wilmot, August 8, 1846.",
+   "sourcing": "Wilmot, a Pennsylvania Democrat, proposing that slavery be barred from any land won from Mexico.",
    "text": "Provided, That, as an express and fundamental condition to the acquisition of any territory from the Republic of Mexico by the United States, by virtue of any treaty which may be negotiated between them, and to the use by the Executive of the moneys herein appropriated, neither slavery nor involuntary servitude shall ever exist in any part of said territory, except for crime, whereof the party shall first be duly convicted."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "February 8, 1847",
-   "title": "Wilmot defends his Proviso",
-   "source": "David Wilmot, speech in the House of Representatives, February 8, 1847 (Congressional Globe, 29th Congress, 2nd session, Appendix, p. 315). Public domain.",
-   "sourcing": "Wilmot, defending his Proviso on the House floor six months after offering it, speaking to Northerners and Southerners alike.",
-   "text": "But, sir, the issue now presented is not whether slavery shall exist unmolested where it now is, but whether it shall be carried to new and distant regions, now free, where the footprint of a slave cannot be found. This, sir, is the issue. Upon it I take my stand, and from it I cannot be frightened or driven by idle charges of abolitionism. I ask not that slavery be abolished, I demand that this government preserve the integrity of free territory against the aggressions of slavery — against its wrongful usurpations. . . . Now, sir, we are told that California is ours, that New Mexico is ours — won by the valor of our arms. They are free. Shall they remain free? Shall these fair provinces be the inheritance and homes of the white labor of freemen or the black labor of slaves? This, sir, is the issue."
+   "date": "May 30, 1854",
+   "title": "The Kansas-Nebraska Act leaves slavery to the settlers",
+   "source": "Kansas-Nebraska Act, “An Act to Organize the Territories of Nebraska and Kansas,” Section 14, approved May 30, 1854.",
+   "sourcing": "Congress, in Stephen A. Douglas’s act organizing Kansas and Nebraska, stating the principle of popular sovereignty.",
+   "text": "it being the true intent and meaning of this act not to legislate slavery into any Territory or State, nor to exclude it therefrom, but to leave the people thereof perfectly free to form and regulate their domestic institutions in their own way, subject only to the Constitution of the United States."
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "February 19, 1847",
-   "title": "Calhoun's resolutions on the territories",
-   "source": "John C. Calhoun, resolutions offered in the Senate, February 19, 1847. Public domain.",
-   "sourcing": "Calhoun, the South Carolina senator and defender of slavery, answering the Wilmot Proviso with a constitutional claim about the territories.",
-   "text": "Resolved, That the territories of the United States belong to the several States composing this Union, and are held by them as their joint and common property. Resolved, That Congress, as the joint agent and representative of the States of this Union, has no right to make any law, or do any act whatever, that shall directly, or by its effects, make any discrimination between the States of this Union, by which any of them shall be deprived of its full and equal right in any territory of the United States, acquired or to be acquired."
+   "kind": "image",
+   "date": "1856",
+   "title": "A Republican map of freedom and slavery",
+   "source": "Map of the United States, the Area of Freedom and Slavery, and the Territories Whose Destiny Is Yet to Be Decided (G. W. Elliott, New York, 1856). Library of Congress, African American Odyssey exhibit.",
+   "sourcing": "A Republican campaign map, made to sell Frémont and Dayton by picturing the nation as free soil against slave soil.",
+   "figure": "u5/5s24-ch14-mcq-01.jpg"
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "August 9, 1848",
-   "title": "The Free-Soil platform at Buffalo",
-   "source": "Free-Soil Party platform, adopted at Buffalo, New York, August 9, 1848. Public domain.",
-   "sourcing": "The platform of the new Free-Soil Party, written by former Democrats, Liberty men, and Conscience Whigs who had bolted their parties over slavery's expansion.",
-   "text": "Resolved, That we inscribe on our banner, “Free Soil, Free Speech, Free Labor, and Free Men,” and under it we will fight on, and fight ever, until a triumphant victory shall reward our exertions. Resolved, That in the judgment of this Convention, Congress has no more power to make a Slave than to make a King; no more power to institute or establish Slavery than to institute or establish a Monarchy."
+   "date": "March 6, 1857",
+   "title": "Taney: slave property is protected everywhere",
+   "source": "Chief Justice Roger B. Taney, majority opinion in Dred Scott v. Sandford, 60 U.S. 393 (1857).",
+   "sourcing": "Taney, writing for a 7-2 Court, holding that the Constitution protects slave property and Congress cannot bar it from the territories.",
+   "text": "the right of property in a slave is distinctly and expressly affirmed in the Constitution. . . . And no word can be found in the Constitution which gives Congress a greater power over slave property, or which entitles property of that kind to less protection than property of any other description."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1849",
-   "title": "California's constitution bans slavery",
-   "source": "Constitution of the State of California, Article I, Section 18, adopted 1849. Public domain.",
-   "sourcing": "The constitution written by California's own convention at Monterey in 1849, as the territory rushed toward statehood.",
-   "text": "Neither slavery, nor involuntary servitude, unless for the punishment of crimes, shall ever be tolerated in this State."
+   "date": "June 16, 1858",
+   "title": "Lincoln: a house divided cannot stand",
+   "source": "Abraham Lincoln, “A House Divided” speech, Springfield, Illinois, June 16, 1858.",
+   "sourcing": "Lincoln, accepting the Illinois Republican nomination for the Senate, warning that the Union must become all free or all slave.",
+   "text": "“A house divided against itself cannot stand.” I believe this government cannot endure, permanently half slave and half free. . . . It will become all one thing, or all the other."
   },
   {
    "n": 7,
-   "kind": "image",
-   "date": "1856",
-   "title": "Reynolds's Political Map of the United States",
-   "source": "Reynolds's Political Map of the United States, published by Wm. C. Reynolds, New York, 1856. Public domain.",
-   "sourcing": "A Republican campaign map for the 1856 election, with portraits of Frémont and Dayton at the top, designed to show the comparative area of the free and slave states.",
-   "figure": "u5/pr25e-ch09-q02.jpg"
+   "kind": "table",
+   "date": "November 4, 1856",
+   "title": "The election of 1856",
+   "source": "Presidential election results, November 4, 1856. Figures from the American Presidency Project (presidency.ucsb.edu).",
+   "sourcing": "The returns of the first presidential election fought by the Republican Party, showing a sectional vote.",
+   "text": "| Candidate | Party | Popular votes | Share | Electoral votes |\n| James Buchanan | Democratic | 1,836,072 | 45.3% | 174 |\n| John C. Frémont | Republican | 1,342,345 | 33.1% | 114 |\n| Millard Fillmore | American (Know-Nothing) | 873,053 | 21.5% | 8 |"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the development in question occurred, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which slavery challenged American national unity, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "Between 1844 and 1861 slavery challenged American national unity to a great extent by turning every expansion of territory into a sectional quarrel over slavery's future and finally breaking the national party system. The Union survived repeated crises through compromise and elections, however, until the Republican victory of 1860 convinced seceding states that the political balance protecting slavery was gone."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the annexation of Texas, Manifest Destiny, or the sectional balance before the war.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as westward expansion and the Mexican Cession, the Compromise of 1850, or the collapse of the Whig Party.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "Westward expansion and the Mexican Cession forced Congress to decide whether California, New Mexico, Kansas, and Nebraska would enter as free or slave territory, while the Compromise of 1850 tried to postpone that choice. As the Whig Party collapsed over the same question, sectional parties replaced national coalitions, so unity came to depend on avoiding the very decisions expansion made unavoidable."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 2, the Wilmot Proviso barring slavery from territory acquired from Mexico, supports the claim that expansion immediately split the nation because a war measure became a sectional test. Document 3, the Kansas-Nebraska Act leaving settlers 'perfectly free' to regulate domestic institutions, shows Congress abandoning a geographic ban for popular sovereignty. Document 5, Taney's ruling that slave property is 'distinctly and expressly affirmed' and Congress lacks greater power over it, shows the Supreme Court trying to remove the territorial question from politics altogether."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "The sequence shows quarrel becoming system breakdown. Document 1, Polk asking Congress to vindicate honor against Mexico, creates new land, Document 2 demands that land remain free, and Document 3 hands Kansas and Nebraska to settler choice. Document 5 protects slave property in the territories, Document 6, Lincoln warning that government 'cannot endure, permanently half slave and half free,' declares compromise temporary, and Document 7 shows Frémont winning 114 electoral votes in 1856 with a purely free-state Republican coalition against Buchanan's 174."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Compromise of 1850, the Kansas-Nebraska Act of 1854, or the Dred Scott decision of 1857.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as Bleeding Kansas, the beating of Charles Sumner, the Lincoln-Douglas debates, or John Brown’s raid on Harpers Ferry.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "Bleeding Kansas erupted in 1855 and 1856 as proslavery Missourians crossed into Kansas to vote illegally, free-state settlers formed a rival government at Topeka, and both sides organized militias that burned towns and killed opponents. That violence supports the unity argument because popular sovereignty turned a congressional compromise into armed competition for a territory's future, convincing Northerners that slaveholders would use fraud and force to expand slavery."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Because Document 4 is a Republican campaign map picturing freedom and slavery as rival areas whose territories' destiny remained undecided, it is useful for proving a party taught voters to see the nation as sectional geography, not for measuring opinion neutrally. Because Chief Justice Taney wrote Document 5 for a seven-to-two Supreme Court majority, his protection of slave property proves the Court narrowed the compromise space on which earlier unity depended, leaving elections as the remaining battleground."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why the change was limited, or showing how the same development pulled in opposite directions.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of the claim, showing how the same development pulled in opposite directions, or weighing change against continuity.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Slavery challenged unity most destructively where expansion forced a binary choice, yet the Union's economic ties and shared institutions explain why the break took seventeen years rather than following Wilmot at once. Lincoln's house-divided warning in Document 6 predicted eventual uniformity, while the 1856 returns in Document 7 still produced a Democratic president, so sectionalism grew through repeated near-breaks that taught each side the other would never yield permanently."
   }
  ],
- "modelOutline": "Thesis: The Mexican-American War transformed the slavery debate from a question about slavery where it already existed into a question about slavery in new lands, and that shift broke the old party system — though the argument itself, North against South, was older than the war.\nContext: By 1846 Texas was annexed, Oregon was settled with Britain, and Polk's war with Mexico was about to add California and the Southwest.\nEvidence: Documents 1-3 show the war producing the slavery question — Polk's war message, Wilmot's ban, and Wilmot's defense of it. Documents 4-6 show the answers splitting apart — Calhoun's claim that Congress could not ban slavery in common territory, the Free-Soil Party's new banner, and California banning slavery in its own constitution. Document 7 shows the result on a map: a Republican campaign poster weighing free against slave land.\nBeyond the documents: The Compromise of 1850 admitted California free and left the rest of the Cession to popular sovereignty, and the Kansas-Nebraska Act of 1854 repealed the Missouri Compromise line outright.\nSourcing: Polk wrote as a president asking for war; Wilmot spoke as a Northern Democrat defending his own amendment; Calhoun wrote as a Southern senator stating a constitutional theory; the Reynolds map was a partisan poster for a Republican ticket.\nComplexity: The war changed the question more than the sides — the sections had disagreed before, but the new lands gave the disagreement a map, a party, and a deadline.",
- "totalPoints": 7
+ "modelOutline": "Thesis: Slavery challenged American national unity to a great extent in the period 1844–1861, turning every step of expansion into a sectional quarrel and finally breaking the party system, though the Union itself held until Lincoln’s election forced the break.\nGrouping 1 — expansion opens the quarrel: Polk’s war message (Doc 1) brings new land, and the Wilmot Proviso (Doc 2) at once demands it be free soil.\nGrouping 2 — compromise fails: the Kansas-Nebraska Act (Doc 3) hands the choice to the settlers, and the Elliott map (Doc 4) shows the Republicans turning the territories’ fate into a campaign argument.\nGrouping 3 — the Court and the crisis: Taney (Doc 5) rules Congress cannot bar slavery anywhere, Lincoln (Doc 6) warns the house must become all one thing or all the other, and the 1856 table (Doc 7) shows a sectional vote with Frémont carrying only free states.\nSourcing: Document 4 is G. W. Elliott's 1856 map of freedom and slavery, a Republican campaign map made to sell Frémont and Dayton, so it proves a party turned the territories' fate into electoral geography for voters, not a neutral picture. Document 5 is Chief Justice Taney's majority opinion in Dred Scott in 1857, holding that Congress could not bar slavery from the territories, so it proves the Court removed the compromise space on which unity had depended. Together they show slavery breaking unity through party campaigning and constitutional law.\nOutside evidence: Bleeding Kansas, the beating of Charles Sumner, and John Brown’s raid on Harpers Ferry.\nComplexity: slavery challenged unity most where expansion forced a choice, yet the same expansion also built the railroads and markets that tied the sections together, which is why the break came over politics, not over trade."
 }

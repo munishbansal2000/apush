@@ -1,161 +1,170 @@
 {
-  "difficulty": 4,
-  "documents": [
-    {
-      "date": "1883",
-      "kind": "text",
-      "n": 1,
-      "source": "William Graham Sumner, What Social Classes Owe to Each Other (1883). Public domain.",
-      "sourcing": "A Yale professor’s argument against government action; shows the laissez-faire ideas that defended big business.",
-      "text": "“What do social classes owe to each other? . . . There is anything but a fallacy and a superstition in the notion that ‘the State’ owes anything to anybody except peace, order, and the guarantees of rights.”",
-      "title": "Sumner on what the state owes"
-    },
-    {
-      "date": "1894",
-      "kind": "text",
-      "n": 2,
-      "source": "Henry Demarest Lloyd, Wealth Against Commonwealth (1894). Public domain.",
-      "sourcing": "A reformer's attack on monopoly; shows how critics said concentrated wealth threatened liberty.",
-      "text": "“Nature is rich; but everywhere man, the heir of nature, is poor. . . . The majority have never been able to buy enough of anything; but this minority have too much of everything to sell. Liberty produces wealth, and wealth destroys liberty.”",
-      "title": "Lloyd on monopoly and liberty"
-    },
-    {
-      "date": "1887",
-      "kind": "text",
-      "n": 3,
-      "source": "Interstate Commerce Act, Section 1, approved February 4, 1887 (24 Stat. 379). Public domain.",
-      "sourcing": "The law itself; shows the federal government beginning to regulate the railroads.",
-      "title": "The Interstate Commerce Act",
-      "text": "“All charges made for any service rendered or to be rendered in the transportation of passengers or property as aforesaid, or in connection therewith, or for the receiving, delivering, storage, or handling of such property, shall be reasonable and just; and every unjust and unreasonable charge for such service is prohibited and declared to be unlawful.”"
-    },
-    {
-      "date": "1870-1890",
-      "kind": "table",
-      "n": 4,
-      "source": "Barron’s Premium 2027, Chapter 8 (Topic 6.6, Corporations Look Abroad); 1890 figure from Historical Statistics of the United States.",
-      "sourcing": "Export figures across the period; shows American business reaching for foreign markets.",
-      "text": "| Year | Value of American exports |\n| 1870 | About $400 million |\n| 1880 | About $850 million |\n| 1890 | About $860 million |",
-      "title": "American exports"
-    },
-    {
-      "date": "1890",
-      "kind": "text",
-      "n": 5,
-      "source": "Sherman Antitrust Act, Section 1, approved July 2, 1890. Public domain.",
-      "sourcing": "The law itself; shows the federal response to combinations in restraint of trade.",
-      "text": "“Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.”",
-      "title": "Sherman Antitrust Act, Section 1"
-    },
-    {
-      "date": "1892",
-      "kind": "text",
-      "n": 6,
-      "source": "State ex rel. Attorney General v. Standard Oil Co., 49 Ohio St. 137 (1892). Public domain.",
-      "sourcing": "The Ohio court's own words describing the trust; shows how the combination worked and why judges called it a monopoly.",
-      "text": "“An agreement by which all, or a majority of the stockholders of a corporation, transfer their stocks to certain trustees . . . and by which the trustees are empowered as apparent owners of the stock to elect directors of the several companies, and thereby control their affairs in the interests of the trust so created . . . tends to the creation of a monopoly, to control production as well as prices, and is against public policy.”",
-      "title": "The Ohio Supreme Court describes the Standard Oil Trust"
-    },
-    {
-      "date": "1890",
-      "figure": "u6/original-u6-midclass-03.jpg",
-      "kind": "image",
-      "n": 7,
-      "source": "H. Leh and Company newspaper advertisement, Allentown, Pennsylvania, 1890. Public domain.",
-      "sourcing": "A store’s own advertisement; shows mass selling and low prices reaching ordinary shoppers.",
-      "title": "A department store advertisement"
-    }
+ "id": "apush-dbq-0057",
+ "lesson": "apush-u6-l5",
+ "type": "dbq",
+ "pool": "practice",
+ "unit": 6,
+ "topics": [
+  "6.11"
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "reasoning": "continuity-change",
+ "difficulty": 4,
+ "source": "original; documents are public-domain primary sources or data from cited histories (see each document’s sourcing note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.11 Reform in the Gilded Age"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "Social Criticism in the Gilded Age"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
+   }
   ],
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 8",
-        "section": "Topic 6.6 The Rise of Industrial Capitalism"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 18",
-        "section": "Big Business"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 10",
-        "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
-      }
-    ],
-    "primary_sources": [
-      "William Graham Sumner, What Social Classes Owe to Each Other (1883)",
-      "Henry Demarest Lloyd, Wealth Against Commonwealth (1894)",
-      "Interstate Commerce Act, Section 1 (1887)",
-      "Sherman Antitrust Act, Section 1 (1890)",
-      "State ex rel. Attorney General v. Standard Oil Co. (1892)"
-    ]
+  "primary_sources": [
+   "Frances E. Willard, Home Protection Manual (1879)",
+   "Pendleton Civil Service Act (1883)",
+   "Edward Bellamy, Looking Backward, 2000–1887 (1888)",
+   "Andrew Carnegie, “Wealth,” North American Review, June 1889",
+   "Jacob A. Riis, How the Other Half Lives (1890)",
+   "People’s Party, Omaha Platform, July 4, 1892",
+   "Settlement-house counts, National Park Service and Spartacus Educational histories"
+  ]
+ },
+ "status": "final",
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which reform movements changed American society in the period 1865–1898.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "1879",
+   "title": "Willard on Home Protection",
+   "source": "Frances E. Willard, Home Protection Manual (1879), p. 5.",
+   "sourcing": "The WCTU president writing a manual for temperance women, arguing that the ballot would protect their homes.",
+   "text": "“Home Protection is the general name given to a movement already endorsed by the W.C.T Unions of the eight states, the object of which is to secure all women above the age of twenty-one the ballot as one means for the protection of their homes from the devastation caused by the legalized traffic in strong drink.”"
   },
-  "id": "apush-dbq-0057",
-  "lesson": "apush-u6-l3",
-  "modelOutline": "Thesis: Between 1865 and 1898 the rise of big business transformed the American economy profoundly but unevenly, creating national markets, cheaper goods, and vast fortunes, while concentrating power in a few hands and leaving farmers and small rivals at a disadvantage.\nContext: The Civil War ended with a continent to settle, a government that granted land and patents, and new technologies in steel, oil, and transport.\nEvidence: Documents 2 and 6 show the trust's critics: Lloyd warns monopoly destroys liberty, and the Ohio court describes trustees holding the stock and controlling the companies. Document 3 shows government answering: the Interstate Commerce Act declared unjust railroad charges unlawful. Documents 4 and 7 show the new market: exports rising from about $400 million to about $860 million, and a store selling shoes at cut prices. Documents 1 and 5 show the two answers to big business: Sumner’s laissez-faire and the Sherman Act’s ban on combinations.\nOutside evidence: Carnegie’s vertical integration in steel, the railroads growing from about 35,000 miles in 1865 to about 164,000 in 1890, and the Wabash decision of 1886 limiting state railroad regulation.\nComplexity: the same combinations that lowered prices and widened markets also crushed rivals and bent government, so the transformation was real for shoppers and exporters and costly for competitors and farmers.",
-  "pool": "test",
-  "prompt": "Evaluate the extent to which the rise of big business transformed the American economy between 1865 and 1898.",
-  "reasoning": "causation",
-  "rubric": [
-    {
-      "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which big business transformed the American economy between 1865 and 1898, with a line of reasoning.",
-      "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
-      "points": 1,
-      "skill": "6.A"
-    },
-    {
-      "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of corporations, or the settlement of the West.",
-      "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
-      "points": 1,
-      "skill": "4.B"
-    },
-    {
-      "criterion": "Earns the point for using the content of at least three documents to support the argument.",
-      "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
-      "points": 1,
-      "skill": "6.B"
-    },
-    {
-      "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
-      "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
-      "points": 1,
-      "skill": "6.B"
-    },
-    {
-      "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the transcontinental railroad, the Bessemer process, or the Interstate Commerce Act, to support the argument.",
-      "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
-      "points": 1,
-      "skill": "6.B"
-    },
-    {
-      "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
-      "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
-      "points": 1,
-      "skill": "3.B"
-    },
-    {
-      "criterion": "Earns the point for a complex argument, such as showing that big business transformed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
-      "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
-      "points": 1,
-      "skill": "6.D"
-    }
-  ],
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
-  "status": "final",
-  "stimulus_set": null,
-  "themes": [
-    "WXT",
-    "SOC"
-  ],
-  "topics": [
-    "6.6"
-  ],
-  "totalPoints": 7,
-  "type": "dbq",
-  "unit": 6
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1883",
+   "title": "The Pendleton Act on Examinations",
+   "source": "Pendleton Civil Service Act, Section 2, January 16, 1883.",
+   "sourcing": "A federal law written after Garfield’s assassination, setting the rules for hiring by merit.",
+   "text": "“First, for open, competitive examinations for testing the fitness of applicants for the public service now classified or to be classified hereunder.”"
+  },
+  {
+   "n": 3,
+   "kind": "text",
+   "date": "1888",
+   "title": "Bellamy on a World Without Buying and Selling",
+   "source": "Edward Bellamy, Looking Backward, 2000–1887 (1888), Chapter 9.",
+   "sourcing": "A popular novel imagining the year 2000, written to show readers a cooperative alternative to competition.",
+   "text": "“There is neither selling nor buying nowadays; the distribution of goods is effected in another way. As to the bankers, having no money we have no use for those gentry.”\n\n“A credit corresponding to his share of the annual product of the nation is given to every citizen on the public books at the beginning of each year, and a credit card issued him with which he procures at the public storehouses, found in every community, whatever he desires whenever he desires it.”"
+  },
+  {
+   "n": 4,
+   "kind": "text",
+   "date": "1889",
+   "title": "Carnegie on the Administration of Wealth",
+   "source": "Andrew Carnegie, “Wealth,” North American Review, June 1889.",
+   "sourcing": "A steel maker writing for a magazine read by the educated middle class, arguing that the rich should give during their lives.",
+   "text": "“There are but three modes in which surplus wealth can be disposed of. It can be left to the families of the decedents; or it can be bequeathed for public purposes; or, finally, it can be administered during their lives by its possessors. . . .\n\nThis policy would work powerfully to induce the rich man to attend to the administration of wealth during his life, which is the end that society should always have in view, as being that by far most fruitful for the people.”"
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "1890",
+   "title": "Riis on the Tenements",
+   "source": "Jacob A. Riis, How the Other Half Lives (Charles Scribner’s Sons, 1890), Introduction.",
+   "sourcing": "A Danish immigrant and police reporter writing to show comfortable readers the slum conditions they ignored.",
+   "text": "“Long ago it was said that “one half of the world does not know how the other half lives.” That was true then. It did not know because it did not care. The half that was on top cared little for the struggles, and less for the fate of those who were underneath, so long as it was able to hold them there and keep its own seat.”\n\n“To-day three-fourths of its people live in the tenements, and the nineteenth century drift of the population to the cities is sending ever-increasing multitudes to crowd them.”"
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "1892",
+   "title": "The Omaha Platform on a Nation in Ruin",
+   "source": "People’s Party, Omaha Platform, July 4, 1892, Preamble.",
+   "sourcing": "A new third party’s founding statement, written to indict the old parties and rally farmers and workers.",
+   "text": "“The conditions which surround us best justify our co-operation; we meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. The people are demoralized; most of the States have been compelled to isolate the voters at the polling places to prevent universal intimidation and bribery. The newspapers are largely subsidized or muzzled, public opinion silenced, business prostrated, homes covered with mortgages, labor impoverished, and the land concentrating in the hands of capitalists.”"
+  },
+  {
+   "n": 7,
+   "kind": "table",
+   "date": "1886-1897",
+   "title": "Settlement Houses Multiply",
+   "source": "Counts from the National Park Service settlement history and the Spartacus Educational settlement history.",
+   "sourcing": "Counts compiled by historians, showing how fast the settlement movement spread after 1886.",
+   "text": "| Year | Settlement houses in the United States |\n| 1886 | 1 |\n| 1891 | 6 |\n| 1897 | 74 |"
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of change or challenge, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1865 and 1898, reform movements changed American society a great deal in how Americans talked about poverty, corruption, and the duties of the rich, and they built new institutions from settlement houses to merit-based civil service, yet the change stayed partial because the trusts, the political machines, and the tenements largely survived."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as industrialization, urbanization, and the growth of corporations and cities in the Gilded Age.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Industrialization built giant corporations and crowded cities, and the urban share of the population rose from about a quarter in 1870 to over a third in 1890. The same growth that created new wealth created slums, machine politics, and industrial accidents, giving reformers their targets and their audiences."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1 supports the claim that reformers built new political movements, because Frances Willard's Woman's Christian Temperance Union demanded the ballot for women as 'home protection' against the liquor traffic. Document 7 shows reform building institutions, with settlement houses multiplying from 1 in 1886 to 74 in 1897. Document 2 shows reform reaching federal law, as the Pendleton Act of 1883 required open, competitive examinations for classified government jobs."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Institutions and arguments multiplied together. Document 1 shows temperance women demanding the ballot as home protection, Document 2 put federal jobs under competitive examinations, and Document 7 counts settlement houses rising from 1 to 74. Document 4 shows Carnegie urging the rich to give during their lives, Document 6 shows a new People's Party charging that corruption dominated the ballot box and the courts, and Document 5 shows what reformers faced: three-fourths of New Yorkers in tenements."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Grange, the Knights of Labor, the Interstate Commerce Act of 1887, or the Sherman Antitrust Act of 1890.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Sherman Antitrust Act of 1890 declared every combination in restraint of trade illegal, the first federal law aimed at the trusts. Its passage supports the argument that reform pressure pushed even a reluctant Congress to act against corporate power, even though the courts would soon read the law narrowly."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Document 1 is Frances Willard, president of the Woman's Christian Temperance Union, writing a manual in 1879 to persuade temperance women that the ballot would protect their homes from drink. Because Willard was recruiting supporters, her framing of suffrage as home protection proves reformers won followers by tying new rights to familiar duties, not that most women yet agreed. Document 4 is Andrew Carnegie arguing in a middle-class magazine that the rich should administer wealth during their lives. Because a steel magnate was defending his own class, his essay proves reform pressure had forced even the wealthy to justify themselves in public terms."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, showing that the same reform both challenged and left the old order standing, or explaining why one reform succeeded while another stalled.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Reform changed the argument about American life more than the life itself. Edward Bellamy's 1888 novel could imagine a nation without buying and selling, and settlement houses could multiply from 1 to 74, yet the tenements, trusts, and machines reformers attacked were still standing in 1898, so the era's reforms prepared changes they did not yet complete."
+  }
+ ],
+ "modelOutline": "Thesis: Between 1865 and 1898 reform movements changed American society a great deal in how Americans talked about poverty, corruption, and the duties of the rich, and they built new institutions, yet the change stayed partial because the reforms reached only some people and left the corporations and machines standing.\nContext: Industrialization built giant corporations and crowded cities, while the urban share of the population rose from about a quarter in 1870 to over a third in 1890, and the old middle class of small shopkeepers gave way to salaried office workers.\nEvidence: Documents 1 and 7 show women’s and settlement reform at work, the ballot as home protection and houses multiplying from 1 to 74. Documents 2 and 6 show political reform, examinations for federal jobs and a new party indicting corruption.\nEvidence continued: Documents 3 and 4 show rival ideas about wealth, Bellamy’s nation sharing its product and Carnegie’s rich giving while they lived. Document 5 shows what reformers faced, tenements holding three-fourths of New Yorkers.\nBeyond the documents: Jane Addams opened Hull House in Chicago in 1889, Henry George’s Progress and Poverty of 1879 sold widely, and the Sherman Antitrust Act of 1890 outlawed combinations in restraint of trade.\nSourcing: Document 1, Frances Willard, WCTU president, writing her 1879 Home Protection Manual for temperance women, argued the ballot would protect homes from drink, proving reformers won followers by tying rights to familiar duties, not that most women agreed. Document 4, Andrew Carnegie, a steel maker writing in 1889 for educated middle-class readers that surplus wealth be administered during possessors' lives, defends his class, proving reform pressure forced even the wealthy to justify themselves publicly. Together they show reform changing duty talk before displacing corporations and machines.\nComplexity: Reform changed the argument about American life more than the life itself, since new institutions and laws grew beside tenements, trusts, and machines that reform never displaced.",
+ "totalPoints": 7
 }

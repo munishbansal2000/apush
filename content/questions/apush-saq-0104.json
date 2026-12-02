@@ -3,17 +3,17 @@
  "type": "saq",
  "unit": 4,
  "topics": [
-  "4.2"
+  "4.7"
  ],
- "lesson": "apush-u4-l1",
+ "lesson": "apush-u4-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 2,
+ "saq_slot": 1,
  "totalPoints": 3,
  "skills": [
-  "3.A",
-  "1.B"
+  "1.B",
+  "4.B"
  ],
  "themes": [
   "PCE",
@@ -25,65 +25,60 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.2 The Rise of Political Parties and the Era of Jefferson, A. Political Parties and the Rise of the First Two-Party System"
+    "section": "Topic 4.7 Expanding Democracy, A. Participatory Democracy and an Expanding Electorate"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 12",
-    "section": "Election of 1800"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "Jefferson's First Term"
+    "chapter": "Chapter 13",
+    "section": "The Election of 1828"
    }
   ],
   "primary_sources": []
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Thomas Jefferson, First Inaugural Address, March 4, 1801, public domain (Avalon Project text). Abridged.",
-  "text": "“Equal and exact justice to all men, of whatever state or persuasion, religious or political; … absolute acquiescence in the decisions of the majority, the vital principle of republics, from which is no appeal but to force, the vital principle and immediate parent of despotism.”\n— Thomas Jefferson, First Inaugural Address, March 4, 1801 (abridged)"
+  "text": "As the electorate grew, candidates had to campaign more aggressively and tailor their appeal to reach a broader audience. Related to the democratization of voting was an increased focus on character and personality: voters judged candidates as men, not only as bearers of policies. The election of 1828 showed the new style, as Jackson's supporters painted John Quincy Adams as out of touch and elitist, while Adams's supporters portrayed Jackson as ill-tempered.",
+  "source_note": "Mass democracy and the election of 1828"
  },
  "stimulus_set": null,
- "source": "original; stimulus is a verbatim public-domain excerpt from Jefferson's First Inaugural Address (1801)",
+ "source": "original; stimulus as described in the stimulus source note",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one principle Jefferson states in the passage.",
-   "modelAnswer": "Jefferson states that the government must give equal and exact justice to all men, whatever their state, religion, or politics. He also states that the decisions of the majority must be accepted, since majority rule is the vital principle of republics.",
+   "prompt": "Briefly identify ONE way political campaigning changed in the 1820s.",
+   "modelAnswer": "Candidates began campaigning directly to a broad electorate. They held rallies and shaped appeals to ordinary voters rather than speaking only to elites.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one principle from the passage, such as equal and exact justice, or acquiescence in the decisions of the majority.",
-     "notEarned": "Naming a principle Jefferson does not state in the passage does not earn the point."
+     "criterion": "Earns the point for identifying one change in campaigning, such as direct appeals to ordinary voters, rallies, or appeals built on character.",
+     "notEarned": "Naming a candidate or an election with no change in campaigning does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how one action of Jefferson's presidency contradicted the limited-government principles he stated in his inaugural address.",
-   "modelAnswer": "Jefferson bought the Louisiana Territory even though the Constitution gave the government no power to buy foreign land. He set aside his strict reading of the Constitution because the purchase doubled the nation and secured room for farmers.",
+   "prompt": "Briefly explain ONE reason candidates campaigned more aggressively in the 1820s.",
+   "modelAnswer": "Most states had reduced or removed property qualifications for voting. Most free white men could now vote, so candidates had to win over a much larger and less elite electorate.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one contradiction, such as the Louisiana Purchase going beyond the Constitution's plain text.",
-     "notEarned": "Naming the Louisiana Purchase with no explanation of the contradiction does not earn the point."
+     "criterion": "Earns the point for explaining one reason for more aggressive campaigning, such as the expanded electorate, the fall of property qualifications, or the rise of mass parties.",
+     "notEarned": "Saying campaigning grew without giving a reason does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain how the Marshall Court limited Jefferson's vision of a limited national government.",
-   "modelAnswer": "In Marbury v. Madison the Court claimed the power of judicial review, giving the federal judiciary the last word on the Constitution. In McCulloch v. Maryland the Court upheld the Second Bank and barred Maryland from taxing it, asserting federal power over the states.",
+   "prompt": "Briefly explain ONE limit on how democratic politics had become by 1840.",
+   "modelAnswer": "The expanded electorate still covered only free white men. Women, enslaved people, and many free Black men could not vote, so the “common man” in politics was a white man.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one limit the Court placed on Jefferson's vision, such as judicial review, or McCulloch's defense of federal power.",
-     "notEarned": "Naming a Court decision with no explanation of how it limited Jefferson's vision does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as the exclusion of women, enslaved people, or free Black men, or a surviving taxpayer or property rule.",
+     "notEarned": "Saying democracy was incomplete without naming who was left out does not earn the point."
     }
    ]
   }

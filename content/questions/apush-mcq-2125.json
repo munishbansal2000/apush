@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Verbatim excerpts from Woodrow Wilson, War Message to Congress, April 2, 1917 (public domain).",
+  "source_note": "Woodrow Wilson, War Message to Congress, April 2, 1917.",
   "text": "President Woodrow Wilson, War Message to Congress, April 2, 1917 (verbatim excerpts):\n\n\"... I advise that the Congress declare the recent course of the Imperial German Government to be in fact nothing less than war against the Government and people of the United States; that it formally accept the status of belligerent which has thus been thrust upon it...\"\n\n. . .\n\n\"But the right is more precious than peace, and we shall fight for the things which we have always carried nearest our hearts — for democracy, for the right of those who submit to authority to have a voice in their own governments, for the rights and liberties of small nations, for a universal dominion of right by such a concert of free peoples as shall bring peace and safety to all nations and make the world itself at last free.\"\n\n. . .\n\n\"The world must be made safe for democracy. Its peace must be planted upon the tested foundations of political liberty. We have no selfish ends to serve. We desire no conquest, no dominion. We seek no indemnities for ourselves, no material compensation for the sacrifices we shall freely make.\""
  },
  "stimulus_set": "wilson-war-message",
@@ -51,8 +51,8 @@
  "options": [
   {
    "key": "A",
-   "text": "revenge against Germany for the sinking of American ships",
-   "misconception": "Wilson says the United States seeks no indemnities and no material compensation. Revenge and payment are the opposite of the motives he names."
+   "text": "revenge for the sinking of American ships",
+   "misconception": "Substitutes revenge indemnities Wilson expressly disclaimed."
   },
   {
    "key": "B",
@@ -61,19 +61,19 @@
   {
    "key": "C",
    "text": "new American colonies in Europe and the Pacific",
-   "misconception": "Background from the books: Wilson sought no conquest and no dominion, and the United States took no European colonies from the war. The passage names ideals, not territory."
+   "misconception": "Seeks colonies Wilson's no-conquest pledge rejected."
   },
   {
    "key": "D",
-   "text": "an end to all trade between the United States and Britain",
-   "misconception": "Background from the books: the United States traded heavily with Britain through the war, and Wilson's complaint was German attacks on shipping, not trade with Britain."
+   "text": "an end to all trade with Britain",
+   "misconception": "Ends British trade Wilson never targeted."
   }
  ],
  "rationales": {
   "A": "Wilson says the United States seeks no indemnities and no material compensation. Revenge and payment are the opposite of the motives he names.",
   "B": "Wilson names democracy, a voice in government for those who submit to authority, and the rights and liberties of small nations. He calls making the world safe for democracy the aim of the war.",
-  "C": "Background from the books: Wilson sought no conquest and no dominion, and the United States took no European colonies from the war. The passage names ideals, not territory.",
-  "D": "Background from the books: the United States traded heavily with Britain through the war, and Wilson's complaint was German attacks on shipping, not trade with Britain.",
+  "C": "Wilson sought no conquest and no dominion, and the United States took no European colonies from the war. The passage names ideals, not territory.",
+  "D": "The United States traded heavily with Britain through the war, and Wilson's complaint was German attacks on shipping, not trade with Britain.",
   "general": "1. Read what Wilson says the war is for. He lists democracy, a voice in government, and the rights of small nations.\n2. Read what he says it is not for. He names no conquest, no dominion, and no indemnities.\n3. Match the options to those two lists. Only democracy and the rights of small nations appear on the first list.\nRemember: when a leader states war aims, test each option against the aims the leader names and the aims the leader rules out."
  }
 }

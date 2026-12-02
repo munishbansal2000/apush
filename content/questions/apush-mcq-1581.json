@@ -41,8 +41,8 @@
  },
  "stimulus": {
   "kind": "table",
-  "text": "Three plans for rebuilding the Union after the Civil War. The table below summarizes each plan in the books' own terms:\n\n|  | Lincoln's Ten Percent Plan (1863) | Johnson's Presidential Reconstruction (1865) | Congressional Reconstruction (1867) |\n|---|---|---|---|\n| Who led | The president | The president | Congress |\n| Terms for a state to return | Ten percent of its 1860 voters swear loyalty and accept emancipation | White voters swear loyalty, and the state ratifies the Thirteenth Amendment | New state constitutions written with Black men voting, and ratification of the Fourteenth Amendment |\n| Who could vote | White men who took the loyalty oath | White men, with pardons for most former Confederates | Black men could vote; leading former Confederates were barred from office |\n| Federal muscle | None beyond the army already in the field | None; Southern states ran their own affairs | The South was divided into military districts under federal generals |\n\nSource: original summary table drawn from Barron's Premium 2027, Chapter 7, and 5 Steps 2024, Chapter 16.",
-  "source_note": "Original summary table written for this question from the course books; no quotation. Barron's Premium 2027, Chapter 7; 5 Steps 2024, Chapter 16."
+  "text": "Three plans for rebuilding the Union after the Civil War. The table below summarizes each plan:\n\n|  | Lincoln's Ten Percent Plan (1863) | Johnson's Presidential Reconstruction (1865) | Congressional Reconstruction (1867) |\n|---|---|---|---|\n| Who led | The president | The president | Congress |\n| Terms for a state to return | Ten percent of its 1860 voters swear loyalty and accept emancipation | White voters swear loyalty, and the state ratifies the Thirteenth Amendment | New state constitutions written with Black men voting, and ratification of the Fourteenth Amendment |\n| Who could vote | White men who took the loyalty oath | White men, with pardons for most former Confederates | Black men could vote; leading former Confederates were barred from office |\n| Federal muscle | None beyond the army already in the field | None; Southern states ran their own affairs | The South was divided into military districts under federal generals |",
+  "source_note": "Three plans for Reconstruction, 1863–1867."
  },
  "stimulus_set": "reconstruction-plans",
  "source": "original; stimulus as noted in stimulus.source_note",
@@ -50,29 +50,29 @@
  "options": [
   {
    "key": "A",
-   "text": "It used military districts and constitutional amendments to remake Southern politics and protect Black rights."
+   "text": "It used military districts and amendments to remake Southern politics and protect Black rights."
   },
   {
    "key": "B",
    "text": "It pardoned every former Confederate and restored them all to office at once.",
-   "misconception": "Background: the Congressional plan barred leading former Confederates from office, the opposite of a general pardon."
+   "misconception": "Reverses barring leading Confederates into pardoning them all."
   },
   {
    "key": "C",
    "text": "It let each Southern state write its own terms of return without any conditions.",
-   "misconception": "The table shows Congress setting the terms: new constitutions, Black suffrage, and the Fourteenth Amendment."
+   "misconception": "Erases Congress's conditions into unconditional state terms."
   },
   {
    "key": "D",
    "text": "It ended Reconstruction by withdrawing all federal troops from the South.",
-   "misconception": "Background: the troop withdrawal came with the Compromise of 1877, ten years after the Congressional plan."
+   "misconception": "Backdates a later troop withdrawal into this plan."
   }
  ],
  "rationales": {
   "A": "The table shows military districts, Black suffrage, and the Fourteenth Amendment together, a federal remaking of Southern politics.",
-  "B": "Background: the table bars leading former Confederates from office under the Congressional plan.",
+  "B": "The table bars leading former Confederates from office under the Congressional plan.",
   "C": "The table lists Congress's conditions plainly: new constitutions, Black men voting, and the Fourteenth Amendment.",
-  "D": "Background: the withdrawal of troops ended Reconstruction in 1877; the Congressional plan of 1867 brought troops in.",
+  "D": "The withdrawal of troops ended Reconstruction in 1877; the Congressional plan of 1867 brought troops in.",
   "general": "1. Compare the muscle row: only the Congressional plan divides the South into military districts.\n2. Compare the voting row: only the Congressional plan gives Black men the vote.\n3. Compare the terms row: only the Congressional plan demands the Fourteenth Amendment.\n4. Together those three rows are a federal rebuilding of Southern politics, not a pardon.\nRemember: a plan's use of power shows in its enforcement, its voters, and its conditions together."
  }
 }

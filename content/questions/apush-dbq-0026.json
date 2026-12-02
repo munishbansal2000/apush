@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 4,
  "topics": [
-  "4.7"
+  "4.10"
  ],
- "lesson": "apush-u4-l4",
+ "lesson": "apush-u4-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,159 +14,159 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "NAT"
+  "ARC",
+  "SOC"
  ],
- "reasoning": "causation",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.7 Expanding Democracy, A. Participatory Democracy and an Expanding Electorate"
+    "section": "Topic 4.10 The Second Great Awakening, A. Religious and Spiritual Movements in Antebellum America"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.8 Jackson and Federal Power, A. The Second Two-Party System: The Democrats and the Whigs"
+    "section": "Topic 4.10 The Second Great Awakening, Transcendentalism"
    },
    {
-    "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "The Election of 1824"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "President Jackson"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 13",
-    "section": "The Whig Party and the Second Party System"
+    "book": "princeton-25e",
+    "chapter": "Chapter 8",
+    "section": "Religious and Social Movements"
    }
   ],
   "primary_sources": [
-   "Alexis de Tocqueville, Democracy in America, vol. 2 (1840)"
+   "Charles G. Finney, \"What a Revival of Religion Is,\" 1835",
+   "Ralph Waldo Emerson, \"The American Scholar,\" 1837",
+   "Ralph Waldo Emerson, \"Self-Reliance,\" 1841",
+   "Margaret Fuller, Woman in the Nineteenth Century, 1845",
+   "Henry David Thoreau, Walden; or, Life in the Woods (1854)"
   ]
  },
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1824-1841. See documents."
+  "source_note": "Seven documents, 1801-1854. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note); Tocqueville wording verified against the Bill of Rights Institute excerpts",
- "prompt": "Evaluate the extent to which political parties transformed American democracy in the period 1824-1848.",
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "prompt": "Evaluate the extent to which the Second Great Awakening transformed American religion and society in the period 1800-1860.",
  "documents": [
   {
    "n": 1,
-   "kind": "table",
-   "date": "1824",
-   "title": "The election of 1824",
-   "source": "Electoral vote totals for the presidential election of 1824 (public record).",
-   "sourcing": "Election returns for a four-way race that no candidate won outright.",
-   "text": "Electoral votes: Andrew Jackson 99, John Quincy Adams 84, William H. Crawford 41, Henry Clay 37. No candidate won a majority, so the House of Representatives chose the president. The House chose Adams, and Adams named Clay secretary of state."
+   "kind": "text",
+   "date": "1801",
+   "title": "Cane Ridge camp meeting",
+   "source": "Paraphrase of the Disciples of Christ Historical Society account of the Cane Ridge Revival, August 1801.",
+   "sourcing": "A Presbyterian minister's meeting draws a crowd no church could hold.",
+   "text": "In August 1801, Barton W. Stone hosted a communion service at Cane Ridge, Kentucky, that drew ten to twenty thousand people for six days, though the log meetinghouse seated only about four hundred. Presbyterian, Methodist, and Baptist preachers all preached, and hundreds took communion at tables set up in the woods."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1829",
-   "title": "Jackson defends rotation in office",
-   "source": "Andrew Jackson, first annual message to Congress, 1829, paraphrased. Public domain.",
-   "sourcing": "The new president explains his policy of replacing officeholders.",
-   "text": "Jackson argued that long tenure in office corrupted public officials and that rotation in office would keep government honest. He replaced many of Adams's officeholders with his own supporters, holding that any reasonably capable citizen could do a government job."
+   "date": "1830",
+   "title": "A new church in the burned-over district",
+   "source": "Account of the founding of the Church of Jesus Christ of Latter-day Saints, 1830.",
+   "sourcing": "A new sect grows in the revival country of upstate New York.",
+   "text": "In 1830, Joseph Smith published the Book of Mormon in Palmyra, New York, and founded the Church of Jesus Christ of Latter-day Saints. The church grew in the religious ferment of upstate New York, then moved as a community from New York to Ohio, Missouri, and Illinois."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1833",
-   "title": "The Whigs organize",
-   "source": "Account of the formation of the Whig Party, paraphrased from Barron's Premium 2027, Chapter 6, Topic 4.8 A. Public domain.",
-   "sourcing": "An account of the formation of the second party system, written from the opposition's side.",
-   "text": "Jackson's opponents, led by Henry Clay, organized the Whig Party in 1833. The Whigs opposed Jackson's strong presidency and favored a national bank, protective tariffs, and federally funded internal improvements."
+   "date": "1835",
+   "title": "Finney on revival",
+   "source": "Charles G. Finney, \"What a Revival of Religion Is,\" Lectures on Revivals of Religion, 1835.",
+   "sourcing": "A famous revivalist promises that even the worst sinners can be converted.",
+   "text": "\"When the churches are thus awakened and reformed, the reformation and salvation of sinners will follow.... Their hearts will be broken down and changed. Very often the most abandoned profligates are among the subjects. Harlots, and drunkards, and infidels, and all sorts of abandoned characters, are awakened and converted.\""
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "1836",
-   "title": "Van Buren wins",
-   "source": "Account of the election of 1836, paraphrased from 5 Steps to a 5 2024, Chapter 13. Public domain.",
-   "sourcing": "An account of the 1836 election and of party organization.",
-   "text": "Jackson's chosen successor, Martin Van Buren, won the election of 1836. Van Buren had built the Democratic Party into a disciplined national organization, the first highly organized political party in American history."
+   "date": "1837",
+   "title": "Emerson's American Scholar",
+   "source": "Ralph Waldo Emerson, \"The American Scholar,\" address at Cambridge, Massachusetts, August 31, 1837.",
+   "sourcing": "A lecturer tells Harvard's Phi Beta Kappa Society that American learning must stand on its own.",
+   "text": "\"Our day of dependence, our long apprenticeship to the learning of other lands, draws to a close. The millions that around us are rushing into life cannot always be fed on the sere remains of foreign harvests. Events, actions arise, that must be sung, that will sing themselves.\""
   },
   {
    "n": 5,
-   "kind": "image",
-   "date": "1840",
-   "title": "Harrison campaign lithograph",
-   "source": "Lithograph “General Wm. H. Harrison of Tippecanoe, Fort Meigs and the Thames,” published 1840 (Library of Congress). Public domain.",
-   "sourcing": "A campaign portrait published in the election year, meant to sell the candidate to voters.",
-   "figure": "u4/barrons-2027-ch06-09.jpg",
-   "text": "The lithograph shows General William Henry Harrison in military uniform, with a wreath below naming him “of Tippecanoe, Fort Meigs and the Thames.”"
+   "kind": "text",
+   "date": "1841",
+   "title": "Emerson on self-reliance",
+   "source": "Ralph Waldo Emerson, \"Self-Reliance,\" Essays: First Series, 1841.",
+   "sourcing": "An essayist tells readers to trust their own judgment over custom and conformity.",
+   "text": "\"Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events.\""
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1840",
-   "title": "Log cabin and hard cider",
-   "source": "Account of the Whig campaign of 1840, paraphrased from standard histories. Public domain.",
-   "sourcing": "An account of the Whig campaign of 1840, telling the campaign's own story.",
-   "text": "Democrats sneered that Harrison would be content with a log cabin and hard cider. The Whigs embraced the image, presenting the wealthy Virginia general as a humble frontiersman, and campaigned under the slogan “Tippecanoe and Tyler Too.”"
+   "date": "1845",
+   "title": "Fuller on women",
+   "source": "Paraphrase of Margaret Fuller, Woman in the Nineteenth Century, 1845.",
+   "sourcing": "A writer in Emerson's circle extends the idea of self-trust to women.",
+   "text": "Fuller argued that women, like men, should be free to develop their minds and characters. She wrote as a member of the transcendentalist circle in Concord, and her book fed the generation that met for women's rights at Seneca Falls in 1848."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "1841",
-   "title": "Tyler takes the oath",
-   "source": "Account of the presidential succession of 1841, paraphrased from 5 Steps to a 5 2024, Chapter 13. Public domain.",
-   "sourcing": "An account of the first time a vice president succeeded a dead president.",
-   "text": "Harrison died a month after his inauguration in 1841. Vice President John Tyler took the presidential oath and claimed the full powers of the presidency, setting the precedent that a vice president becomes president, not merely acting president, on a president's death."
+   "date": "1854",
+   "title": "Thoreau at Walden Pond",
+   "source": "Henry David Thoreau, Walden; or, Life in the Woods, 1854.",
+   "sourcing": "A writer explains why he left ordinary life for two years in a cabin by a pond.",
+   "text": "\"I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.\""
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Second Great Awakening transformed American religion and society, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1800 and 1860 the Second Great Awakening transformed American religion and society to a great extent by replacing deference to established churches with chosen conversion and self-trust. That shift remade worship into a popular, emotional experience and gave reform movements a moral engine, although it reached revival crowds and a small literary circle more deeply than enslaved people or new immigrants."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Era of Good Feelings, the fall of property qualifications, or the rise of mass parties.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the market revolution, the expansion of white male democracy, or the growth of reform movements.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "By the 1820s the market revolution was pulling farmers, artisans, and merchants into a cash economy of canals, factories, and wage work, while most states had dropped property tests for white male voting. That upheaval left many Americans anxious about order and meaning in a democracy, which is why a religion promising that ordinary people could choose salvation and remake society found such a ready audience."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 1, Barton W. Stone's Cane Ridge meeting in 1801, supports the claim that worship became a mass experience because ten to twenty thousand people gathered for six days around a meetinghouse built for four hundred. Document 3, Charles G. Finney's account of revival converting 'harlots, and drunkards, and infidels,' shows preachers promising that even abandoned sinners could choose conversion. Document 2, Joseph Smith's founding of the Church of Jesus Christ of Latter-day Saints in 1830, shows that ferment producing entirely new churches."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents that show the limits of the change.",
-   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Together the documents show revival becoming inward self-trust as well as crowd conversion. Document 1 shows Presbyterians, Methodists, and Baptists preaching together at Cane Ridge, Document 2 shows Smith's church growing in upstate New York's ferment, and Document 3 shows Finney teaching that awakened churches would break sinners' hearts. Document 4, Emerson's call to end dependence on foreign learning, Document 5, his command to 'trust thyself,' and Document 6, Fuller's argument that women should develop their minds, carry that self-trust into culture and women's rights."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the spoils system, the nominating convention, or the election of 1840.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Mormon migration to Utah, Brook Farm, the Oneida Community, Handsome Lake's Longhouse Religion, or temperance and abolition.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The American Temperance Society, founded in 1826, turned the Awakening's conversion ethic into daily discipline by asking members to pledge total abstinence from distilled spirits and organizing local societies in churches and towns. That campaign supports the claim of social transformation because revival converts did not stop at personal salvation; they tried to remake drinking habits, family life, and public order across the North."
   },
   {
    "points": 1,
    "skill": "3.B",
    "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Charles G. Finney wrote Document 3 as a revivalist teaching ministers how to produce conversions, his promise that the 'most abandoned profligates' would be converted is useful for proving the theology of human choice, but limited as evidence of how many people actually converted. Because Henry David Thoreau wrote Document 7 in Walden to explain his own two years in a cabin, his resolve to 'live deliberately' proves the inward ideal as one Concord writer lived it, not as a mass movement."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where politics became more democratic and where older limits held.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the Awakening transformed religion and society and where its reach stopped, or who it included and left out.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The transformation was profound but bounded, because the same self-trust that filled Cane Ridge's woods in Document 1 narrowed into a small Concord circle in Documents 4 through 7. Smith's followers in Document 2 answered hostility by moving west as a separate community rather than reforming the society around them, while enslaved people and Catholic immigrants stood largely outside these Protestant revivals, so the Awakening remade American religion unevenly rather than universally."
   }
  ],
- "modelOutline": "Thesis: Political parties transformed American democracy to a great extent between 1824 and 1848, turning elections from elite contests into mass campaigns run by disciplined organizations, though the parties still served only the white male electorate and left the deepest exclusions untouched.\nContext: In the Era of Good Feelings one party ruled and congressmen picked nominees in caucus. The disputed election of 1824 broke that order, and by the 1830s two mass parties, Democrats and Whigs, competed for a broadened electorate.\nGrouping: Documents 1 and 2 show the break: a disputed election and Jackson's rotation in office. Documents 3 and 4 show the new organizations: the Whigs and Van Buren's disciplined Democrats. Documents 5, 6, and 7 show mass campaigning and its consequences: a hero's portrait, a log-cabin slogan, and a succession no one had planned for.\nBeyond the documents: Tocqueville observed that Americans constantly formed associations, and parties were the largest of them; nominating conventions replaced the caucus, so party members chose nominees.\nComplexity: Parties made democracy mass and organized, yet they also made it tribal: campaigns ran on personality and slogan, and the spoils system tied government jobs to party loyalty.",
+ "modelOutline": "Thesis: The Second Great Awakening transformed American religion and society to a great extent between 1800 and 1860, remaking how Americans worshipped and giving reform movements their moral engine, yet its transformation was uneven, reaching some Americans deeply and passing others by.\nContext: The market revolution was pulling farmers, merchants, and workers into a cash economy, white men were voting in numbers the founders never imagined, and Americans were asking what their democracy meant.\nGrouping: Documents 1, 2, and 3 show the revival itself: Cane Ridge crowds no church could hold, a new Mormon church born in the burned-over district, and Finney's promise that any sinner could choose conversion. Documents 4, 5, and 7 show the idea turning inward: Emerson's call for intellectual independence, his doctrine of self-trust, and Thoreau's deliberate life at Walden Pond. Document 6 extends it: Fuller carries self-trust to women.\nSourcing: Document 3 is Charles G. Finney's Lectures on Revivals of Religion of 1835, a revivalist promising even the worst sinners could be converted, so it proves the theology of human choice as a preached method, not a convert count. Document 7 is Henry David Thoreau's Walden of 1854, explaining his two years in a cabin to readers, so it proves the inward, deliberate life as one man's example from a small Concord circle. Together they show transformation reaching revival crowds and a narrow philosophical circle.\nBeyond the documents: Brook Farm and the Oneida Community tried communal life, Handsome Lake built a Native teaching from Seneca tradition and Quaker ideas, and revival energy fed temperance and abolition.\nComplexity: The transformation was real but bounded: transcendentalism stayed a small Concord circle, the Mormons answered hostility by leaving American society rather than reforming it, and enslaved people and immigrants stood largely outside the revival's churches.",
  "totalPoints": 7
 }

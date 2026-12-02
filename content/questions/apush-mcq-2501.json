@@ -34,7 +34,7 @@
  "source": "original; stimulus paraphrased from the Rosenberg espionage case, 1950-1953",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of the Rosenberg espionage case, 1950-1953. Paraphrased, not quoted, because the source is after 1929.",
+  "source_note": "Paraphrase of the Rosenberg espionage case, 1950-1953.",
   "text": "In 1950, Julius and Ethel Rosenberg were arrested and charged with passing secrets about the atomic bomb to the Soviet Union. Both were members of the Communist Party, and both insisted they were innocent. They were convicted of espionage and sentenced to death. Despite pleas for clemency from around the world, they were executed in the electric chair in 1953."
  },
  "stimulus_set": "rosenberg-trial-1953",
@@ -43,7 +43,7 @@
   {
    "key": "A",
    "text": "The Soviet Union had never built an atomic bomb.",
-   "misconception": "The case was about how Soviet scientists learned the secrets, not whether they had a bomb."
+   "misconception": "Treats a secrets-transfer case as proof no Soviet bomb existed."
   },
   {
    "key": "B",
@@ -52,20 +52,20 @@
   {
    "key": "C",
    "text": "McCarthy had written the espionage laws himself.",
-   "misconception": "Background from the books: McCarthy was a senator who held hearings, not a lawmaker of espionage statutes. The Rosenbergs were tried under existing espionage law."
+   "misconception": "Makes hearing-holding McCarthy author of espionage statutes."
   },
   {
    "key": "D",
    "text": "The Rosenbergs worked as investigators for HUAC.",
-   "misconception": "The Rosenbergs were the accused, not investigators. Background from the books: the FBI investigated them and the Justice Department tried them; they never worked for the committee."
+   "misconception": "Reverses accused spies into committee investigators."
   }
  ],
  "answerKey": "B",
  "rationales": {
-  "A": "Background from the books: the Soviet Union had tested an atomic bomb in 1949. The Rosenberg case was about how Soviet scientists learned the secrets, not whether they had a bomb.",
+  "A": "The Soviet Union had tested an atomic bomb in 1949. The Rosenberg case was about how Soviet scientists learned the secrets, not whether they had a bomb.",
   "B": "The charge was that the Rosenbergs passed atomic secrets to Moscow. If American communists could hand over the bomb's secrets, the enemy within looked real.",
-  "C": "Background from the books: McCarthy was a senator who held hearings, not a lawmaker of espionage statutes. The Rosenbergs were tried under existing espionage law.",
+  "C": "McCarthy was a senator who held hearings, not a lawmaker of espionage statutes. The Rosenbergs were tried under existing espionage law.",
   "D": "The Rosenbergs were the accused, not investigators. They were arrested and tried for espionage; they never worked for any committee.",
-  "general": "1. Background from the books: the Soviet Union had tested an atomic bomb in 1949.\n2. The charge was that the Rosenbergs, American communists, had passed those secrets to Moscow.\n3. If American communists could hand over the bomb's secrets, the enemy within looked real.\nRemember: Espionage cases frighten most when the secret lost is the one that matters most."
+  "general": "1. The Soviet Union had tested an atomic bomb in 1949.\n2. The charge was that the Rosenbergs, American communists, had passed those secrets to Moscow.\n3. If American communists could hand over the bomb's secrets, the enemy within looked real. Their 1953 execution, after a 1951 conviction, showed how seriously atomic espionage was treated.\nRemember: Espionage cases frighten most when the secret lost is the one that matters most."
  }
 }

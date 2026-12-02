@@ -81,10 +81,10 @@ grounding:
   - Carter, televised address, July 15, 1979
   - Nixon, address to the nation, August 8, 1974
 questions:
-- apush-dbq-0099
-- apush-dbq-0100
-- apush-leq-0087
-- apush-leq-0088
+- apush-dbq-0089
+- apush-dbq-0090
+- apush-leq-0079
+- apush-leq-0080
 - apush-mcq-2768
 - apush-mcq-2769
 - apush-mcq-2770
@@ -160,12 +160,12 @@ questions:
 - apush-mcq-2840
 - apush-mcq-2841
 - apush-mcq-2842
-- apush-saq-0262
-- apush-saq-0263
-- apush-saq-0264
-- apush-saq-0265
-- apush-saq-0266
-- apush-saq-0267
+- apush-saq-0235
+- apush-saq-0236
+- apush-saq-0237
+- apush-saq-0238
+- apush-saq-0239
+- apush-saq-0240
 status: final
 ---
 By 1970 the postwar boom was over, and Americans learned what limits felt like: limits on growth, on energy, on money, and on trust in their government. The decade ended with a new conservatism rising and an old confidence gone. This lesson answers how the environmental movement, the energy crisis, stagflation, and Watergate changed what Americans expected from their country.
@@ -177,12 +177,12 @@ In September 1962, Rachel Carson's **Silent Spring** warned that the pesticide D
 In January 1969, an oil well off Santa Barbara, California, blew out and spread oil across the beaches. The photograph shows the spill from the air: dark water around a drilling rig, with a second patch of oil spreading at the left. The spill pushed the public further toward action.
 
 ![Aerial view of oil spreading around a drilling rig](u8/santa-barbara-oil-spill-1969.jpg)
-Figure 1: The Santa Barbara oil spill, 1969. Public domain (U.S. Geological Survey photograph).
+Figure 1: The Santa Barbara oil spill, 1969. (U.S. Geological Survey photograph).
 
 Action came fast. On January 1, 1970, President Nixon signed the National Environmental Policy Act, requiring the government to study the environmental effects of its projects. Three months later, on April 22, 1970, twenty million Americans took part in the first **Earth Day**, in teach-ins borrowed from the antiwar movement. The photograph shows a crowd around a tall American flag that day. Nixon created the **Environmental Protection Agency** later that year, and Congress passed the **Clean Air Act**, setting national air standards.
 
 ![Crowd around a tall flag on Earth Day, 1970](u8/earth-day-1970.jpg)
-Figure 2: Earth Day, April 22, 1970. Public domain (National Park Service photograph).
+Figure 2: Earth Day, April 22, 1970. (National Park Service photograph).
 
 The movement kept growing. The Endangered Species Act of 1973 protected plants and animals facing extinction, and the government set aside millions of acres as wilderness. Environmentalism had become a permanent part of American politics, and it would shape arguments about energy, growth, and the land for decades.
 
@@ -197,7 +197,7 @@ In November 1979, Iranian revolutionaries seized the American embassy in Tehran 
 Nuclear power added a new fear. In March 1979, a reactor at Three Mile Island in Pennsylvania partly melted down, and thousands of nearby residents fled. The photograph shows the plant's four cooling towers beyond farm fields and houses. No one died, and little radiation escaped, but it ended new nuclear plant building in the United States for a generation.
 
 ![Cooling towers beyond farm fields and houses](u8/three-mile-island-1979.jpg)
-Figure 3: Three Mile Island, April 6, 1979. Public domain (National Archives photograph).
+Figure 3: Three Mile Island, April 6, 1979. (National Archives photograph).
 
 ## Stagflation and the Sunbelt
 
@@ -220,7 +220,7 @@ The courts gave conservatives new causes. In **Roe v. Wade** (January 22, 1973),
 In California, voters passed **Proposition 13** in June 1978, capping property taxes at 1 percent of a home's value. The photograph shows Jerry Falwell at a rally of the **Moral Majority**, founded in 1979, with American flags behind him and a choir praying. The movement's churches registered voters and turned out in elections.
 
 ![Falwell at a microphone with flags behind him](u8/falwell-i-love-america-1979.jpg)
-Figure 4: Jerry Falwell at an I Love America rally, 1979. Public domain (Columbus Metropolitan Library photograph).
+Figure 4: Jerry Falwell at an I Love America rally, 1979. (Columbus Metropolitan Library photograph).
 
 In 1972, the Supreme Court halted the death penalty in Furman v. Georgia. In 1976, Gregg v. Georgia let it return.
 
@@ -236,13 +236,13 @@ The period closed with a new president. Ronald Reagan won the election of 1980, 
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0262 (Topic 8.13)
+### Worked item 1 — apush-saq-0235 (Topic 8.13)
 
 The stimulus is a photograph of the first Earth Day, April 22, 1970, at the Washington Monument in Washington, D.C.
 
 > The photograph shows the first Earth Day, April 22, 1970, at the Washington Monument in Washington, D.C. Seen from above, a large crowd gathers around an American flag on a paved plaza. One protester holds a sign reading 'END THE RAPE OF AMERICA,' and several photographers film the crowd.
 
-Source: Photograph: protesters at the Earth Day flag ceremony, Washington Monument, Washington, D.C., April 22, 1970, public domain (U.S. National Park Service photograph, via Wikimedia Commons).
+Source: Photograph: protesters at the Earth Day flag ceremony, Washington Monument, Washington, D.C., April 22, 1970 (U.S. National Park Service photograph, via Wikimedia Commons).
 
 a. Identify one feature of the first Earth Day shown in the image.
 
@@ -250,15 +250,15 @@ Model answer: The image shows a large crowd gathered around an American flag on 
 
 b. Explain one reason the environmental movement grew in the late 1960s and early 1970s.
 
-Model answer: Background: The movement grew because visible disasters made pollution feel urgent: Rachel Carson's Silent Spring in 1962 warned that DDT poisoned wildlife, and the Santa Barbara oil spill in 1969 coated 35 miles of coastline. Background: Those warnings and disasters turned pollution from a hidden problem into a public cause.
+Model answer: The movement grew because visible disasters made pollution feel urgent: Rachel Carson's Silent Spring in 1962 warned that DDT poisoned wildlife, and the Santa Barbara oil spill in 1969 coated 35 miles of coastline. Those warnings and disasters turned pollution from a hidden problem into a public cause.
 
 c. Explain one way the first Earth Day changed American politics.
 
-Model answer: Background: Earth Day changed American politics by showing politicians that voters cared about pollution: about 20 million Americans took part on April 22, 1970. Background: Within months, President Nixon created the Environmental Protection Agency, and Congress passed the Clean Air Act.
+Model answer: Earth Day changed American politics by showing politicians that voters cared about pollution: about 20 million Americans took part on April 22, 1970. Within months, President Nixon created the Environmental Protection Agency, and Congress passed the Clean Air Act.
 
 How to think about it: part a asks for one feature shown in the image, so name the large crowd, the American flag, or the protest sign. Part b asks why the movement grew, so use Silent Spring's warning, the Santa Barbara spill, or the teach-in model from the antiwar movement. Part c asks for one way Earth Day changed American politics, so name the EPA's creation or the Clean Air Act of 1970.
 
-### Worked item 2 — apush-saq-0265 (Topic 8.14)
+### Worked item 2 — apush-saq-0238 (Topic 8.14)
 
 The stimulus is a paraphrase of the Reverend Jerry Falwell, speaking at 'I Love America' rallies in the late 1970s and in founding the Moral Majority in 1979.
 
@@ -272,21 +272,21 @@ Model answer: Falwell said America faced moral decay, and he named abortion as o
 
 b. Explain one reason evangelical Christians entered politics in the late 1970s.
 
-Model answer: Background: Evangelicals entered politics because the Supreme Court's Roe v. Wade decision in 1973 made abortion legal across the country. Background: That decision convinced pastors such as Falwell that staying out of politics had failed to protect their values.
+Model answer: Evangelicals entered politics because the Supreme Court's Roe v. Wade decision in 1973 made abortion legal across the country. That decision convinced pastors such as Falwell that staying out of politics had failed to protect their values.
 
 c. Explain one effect of the Religious Right on American politics by 1980.
 
-Model answer: Background: The Religious Right helped Ronald Reagan win the presidency in 1980 by turning evangelical voters out for his message of traditional values. Background: It also helped pull the Republican Party toward opposition to abortion and the Equal Rights Amendment.
+Model answer: The Religious Right helped Ronald Reagan win the presidency in 1980 by turning evangelical voters out for his message of traditional values. It also helped pull the Republican Party toward opposition to abortion and the Equal Rights Amendment.
 
 How to think about it: part a asks for one problem Falwell said America faced, so name moral decay, abortion, pornography, or the decline of the family. Part b asks why evangelicals entered politics, so use the Roe decision of 1973 or the fight over the Equal Rights Amendment. Part c asks for one effect of the Religious Right by 1980, so name helping elect Reagan, registering evangelical voters, or moving the Republican Party against abortion and the ERA.
 
-### Worked item 3 — apush-saq-0266 (Topic 8.15)
+### Worked item 3 — apush-saq-0239 (Topic 8.15)
 
-The stimulus is a paraphrase of the debate described in Barron's Premium 2027, Chapter 10, Topic 8.15, 'The Civil Rights Movement: Top-Down or Grassroots?'
+Read this passage on whether the civil rights movement was top-down or grassroots:
 
-> Paraphrase of the debate described in Barron's Premium 2027, Chapter 10, Topic 8.15, 'The Civil Rights Movement: Top-Down or Grassroots?' Some historians stress the top-down view: the courts, elected officials, and other powerful institutions shaped events, and the 1964 Civil Rights Act might not have passed without presidential leadership. Other historians stress the grassroots view: ordinary people shaped change, and the Birmingham campaign of 1963, which drew a violent police reaction shown on the evening news, pushed the Kennedy and Johnson administrations to act.
+> Some historians stress the top-down view: the courts, elected officials, and other powerful institutions shaped events, and the 1964 Civil Rights Act might not have passed without presidential leadership. Other historians stress the grassroots view: ordinary people shaped change, and the Birmingham campaign of 1963, which drew a violent police reaction shown on the evening news, pushed the Kennedy and Johnson administrations to act.
 
-Source: Paraphrase of Barron's Premium 2027, Chapter 10, Topic 8.15, 'The Civil Rights Movement: Top-Down or Grassroots?'
+Source: Summary account of two views of the civil rights movement.
 
 a. Identify one way historians disagree about the civil rights movement.
 
@@ -294,11 +294,11 @@ Model answer: Historians disagree about who drove the movement's victories. Top-
 
 b. Explain one piece of evidence that supports the grassroots view of the movement.
 
-Model answer: Background: The Montgomery bus boycott supports the grassroots view because local Black residents organized and sustained it for 381 days. Background: Their protest, not an order from Washington, forced the bus company and the courts to respond.
+Model answer: The Montgomery bus boycott supports the grassroots view because local Black residents organized and sustained it for 381 days. Their protest, not an order from Washington, forced the bus company and the courts to respond.
 
 c. Explain one piece of evidence that supports the top-down view of the movement.
 
-Model answer: Background: The Civil Rights Act of 1964 supports the top-down view because Congress passed it and the president signed it into law. Background: Federal action of that scale needed presidential leadership and votes in Congress, which local protest alone could not supply.
+Model answer: The Civil Rights Act of 1964 supports the top-down view because Congress passed it and the president signed it into law. Federal action of that scale needed presidential leadership and votes in Congress, which local protest alone could not supply.
 
 How to think about it: part a asks for one way historians disagree, so name whether change came from Washington or from ordinary people. Part b asks for one piece of evidence for the grassroots view, so use the Montgomery boycott, the sit-ins, or the Birmingham campaign, and link it to ordinary people acting first. Part c asks for one piece of evidence for the top-down view, so use the Brown decision, the 1964 Civil Rights Act, or federal troops at Little Rock.
 

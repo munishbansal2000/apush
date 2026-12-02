@@ -42,7 +42,7 @@
  },
  "stimulus": {
   "kind": "text",
-  "source_note": "Senator John J. Crittenden, proposed amendments to the Constitution (S. No. 50), Article 1, introduced December 18, 1860. Public domain. Wording verified against the Teaching American History text (teachingamericanhistory.org/document/crittenden-compromise/) and the Congressional Globe text (vlib.us/amdocs/texts/critte~1.html). '. . .' marks the omitted resolution preamble.",
+  "source_note": "Senator John J. Crittenden, proposed amendments to the Constitution (S. No. 50), Article 1, introduced December 18, 1860.",
   "text": ". . . In all the territory of the United States now held, or hereafter acquired, situate north of 36 degrees 30 minutes, slavery or involuntary servitude, except as a punishment for crime, is prohibited while such territory shall remain under territorial government. In all the territory south of said line of latitude, slavery of the African race is hereby recognized as existing, and shall not be interfered with by Congress, but shall be protected as property by all the departments of the territorial government during its continuance."
  },
  "stimulus_set": "crittenden-compromise",
@@ -51,13 +51,13 @@
  "options": [
   {
    "key": "A",
-   "text": "It would be prohibited.",
-   "misconception": "Prohibition applies north of the line; south of it, slavery is recognized and protected."
+   "text": "It would be prohibited throughout the territory.",
+   "misconception": "Applies the northern prohibition to land south of the line."
   },
   {
    "key": "B",
    "text": "It would be decided by a vote of the settlers.",
-   "misconception": "Article 1 does not leave the question to the settlers; it settles it by the line."
+   "misconception": "Substitutes settler voting for the article's fixed geographic rule."
   },
   {
    "key": "C",
@@ -65,8 +65,8 @@
   },
   {
    "key": "D",
-   "text": "It would be abolished after ten years.",
-   "misconception": "Article 1 sets no time limit; its protection runs “during its continuance,” with no end date."
+   "text": "It would be abolished after ten years had passed in the territory.",
+   "misconception": "Invents a ten-year sunset the article never sets."
   }
  ],
  "rationales": {

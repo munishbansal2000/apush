@@ -43,7 +43,7 @@
  "stimulus": {
   "kind": "table",
   "text": "| Year | U.S. exports |\n| 1929 | $5.24 billion |\n| 1933 | $1.67 billion |\n\nU.S. exports fell by about two-thirds between 1929 and 1933. In June 1930 President Hoover signed the Hawley-Smoot Tariff, which raised tariffs on imported goods to near record levels, and other countries answered with tariffs of their own.",
-  "source_note": "Export figures from the Bureau of the Census, as cited in Senate Resolution 281 (2025). Tariff account per 5 Steps to a 5 2024, Chapter 23."
+  "source_note": "U.S. exports, 1929 and 1933 (Bureau of the Census)"
  },
  "source": "original; stimulus table built from Bureau of the Census export figures",
  "stem": "American farmers were hurt most by the collapse of exports because",
@@ -51,17 +51,17 @@
   {
    "key": "A",
    "text": "farmers grew crops mainly for local markets",
-   "misconception": "Farmers grew surpluses for export, especially wheat and cotton. Local markets could not absorb them."
+   "misconception": "Confines export surpluses to insufficient local markets."
   },
   {
    "key": "B",
    "text": "the tariff paid farmers to grow fewer crops",
-   "misconception": "Paying farmers to grow less was the Agricultural Adjustment Act of 1933, a New Deal program, not the 1930 tariff."
+   "misconception": "Confuses a later crop-reduction program with this tariff."
   },
   {
    "key": "C",
    "text": "foreign buyers paid higher prices for American wheat",
-   "misconception": "Foreign buyers bought less, and farm prices fell. They did not pay higher prices."
+   "misconception": "Raises foreign prices amid collapsing farm prices."
   },
   {
    "key": "D",
@@ -69,10 +69,10 @@
   }
  ],
  "rationales": {
-  "A": "Background from the books: American farmers had expanded production during World War I and depended on selling abroad, since home demand could not take the surplus.",
-  "B": "Background from the books: the Agricultural Adjustment Act of 1933 paid farmers to grow fewer crops, three years after the tariff.",
-  "C": "Background from the books: farm prices collapsed in the 1920s and fell further in the Depression, so buyers paid less, not more.",
-  "D": "Background from the books: farm commodities such as wheat, cotton, and tobacco were hit hardest by the export collapse, since farmers depended on foreign buyers.",
+  "A": "American farmers had expanded production during World War I and depended on selling abroad, since home demand could not take the surplus.",
+  "B": "The Agricultural Adjustment Act of 1933 paid farmers to grow fewer crops, three years after the tariff.",
+  "C": "Farm prices collapsed in the 1920s and fell further in the Depression, so buyers paid less, not more.",
+  "D": "Farm commodities such as wheat, cotton, and tobacco were hit hardest by the export collapse, since farmers depended on foreign buyers.",
   "general": "1. Ask what farmers sold abroad: surpluses of wheat, cotton, and tobacco.\n2. Ask what happened to those sales: exports fell by two-thirds.\n3. Ask what that meant at home: surpluses with no buyers, and prices falling further.\n4. Farmers were hurt because they depended on selling surpluses abroad.\nRemember: a farmer's market is often overseas, so ask where the surplus went before the crash."
  },
  "stimulus_set": "smoot-hawley-exports"

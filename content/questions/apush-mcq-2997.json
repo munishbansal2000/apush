@@ -32,31 +32,31 @@
  "options": [
   {
    "key": "A",
-   "misconception": "Background: the baby boom ended in 1964, before the change in the passage began.",
+   "misconception": "Credits baby boom change began later.",
    "text": "The baby boom, which filled the suburbs with young families"
   },
   {
    "key": "B",
-   "misconception": "Background: the Cold War ended in 1991, long after the change began, and it is about foreign policy, not families.",
-   "text": "The end of the Cold War, which brought soldiers home from Europe"
+   "misconception": "Credits Cold War ending family change predated.",
+   "text": "The Cold War's end, which brought soldiers home from Europe in 1991"
   },
   {
    "key": "C",
-   "text": "More women entered the workforce, married later, and built careers outside the home"
+   "text": "Women increasingly worked for pay, delayed marriage, and pursued careers"
   },
   {
    "key": "D",
-   "misconception": "Background: the 1965 act opened immigration by ending national quotas; it did not close the border.",
-   "text": "The Immigration Act of 1965, which closed the border to new arrivals"
+   "misconception": "Closes border act opened instead.",
+   "text": "The Immigration Act of 1965, which closed America's border to new arrivals"
   }
  ],
  "pool": "test",
  "rationales": {
-  "A": "Background: the baby boom ended in 1964, before the change in the passage began.",
-  "B": "Background: the Cold War ended in 1991, long after the change began, and it is about foreign policy, not families.",
-  "C": "The account says households headed by unmarried adults rose from 30 percent in 1970 to 48 percent in 2000, as more women entered the workforce and married later.",
-  "D": "Background: the 1965 act opened immigration by ending national quotas. It did not close the border.",
-  "general": "1. Read the numbers first: households headed by unmarried adults rose from 30 percent in 1970 to 48 percent in 2000.\n2. The account ties that change to women entering the workforce in larger numbers and marrying later.\n3. Background: the women's movement also pushed for day care and for men to share child-rearing, which made work outside the home easier to sustain.\n4. When work and marriage timing both change, the shape of the family changes with them.\nRemember: a change in how people live usually follows a change in how people work."
+  "A": "The baby boom ended in 1964, before the change in the passage began.",
+  "B": "The Cold War ended in 1991, long after the change began, and it is about foreign policy, not families.",
+  "C": "The account says households headed by unmarried adults rose from 30 percent in 1970 to 48 percent in 2000, as women increasingly worked for pay and delayed marriage.",
+  "D": "The 1965 act opened immigration by ending national quotas. It did not close the border.",
+  "general": "1. Read the numbers first: households headed by unmarried adults rose from 30 percent in 1970 to 48 percent in 2000.\n2. The account ties that change to women working for pay in larger numbers and delaying marriage.\n3. The women's movement also pushed for day care and for men to share child-rearing, which made work outside the home easier to sustain.\n4. When work and marriage timing both change, the shape of the family changes with them.\nRemember: a change in how people live usually follows a change in how people work."
  },
  "reasoning": "causation",
  "skills": [
@@ -69,8 +69,8 @@
  "stem": "Which development best explains the growth of nontraditional families after 1970?",
  "stimulus": {
   "kind": "text",
-  "source_note": "Secondary account paraphrased from the grounding books (Barron's Premium 2027 Ch. 11; 5 Steps 2024 Ch. 31).",
-  "text": "Paraphrase of a secondary account: The American family changed sharply after 1970. In 1970, households headed by unmarried adults stood at 30 percent of all households; by 2000, that figure had risen to 48 percent. More women entered the workforce, married later, and sought careers outside the home.\n\nThe gay rights movement also pressed for legal equality. In 1993, the Hawaii Supreme Court ruled that the state's ban on same-sex marriage was discriminatory, and Congress answered with the Defense of Marriage Act in 1996. The tide turned in 2003, when the Massachusetts high court ruled that the state could not forbid same-sex couples from marrying.\n\nPublic opinion moved with the courts: in 1996, 68 percent of Americans opposed legal recognition for same-sex couples, but by 2015 nearly 60 percent favored it. That year, in Obergefell v. Hodges, the Supreme Court ruled that marriage is a fundamental right that must be guaranteed to same-sex couples."
+  "source_note": "Family change, gay rights, and Obergefell v. Hodges (2015)",
+  "text": "The American family changed sharply after 1970. In 1970, households headed by unmarried adults stood at 30 percent of all households; by 2000, that figure had risen to 48 percent. More women entered the workforce, married later, and sought careers outside the home.\n\nThe gay rights movement also pressed for legal equality. In 1993, the Hawaii Supreme Court ruled that the state's ban on same-sex marriage was discriminatory, and Congress answered with the Defense of Marriage Act in 1996. The tide turned in 2003, when the Massachusetts high court ruled that the state could not forbid same-sex couples from marrying.\n\nPublic opinion moved with the courts: in 1996, 68 percent of Americans opposed legal recognition for same-sex couples, but by 2015 nearly 60 percent favored it. That year, in Obergefell v. Hodges, the Supreme Court ruled that marriage is a fundamental right that must be guaranteed to same-sex couples."
  },
  "stimulus_set": "rights-social-change",
  "themes": [

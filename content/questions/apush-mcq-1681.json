@@ -20,15 +20,15 @@
  "stem": "According to the act, what rights did Wyoming women gain?",
  "stimulus": {
   "kind": "text",
-  "source_note": "An Act to Grant to the Women of Wyoming Territory the Right of Suffrage and to Hold Office, approved December 10, 1869. Public domain. Text verified against the American Battlefield Trust transcription (from the Library of Congress) and History of Woman Suffrage, vol. 3.",
+  "source_note": "An Act to Grant to the Women of Wyoming Territory the Right of Suffrage and to Hold Office, approved December 10, 1869.",
   "text": "An Act to Grant to the Women of Wyoming Territory the Right of Suffrage and to Hold Office, approved December 10, 1869:\n\n\"SECTION 1. That every woman of the age of twenty-one years, residing in this territory, may, at every election to be holden under the laws thereof, cast her vote. And her rights to the elective franchise and to hold office shall be the same under the election laws of the territory, as those of electors.\"\n\n\"SECTION 2. This act shall take effect and be in force from and after its passage.\""
  },
  "stimulus_set": "wyoming-suffrage",
  "options": [
   {
    "key": "A",
-   "text": "The right to own land in the territory, but not to vote",
-   "misconception": "Background: the act is about voting and holding office, not about land ownership."
+   "text": "The right to own land in the territory, but not to vote in Wyoming",
+   "misconception": "Substitutes land ownership for Wyoming suffrage and office rights."
   },
   {
    "key": "B",
@@ -37,19 +37,19 @@
   {
    "key": "C",
    "text": "The right to serve in the territorial militia only",
-   "misconception": "Background: the act says nothing about the militia; it covers elections and office."
+   "misconception": "Substitutes militia service for elections and officeholding."
   },
   {
    "key": "D",
    "text": "The right to vote in federal elections only",
-   "misconception": "Background: the act covers 'every election to be holden under the laws thereof,' not federal elections alone."
+   "misconception": "Narrows Wyoming ballot rights to national contests only."
   }
  ],
  "rationales": {
-  "A": "Background: the act is about voting and holding office, not about land ownership.",
+  "A": "The act is about voting and holding office, not about land ownership.",
   "B": "Section 1 says it plainly: women may 'cast her vote' at every election, and her rights 'to the elective franchise and to hold office shall be the same ... as those of electors.'",
-  "C": "Background: the act says nothing about the militia. It covers elections and office.",
-  "D": "Background: the act covers 'every election to be holden under the laws thereof,' not federal elections alone.",
+  "C": "The act says nothing about the militia. It covers elections and office.",
+  "D": "The act covers 'every election to be holden under the laws thereof,' not federal elections alone.",
   "general": "Picture a Wyoming woman walking to the polls in 1870, the first in the nation to vote.\n1. Read Section 1 word by word. Every woman of twenty-one may cast her vote.\n2. Read the second half. Her rights to vote and to hold office are the same as those of electors.\n3. Name the rights. The vote and office-holding, on equal terms.\nRemember: a law that says 'the same as' means equal, so read it as equal."
  },
  "grounding": {

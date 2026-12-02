@@ -1,163 +1,170 @@
 {
- "difficulty": 4,
- "documents": [
-  {
-   "date": "1877",
-   "kind": "text",
-   "n": 1,
-   "source": "President Rutherford B. Hayes, proclamation, July 18, 1877. Public domain.",
-   "sourcing": "The president’s own order; shows Washington calling strikers insurgents and sending troops.",
-   "text": "“I do hereby warn all persons engaged in or connected with said domestic violence and obstruction of the laws to disperse and retire peaceably to their respective abodes on or before 12 o’clock noon of the 19th day of July instant.”",
-   "title": "Hayes orders the strikers to disperse"
-  },
-  {
-   "date": "1890",
-   "kind": "text",
-   "n": 2,
-   "source": "Sherman Antitrust Act, Section 1, approved July 2, 1890. Public domain.",
-   "sourcing": "The law itself; shows the tool courts later used against unions as combinations in restraint of trade.",
-   "text": "“Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.”",
-   "title": "The Sherman Antitrust Act"
-  },
-  {
-   "date": "1894",
-   "kind": "text",
-   "n": 3,
-   "source": "Statement of the Pullman Strikers, in Report on the Chicago Strike of June-July, 1894, U.S. Strike Commission (1895). Paraphrased.",
-   "sourcing": "The strikers’ own case, as heard by a federal commission; shows the grievance the government was asked to judge.",
-   "text": "Paraphrased from the strikers’ statement: the company cut wages by 20 to 30 percent during the depression but did not cut rents in the town it owned, and it refused to arbitrate the dispute, answering that it had nothing to arbitrate.",
-   "title": "The Pullman strikers state their case"
-  },
-  {
-   "date": "1895",
-   "kind": "text",
-   "n": 4,
-   "source": "In re Debs, 158 U.S. 564 (1895). Public domain.",
-   "sourcing": "The Supreme Court’s own words; shows the Court blessing troops against strikers.",
-   "text": "“If the emergency arises, the army of the Nation, and all its militia, are at the service of the Nation to compel obedience to its laws.”",
-   "title": "The Supreme Court on the army and the militia"
-  },
-  {
-   "date": "1894",
-   "figure": "u6/original-u6-labor-pullman-arcade.jpg",
-   "kind": "image",
-   "n": 5,
-   "source": "Photograph of Illinois National Guard troops outside the Arcade Building, Pullman, Chicago, 1894. Public domain.",
-   "sourcing": "A photograph from the strike; shows armed troops deployed in the company town.",
-   "title": "Troops at Pullman"
-  },
-  {
-   "date": "1892",
-   "figure": "u6/barrons-2027-pt2-17.png",
-   "kind": "image",
-   "n": 6,
-   "source": "“Promise and Performance” political cartoon on the Homestead strike, 1892. Public domain.",
-   "sourcing": "A cartoonist’s view of Homestead; shows a locked-out mill under a rich owner.",
-   "title": "A cartoon of Homestead"
-  },
-  {
-   "date": "1886",
-   "kind": "text",
-   "n": 7,
-   "source": "August Spies, address to the court, October 7, 1886, in The Chicago Martyrs (1899). Public domain.",
-   "sourcing": "A condemned man’s own words; shows the courts sentencing labor radicals to death.",
-   "text": "“You may pronounce the sentence upon me, honorable judge, but let the world know that in A.D. 1886, in the State of Illinois, eight men were sentenced to death, because they believed in a better future; because they had not lost their faith in the ultimate victory of liberty and justice!”",
-   "title": "Spies on his sentence"
-  }
- ],
- "grounding": {
-  "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 8",
-    "section": "Topic 6.7 Labor in the Gilded Age"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 18",
-    "section": "The Emergence of Labor Unions"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 10",
-    "section": "Factories and City Life"
-   }
-  ],
-  "primary_sources": [
-   "President Rutherford B. Hayes, proclamation (July 18, 1877)",
-   "Sherman Antitrust Act, Section 1 (1890)",
-   "Statement of the Pullman Strikers, in Report on the Chicago Strike of June-July, 1894, U.S. Strike Commission (1895)",
-   "In re Debs, 158 U.S. 564 (1895)",
-   "Photograph of Illinois National Guard troops outside the Arcade Building, Pullman, Chicago (1894)",
-   "“Promise and Performance” political cartoon on the Homestead strike (1892)",
-   "August Spies, address to the court (October 7, 1886)"
-  ]
- },
  "id": "apush-dbq-0060",
- "lesson": "apush-u6-l3",
- "modelOutline": "Thesis: Between 1865 and 1898 the federal government sided with business over labor to a large extent, sending troops, injunctions, and court rulings against strikers in every great conflict of the era, although its sympathy was not absolute, since federal commissions heard workers’ grievances and the law it wrote against trusts could in theory reach employers too.\nContext: After the Civil War, railroads, steel, and oil grew into national businesses, and workers answered low pay and long hours with national unions and nationwide strikes.\nEvidence: Document 1 shows the pattern starting in 1877, with President Hayes warning railroad strikers to disperse as insurgents. Document 3 shows the Pullman workers’ grievance: wages cut by 20 to 30 percent while rents stayed high, and a company that refused to arbitrate. Documents 4 and 5 show the answer: the Supreme Court placing the army and militia at the nation’s service, and armed troops in formation at Pullman.\nEvidence continued: Document 6 shows the same pattern at Homestead, a locked-out mill under a rich owner. Document 2 shows the legal tool: the Sherman Act’s ban on combinations, which courts read against unions. Document 7 shows the harshest edge: eight men sentenced to death after Haymarket.\nOutside evidence: At Homestead in 1892 the Pennsylvania governor sent 8,000 National Guard troops to retake Carnegie’s mill, and in 1894 President Cleveland sent federal troops to Chicago and jailed Eugene Debs for defying an injunction.\nComplexity: the government was not simply a hired arm of business, since the Strike Commission heard the Pullman workers and the Sherman Act was written against trusts, but in every great strike the troops, the injunctions, and the verdicts fell on labor’s side of the line.",
+ "lesson": "apush-u6-l5",
+ "type": "dbq",
  "pool": "practice",
- "prompt": "Evaluate the extent to which the federal government sided with business over labor between 1865 and 1898.",
- "reasoning": "causation",
- "rubric": [
-  {
-   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which the federal government sided with business over labor between 1865 and 1898, with a line of reasoning.",
-   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
-   "points": 1,
-   "skill": "6.A"
-  },
-  {
-   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of corporations, or the rise of national unions.",
-   "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
-   "points": 1,
-   "skill": "4.B"
-  },
-  {
-   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
-   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
-   "points": 1,
-   "skill": "6.B"
-  },
-  {
-   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
-   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
-   "points": 1,
-   "skill": "6.B"
-  },
-  {
-   "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the Great Railroad Strike of 1877, the Homestead lockout, or the AFL’s growth after 1886, to support the argument.",
-   "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
-   "points": 1,
-   "skill": "6.B"
-  },
-  {
-   "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
-   "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
-   "points": 1,
-   "skill": "3.B"
-  },
-  {
-   "criterion": "Earns the point for a complex argument, such as showing that labor changed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
-   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
-   "points": 1,
-   "skill": "6.D"
-  }
+ "unit": 6,
+ "topics": [
+  "6.13"
  ],
  "skills": [
   "6.A",
   "6.B"
  ],
- "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
+ "themes": [
+  "PCE",
+  "WXT"
+ ],
+ "reasoning": "continuity-change",
+ "difficulty": 4,
+ "source": "original; documents are public-domain primary sources or data from cited histories (see each document's sourcing note)",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.13 Politics in the Gilded Age"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "Gilded Age Politics"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "National Politics"
+   }
+  ],
+  "primary_sources": [
+   "Thomas Nast, 'The Brains,' Harper's Weekly, October 21, 1871",
+   "Rutherford B. Hayes, inaugural address, March 5, 1877",
+   "Pendleton Civil Service Reform Act, January 16, 1883",
+   "Grover Cleveland, annual message to Congress, December 6, 1887",
+   "Sherman Silver Purchase Act, July 14, 1890",
+   "People's Party, Omaha Platform, July 4, 1892",
+   "Presidential election returns, 1876-1896 (American Presidency Project)"
+  ]
+ },
  "status": "final",
  "stimulus_set": null,
- "themes": [
-  "WOR",
-  "PCE"
+ "prompt": "Evaluate the extent to which the major political parties addressed the economic concerns of farmers and workers in the period 1871–1896.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "image",
+   "date": "1871",
+   "title": "Nast on Boss Tweed",
+   "source": "Thomas Nast, “The Brains,” Harper’s Weekly, October 21, 1871.",
+   "sourcing": "A cartoonist attacking the Tammany Hall machine, drawing for a middle-class magazine readership.",
+   "figure": "u6/5s24-ch03-mcq-20.jpg"
+  },
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "1877",
+   "title": "Hayes on Party and Country",
+   "source": "Rutherford B. Hayes, inaugural address, March 5, 1877.",
+   "sourcing": "A new president speaking after a disputed election, promising to serve the country above his party.",
+   "text": "“The President of the United States of necessity owes his election to office to the suffrage and zealous labors of a political party, the members of which cherish with ardor and regard as of essential importance the principles of their party organization; but he should strive to be always mindful of the fact that he serves his party best who serves the country best.”"
+  },
+  {
+   "n": 3,
+   "kind": "text",
+   "date": "1883",
+   "title": "The Pendleton Act Creates a Civil Service Commission",
+   "source": "Pendleton Civil Service Reform Act, January 16, 1883, Section 1.",
+   "sourcing": "A federal law written after Garfield's assassination, setting up merit hiring for some federal jobs.",
+   "text": "“That the President is authorized to appoint, by and with the advice and consent of the Senate, three persons, not more than two of whom shall be adherents of the same party, as Civil Service Commissioners, and said three commissioners shall constitute the United States Civil Service Commission.”"
+  },
+  {
+   "n": 4,
+   "kind": "text",
+   "date": "1887",
+   "title": "Cleveland on the Tariff",
+   "source": "Grover Cleveland, annual message to Congress, December 6, 1887.",
+   "sourcing": "A Democratic president devoting his whole annual message to the tariff, arguing for lower rates.",
+   "text": "“When we consider that the theory of our institutions guarantees to every citizen the full enjoyment of all the fruits of his industry and enterprise, with only such deduction as may be his share toward the careful and economical maintenance of the Government which protects him, it is plain that the exaction of more than this is indefensible extortion and a culpable betrayal of American fairness and justice.”"
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "1890",
+   "title": "The Sherman Silver Purchase Act Orders Silver Buying",
+   "source": "Sherman Silver Purchase Act, July 14, 1890, Section 1.",
+   "sourcing": "A federal law passed as a bargain between western silver interests and eastern protectionists.",
+   "text": "“That the Secretary of the Treasury is hereby directed to purchase, from time to time, silver bullion to the aggregate amount of four million five hundred thousand ounces, or so much thereof as may be offered in each month, at the market price thereof, not exceeding one dollar for three hundred and seventy-one and twenty-five hundredths grains of pure silver, and to issue in payment for such purchases of silver bullion Treasury notes of the United States to be prepared by the Secretary of the Treasury, in such form and of such denominations, not less than one dollar nor more than one thousand dollars, as he may prescribe.”"
+  },
+  {
+   "n": 6,
+   "kind": "text",
+   "date": "1892",
+   "title": "The Omaha Platform Demands Free Silver",
+   "source": "People’s Party, Omaha Platform, July 4, 1892.",
+   "sourcing": "A new third party's founding statement, written to indict the old parties and rally farmers and workers.",
+   "text": "“We demand free and unlimited coinage of silver and gold at the present legal ratio of 16 to 1.”"
+  },
+  {
+   "n": 7,
+   "kind": "table",
+   "date": "1876–1896",
+   "title": "Presidential Election Results, 1876–1896",
+   "source": "Presidential election returns, 1876–1896, American Presidency Project. Public data.",
+   "sourcing": "Official returns compiled after each election, showing how close the contests ran and where a third party broke through.",
+   "text": "Presidential elections, 1876–1896. Popular vote shares and electoral votes for the leading candidates.\n\n| Year | Candidate | Party | Popular vote | Electoral votes |\n|---|---|---|---|---:|\n| 1876 | Rutherford B. Hayes | Republican | 48.0% | 185 |\n| 1876 | Samuel J. Tilden | Democratic | 51.0% | 184 |\n| 1880 | James A. Garfield | Republican | 48.3% | 214 |\n| 1880 | Winfield S. Hancock | Democratic | 48.2% | 155 |\n| 1884 | Grover Cleveland | Democratic | 48.9% | 219 |\n| 1884 | James G. Blaine | Republican | 48.3% | 182 |\n| 1888 | Benjamin Harrison | Republican | 47.8% | 233 |\n| 1888 | Grover Cleveland | Democratic | 48.6% | 168 |\n| 1892 | Grover Cleveland | Democratic | 46.0% | 277 |\n| 1892 | Benjamin Harrison | Republican | 43.0% | 145 |\n| 1892 | James B. Weaver | People’s Party | 8.5% | 22 |\n| 1896 | William McKinley | Republican | 51.0% | 271 |\n| 1896 | William Jennings Bryan | Democratic | 46.7% | 176 |\n\nIn 1896 the People’s Party also nominated Bryan."
+  }
  ],
- "topics": [
-  "6.7"
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the major parties addressed the economic concerns of farmers and workers between 1871 and 1896, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
+   "workedExample": "Between 1871 and 1896, the major parties addressed farmers' and workers' economic concerns only slightly, offering tariff debate, civil-service reform, and a silver-purchase law while leaving the deeper demands for cheap money, fair railroad rates, and relief from debt unmet, so that farmers built a third party of their own."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as industrialization building giant corporations and crowded cities, or farmers facing falling prices and railroad rates they could not control.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "Industrialization built giant corporations and crowded cities, while farmers faced falling crop prices, heavy debts, and railroad rates they could not control, and workers faced long hours and low pay. The older American suspicion of strong government still shaped how presidents and judges answered new demands, and the two major parties competed for business money as much as for farm votes."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 3 shows the parties responding in part, as the Pendleton Act of 1883 created a Civil Service Commission to hire some federal workers by merit rather than party loyalty. Document 5 shows a larger concession, with the Sherman Silver Purchase Act of 1890 ordering the Treasury to buy 4,500,000 ounces of silver every month. Document 4 shows the Democrats answering through the tariff, as President Cleveland devoted his 1887 annual message to calling high duties 'indefensible extortion.'"
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Partial answers and unmet demands appear together. Document 1 shows Nast charging that Tweed's machine ruled by money, Document 3 put some federal jobs under merit rules, and Document 4 shows Cleveland attacking the tariff as extortion. Document 5 ordered monthly silver purchases of 4,500,000 ounces, yet Document 6 shows Populists still demanding free coinage at 16 to 1, and Document 7 shows why parties finally listened: Weaver's People's Party won 22 electoral votes in 1892."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Interstate Commerce Act of 1887, the Panic of 1893, Coxey's Army of 1894, or the Bland-Allison Act of 1878.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Interstate Commerce Act of 1887 created the first federal railroad regulator after the Supreme Court barred states from setting interstate rates. Its weak commission, which could not set rates itself, supports the argument that the major parties answered farmers' railroad grievances with institutions designed to look responsive while disturbing the railroads as little as possible."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Document 1 is Thomas Nast's 1871 cartoon in Harper's Weekly giving Boss Tweed a money bag for a head. Because Nast drew for a middle-class magazine readership to expose corruption, the cartoon proves the machine's rule by money had become a national scandal the parties had to answer, not a neutral measure of Tammany's support. Document 6 is the People's Party platform of 1892 demanding 'free and unlimited coinage of silver and gold at the present legal ratio of 16 to 1.' Because a new party wrote its own program, the platform proves what farmers wanted from government, not what the major parties had delivered."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, showing that the parties answered some demands while guarding business interests, or explaining why one reform succeeded while another stalled.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The parties answered some demands in law while guarding the interests of business, so the same years produced both the first railroad regulator and tariffs that raised farmers' costs. The Populists gained votes precisely because the answers fell short, and by 1896 the Democrats had absorbed the silver issue itself, nominating Bryan, whom the People's Party also nominated."
+  }
  ],
- "totalPoints": 7,
- "type": "dbq",
- "unit": 6
+ "modelOutline": "Thesis: Between 1871 and 1896 the major parties addressed farmers' and workers' economic concerns only slightly, offering tariff debate, civil-service reform, and a silver-purchase law while leaving the deeper demands for cheap money, fair railroad rates, and government ownership unmet, so that farmers built a third party of their own.\nContext: Industrialization built giant corporations and crowded cities, while farmers faced falling crop prices, heavy debts, and railroad rates they could not control, and the older American suspicion of strong government still shaped how presidents and judges answered new demands.\nEvidence: Documents 3 and 5 show the parties responding in part, as the Pendleton Act put some federal jobs under merit rules and the Sherman Silver Purchase Act ordered the Treasury to buy silver each month. Document 4 shows the Democrats answering through the tariff, as Cleveland attacked high rates as extortion.\nEvidence continued: Documents 1 and 6 show the demands the parties failed to meet, as Nast's cartoon charges Tweed's machine with ruling by money and the Omaha Platform demands free silver at 16 to 1. Document 2 shows Hayes promising that serving the country serves the party best, a promise the record tests.\nEvidence continued: Document 7 shows why the parties finally listened, as Weaver's 22 electoral votes in 1892 proved that farmers could carry states outside the two-party hold, and McKinley's 51 percent in 1896 shows the major parties winning back the country by absorbing the silver issue.\nBeyond the documents: The Interstate Commerce Act of 1887 created the first federal railroad regulator after the Wabash decision, and the Panic of 1893 threw millions out of work while Coxey's Army marched on Washington asking for federal jobs, which Cleveland ignored.\nSourcing: Document 1, Thomas Nast's 1871 Harper's Weekly cartoon attacking Tammany Hall for middle-class readers, proves corruption exposed as a public attack parties had to answer, not a neutral measure of machine support. Document 6, the People's Party Omaha Platform of 1892, a third party's founding statement indicting the old parties, demanded 'free and unlimited coinage of silver and gold' at 16 to 1, proving what farmers wanted, not what major parties delivered. Together they show slight major-party answers leaving deeper demands to build their own party.\nComplexity: The parties answered some demands in law while guarding the interests of business, so the same years produced both the first railroad regulator and a tariff that raised farmers' costs, and the Populists gained votes precisely because the answers fell short.",
+ "totalPoints": 7
 }

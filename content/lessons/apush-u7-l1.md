@@ -68,8 +68,8 @@ questions:
 - apush-mcq-2034
 - apush-mcq-2035
 - apush-mcq-2036
-- apush-saq-0201
-- apush-saq-0202
+- apush-saq-0181
+- apush-saq-0182
 - apush-mcq-2037
 - apush-mcq-2038
 - apush-mcq-2039
@@ -98,10 +98,10 @@ questions:
 - apush-mcq-2062
 - apush-mcq-2063
 - apush-mcq-2064
-- apush-saq-0203
-- apush-saq-0204
-- apush-dbq-0069
-- apush-leq-0067
+- apush-saq-0183
+- apush-saq-0184
+- apush-dbq-0061
+- apush-leq-0061
 - apush-mcq-2065
 - apush-mcq-2066
 - apush-mcq-2067
@@ -130,10 +130,10 @@ questions:
 - apush-mcq-2090
 - apush-mcq-2091
 - apush-mcq-2092
-- apush-saq-0205
-- apush-saq-0206
-- apush-dbq-0070
-- apush-leq-0068
+- apush-saq-0185
+- apush-saq-0186
+- apush-dbq-0062
+- apush-leq-0062
 status: final
 ---
 By 1890 the United States had filled its continent, coast to coast. The frontier the census called closed left a new question: what would a country that had always grown by taking land do next? This lesson answers that question. Between 1890 and 1902, Americans argued over empire, fought a short war with Spain, and kept the argument going for years after the fighting stopped.
@@ -171,7 +171,7 @@ Cuba gave the debate a war. Cuban rebels had fought Spain for independence since
 Six days later, the battleship Maine exploded in Havana harbor, killing 266 sailors. The cause was never proven, but the press blamed Spain, and the cry "Remember the Maine" spread across the country. Look at the photograph: the wrecked Maine lies low in the water, its hull torn open and one mast still standing. President McKinley asked Congress for war in April 1898, and Congress declared it on April 25.
 
 ![The wrecked USS Maine in Havana harbor, 1900](u7/maine-wreck-1900.jpg)
-Figure 1: The wrecked USS Maine in Havana harbor, photographed in 1900. Public domain (Library of Congress).
+Figure 1: The wrecked USS Maine in Havana harbor, photographed in 1900. (Library of Congress).
 
 ## A four-month war and a long argument
 
@@ -184,17 +184,17 @@ The **Philippine-American War** followed, a three-year fight, 1899 to 1902, as A
 Look at the cartoon "School Begins," from Puck magazine in January 1899. Uncle Sam stands as a schoolteacher before four new pupils labeled Philippines, Hawaii, Porto Rico, and Cuba, while the blackboard says the United States must govern its new territories, with or without their consent, until they can govern themselves. The cartoon supports empire, yet it shows the anti-imperialists' question: who decides when a people can govern themselves?
 
 ![Uncle Sam as schoolteacher before pupils labeled Philippines, Hawaii, Porto Rico, and Cuba](u7/school-begins-1899.jpg)
-Figure 2: Louis Dalrymple, "School Begins," Puck, January 25, 1899. Public domain (Library of Congress).
+Figure 2: Louis Dalrymple, "School Begins," Puck, January 25, 1899. (Library of Congress).
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0205 (Topic 7.3)
+### Worked item 1 — apush-saq-0185 (Topic 7.3)
 
-The stimulus is a paraphrase of 5 Steps to a 5 2024, Chapter 19, and Barron's Premium 2027, Chapter 9, on the causes and consequences of the Spanish-American War.
+Read this passage on the causes and consequences of the Spanish-American War:
 
-> Paraphrase of 5 Steps to a 5 2024, Chapter 19, and Barron's Premium 2027, Chapter 9: In the 1890s the United States grew concerned about Spanish rule in Cuba, where rebels had fought for independence since 1895. Spain's governor crowded Cuban civilians into reconcentration camps, where disease and starvation killed hundreds of thousands. American newspapers printed sensational accounts of Spanish cruelty, and the explosion of the battleship Maine in Havana harbor in February 1898 pushed the public toward war. The United States declared war in April 1898 and won in four months, taking Puerto Rico, Guam, and the Philippines from Spain.
+> In the 1890s the United States grew concerned about Spanish rule in Cuba, where rebels had fought for independence since 1895. Spain's governor crowded Cuban civilians into reconcentration camps, where disease and starvation killed hundreds of thousands. American newspapers printed sensational accounts of Spanish cruelty, and the explosion of the battleship Maine in Havana harbor in February 1898 pushed the public toward war. The United States declared war in April 1898 and won in four months, taking Puerto Rico, Guam, and the Philippines from Spain.
 
-Source: Paraphrase of 5 Steps to a 5 2024, Chapter 19, and Barron's Premium 2027, Chapter 9.
+Source: Summary account of the causes and consequences of the Spanish-American War.
 
 a. Identify one cause of the Spanish-American War.
 
@@ -210,13 +210,13 @@ Model answer: One consequence was that the United States became an overseas empi
 
 How to think about it: part a asks for one cause, so name reconcentration, the yellow press, or the Maine and say what it did. Part b asks how yellow journalism helped bring about the war, so show how the papers moved public opinion. Part c asks for one consequence, so name what the war won and how it changed America's place in the world.
 
-### Worked item 2 — apush-saq-0203 (Topic 7.2)
+### Worked item 2 — apush-saq-0183 (Topic 7.2)
 
-The stimulus is a paraphrase of Barron's Premium 2027, Chapter 9, on the debate over imperialism between 1890 and 1914.
+Read this passage on the debate over imperialism between 1890 and 1914:
 
-> Paraphrase of Barron's Premium 2027, Chapter 9, "Topic 7.2 Imperialism: Debates": Between 1890 and 1914, Americans debated whether the United States should become an overseas empire. Supporters pointed to new markets for American goods, naval bases, and a duty to uplift other peoples. Critics said colonies betrayed the republic's ideals, because the United States would rule peoples who had no voice in its government. The debate ended in expansion: the United States took the Philippines, Puerto Rico, and Guam in 1898 and fought a three-year war to hold the Philippines.
+> Between 1890 and 1914, Americans debated whether the United States should become an overseas empire. Supporters pointed to new markets for American goods, naval bases, and a duty to uplift other peoples. Critics said colonies betrayed the republic's ideals, because the United States would rule peoples who had no voice in its government. The debate ended in expansion: the United States took the Philippines, Puerto Rico, and Guam in 1898 and fought a three-year war to hold the Philippines.
 
-Source: Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.2 Imperialism: Debates.
+Source: Summary account of the debate over imperialism, 1890–1914.
 
 a. Identify one motive for American imperialism in the period 1890-1914.
 
@@ -232,7 +232,7 @@ Model answer: The expansionists won: the United States took the Philippines, Pue
 
 How to think about it: part a asks for one motive, so pick markets or naval bases and say why it mattered. Part b asks how the anti-imperialist case challenged the idea of spreading liberty, so use consent of the governed. Part c asks for the outcome, so name what the United States took in 1898.
 
-### Worked item 3 — apush-saq-0206 (Topic 7.3)
+### Worked item 3 — apush-saq-0186 (Topic 7.3)
 
 The stimulus is a translated excerpt from a private letter by Enrique Dupuy de Lôme, the Spanish minister, to José Canalejas, February 1898.
 

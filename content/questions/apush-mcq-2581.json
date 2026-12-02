@@ -44,8 +44,8 @@
  "source": "original; stimulus Paraphrase of the NAACP legal strategy: Houston and Marshall; Sweatt v. Painter and McLaurin v. Oklahoma State Regents (1950); Brown (1954); Brown II (1955).",
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of the NAACP legal strategy: Houston and Marshall; Sweatt v. Painter and McLaurin v. Oklahoma State Regents (1950); Brown (1954); Brown II (1955).",
-  "text": "Paraphrase of the NAACP's legal strategy as described in the books. Beginning in the 1930s, NAACP lawyers led by Charles Hamilton Houston and then Thurgood Marshall attacked segregation in graduate and professional schools first. In Sweatt v. Painter and McLaurin v. Oklahoma State Regents, both decided in 1950, the Supreme Court ruled that separate graduate schools were not equal. In 1948 the NAACP decided to attack segregation itself, rather than asking only for equal facilities. The cases were combined as Brown v. Board of Education, decided in 1954. A second ruling in 1955, Brown II, told schools to desegregate 'with all deliberate speed' but set no date."
+  "source_note": "The NAACP legal strategy: Houston and Marshall, Sweatt and McLaurin (1950), Brown (1954), Brown II (1955)",
+  "text": "Beginning in the 1930s, NAACP lawyers led by Charles Hamilton Houston and then Thurgood Marshall attacked segregation in graduate and professional schools first. In Sweatt v. Painter and McLaurin v. Oklahoma State Regents, both decided in 1950, the Supreme Court ruled that separate graduate schools were not equal. In 1948 the NAACP decided to attack segregation itself, rather than asking only for equal facilities. The cases were combined as Brown v. Board of Education, decided in 1954. A second ruling in 1955, Brown II, told schools to desegregate 'with all deliberate speed' but set no date."
  },
  "stimulus_set": "naacp-legal-strategy-1950",
  "stem": "Sweatt and McLaurin together showed that 'separate but equal' was failing because of which of the following?",
@@ -53,7 +53,7 @@
   {
    "key": "A",
    "text": "The Court ordered all public schools desegregated in 1950 at once",
-   "misconception": "Background from the books: the Court did not order all schools desegregated until Brown in 1954."
+   "misconception": "Orders all schools desegregated four years before Brown."
   },
   {
    "key": "B",
@@ -62,20 +62,20 @@
   {
    "key": "C",
    "text": "The states refused to defend segregation in court at all",
-   "misconception": "Background from the books: Texas and Oklahoma defended segregation in both cases."
+   "misconception": "Makes defending states refuse court defense."
   },
   {
    "key": "D",
-   "text": "The cases were decided by state courts, not by the Supreme Court",
-   "misconception": "Background from the books: both cases reached the United States Supreme Court, which decided them in 1950."
+   "text": "The cases were decided by state courts, not the Supreme Court",
+   "misconception": "Moves Supreme Court decisions to state courts."
   }
  ],
  "answerKey": "B",
  "rationales": {
-  "A": "Background from the books: the Court did not order all schools desegregated until Brown in 1954.",
-  "B": "Background from the books: Texas built a separate law school and Oklahoma admitted McLaurin only under restrictions, and the Court found both unequal.",
-  "C": "Background from the books: Texas and Oklahoma defended segregation in both cases.",
-  "D": "Background from the books: both cases reached the United States Supreme Court, which decided them in 1950.",
-  "general": "1. Background from the books: in Sweatt, Texas built a separate law school for Black students rather than admit Sweatt.\n2. Background from the books: in McLaurin, Oklahoma admitted McLaurin but made him sit apart in class, the library, and the cafeteria.\n3. Background from the books: the Court ruled both arrangements unequal, in Sweatt for the school's standing and in McLaurin for the restrictions on learning.\n4. Separate facilities failed the test even when states tried to provide them.\nRemember: a doctrine fails when its own test keeps coming back unequal."
+  "A": "The Court did not order all schools desegregated until Brown in 1954.",
+  "B": "Texas built a separate law school and Oklahoma admitted McLaurin only under restrictions, and the Court found both unequal.",
+  "C": "Texas and Oklahoma defended segregation in both cases.",
+  "D": "Both cases reached the United States Supreme Court, which decided them in 1950.",
+  "general": "1. In Sweatt, Texas built a separate law school for Black students rather than admit Sweatt.\n2. In McLaurin, Oklahoma admitted McLaurin but made him sit apart in class, the library, and the cafeteria.\n3. The Court ruled both arrangements unequal, in Sweatt for the school's standing and in McLaurin for the restrictions on learning.\n4. Separate facilities failed the test even when states tried to provide them.\nRemember: a doctrine fails when its own test keeps coming back unequal."
  }
 }

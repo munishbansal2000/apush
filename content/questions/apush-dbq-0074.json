@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 7,
  "topics": [
-  "7.7"
+  "7.14"
  ],
- "lesson": "apush-u7-l3",
+ "lesson": "apush-u7-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,176 +14,155 @@
   "6.B"
  ],
  "themes": [
-  "WXT",
-  "SOC"
+  "WOR",
+  "PCE"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 9",
-    "section": "Topic 7.7 1920s: Innovations in Communication and Technology"
+    "section": "Topic 7.14 Postwar Diplomacy"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 22",
-    "section": "Beginning of Modern America: The 1920s"
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 11",
-    "section": "Jazz Age and Great Depression (1920-1933)"
+    "section": "New Deal and WWII (1934-1945)"
    }
   ],
   "primary_sources": [
-   "Henry Ford, with Samuel Crowther, My Life and Work (1922), Chapter X",
-   "Calvin Coolidge, Address to the American Society of Newspaper Editors, January 17, 1925",
-   "Photograph, Assembly line at the Ford Motor Company's Highland Park plant, 1913",
-   "Photograph, “The Spirit of St. Louis, Col. Lindbergh's famous plane,” June 12, 1927",
-   "Ford Model T advertisement, LIFE magazine, October 1908",
-   "U.S. Census Bureau, Statistical Abstract, Table HS-41",
-   "Proceedings of the IEEE, 2012"
+   "Paraphrase of the Atlantic Charter, August 1941",
+   "Paraphrase of the Declaration on Liberated Europe, Yalta, February 1945",
+   "Paraphrase of the Potsdam Protocol's decisions on Germany, August 1945",
+   "Paraphrase of the United Nations Charter, signed June 26, 1945",
+   "Description of the photograph of the Allied leaders at Potsdam, 1945"
   ]
  },
- "source": "original; documents drawn from public-domain sources and book-grounded data",
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which innovations in communication and technology changed American life in the 1920s.",
+ "source": "original; documents drawn from paraphrases of 1941-1945 conference declarations and charters, a table of the occupation zones, and a description of a 1945 photograph",
+ "prompt": "Evaluate the extent to which the wartime conferences of 1943-1945 laid the foundations for the Cold War.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "1922",
-   "title": "Ford on high wages",
-   "source": "Henry Ford, with Samuel Crowther, My Life and Work (1922), Chapter X. Verbatim excerpt, public domain.",
-   "text": "“The payment of high wages fortunately contributes to the low costs because the men become steadily more efficient on account of being relieved of outside worries. The payment of five dollars a day for an eight-hour day was one of the finest cost-cutting moves we ever made, and the six-dollar day wage is cheaper than the five.”",
-   "sourcing": "Ford, the automaker, writing in his own book about his wage policy. A businessman defending high pay as a way to cut costs, not as charity."
+   "date": "1941",
+   "title": "The Atlantic Charter",
+   "source": "After the Atlantic Charter, the joint statement by President Roosevelt and Prime Minister Churchill, August 1941.",
+   "text": "The two leaders said neither nation sought new territory, all peoples had the right to choose their own form of government, trade should be open, and all nations should be free from fear and want. They called for disarming aggressor nations and building a wider system of general security after the war.",
+   "sourcing": "A joint statement of war aims issued before the United States entered the war. It states hopes, not agreements with the Soviet Union."
   },
   {
    "n": 2,
-   "kind": "image",
-   "date": "1913",
-   "title": "The assembly line",
-   "source": "Photograph, Assembly line at the Ford Motor Company's Highland Park plant, 1913. Public domain; Library of Congress LCCN2011661021.",
-   "figure": "u7/ford-assembly-line-1913.jpg",
-   "sourcing": "A Library of Congress photograph of Model T chassis on a moving conveyor line. A picture of the method itself, with no workers visible in this view."
+   "kind": "text",
+   "date": "1943",
+   "title": "The Tehran Conference",
+   "source": "Account of the agreements reached at the Tehran Conference, November–December 1943.",
+   "text": "Roosevelt, Churchill, and Stalin agreed that the invasion of France would go forward in 1944, timed with a major Soviet offensive. Stalin promised that the Soviet Union would join the war against Japan once Germany was defeated. The leaders agreed in principle to form a new international organization to keep the peace.",
+   "sourcing": "An account of a wartime meeting of the three leaders. It records military agreements, not a settlement of postwar Europe."
   },
   {
    "n": 3,
-   "kind": "table",
-   "date": "1930",
-   "title": "Radio spreads",
-   "source": "Barron's Premium 2027, Chapter 9, Topic 7.7; Proceedings of the IEEE, 2012; 'Radio in the United States,' Wikipedia.",
-   "text": "| Year | Licensed radio stations | Homes with a radio |\n| 1922 | about 30 | fewer than 1 in 100 |\n| 1923 | about 570 | 1 in 100 |\n| 1930 | 618 | 40 in 100 |",
-   "sourcing": "A table built from a textbook, an engineering journal, and an encyclopedia entry, counting stations and homes. Numbers that show a medium growing from almost nothing to a mass habit."
+   "kind": "text",
+   "date": "1945",
+   "title": "The Declaration on Liberated Europe",
+   "source": "After the Declaration on Liberated Europe, agreed at Yalta, February 1945.",
+   "text": "The three leaders declared that the peoples freed from German rule had the right to choose their own governments through free elections. The Allied governments promised to help those peoples form democratic governments and to hold free elections as soon as possible.",
+   "sourcing": "A promise made by all three leaders, including Stalin. Students should weigh the promise against what followed in Eastern Europe."
   },
   {
    "n": 4,
-   "kind": "text",
-   "date": "1925",
-   "title": "Coolidge on business",
-   "source": "President Calvin Coolidge, Address to the American Society of Newspaper Editors, January 17, 1925. Verbatim excerpt, public domain.",
-   "text": "“After all, the chief business of the American people is business. They are profoundly concerned with producing, buying, selling, investing and prospering in the world. I am strongly of opinion that the great majority of people will always find these are moving impulses of our life.”",
-   "sourcing": "Coolidge, the president, speaking to newspaper editors in 1925. A president praising business in the boom years, not a critic of it."
+   "kind": "table",
+   "date": "1945",
+   "title": "Germany's occupation zones",
+   "source": "Table of the four occupation zones agreed at Yalta and confirmed at Potsdam, 1945.",
+   "text": "| Zone | Occupying power |\n| Southern Germany | United States |\n| Northwestern Germany | Britain |\n| Southwestern Germany | France |\n| Eastern Germany | Soviet Union |\n\nBerlin, inside the Soviet zone, was divided into four sectors.",
+   "sourcing": "A table of the agreed division. The zones were meant to be temporary, but they became the lines of the Cold War."
   },
   {
    "n": 5,
-   "kind": "image",
-   "date": "1927",
-   "title": "The Spirit of St. Louis",
-   "source": "Photograph, “The Spirit of St. Louis, Col. Lindbergh's famous plane,” June 12, 1927. Public domain; Library of Congress LCCN92520351.",
-   "figure": "u7/spirit-of-st-louis-1927.jpg",
-   "sourcing": "A National Photo Company photograph of Lindbergh's plane in a hangar, with workmen beside it and a crowd behind. A picture of the machine, not of Lindbergh himself."
+   "kind": "text",
+   "date": "1945",
+   "title": "The Potsdam decisions on Germany",
+   "source": "After the Potsdam Protocol's decisions on Germany, August 1945.",
+   "text": "The leaders agreed to strip Germany of its military power, remove Nazis from public life, and rebuild German life on a democratic basis. Each occupying power would take reparations mainly from its own zone, and the Soviet Union would also receive part of the industrial equipment removed from the western zones.",
+   "sourcing": "A protocol agreed by the three powers after Germany's surrender. Its reparations rule let each power treat its own zone as it chose."
   },
   {
    "n": 6,
-   "kind": "image",
-   "date": "1908",
-   "title": "Selling the Model T",
-   "source": "Ford Model T advertisement, LIFE magazine, October 1908. CC BY-SA 2.0; via The Henry Ford.",
-   "figure": "u7/ford-model-t-ad-1908.jpg",
-   "sourcing": "A magazine advertisement from 1908, before the assembly line cut prices. An ad selling quality at a low price, which became the decade's normal pitch."
+   "kind": "text",
+   "date": "1945",
+   "title": "The United Nations Charter",
+   "source": "After the purposes set out in the United Nations Charter, signed at San Francisco, June 26, 1945.",
+   "text": "The Charter said the United Nations would keep the peace, settle disputes without war, and encourage cooperation among nations. In the Security Council, five permanent members, the United States, the Soviet Union, Britain, France, and China, could each block a decision by veto.",
+   "sourcing": "A founding document signed by 50 nations. It shows the Allies still building shared institutions even as they disagreed over Europe."
   },
   {
    "n": 7,
-   "kind": "table",
-   "date": "1930",
-   "title": "Cars multiply",
-   "source": "U.S. Census Bureau, Statistical Abstract of the United States, Table HS-41.",
-   "text": "| Year | Motor vehicles registered |\n| 1910 | 469,000 |\n| 1920 | 9,239,000 |\n| 1925 | 20,069,000 |\n| 1930 | 26,750,000 |",
-   "sourcing": "The Census Bureau, counting registered vehicles rather than arguing a case. Numbers that show car ownership growing more than fiftyfold in twenty years."
+   "kind": "image",
+   "date": "1945",
+   "title": "The new leaders at Potsdam",
+   "source": "Description of the photograph of the Allied leaders at Potsdam, circa July 28 to August 1, 1945 (USA C-1860).",
+   "text": "Description: The photograph shows three men seated in wicker chairs outdoors: British Prime Minister Clement Attlee, President Harry S. Truman, and Soviet leader Joseph Stalin. Four advisers stand behind them. Two of the seated men differ from the leaders photographed at Yalta five months earlier.",
+   "sourcing": "A photograph taken during the conference. It shows new faces, but the Soviet leader, Stalin, is the one face that did not change."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which innovations in communication and technology changed American life in the 1920s, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the wartime conferences of 1943-1945 laid the foundations for the Cold War, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The wartime conferences of 1943–1945 laid the foundations for the Cold War to a large extent, because they settled how to win the war while leaving the shape of postwar Europe open, and the open questions were then settled by armies on the ground rather than by agreement between the victors."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Progressive era's faith in regulation giving way to the 1920s celebration of business, or the wartime growth of radio and aviation before the decade.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the wartime alliance against Germany and Japan, the failure of the League of Nations, or the Soviet Union carrying most of the fighting against Germany before 1944.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The wartime alliance against Germany and Japan joined powers that distrusted one another, and the failure of the League of Nations after the last war hung over every plan for a new peace. The Soviet Union had carried most of the fighting against Germany before 1944, so its armies stood deep in Eastern Europe when the leaders met."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about change in the 1920s.",
-   "notEarned": "Naming documents without describing their content does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
+   "notEarned": "Naming documents without describing their content does not earn the point.",
+   "workedExample": "Document 3 supports the claim that the conferences promised more than they settled, because the Declaration on Liberated Europe at Yalta guaranteed peoples freed from German rule the right to choose their governments through free elections. Document 4 shows the settlement taking territorial form, dividing Germany into four occupation zones with Berlin split into sectors inside the Soviet zone. Document 5 shows the zones hardening, as the Potsdam Protocol let each power take reparations mainly from its own zone."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about change in the 1920s.",
-   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
+   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point.",
+   "workedExample": "Cooperation and division came from the same meetings. Document 1 shows Roosevelt and Churchill in 1941 renouncing new territory and affirming peoples' right to choose their governments, Document 2 shows Tehran agreeing on the 1944 invasion of France and a new international organization, and Document 6 shows the United Nations Charter giving five permanent members a Security Council veto. Document 3 promised free elections in liberated Europe, Document 4 divided Germany and Berlin into zones and sectors, and Document 5 let each occupier take reparations from its own zone."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Jazz Singer as the first talking picture in 1927, the Bristol sessions spreading country music, the spread of suburbs, or the growth of advertising and installment credit.",
-   "notEarned": "A vague reference to the 1920s with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Soviet installation of a Communist government in Poland, the division of Berlin, the atomic monopoly, or the Potsdam Declaration's demand for Japan's unconditional surrender.",
+   "notEarned": "A vague reference to the Cold War with no specific example does not earn the point.",
+   "workedExample": "The Soviet Union installed a Communist-dominated government in Poland and held power there despite the free elections promised at Yalta, where the Polish question had been left unresolved. Poland's fate supports the argument that the conferences' open questions were settled by the Red Army's presence rather than by the agreements the leaders signed."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as Ford defending his own wage policy, Coolidge praising business to editors, or the census counting vehicles rather than arguing.",
-   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a promise made by all three leaders that later failed, a protocol agreed after Germany's surrender, or a photograph that shows new faces but the same Soviet leader.",
+   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point.",
+   "workedExample": "Document 1 is the Atlantic Charter, the joint statement Roosevelt and Churchill issued in August 1941, before the United States entered the war, renouncing new territory and affirming peoples' right to choose their governments. Because it stated hopes rather than agreements with the Soviet Union, it proves the Western Allies could declare shared aims, not that they bound anyone dividing Europe. Document 3 is the Declaration on Liberated Europe, agreed at Yalta in February 1945 by all three leaders, including Stalin, promising free elections. Because Stalin's signature stands on the promise, it proves the standard the conferences set, so later Soviet-backed governments show questions settled by armies, not agreements."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change by group, explaining that the new media built one national culture while also carrying local music outward, or weighing the gains of consumers against the workers and farmers left out.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.C",
+   "criterion": "Complexity: earns the point for showing a complex understanding, such as explaining that the conferences both built shared institutions and left the disputes that split the alliance, or weighing cooperation against conflict across the documents.",
+   "notEarned": "A one-sided argument that treats the conferences as only cooperative or only divisive does not earn the point.",
+   "workedExample": "The same conferences built shared institutions and left the disputes that split the alliance. Tehran coordinated a genuine common war effort and San Francisco created the United Nations, yet the veto preserved great-power privilege inside that institution, and the zones drawn for a temporary occupation became the borders the Cold War followed."
   }
  ],
- "modelOutline": "Thesis: Innovations in communication and technology changed American life deeply but unevenly in the 1920s: they built a national consumer culture and a shared mass media, while the workers and farmers who made the goods shared little of the gain.\nContext: The United States left World War I with new technologies tested in wartime, and the 1920s turned from Progressive regulation toward a celebration of business, with Coolidge praising enterprise and the government trusting private companies.\nEvidence: Documents 1-2 and 6-7 show the car remaking work and life: Ford's high wages cut costs, the assembly line moved chassis past workers, the 1908 ad sold quality at a low price, and registrations rose from under half a million to nearly 27 million.\nEvidence: Documents 3-5 show the new media: radio grew from about 30 stations to 618, Coolidge called business the chief business of Americans, and Lindbergh's plane made aviation seem practical.\nBeyond the documents: The Jazz Singer brought talking pictures in 1927, the Bristol sessions carried country music across the country, suburbs grew around the car, and most cars were bought on the installment plan.\nSourcing: Ford defends his own wage policy, Coolidge praises business to editors, and the census tables count rather than argue, so the numbers check the claims.\nComplexity: The change was real and limited at once: the same media that built one national culture also carried local music outward, and the same boom that filled homes with cars and radios left farmers and many workers behind.",
- "totalPoints": 7,
- "figures": [
-  {
-   "id": "fig-apush-dbq-0074-a",
-   "file": "u7/ford-assembly-line-1913.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Assembly_line_at_the_Ford_Motor_Company%27s_Highland_Park_plant_LCCN2011661021.jpg",
-   "license": "Public domain (1913 photograph; Library of Congress LCCN2011661021)",
-   "caption": "Model T chassis move along the conveyor line at Ford's Highland Park plant, 1913.",
-   "alt": "A row of Model T car chassis with wheels and engines moving along a conveyor line inside a large factory hall."
-  },
-  {
-   "id": "fig-apush-dbq-0074-b",
-   "file": "u7/spirit-of-st-louis-1927.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:The_%22Spirit_of_St._Louis%22,_Col._Lindbergh%27s_famous_plane_LCCN92520351.jpg",
-   "license": "Public domain (1927 photograph; National Photo Company Collection, LOC LCCN92520351)",
-   "caption": "The Spirit of St. Louis in a hangar with workmen beside it, June 12, 1927.",
-   "alt": "The airplane Spirit of St. Louis in a hangar with its name painted on the nose and four men in work clothes standing beside it."
-  },
-  {
-   "id": "fig-apush-dbq-0074-c",
-   "file": "u7/ford-model-t-ad-1908.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Ford_model_T_advertisement.jpg",
-   "license": "CC BY-SA 2.0 (Ford Model T advertisement, LIFE magazine, October 1908; via The Henry Ford)",
-   "caption": "A 1908 magazine advertisement offers the five-passenger Model T touring car for $850.",
-   "alt": "A 1908 magazine advertisement showing an open five-passenger touring car above a headline giving the price as 850 dollars."
-  }
- ]
+ "modelOutline": "Thesis: the conferences laid the foundations for the Cold War to a large extent, because they settled how to win the war while leaving the shape of postwar Europe open, and the open questions were then settled by armies on the ground rather than by agreement.\n\nGroup 1, cooperation: Documents 1, 2, and 6, the Atlantic Charter, Tehran, and the United Nations Charter, show the Allies building shared aims and institutions. Group 2, promises that failed: Documents 3 and 4, the Declaration on Liberated Europe and the occupation zones, promised free elections and temporary zones, but Soviet-backed governments took power and the zones hardened into borders. Group 3, new tensions: Documents 5 and 7, the Potsdam reparations rule and the photograph of new leaders, show the powers drifting apart once Germany was gone.\n\nSourcing: Document 1 is the Atlantic Charter, a joint war-aims statement issued in 1941 before U.S. entry into the war. Stating hopes rather than agreements with the Soviet Union, it proves Allies could declare shared aims, not that aims bound anyone dividing postwar Europe. Document 3 is the Declaration on Liberated Europe, a 1945 free-elections promise by all three leaders, including Stalin. Stalin's signature gives it weight: it proves the conferences' standard, so later Soviet-backed governments show open questions settled by armies, not agreements.\n\nOutside evidence: the Soviet installation of a Communist government in Poland, the division of Berlin, and the American atomic monopoly. Complexity: the same conferences that built the United Nations also drew the lines the Cold War followed, so cooperation and conflict came from the same meetings.",
+ "totalPoints": 7
 }

@@ -3,9 +3,9 @@
  "type": "dbq",
  "unit": 7,
  "topics": [
-  "7.4"
+  "7.11"
  ],
- "lesson": "apush-u7-l2",
+ "lesson": "apush-u7-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,8 +14,8 @@
   "6.B"
  ],
  "themes": [
-  "PCE",
-  "WXT"
+  "WOR",
+  "PCE"
  ],
  "reasoning": "continuity-change",
  "grounding": {
@@ -23,132 +23,143 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 9",
-    "section": "Topic 7.4 The Progressives — The Progressive Movement"
+    "section": "Topic 7.11 Interwar Foreign Policy"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 20",
-    "section": "Roots of Progressivism"
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 11",
-    "section": "The Progressive Era and World War I (1900-1920)"
+    "section": "New Deal and WWII (1934-1945)"
    }
+  ],
+  "primary_sources": [
+   "Kellogg-Briand Pact, Article I, Paris, August 27, 1928",
+   "Five-Power Treaty, Washington Naval Conference, February 1922"
   ]
  },
- "source": "original; documents drawn from public-domain sources and book-grounded paraphrases",
  "stimulus_set": null,
- "prompt": "Evaluate the extent to which the Progressive movement changed the role of the federal government in American life from 1900 to 1920.",
+ "source": "original; documents drawn from public-domain sources, paraphrases, and book-grounded data",
+ "prompt": "Evaluate the extent to which United States foreign policy changed between 1920 and 1941, from isolationism toward intervention in world affairs.",
  "documents": [
   {
    "n": 1,
-   "kind": "text",
-   "date": "1902",
-   "title": "Roosevelt and the coal strike",
-   "source": "President Theodore Roosevelt's handling of the anthracite coal strike, 1902. Paraphrased from Barron's Premium 2027, Chapter 9, and 5 Steps to a 5 2024, Chapter 20.",
-   "text": "In 1902, anthracite coal miners went on strike, and President Roosevelt called representatives of both management and labor to the White House. He threatened to take over the mines if the owners would not negotiate in good faith. The miners received a 10 percent wage increase, but not union recognition. Roosevelt called the settlement a 'Square Deal' for both sides.",
-   "sourcing": "Roosevelt, the president, presenting his own settlement as fair to both sides. A public account of a presidential intervention, meant to show government refereeing capital and labor."
+   "kind": "table",
+   "date": "1922",
+   "title": "The Five-Power Treaty ratios",
+   "source": "Five-Power Treaty, Washington Naval Conference, signed February 1922.",
+   "text": "| Nation | Capital-ship tonnage ratio |\n| United States | 5 |\n| Great Britain | 5 |\n| Japan | 3 |\n| France | 1.75 |\n| Italy | 1.75 |",
+   "sourcing": "A treaty table agreed by five naval powers. The numbers show the bargain each navy accepted."
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "1906",
-   "title": "The Jungle",
-   "source": "Upton Sinclair, The Jungle, 1906. Paraphrased; the novel is in the public domain.",
-   "text": "Sinclair's novel follows a Lithuanian immigrant family through the stockyards of Chicago. It describes meat packed in filthy rooms, workers laboring in dangerous conditions, and diseased animals ground into sausage. Sinclair meant the book as a socialist attack on capitalism, but readers seized on the filth in the packing plants.",
-   "sourcing": "Sinclair, a socialist novelist writing to expose capitalism. His descriptions of the packing plants, not his socialist message, are what moved readers and lawmakers."
+   "date": "1928",
+   "title": "The Kellogg-Briand Pact",
+   "source": "Kellogg-Briand Pact, Article I, Paris, August 27, 1928.",
+   "text": "The High Contracting Parties solemnly declare in the names of their respective peoples that they condemn recourse to war for the solution of international controversies, and renounce it as an instrument of national policy in their relations with one another.",
+   "sourcing": "A treaty text signed by the United States and more than sixty other nations. Its words promise peace; it names no penalty for breaking the promise."
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "1906",
-   "title": "Federal Meat Inspection Act",
-   "source": "Federal Meat Inspection Act, 1906. Verbatim excerpt, public domain (abridged).",
-   "text": "For the purposes hereinbefore set forth the Secretary shall cause to be made, by inspectors appointed for that purpose, an examination and inspection of all cattle, sheep, swine, and goats before they shall be allowed to enter into any slaughtering, packing, or canning establishment... and said inspectors shall have access at all times, by day or night, whether the establishment be operated or not, to every part of said establishment; and said inspectors shall mark, stamp, tag, or label as 'Inspected and passed' all such products found to be not adulterated.",
-   "sourcing": "Congress writing a federal law: inspectors appointed by the Secretary of Agriculture, with access to every part of a packing plant, stamping approved products 'Inspected and passed.'"
+   "date": "1932",
+   "title": "The Stimson Doctrine",
+   "source": "After Secretary of State Henry Stimson's notes to China and Japan, January 1932.",
+   "text": "The United States will not recognize any territorial change brought about by force. Japan's seizure of Manchuria will not be treated as lawful, even though the United States takes no military action against Japan.",
+   "sourcing": "A diplomatic note from the Secretary of State. It states a position without committing troops or sanctions."
   },
   {
    "n": 4,
-   "kind": "image",
-   "date": "1911",
-   "title": "Girl working in a cannery",
-   "source": "Photograph by Lewis Hine, 1911. Public domain.",
-   "figure": "u7/barrons-2027-ch09-05.jpg",
-   "sourcing": "Hine, a photographer working for reform groups, presenting one young worker to middle-class readers. A portrait meant to build support for child labor laws."
+   "kind": "text",
+   "date": "1933",
+   "title": "The Montevideo declaration",
+   "source": "After the Convention on Rights and Duties of States, signed at Montevideo, Uruguay, December 1933.",
+   "text": "No state has the right to intervene in the internal or external affairs of another state. Secretary of State Cordell Hull signed the declaration for the United States, reversing the claim that the United States could police Latin America.",
+   "sourcing": "An agreement signed by the United States at an international conference. It binds the signer to the same rule it asks of others."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "1913",
-   "title": "Seventeenth Amendment",
-   "source": "Seventeenth Amendment to the Constitution, ratified 1913. Verbatim text, public domain.",
-   "text": "The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures.",
-   "sourcing": "The Constitution itself, as amended: senators now chosen by voters rather than by state legislatures. The amendment's plain language is the reform."
+   "date": "1935",
+   "title": "The Neutrality Act",
+   "source": "After the Neutrality Act of 1935.",
+   "text": "When war breaks out between foreign nations, the United States will sell no arms or munitions to any of the warring nations. The ban applies to every side alike, so that trade in weapons cannot draw the United States into war.",
+   "sourcing": "A law passed by Congress. It states what the government must do, not what one president wanted."
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "1913",
-   "title": "Federal Reserve Act",
-   "source": "Federal Reserve Act, 1913. Paraphrased from Barron's Premium 2027, Chapter 9, and 5 Steps to a 5 2024, Chapter 20.",
-   "text": "The act created a central banking system of twelve regional banks that could lend to commercial banks in their districts. A Federal Reserve Board in Washington oversaw the system and controlled a new paper currency, the Federal Reserve note. The law aimed to give the country a stable yet flexible currency and to end the panics that had shaken the banks.",
-   "sourcing": "Congress and President Wilson describing a new federal institution. A law written after the Panic of 1907, when a private banker, J. P. Morgan, had to rescue the banks."
+   "date": "1937",
+   "title": "The Quarantine Speech",
+   "source": "After President Franklin D. Roosevelt's speech in Chicago, October 1937.",
+   "text": "Aggressive nations threaten the peace of the whole world, and the community of nations should quarantine them, as a sick patient is kept apart so the disease cannot spread. The president names no country and promises no American action.",
+   "sourcing": "A presidential speech to the public. It tests an idea with voters before any policy follows."
   },
   {
    "n": 7,
    "kind": "text",
-   "date": "1903 and 1909",
-   "title": "The color line and the NAACP",
-   "source": "W. E. B. Du Bois, The Souls of Black Folk, 1903 (verbatim, public domain), and the founding of the NAACP, 1909. Paraphrase follows the quotation.",
-   "text": "'For the problem of the Twentieth Century is the problem of the color-line.' Du Bois demanded full political equality and civil rights for Black Americans. In 1909 he helped found the National Association for the Advancement of Colored People to combat racism and advocate equal rights for all.",
-   "sourcing": "Du Bois, a Black scholar and activist, speaking to a white-dominated reform movement that largely ignored Black Americans. A demand for equality from outside the Progressive mainstream."
+   "date": "1941",
+   "title": "The Lend-Lease Act",
+   "source": "After the Lend-Lease Act, March 1941.",
+   "text": "The president may lend or lease arms, ships, and other defense articles to any country whose defense he judges vital to the defense of the United States. The aid goes first to Britain, which no longer has money to buy American arms.",
+   "sourcing": "A law passed by Congress. It gives the president power to aid a warring nation while the United States is still officially at peace."
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Progressive movement changed the role of the federal government from 1900 to 1920, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which United States foreign policy changed between 1920 and 1941 from isolationism toward intervention, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "Between 1920 and 1941, United States foreign policy changed a great deal, moving from staying out of foreign entanglements to openly aiding Britain in its war, but the change was gradual and uneven, and the country entered the war itself only when Japan attacked it."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the industrialization and urbanization of the Gilded Age, the growth of trusts and political machines, or the Populist revolt of the 1890s.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Senate's rejection of the League of Nations, the cost of the First World War, or the Great Depression.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "The First World War left Americans weary of foreign wars, and the Senate's rejection of the League of Nations kept the United States out of the new international order it had helped design. The Great Depression then turned attention homeward, making foreign commitments seem a luxury a struggling country could not afford."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the changing federal role.",
-   "notEarned": "Naming documents without describing their content does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
+   "notEarned": "Naming documents without describing their content does not earn the point.",
+   "workedExample": "Document 1 supports the claim that the 1920s practiced internationalism without entanglement, because the Five-Power Treaty of 1922 limited capital ships by ratio, 5 for the United States and Britain to 3 for Japan, without promising to enforce peace. Document 5 shows the 1930s pullback in law, as the Neutrality Act of 1935 banned arms sales to every warring nation alike. Document 7 shows the turn completed, with the Lend-Lease Act of 1941 letting the president arm any country whose defense he judged vital to America's own, beginning with Britain."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about the changing federal role.",
-   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
+   "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point.",
+   "workedExample": "Disengagement and intervention alternated before the turn held. Document 2 shows the Kellogg-Briand Pact of 1928 renouncing war as an instrument of policy, Document 3 shows the Stimson Doctrine of 1932 refusing to recognize Japan's seizure of Manchuria while taking no military action, and Document 5 banned arms sales to all belligerents alike. Document 1 set naval ratios at 5:5:3, Document 6 shows Roosevelt in 1937 urging that aggressors be 'quarantined' while promising no action, and Document 7 authorized Lend-Lease aid to Britain in 1941."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Hepburn Act, the Sixteenth Amendment, the Clayton Antitrust Act, or the Eighteenth Amendment.",
-   "notEarned": "A vague reference to Progressive reform with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Atlantic Charter, the Destroyers for Bases Agreement, the repeal of the Platt Amendment, or the attack on Pearl Harbor.",
+   "notEarned": "A vague reference to foreign policy with no specific example does not earn the point.",
+   "workedExample": "In September 1940, President Roosevelt transferred fifty American destroyers to Britain in exchange for leases on British bases in the Atlantic and Caribbean, without asking Congress for a declaration or a sale. The Destroyers for Bases agreement supports the argument that by 1940 the United States was intervening in the European war in fact while still claiming neutrality in law."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as Roosevelt presenting his own settlement, Sinclair writing as a socialist, or Du Bois speaking from outside the Progressive mainstream.",
-   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a treaty text that promises peace without a penalty, or a law that binds the government rather than one president.",
+   "notEarned": "Naming an author without explaining why the authorship matters does not earn the point.",
+   "workedExample": "Document 2 is the Kellogg-Briand Pact of 1928, in which the United States and more than sixty nations renounced war as an instrument of national policy. Because the treaty names no penalty for breaking its promise, its solemn words prove the era's declared aims, not any machinery that could enforce them. Document 5 is the Neutrality Act of 1935, a law passed by Congress banning arms sales to every warring nation alike. Because a statute binds the government rather than one president, the act proves isolationism in the 1930s was binding law, which is why moving toward intervention later required new laws like Lend-Lease."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change by area, explaining that the federal role grew in business regulation and democracy but not for Black Americans or farm workers, or weighing continuity against change.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the change by showing its limits, or weighing how far the change lasted.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The change was real but not a straight line. The United States led disarmament talks in the 1920s, pulled back in the 1930s behind non-recognition without action and an arms embargo, then aided Britain openly in 1940 and 1941, yet it stayed out of the war until Japan attacked, so intervention arrived by steps that isolationist law kept slowing."
   }
  ],
- "modelOutline": "Thesis: The Progressive movement changed the federal government from a night watchman into an active referee and regulator: it gained power to break up trusts, inspect food, run a central bank, and answer directly to voters, yet the change was bounded, because the same government left segregation and farm labor largely untouched.\nContext: The Gilded Age left the federal government small beside giant trusts, city machines, and unregulated factories, and the Populist revolt of the 1890s had already shown farmers demanding government action.\nEvidence: Documents 1-3 show the new referee state: Roosevelt settling the coal strike, Sinclair's novel moving readers, and Congress answering with federal meat inspection. Documents 4-6 show the change reaching children, voters, and banks: Hine's photograph pressing child labor reform, the Seventeenth Amendment making senators answer to voters, and the Federal Reserve Act giving Washington control of credit.\nBeyond the documents: The Hepburn Act of 1906 gave the Interstate Commerce Commission power to set railroad rates, the Sixteenth Amendment funded the larger government with an income tax, and the Clayton Antitrust Act of 1914 exempted unions from antitrust prosecution.\nSourcing: Roosevelt presents his own settlement as fair, Sinclair writes as a socialist whose message readers ignored, and Du Bois speaks from outside a movement that largely ignored Black Americans.\nComplexity: The federal role grew unevenly. It expanded in business regulation, consumer protection, banking, and democracy, but Document 7 shows its limits: the same era's government resegregated its own offices, and farm workers saw little of the reform energy at all.",
+ "modelOutline": "Thesis: American foreign policy changed a great deal between 1920 and 1941, from staying out of entanglements to openly aiding Britain, but the change was gradual and uneven, and the country entered the war only when attacked.\nContext: The First World War left Americans weary of foreign wars, the Senate rejected the League of Nations, and the Depression turned attention homeward.\nEvidence: Documents 1-2 show the 1920s pattern of internationalism without entanglement: naval limits and a pact renouncing war, both without any promise to enforce them.\nEvidence: Documents 3-5 show the 1930s pullback: non-recognition of Manchuria, the Montevideo declaration against intervention, and the Neutrality Act's arms embargo.\nEvidence: Documents 6-7 show the turn: Roosevelt's Quarantine Speech tested intervention with the public, and Lend-Lease let the president arm Britain while America stayed officially at peace.\nBeyond the documents: the Destroyers for Bases Agreement of 1940, the Atlantic Charter of 1941, and the oil embargo on Japan show the same step-by-step shift, ending with Pearl Harbor on December 7, 1941.\nSourcing: Document 2, the Kellogg-Briand Pact signed at Paris in August 1928 by the United States and sixty-plus other nations, renounces war while naming no penalty for breaking that promise, proving 1920s internationalism without entanglement. Document 7, the Lend-Lease Act passed by Congress in March 1941, gives the president power to lend arms to a nation whose defense he judges vital, beginning with Britain, which no longer has money to buy them, proving commitment had moved into enforceable law. Together they show gradual change, from penalty-free renunciation to law-backed aid.\nComplexity: The change was real but not a straight line: the United States led disarmament talks in the 1920s, pulled back in the 1930s, and aided Britain in 1940-1941, yet stayed out of the war until Japan attacked.",
  "totalPoints": 7
 }

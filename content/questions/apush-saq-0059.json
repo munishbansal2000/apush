@@ -1,91 +1,103 @@
 {
- "id": "apush-saq-0059",
- "lesson": "apush-u2-l5",
- "type": "saq",
- "pool": "practice",
- "unit": 2,
- "topics": [
-  "2.7"
- ],
- "skills": [
-  "3.A",
-  "1.B"
- ],
- "themes": [
-  "SOC",
-  "PCE"
- ],
- "reasoning": "causation",
  "difficulty": 3,
- "stimulus_set": null,
- "stimulus": {
-  "kind": "text",
-  "text": "The revivals of the 1730s and 1740s did more than fill churches. They taught ordinary colonists to judge religious authority for themselves — to trust a conversion they felt over a sermon they were told to accept. Once learned, that habit of judging authority for oneself was hard to confine to the church.",
-  "source_note": "Secondary account written for this question, summarizing the historian's debate in Barron's Chapter 4."
- },
- "source": "original; stimulus is a secondary account written for this question",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "Topic 2.7 Colonial Society and Culture"
+    "section": "Topic 2.8 Subject to Debate"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Religious Toleration"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Maryland"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "The First Great Awakening"
+    "section": "Other Early Colonies"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 8",
-    "section": "The First Great Awakening"
+    "chapter": "Chapter 7",
+    "section": "English Interest in America"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Maryland Toleration Act (1649)"
+  ]
  },
- "status": "final",
- "saq_slot": 1,
- "totalPoints": 3,
+ "id": "apush-saq-0059",
+ "lesson": "apush-u2-l5",
  "parts": [
   {
+   "modelAnswer": "The Act protects anyone in Maryland who professes to believe in Jesus Christ from being troubled, molested, or discountenanced for their religion. It guarantees them the free exercise of their religion within the province.",
    "part": "a",
    "points": 1,
-   "prompt": "Identify one way the Great Awakening challenged established religious authority.",
-   "modelAnswer": "The Awakening challenged established authority when itinerant preachers drew crowds away from settled ministers and told hearers to trust their own conversion experience over the minister's word. Ordinary colonists began judging sermons and ministers for themselves.",
+   "prompt": "Identify the protection the Act gives.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying a challenge to established religious authority, such as itinerant preaching, lay judgment of ministers, or conversion over ordination.",
-     "notEarned": "Stating only that the Awakening was a religious revival, with no challenge to authority named, does not earn the point."
+     "criterion": "Earns the point for identifying the protection: Christians in Maryland may practice their religion without being troubled, molested, or discountenanced.",
+     "notEarned": "Stating only that the Act is about religion, with no protection identified, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "Maryland was founded by Lord Baltimore as a refuge for Catholics, and Catholics and Protestants lived side by side there. The Act was meant to keep the peace between them by promising that no Christian would be punished for their faith.",
    "part": "b",
    "points": 1,
-   "prompt": "Explain how the Awakening gave ordinary colonists experience in judging authority for themselves.",
-   "modelAnswer": "Revival preaching put the test of true religion inside the hearer: a conversion felt in the heart mattered more than a minister's learning or a church's approval. Colonists who judged a preacher by their own experience were practicing independent judgment.",
+   "prompt": "Explain why Maryland passed this Act.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining how the revival experience — feeling conversion, judging preachers — trained independent judgment.",
-     "notEarned": "Stating only that colonists attended revivals, with no explanation of how that trained judgment, does not earn the point."
+     "criterion": "Earns the point for explaining the reason, such as Maryland as a Catholic refuge or keeping peace between Catholic and Protestant settlers.",
+     "notEarned": "Stating only that Maryland wanted toleration, with no reason given, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
+   "modelAnswer": "The Act protected only Christians — anyone who denied the Trinity or blasphemed God could be put to death under the same Act. Jews and people of other faiths had no protection at all.",
    "part": "c",
    "points": 1,
-   "prompt": "Explain one reason historians disagree about whether the Awakening helped cause the Revolution.",
-   "modelAnswer": "Historians disagree because the evidence pulls both ways: the revivals taught defiance of authority, yet the fires had died decades before 1776 and many patriot leaders were never awakened. A habit learned in church may or may not have survived into politics.",
+   "prompt": "Explain one limit of the Act's protection.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining a reason for disagreement, such as the time gap, unawakened leaders, or the difficulty of tracing a habit across decades.",
-     "notEarned": "Stating only that historians disagree, with no reason given, does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as protection for Christians only, death for denying the Trinity or blasphemy, or no protection for Jews and people of other faiths.",
+     "notEarned": "Stating only that the Act was limited, with no limit named, does not earn the point.",
+     "points": 1
     }
    ]
   }
- ]
+ ],
+ "pool": "practice",
+ "reasoning": "causation",
+ "saq_slot": 2,
+ "skills": [
+  "1.B",
+  "3.A"
+ ],
+ "source": "original; stimulus is a verbatim public-domain primary source",
+ "status": "final",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "An Act Concerning Religion (Maryland Toleration Act), passed April 21, 1649. Text as transcribed by the Maryland State Archives, spelling modernized.",
+  "text": "\"...that no person or persons whatsoever within this Province, or the Islands, ports, harbours, creeks or havens thereunto belonging, professing to believe in Jesus Christ, shall from henceforth be any ways troubled, molested, or discountenanced, for or in respect of his or her religion, nor in the free exercise thereof within this Province...\" — An Act Concerning Religion (Maryland Toleration Act), passed April 21, 1649."
+ },
+ "stimulus_set": null,
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "topics": [
+  "2.8"
+ ],
+ "totalPoints": 3,
+ "type": "saq",
+ "unit": 2
 }

@@ -1,87 +1,90 @@
 {
  "id": "apush-saq-0275",
+ "lesson": "apush-u2-l3",
  "type": "saq",
- "pool": "practice",
- "unit": 9,
+ "pool": "test",
+ "unit": 2,
  "topics": [
-  "9.2"
+  "2.4"
  ],
  "skills": [
-  "1.B",
-  "5.A"
+  "2.A",
+  "3.A"
  ],
  "themes": [
-  "PCE"
+  "SOC",
+  "MIG"
  ],
  "reasoning": "causation",
  "difficulty": 3,
- "status": "final",
- "lesson": "apush-u9-l1",
- "source": "original; stimulus paraphrased from the grounding books or drawn from the shared image pool",
+ "saq_slot": 2,
+ "stimulus_set": "equiano-saq",
+ "stimulus": {
+  "kind": "text",
+  "source_note": "Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano (1789) (Project Gutenberg).",
+  "text": "The first object which saluted my eyes when I arrived on the coast, was the sea, and a slave ship, which was then riding at anchor, and waiting for its cargo. I was immediately handled, and tossed up to see if I were sound, by some of the crew; and I was now persuaded that I had gotten into a world of bad spirits, and that they were going to kill me."
+ },
+ "source": "original; stimulus is Olaudah Equiano, The Interesting Narrative (1789), verbatim, public domain",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "A. The Ascendancy of the New Right"
+    "chapter": "Chapter 4",
+    "section": "The African Slave Trade"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 29",
-    "section": "Prosperity and a New World Order (1988-2000)"
+    "chapter": "Chapter 8",
+    "section": "British Empire in America: Growth and Conflict (1650-1750)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Reagan, H. W., Clinton, and W. (1980-2001)"
+    "chapter": "Chapter 6",
+    "section": "THE AGE OF SALUTARY NEGLECT (1650-1750)"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano (1789)"
+  ]
  },
- "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of George H. W. Bush, Republican National Convention acceptance speech, August 1988. Post-1929 material is paraphrased, not quoted.",
-  "text": "Paraphrase of George H. W. Bush's acceptance speech at the Republican National Convention, August 1988: Bush promised the convention and the country that, as president, he would not raise taxes. He presented the pledge as proof that he would hold the line on government spending and protect taxpayers."
- },
- "stimulus_set": null,
- "saq_slot": 2,
+ "status": "final",
  "parts": [
   {
    "part": "a",
+   "prompt": "Identify one thing Equiano saw or experienced when he first reached the coast.",
+   "modelAnswer": "Equiano saw the sea and a slave ship riding at anchor, waiting for its cargo. He was then handled and tossed up by the crew to see if he was sound.",
    "points": 1,
-   "prompt": "Identify the pledge Bush made in the passage.",
-   "modelAnswer": "Bush pledged that, as president, he would not raise taxes. He offered the promise as proof that he would hold the line on government spending and protect taxpayers from a bigger federal government.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for identifying the pledge not to raise taxes.",
-     "notEarned": "Describing Bush's campaign in general terms without naming the pledge does not earn the point."
+     "criterion": "Earns the point for identifying one thing Equiano saw or experienced, such as the sea, the slave ship waiting for cargo, or being handled and tossed up by the crew.",
+     "notEarned": "Restating the excerpt with no identification, or naming something Equiano does not describe, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
    "part": "b",
+   "prompt": "Explain how Equiano's account shows that enslaved people were treated as goods to be inspected and sold.",
+   "modelAnswer": "The crew handled Equiano and tossed him up to see if he was sound, the way a buyer inspects goods before a purchase. The ship waited for its cargo, and Equiano was part of that cargo — a person treated as a thing to be checked and sold.",
    "points": 1,
-   "prompt": "Explain one reason Bush broke the pledge in 1990.",
-   "modelAnswer": "The federal deficit was ballooning, and a bipartisan budget agreement paired spending cuts with new revenue to bring it down. Bush signed the deal, choosing deficit reduction over keeping his campaign promise.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining a reason, such as the growing federal deficit or the bipartisan 1990 budget agreement.",
-     "notEarned": "Naming a reason with no explanation does not earn the point."
+     "criterion": "Earns the point for explaining how the account shows inspection and sale, such as the crew checking whether Equiano was sound or the ship waiting for its cargo.",
+     "notEarned": "Describing only that Equiano was frightened, with no link to inspection or sale, does not earn the point.",
+     "points": 1
     }
    ]
   },
   {
    "part": "c",
+   "prompt": "Explain one way the passage shows that the Atlantic slave trade linked Africa and the Americas.",
+   "modelAnswer": "The ship waited at the African coast for its cargo of enslaved people, and its destination was the Americas, where plantation owners bought them. The trade moved people across the ocean from Africa to the Americas, linking the two continents in one system.",
    "points": 1,
-   "prompt": "Explain one political consequence of breaking the pledge.",
-   "modelAnswer": "Breaking the pledge convinced many conservatives that Bush could not be trusted to hold the line on taxes and spending. It split his own coalition and became a central charge against him in his 1992 defeat.",
    "scoring": [
     {
-     "points": 1,
-     "criterion": "Earns the point for explaining a consequence, such as losing conservative trust, splitting the Republican coalition, or contributing to his 1992 defeat.",
-     "notEarned": "Naming a consequence with no explanation does not earn the point."
+     "criterion": "Earns the point for explaining one link, such as ships loading captives on the African coast for sale in the Americas, or the trade moving people across the Atlantic.",
+     "notEarned": "Stating only that the slave trade existed, with no link between Africa and the Americas, does not earn the point.",
+     "points": 1
     }
    ]
   }

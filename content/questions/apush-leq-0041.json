@@ -1,11 +1,11 @@
 {
  "id": "apush-leq-0041",
  "type": "leq",
- "unit": 4,
+ "unit": 5,
  "topics": [
-  "4.9"
+  "5.3"
  ],
- "lesson": "apush-u4-l4",
+ "lesson": "apush-u5-l2",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
@@ -14,38 +14,29 @@
   "6.B"
  ],
  "themes": [
-  "ARC",
-  "NAT"
+  "NAT",
+  "PCE"
  ],
  "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.9 The Development of an American Culture, A. The Emergence of a National Culture"
+    "chapter": "Chapter 7",
+    "section": "Topic 5.3 The Mexican-American War"
    },
    {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.9 The Development of an American Culture, B. European Romanticism and American Culture"
-   },
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 6",
-    "section": "Topic 4.10 The Second Great Awakening, Transcendentalism"
+    "book": "5steps-2024",
+    "chapter": "Chapter 14",
+    "section": "Union Expanded and Challenged (1835–1860)"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 8",
-    "section": "Religious and Social Movements"
+    "chapter": "Chapter 9",
+    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
    }
   ],
-  "primary_sources": [
-   "Ralph Waldo Emerson, \"The American Scholar,\" 1837",
-   "Ralph Waldo Emerson, \"Self-Reliance,\" 1841",
-   "Henry David Thoreau, Walden; or, Life in the Woods (1854)"
-  ]
+  "primary_sources": []
  },
  "stimulus": {
   "kind": "none",
@@ -53,45 +44,45 @@
  },
  "stimulus_set": null,
  "source": "original; prompt written for this question",
- "prompt": "Evaluate the extent to which American culture became distinct from European culture in the period 1800-1848.",
+ "prompt": "From the annexation of Texas to the Treaty of Guadalupe Hidalgo to the debates over slavery in the new territories, the Mexican-American War reshaped the United States. Some changes were immediate and visible; others unfolded over decades.\n\nEvaluate the extent to which the Mexican-American War changed the United States in the period 1844–1877.\n\nYour argument must address both change and continuity, and must be supported by specific evidence from the period 1844–1877.",
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which American culture became distinct from European culture, with a clear line of reasoning.",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Mexican-American War changed the United States, with a clear line of reasoning.",
    "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as national pride after the War of 1812, the market revolution, or the Second Great Awakening.",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as Manifest Destiny, the annexation of Texas, or the sectional balance over slavery before the war.",
    "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of American culture becoming distinct, such as Webster's dictionary, Cooper and Irving, the Hudson River School, or Emerson and Thoreau.",
-   "notEarned": "General statements about change with no specific example do not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing at least two specific and relevant pieces of evidence, such as the Treaty of Guadalupe Hidalgo, the Wilmot Proviso, the gold rush, or the Compromise of 1850.",
+   "notEarned": "General statements about the war with no specific example do not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of the limits of that change, such as romanticism's European roots, the continued popularity of British books, or the narrow circle the new culture spoke for.",
-   "notEarned": "Repeating an example of distinctness, or naming a limit with no specific detail, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for using evidence to support the argument throughout, not as a list, such as showing how the war's territorial gains forced the slavery question at each step.",
+   "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how American culture changed and where it stayed European, linking examples to the thesis rather than listing them.",
-   "notEarned": "Listing examples of change with no explanation of how the culture shifted does not earn the point."
+   "skill": "6.C",
+   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how the evidence shows the war changing the United States, linking examples to the thesis and addressing both change and continuity.",
+   "notEarned": "Listing examples with no explanation of how they show change or continuity does not earn the point."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by showing where the new culture was distinct in subject but European in form, or who it included and left out.",
+   "skill": "6.D",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by region or by group, showing that the war changed the map and politics while leaving racial hierarchies in place, or weighing immediate change against longer continuity.",
    "notEarned": "A second example with no qualification or weighing does not earn the point."
   }
  ],
- "modelOutline": "Thesis: American culture became distinct from European culture to a great extent between 1800 and 1848, finding its own subjects, settings, and voices, yet it kept European forms and spoke mainly for a narrow circle, so the break was real but partial.\nContext: The War of 1812 left a wave of national pride, the market revolution was remaking daily life, and white men were voting in numbers the founders never imagined, all pressing Americans to define what was theirs.\nEvidence for distinctness: Webster gave American English its own spellings in 1828. Cooper set popular novels on the American frontier and Irving set comic tales in American villages, and both sold in Europe. Cole and the Hudson River School painted wilderness where Europe had ruins, and Emerson called for an intellectual Declaration of Independence in 1837.\nEvidence for limits: Romanticism itself was a European import, Scott's novels stayed beloved, and British books still filled American shelves. Thoreau and Emerson wrote for a small Concord circle, and the new culture left out enslaved people, immigrants, and most women.\nComplexity: The distinctness was in subject and voice more than in form: Americans took a European movement, romanticism, and aimed it at American forests, rivers, and selves, so the culture was both borrowed and new at once.",
+ "modelOutline": "Thesis: The Mexican-American War changed the United States more in what it forced the country to decide than in what it won on the battlefield — it completed the continental map and made slavery in the territories the question that would break the Union, while leaving the racial order of the new lands largely as it found it.\nTerritory: the war added California and the Southwest for $15 million, and the gold found in January 1848 filled California with settlers who wrote a free-state constitution in 1849.\nPolitics: the Wilmot Proviso split Congress by section, the Free-Soil Party formed in 1848, and the Compromise of 1850, Kansas-Nebraska, and Dred Scott carried the argument to secession.\nPeople: Californios were promised citizenship and property rights that faded in practice, and California Indians faced a new state law that bound their children to white holders.\nContinuity: the racial hierarchy did not change — white settlers gained land and power while Mexicans and Indians lost ground, and the South's defense of slavery only hardened.\nComplexity: the war's greatest change was political, not territorial — the map changed in a year, but the argument over what the new land meant took thirty years to settle, and it settled in civil war.",
  "totalPoints": 6
 }

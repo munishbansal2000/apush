@@ -19,10 +19,10 @@
  "stimulus_set": "revere-massacre",
  "stimulus": {
   "kind": "image",
-  "text": "The engraving, 'The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,' was engraved, printed, and sold by Paul Revere. It shows a neat line of British soldiers firing a single volley into a crowd of Bostonians, with five men fallen in the foreground. Below the image, the names of the dead are listed: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr \u2014 'Killed. Six wounded.'",
-  "source_note": "Paul Revere, 1770. Library of Congress. Public domain (pre-1930)."
+  "text": "The engraving, 'The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,' was engraved, printed, and sold by Paul Revere. It shows a neat line of British soldiers firing a single volley into a crowd of Bostonians, with five men fallen in the foreground. Below the image, the names of the dead are listed: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr — 'Killed. Six wounded.'",
+  "source_note": "Paul Revere, “The Bloody Massacre perpetrated in King-Street Boston on March 5th 1770,” engraving, 1770 (Library of Congress)."
  },
- "source": "original; stimulus viewed before writing \u2014 Paul Revere, 1770, Library of Congress, public domain.",
+ "source": "original; stimulus viewed before writing — Paul Revere, 1770, Library of Congress, public domain.",
  "grounding": {
   "books": [
    {
@@ -53,26 +53,26 @@
   {
    "key": "B",
    "text": "Eight were killed, including Samuel Adams",
-   "misconception": "Eight was the number of soldiers tried, not killed \u2014 and Samuel Adams was not among the dead; he was the one who spread the news of the event."
+   "misconception": "Confuses the eight soldiers tried with men killed."
   },
   {
    "key": "C",
    "text": "Two were killed, including John Hancock",
-   "misconception": "Two was the number of soldiers convicted, not killed \u2014 and Hancock was a merchant whose ship had been seized, not a victim of the shooting."
+   "misconception": "Confuses the two soldiers convicted with men killed."
   },
   {
    "key": "D",
    "text": "Six were killed, including Paul Revere",
-   "misconception": "Six was the number wounded, not killed \u2014 and Revere engraved the scene; he was not shot in it."
+   "misconception": "Counts the wounded among the dead and kills the engraver."
   }
  ],
  "answerKey": "A",
  "rationales": {
-  "A": "The caption lists the dead by name: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr \u2014 five killed, six wounded. Attucks, an African American, is named among them.",
+  "A": "The caption lists the dead by name: Samuel Gray, Samuel Maverick, James Caldwell, Crispus Attucks, and Patrick Carr — five killed, six wounded. Attucks, an African American, is named among them.",
   "B": "Eight were tried, not killed. Samuel Adams lived to spread the story; he was not a victim of it.",
-  "C": "Two soldiers were convicted. Hancock was alive \u2014 his seized ship, not his death, is part of this story.",
+  "C": "Two soldiers were convicted. Hancock was alive — his seized ship, not his death, is part of this story.",
   "D": "Six were wounded, not killed. Revere made the engraving; he was not shot in the street.",
-  "general": "1. Read the caption, not just the picture. It names the dead: Gray, Maverick, Caldwell, Attucks, and Carr \u2014 five names.\n2. Note who is among them. Crispus Attucks, an African American, is listed with the rest, and the caption says six more were wounded.\n3. Keep the numbers straight. Five killed, six wounded, eight soldiers tried \u2014 three different numbers for three different facts.\nRemember: captions are evidence too \u2014 the words under a picture often carry the facts the picture cannot."
+  "general": "1. Read the caption, not just the picture. It names the dead: Gray, Maverick, Caldwell, Attucks, and Carr — five names.\n2. Note who is among them. Crispus Attucks, an African American, is listed with the rest, and the caption says six more were wounded.\n3. Keep the numbers straight. Five killed, six wounded, eight soldiers tried — three different numbers for three different facts.\nRemember: captions are evidence too — the words under a picture often carry the facts the picture cannot."
  },
  "figures": [
   {

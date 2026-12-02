@@ -40,7 +40,7 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Table of United States territorial acquisitions; areas and prices from the historical record. See Barron's Premium 2027, Chapter 7.",
+  "source_note": "United States territorial acquisitions, 1803–1853.",
   "text": "| Acquisition | Year | Area | Price |\n| Louisiana Purchase | 1803 | 827,987 sq mi | $15 million |\n| Florida | 1819 | 72,101 sq mi | $5 million in assumed claims |\n| Texas annexation | 1845 | 389,166 sq mi | Annexation |\n| Oregon Treaty | 1846 | 286,541 sq mi | Treaty |\n| Mexican Cession | 1848 | 529,189 sq mi | $15 million plus $3.25 million in assumed claims |\n| Gadsden Purchase | 1853 | 29,670 sq mi | $10 million |"
  },
  "stimulus_set": "acquisitions-table",
@@ -50,12 +50,12 @@
   {
    "key": "A",
    "text": "The Louisiana Purchase",
-   "misconception": "The Louisiana Purchase cost $15 million in 1803."
+   "misconception": "Substitutes Louisiana's row for the Gadsden row."
   },
   {
    "key": "B",
    "text": "Florida",
-   "misconception": "Florida cost $5 million in assumed claims in 1819."
+   "misconception": "Substitutes Florida's claims-based row for the Gadsden row."
   },
   {
    "key": "C",
@@ -64,7 +64,7 @@
   {
    "key": "D",
    "text": "The Mexican Cession",
-   "misconception": "The Mexican Cession cost $15 million plus $3.25 million in assumed claims."
+   "misconception": "Substitutes the cession's larger payment for the Gadsden row."
   }
  ],
  "rationales": {

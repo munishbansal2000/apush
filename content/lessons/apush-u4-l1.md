@@ -61,8 +61,8 @@ questions:
   - apush-mcq-0789
   - apush-mcq-0790
   - apush-mcq-0791
-  - apush-saq-0101
-  - apush-saq-0102
+  - apush-saq-0091
+  - apush-saq-0092
   - apush-mcq-0792
   - apush-mcq-0793
   - apush-mcq-0794
@@ -97,12 +97,12 @@ questions:
   - apush-mcq-0823
   - apush-mcq-0824
   - apush-mcq-0825
-  - apush-saq-0103
-  - apush-saq-0104
-  - apush-saq-0105
-  - apush-dbq-0018
-  - apush-dbq-0019
-  - apush-leq-0034
+  - apush-saq-0093
+  - apush-saq-0094
+  - apush-saq-0095
+  - apush-dbq-0016
+  - apush-dbq-0017
+  - apush-leq-0031
 status: final
 ---
 
@@ -135,14 +135,14 @@ Jefferson believed in **strict construction**: the government could do only what
 Napoleon sold because war made Louisiana a burden: his failure to crush the slave revolt in Haiti cost him an army, and war with Britain loomed. He needed cash more than a colony, and Jefferson got Congress to pay without waiting for an amendment. The small-government president used a power the Constitution never named — the prize was too large.
 
 ![Louisiana Purchase flag-raising ceremony at New Orleans, 1803](u4/louisiana-purchase-thulstrup.jpg)
-Figure 1: Louisiana Purchase flag-raising ceremony at New Orleans, 1803. The American flag rises as the French tricolor is lowered. Public domain.
+Figure 1: Louisiana Purchase flag-raising ceremony at New Orleans, 1803. The American flag rises as the French tricolor is lowered.
 
 Jefferson sent Meriwether Lewis and William Clark to explore the new land. Their **Lewis and Clark expedition** of 1804 to 1806 mapped the territory and sought a practical route through the mountains — but it depended on Native peoples at every step: guides who knew the way, interpreters like Sacagawea, a Shoshone woman traveling with them, and diplomacy with the nations they crossed. Their reports of fertile land and a Pacific route encouraged Americans west.
 
 The mural below is Russell's 1912 picture — a later artist's image, not drawn on the spot.
 
 ![Lewis and Clark meeting Native peoples at Ross' Hole, September 4, 1805](u4/lewis-clark-ross-hole.jpg)
-Figure 2: Lewis and Clark meet Native peoples at Ross' Hole, 1805, in a mural Charles M. Russell painted in 1912. Public domain.
+Figure 2: Lewis and Clark meet Native peoples at Ross' Hole, 1805, in a mural Charles M. Russell painted in 1912.
 
 ## The Court speaks: Marbury and federal power
 
@@ -165,7 +165,7 @@ Jefferson's second great test came from abroad. Britain and France were at war, 
 The embargo hurt Americans more than it hurt Britain or France. American exports fell from about $108 million in 1807 to about $22 million in 1808, and New England merchants hated the law. Look at the cartoon below. A snapping turtle — "Ograbme," embargo spelled backward — bites an American merchant carrying goods for export. The joke was on Jefferson: his policy bit his own countrymen. But the cutoff had an unintended effect: shut off from British goods, Americans began making those goods at home.
 
 ![Ograbme, or The American Snapping-turtle, 1807-1808](u4/original-misc-worldstage-02.jpg)
-Figure 3: Ograbme, or The American Snapping-turtle, 1807-1808. The embargo bites an American merchant, not a British ship. Public domain.
+Figure 3: Ograbme, or The American Snapping-turtle, 1807-1808. The embargo bites an American merchant, not a British ship.
 
 Congress replaced the embargo with the Non-Intercourse Act of 1809, reopening trade except with Britain and France, but the seizures went on. In 1812 President Madison asked Congress for war. The war ended in stalemate at the Treaty of Ghent in 1814, and Jackson's victory at New Orleans in early 1815 — fought after the treaty was signed — made him a hero.
 
@@ -209,7 +209,7 @@ American artists began to paint their own landscape as a national symbol. Thomas
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0101
+### Worked item 1 — apush-saq-0091
 
 Between 1800 and 1848, the United States changed more in fifty years than it had in the century before. A market economy replaced much of the old semi-subsistence farming: canals, steamboats, and railroads tied distant regions into one commercial web, and factory towns like Lowell drew young women off farms into wage work.
 
@@ -229,7 +229,7 @@ Model answer: Slavery did not fade as the nation grew; it grew stronger in the S
 
 The reasoning to practice: part (a) names a change from the passage, part (b) gives one effect of expansion, and part (c) names something that stayed the same across the whole period — change and continuity are different answers.
 
-### Worked item 2 — apush-saq-0103
+### Worked item 2 — apush-saq-0093
 
 By 1800 two parties had formed in the United States, though the founders had never planned for them. The Federalists, following Alexander Hamilton, wanted a strong national government that would promote commerce and manufacturing through a national bank and tariffs. The Democratic-Republicans, following Thomas Jefferson, wanted a limited national government, with most power kept in the states, and a republic of independent farmers.
 

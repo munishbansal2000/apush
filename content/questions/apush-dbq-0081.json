@@ -1,159 +1,173 @@
 {
-  "id": "apush-dbq-0081",
-  "type": "dbq",
-  "unit": 7,
-  "topics": [
-    "7.12"
+ "id": "apush-dbq-0081",
+ "type": "dbq",
+ "unit": 8,
+ "topics": [
+  "8.6"
+ ],
+ "lesson": "apush-u8-l2",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 4,
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "reasoning": "continuity-change",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 26",
+    "section": "Prosperity and Anxiety: The 1950s"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "Unit 8: The Postwar Period and Cold War (1945-1980)"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 4,
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "themes": [
-    "WOR",
-    "PCE"
-  ],
-  "reasoning": "continuity-change",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.12 World War II: Mobilization"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 24",
-        "section": "World War II (1933-1945)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "New Deal and WWII (1934-1945)"
-      }
-    ],
-    "primary_sources": [
-      "Executive Order 8802, June 25, 1941",
-      "Executive Order 9066, February 19, 1942",
-      "Korematsu v. United States (1944)"
-    ]
+  "primary_sources": [
+   "Executive Order 8802, June 25, 1941",
+   "Executive Order 9981, July 26, 1948",
+   "Brown v. Board of Education, 347 U.S. 483 (1954)",
+   "Brown II, 349 U.S. 294 (1955)",
+   "Civil Rights Act of 1957, Pub. L. 85-315, September 9, 1957"
+  ]
+ },
+ "source": "original; documents are paraphrases of public sources (see each document's sourcing note); the photograph is a public-domain U.S. Army photograph viewed before writing",
+ "stimulus": {
+  "kind": "none",
+  "source_note": "DBQ: documents below are the stimulus."
+ },
+ "stimulus_set": null,
+ "prompt": "Evaluate the extent to which the federal government advanced civil rights from 1941 to 1957.",
+ "documents": [
+  {
+   "n": 1,
+   "kind": "text",
+   "date": "June 25, 1941",
+   "title": "Fair employment in defense work",
+   "source": "President Franklin D. Roosevelt, Executive Order 8802, June 25, 1941. Paraphrased.",
+   "sourcing": "A presidential order issued after A. Philip Randolph threatened a march on Washington over exclusion from defense jobs.",
+   "text": "The order banned discrimination in defense industries and in the federal government because of race, creed, color, or national origin. It created a Fair Employment Practice Committee to hear complaints and investigate discrimination in war work."
   },
-  "stimulus_set": null,
-  "source": "original; documents drawn from paraphrases of public-domain federal documents, book-grounded data, and a description of a wartime poster",
-  "prompt": "Evaluate the extent to which mobilization for World War II changed American society between 1941 and 1945.",
-  "documents": [
-    {
-      "n": 1,
-      "kind": "text",
-      "date": "1941",
-      "title": "Executive Order 8802",
-      "source": "Paraphrase of Executive Order 8802, signed June 25, 1941.",
-      "text": "Paraphrase: There shall be no discrimination in defense industries or in government training programs because of race, creed, color, or national origin. A Fair Employment Practices Committee shall receive and investigate complaints of discrimination.",
-      "sourcing": "A presidential order issued before the United States entered the war. It states a rule for employers, and it creates a committee to hear complaints."
-    },
-    {
-      "n": 2,
-      "kind": "text",
-      "date": "1942",
-      "title": "Executive Order 9066",
-      "source": "Paraphrase of Executive Order 9066, signed February 19, 1942.",
-      "text": "Paraphrase: Military commanders may exclude any or all persons from designated military areas. The order names no group, but it gives commanders the power to remove people from the West Coast.",
-      "sourcing": "A presidential order signed weeks after Pearl Harbor. It gives commanders broad power and names no group, so the reader must see who it was used against."
-    },
-    {
-      "n": 3,
-      "kind": "table",
-      "date": "1943",
-      "title": "Aircraft production, 1940-1942",
-      "source": "Table compiled in 1943 from The Army Air Forces in World War II, vol. VI, chapter 10.",
-      "text": "| Year | Aircraft built |\n| 1940 | 6,086 |\n| 1941 | 19,433 |\n| 1942 | 47,836 |",
-      "sourcing": "A table of production figures compiled after the years it reports. The numbers measure what factories built, not what anyone promised."
-    },
-    {
-      "n": 4,
-      "kind": "text",
-      "date": "1942",
-      "title": "The Bracero agreement",
-      "source": "Paraphrase of the United States-Mexico farm labor agreement, August 1942.",
-      "text": "Paraphrase: The United States and Mexico agree that Mexican workers may enter the United States on temporary contracts to work on farms. The workers shall not be drafted into the military, and the agreement covers the wartime emergency.",
-      "sourcing": "An agreement between two governments, signed in wartime. It arranges temporary labor, not permanent settlement."
-    },
-    {
-      "n": 5,
-      "kind": "text",
-      "date": "1943",
-      "title": "A wartime poster",
-      "source": "Description of J. Howard Miller, \"We Can Do It!\", Westinghouse poster, February 1943.",
-      "text": "Description: The poster shows a woman factory worker in a blue shirt and a red polka-dot bandana, rolling up her sleeve and flexing her arm. Large letters across the top read \"We Can Do It!\" A Westinghouse mark appears at the bottom.",
-      "sourcing": "A poster displayed in Westinghouse plants to its own workers. It was made to recruit and encourage, not to report facts."
-    },
-    {
-      "n": 6,
-      "kind": "text",
-      "date": "1944",
-      "title": "The Korematsu decision",
-      "source": "Paraphrase of Justice Hugo Black's majority opinion, Korematsu v. United States, decided December 1944.",
-      "text": "Paraphrase: The exclusion order rested not on racial hostility but on wartime military judgments about invasion fears and security, which Congress had empowered the military to act upon. Courts must defer to military judgments in wartime.",
-      "sourcing": "A Supreme Court majority opinion, written by a justice defending the government's action. It states the Court's reasoning, not a neutral history."
-    },
-    {
-      "n": 7,
-      "kind": "table",
-      "date": "1945",
-      "title": "Unemployment, 1940 and 1944",
-      "source": "Table compiled in 1945 from Historical Statistics of the United States (U.S. Census Bureau).",
-      "text": "| Year | Unemployment rate |\n| 1940 | 14.6% |\n| 1944 | 1.2% |",
-      "sourcing": "A table of annual averages compiled after the years it reports. The two figures frame the change the war years brought."
-    }
-  ],
-  "rubric": [
-    {
-      "points": 1,
-      "skill": "6.A",
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which mobilization for World War II changed American society between 1941 and 1945, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "4.B",
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Great Depression and its unemployment, the New Deal's expansion of federal power, or the attack on Pearl Harbor.",
-      "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument.",
-      "notEarned": "Naming documents without describing their content does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument.",
-      "notEarned": "Using fewer than six documents, or describing them without tying them to the argument, does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Second Great Migration, the zoot-suit riots of 1943, the Double V campaign, the Manhattan Project, or the postwar push of women out of factory jobs.",
-      "notEarned": "A vague reference to mobilization with no specific example does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "3.B",
-      "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a presidential order that states a rule without enforcement, a poster made to recruit workers, or a Court opinion defending the government's own action.",
-      "notEarned": "Naming an author without explaining why the authorship matters does not earn the point."
-    },
-    {
-      "points": 1,
-      "skill": "6.B",
-      "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the change by group, showing that mobilization opened doors for some while closing them for others, or weighing how far the changes lasted after 1945.",
-      "notEarned": "A second example with no qualification or weighing does not earn the point."
-    }
-  ],
-  "modelOutline": "Thesis: Mobilization for World War II changed American society to a great extent, pulling millions of new workers into factories, moving people across the country, and enlarging the federal government, but the change was uneven: it opened doors for women and Black workers while stripping Japanese Americans of their rights.\nContext: The Depression had left about 15 percent of workers jobless in 1940, the New Deal had already widened Washington's reach, and Pearl Harbor in December 1941 turned a partial mobilization into a total one.\nEvidence: Documents 1 and 4 show new openings: the 1941 order banning discrimination in defense work and the 1942 agreement bringing Mexican farm workers north on contracts.\nEvidence: Documents 3, 5, and 7 show the scale of the change: aircraft production rose from about 6,000 to about 48,000 planes, the poster recruited women into plants, and unemployment fell from 14.6 percent to 1.2 percent.\nEvidence: Documents 2 and 6 show the limit: the 1942 removal order and the 1944 Court decision upholding it stripped Japanese Americans of their homes and liberties.\nBeyond the documents: the Second Great Migration moved more than a million Black Southerners north and west, the Double V campaign pressed for victory over racism at home, and women were pushed out of factory jobs when veterans returned.\nSourcing: the orders state rules the government set, while the poster was made to persuade workers and the Court opinion defends the government's own action, so each document proves a different kind of claim.\nComplexity: The change was real but double-sided: the same mobilization that hired women and Black workers also interned Japanese Americans, and many wartime gains faded after 1945 while migration and expectations endured.",
-  "totalPoints": 7
+  {
+   "n": 2,
+   "kind": "text",
+   "date": "February 1942",
+   "title": "The Double V",
+   "source": "The Pittsburgh Courier, Double V campaign, February 1942. Paraphrased.",
+   "sourcing": "A leading Black newspaper's campaign, speaking to Black readers during the war and pressing the government for change.",
+   "text": "The Courier called for a double victory: victory over fascism abroad and victory over racism at home. Black Americans would serve loyally in the war, and in return the nation should live up to its ideals and end discrimination at home."
+  },
+  {
+   "n": 3,
+   "kind": "text",
+   "date": "July 26, 1948",
+   "title": "Equality in the armed forces",
+   "source": "President Harry S. Truman, Executive Order 9981, July 26, 1948. Paraphrased.",
+   "sourcing": "A presidential order issued after Congress refused to pass the civil rights laws Truman's committee had recommended.",
+   "text": "The order declared that there should be equality of treatment and opportunity for all persons in the armed forces, without regard to race, color, religion, or national origin. It said the policy should take effect as rapidly as possible, and it created a committee to study service rules and recommend changes."
+  },
+  {
+   "n": 4,
+   "kind": "text",
+   "date": "May 17, 1954",
+   "title": "Separate schools are unequal",
+   "source": "Chief Justice Earl Warren, Brown v. Board of Education, May 17, 1954. Paraphrased.",
+   "sourcing": "A unanimous Supreme Court opinion, written by the chief justice, deciding five combined school cases.",
+   "text": "The Court ruled that separating children in public schools by race was unconstitutional. It found that segregation harmed Black children and that separate educational facilities were inherently unequal, overruling the separate-but-equal rule of Plessy v. Ferguson."
+  },
+  {
+   "n": 5,
+   "kind": "text",
+   "date": "May 31, 1955",
+   "title": "Desegregation with all deliberate speed",
+   "source": "Chief Justice Earl Warren, Brown II, May 31, 1955. Paraphrased.",
+   "sourcing": "A follow-up Supreme Court ruling, issued a year after Brown, telling lower courts how to carry out desegregation.",
+   "text": "The Court told school districts to make a prompt and reasonable start toward desegregation and to proceed with all deliberate speed. It gave the lower federal courts the job of judging whether each district was moving fast enough, but it set no date for finishing."
+  },
+  {
+   "n": 6,
+   "kind": "image",
+   "date": "September 1957",
+   "title": "Federal troops at Central High",
+   "source": "Photograph: Operation Arkansas, Little Rock Nine, September 1957. U.S. Army photograph, via Wikimedia Commons.",
+   "sourcing": "A U.S. Army photograph of the federal troops sent to enforce a court order against a governor's defiance.",
+   "figure": "u8/pr25e-test1-q46.jpg",
+   "text": "The photograph shows a student of the Little Rock Nine arriving at Central High School in Little Rock, Arkansas, escorted by soldiers of the 101st Airborne Division. Governor Orval Faubus had used the Arkansas National Guard to block the nine Black students, and President Eisenhower federalized the Guard and sent about 1,000 paratroopers."
+  },
+  {
+   "n": 7,
+   "kind": "text",
+   "date": "September 9, 1957",
+   "title": "A first civil rights law",
+   "source": "Civil Rights Act of 1957, Pub. L. 85-315, signed September 9, 1957. Paraphrased.",
+   "sourcing": "The first federal civil rights law since Reconstruction, passed after Southern opposition in the Senate watered it down.",
+   "text": "The act was a voting rights law. It created a Civil Rights Commission to investigate discrimination in voting and a Civil Rights Division in the Justice Department to prosecute interference with the right to vote. It gave the government new tools, but its enforcement was weak."
+  }
+ ],
+ "rubric": [
+  {
+   "points": 1,
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the federal government advanced civil rights from 1941 to 1957, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of the federal government's advance does not earn the point.",
+   "workedExample": "The federal government advanced civil rights a long way from 1941 to 1957, moving from a wartime ban on defense-job discrimination to a Supreme Court ruling against school segregation and federal troops enforcing desegregation. The advance was uneven, however, because the courts declared principles faster than Congress legislated or states complied, leaving most segregation standing in 1957."
+  },
+  {
+   "points": 1,
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as Jim Crow segregation, World War II and the Double V campaign, or the Cold War pressure on American democracy.",
+   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
+   "workedExample": "Jim Crow ruled the South through segregated schools, transportation, and public life, while Black Americans faced exclusion from defense jobs, a segregated military, and widespread denial of the vote. World War II and then the Cold War made that system harder to defend, since the United States claimed to fight for democracy abroad while denying equal citizenship at home."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant content from at least three documents, such as the fair employment order, Executive Order 9981, or the Brown decision.",
+   "notEarned": "Naming documents without describing their content does not earn the point.",
+   "workedExample": "Document 1, Roosevelt's 1941 order banning discrimination in defense industries and creating a Fair Employment Practice Committee, shows the executive branch opening war work because federal power now investigated complaints. Document 3, Truman's 1948 order requiring equality of treatment in the armed forces, shows presidential action reaching the military. Document 4, Brown's ruling that separate schools were inherently unequal, shows the courts striking at segregation's legal foundation."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument about how far the federal government advanced civil rights.",
+   "notEarned": "Using fewer than six documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, the 1941 fair-employment order, shows Washington policing defense hiring. Document 2, the Pittsburgh Courier's Double V call for victory over fascism abroad and racism at home, shows Black pressure pushing Washington. Document 3, Truman's military equality order, shows the armed forces ordered to desegregate. Document 4, Brown's ban on segregated schools, shows the Court overturning separate but equal. Document 5, Brown II's 'all deliberate speed' without a deadline, shows enforcement left vague. Document 6, paratroopers escorting the Little Rock Nine, shows federal force finally backing the ruling."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as Jackie Robinson's debut in 1947, the Montgomery Bus Boycott, or the NAACP's Sweatt and McLaurin cases of 1950.",
+   "notEarned": "A general statement about civil rights with no specific example does not earn the point.",
+   "workedExample": "The Montgomery Bus Boycott brought federal advance through the courts after local protest. Black residents boycotted Montgomery's segregated buses for 381 days beginning in December 1955, and in Browder v. Gayle the federal courts ruled bus segregation unconstitutional in 1956. The boycott supports the argument because sustained Black action forced the issue, while a federal court supplied the binding change that city officials had refused."
+  },
+  {
+   "points": 1,
+   "skill": "3.B",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation for at least two documents, such as the Courier writing to Black readers during the war or the Brown II Court leaving enforcement to lower courts.",
+   "notEarned": "Describing what a document says without explaining why its source matters does not earn the point.",
+   "workedExample": "Because Roosevelt issued Document 1 after A. Philip Randolph threatened a march on Washington over exclusion from defense jobs, the fair-employment order is useful for showing the executive moving when pushed, rather than acting on its own initiative. Because the Pittsburgh Courier in Document 2 wrote for Black readers during the war, its Double V demand linked loyal service to equal citizenship, making it strong evidence of pressure from below that helps explain why federal officials began to act."
+  },
+  {
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the thesis by branch of government, explaining why the courts moved faster than Congress, or weighing federal advances against the limits that left most segregation standing.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The advance looks different depending on which branch is measured. Document 4 shows the Supreme Court declaring segregated schools unconstitutional in 1954, yet Document 5 set no finishing date and left pace to lower courts, and Document 7 shows Congress in 1957 creating voting-rights machinery with weak enforcement. The federal government therefore advanced civil rights furthest in principle, less far in daily practice, because declaration, legislation, and enforcement moved at different speeds."
+  }
+ ],
+ "modelOutline": "Thesis: The federal government advanced civil rights a long way from 1941 to 1957, moving from a single wartime employment order to a Supreme Court ruling against school segregation, but the advance was uneven and mostly left enforcement to others, so most segregation still stood in 1957.\nContext: Jim Crow ruled the South, the armed forces were segregated, and Black Americans were shut out of defense jobs and voting. World War II and the Cold War made that gap hard to defend, at home and abroad.\nEvidence: Documents 1 and 3 show the executive branch moving first, with fair employment in 1941 and military desegregation in 1948. Documents 4 and 5 show the courts moving furthest, with Brown ending school segregation and Brown II ordering desegregation with all deliberate speed but no deadline. Document 6 shows the president using troops at Little Rock, and Document 7 shows Congress finally acting with a voting rights law. Document 2 shows the pressure from below that pushed the government.\nSourcing: Document 1 is President Roosevelt's Executive Order 8802 (June 25, 1941), issued after Randolph threatened a Washington march over defense-job exclusion. Coming under pressure, it proves the executive moving first when pushed, not government acting on its own initiative. Document 2 is the Pittsburgh Courier's Double V campaign (February 1942), a leading Black newspaper speaking to Black readers, pressing for victory over racism at home and fascism abroad. Aimed at its readers, it proves pressure from below — why government and movement share credit, enforcement uneven.\nOutside evidence: Jackie Robinson broke baseball's color line in 1947, the NAACP won Sweatt and McLaurin in 1950, and the Montgomery Bus Boycott held for 381 days before the courts ended bus segregation.\nComplexity: The advance looks different by branch. The courts declared the principle, the presidents acted by order and by troops, and Congress moved last and weakest, so the extent of the advance depends on which branch is measured.",
+ "totalPoints": 7
 }

@@ -1,105 +1,91 @@
 {
  "id": "apush-saq-0094",
- "lesson": "apush-u3-l5",
  "type": "saq",
- "pool": "practice",
- "unit": 3,
+ "unit": 4,
  "topics": [
-  "3.10"
+  "4.2"
  ],
+ "lesson": "apush-u4-l1",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "saq_slot": 2,
+ "totalPoints": 3,
  "skills": [
-  "2.A",
-  "3.B"
+  "3.A",
+  "1.B"
  ],
  "themes": [
-  "WXT",
-  "PCE"
+  "PCE",
+  "NAT"
  ],
  "reasoning": "causation",
- "difficulty": 3,
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 5",
-    "section": "Topic 3.10 Shaping the New Republic, F. Policy Debates in the New Nation"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.2 The Rise of Political Parties and the Era of Jefferson, A. Political Parties and the Rise of the First Two-Party System"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 11",
-    "section": "Establishment of New Political Systems (1787-1800)"
+    "chapter": "Chapter 12",
+    "section": "Election of 1800"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 7",
-    "section": "Unit 3: Conflict and American Independence (1754-1800)"
+    "chapter": "Chapter 8",
+    "section": "Jefferson's First Term"
    }
   ],
-  "primary_sources": [
-   "Famous Whiskey Insurrection in Pennsylvania (19th-century engraving, Devens)"
-  ]
+  "primary_sources": []
  },
- "status": "final",
- "saq_slot": 3,
- "stimulus_set": null,
- "source": "original; stimulus viewed before writing \u2014 Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens). Public domain.",
  "stimulus": {
-  "type": "image",
-  "text": "The engraving, titled \u201cFamous Whiskey Insurrection in Pennsylvania,\u201d shows a large crowd in a street carrying a tarred-and-feathered effigy on poles. Banners in the crowd read \u201cNO TAX\u201d and \u201cDOWN WITH TAX,\u201d and a sign at the left reads \u201cLIQUOR STORE.\u201d The image is a 19th-century engraving, a later depiction of the events of 1794.",
-  "source": "Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens). Public domain.",
-  "rights": "Public domain.",
-  "source_note": "Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens). Public domain."
+  "kind": "text",
+  "source_note": "Thomas Jefferson, First Inaugural Address, March 4, 1801 (Avalon Project text). Abridged.",
+  "text": "“Equal and exact justice to all men, of whatever state or persuasion, religious or political; … absolute acquiescence in the decisions of the majority, the vital principle of republics, from which is no appeal but to force, the vital principle and immediate parent of despotism.”\n— Thomas Jefferson, First Inaugural Address, March 4, 1801 (abridged)"
  },
+ "stimulus_set": null,
+ "source": "original; stimulus is a verbatim public-domain excerpt from Jefferson's First Inaugural Address (1801)",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE detail in the image that shows protest against a tax.",
-   "modelAnswer": "One detail is the banner reading \u201cNO TAX\u201d carried in the crowd. Another is the banner reading \u201cDOWN WITH TAX,\u201d and the crowd also carries a tarred-and-feathered effigy on poles.",
+   "prompt": "Identify one principle Jefferson states in the passage.",
+   "modelAnswer": "Jefferson states that the government must give equal and exact justice to all men, whatever their state, religion, or politics. He also states that the decisions of the majority must be accepted, since majority rule is the vital principle of republics.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one detail showing protest against a tax, such as the \u201cNO TAX\u201d or \u201cDOWN WITH TAX\u201d banner or the effigy carried through the street.",
-     "notEarned": "Describing the crowd without naming a detail tied to the tax does not earn the point."
+     "criterion": "Earns the point for identifying one principle from the passage, such as equal and exact justice, or acquiescence in the decisions of the majority.",
+     "notEarned": "Naming a principle Jefferson does not state in the passage does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE way the image reflects the grievances of western Pennsylvania farmers.",
-   "modelAnswer": "The image shows a crowd carrying an effigy and banners against the tax, which reflects how fiercely the farmers opposed Hamilton\u2019s excise on whiskey. Whiskey was how they turned grain into cash, so the tax struck at their livelihood and they answered with public protest and threats against tax collectors.",
+   "prompt": "Explain how one action of Jefferson's presidency contradicted the limited-government principles he stated in his inaugural address.",
+   "modelAnswer": "Jefferson bought the Louisiana Territory even though the Constitution gave the government no power to buy foreign land. He set aside his strict reading of the Constitution because the purchase doubled the nation and secured room for farmers.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the image reflects the farmers\u2019 grievances, such as the anger at the whiskey excise, the use of public protest and effigies, or the threat to their livelihood.",
-     "notEarned": "Saying only that the farmers were angry, without linking the image to their grievance, does not earn the point."
+     "criterion": "Earns the point for explaining one contradiction, such as the Louisiana Purchase going beyond the Constitution's plain text.",
+     "notEarned": "Naming the Louisiana Purchase with no explanation of the contradiction does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain ONE limit of the image as evidence about the Whiskey Rebellion.",
-   "modelAnswer": "The image is a 19th-century engraving made long after 1794, not a view drawn during the rebellion. It shows the protest as a dramatic street scene, but it cannot show what the farmers actually did or what Washington\u2019s government actually faced, so it tells us more about how later Americans pictured the rebellion than about the events themselves.",
+   "prompt": "Explain how the Marshall Court limited Jefferson's vision of a limited national government.",
+   "modelAnswer": "In Marbury v. Madison the Court claimed the power of judicial review, giving the federal judiciary the last word on the Constitution. In McCulloch v. Maryland the Court upheld the Second Bank and barred Maryland from taxing it, asserting federal power over the states.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit of the image as evidence, such as that it is a later depiction rather than a view made in 1794, or that it shows a dramatic scene rather than what actually happened.",
-     "notEarned": "Saying only that one image cannot show everything, with no specific limit, does not earn the point."
+     "criterion": "Earns the point for explaining one limit the Court placed on Jefferson's vision, such as judicial review, or McCulloch's defense of federal power.",
+     "notEarned": "Naming a Court decision with no explanation of how it limited Jefferson's vision does not earn the point."
     }
    ]
-  }
- ],
- "totalPoints": 3,
- "figures": [
-  {
-   "id": "fig-apush-saq-0094",
-   "file": "u3/whiskey-insurrection-devens.jpg",
-   "caption": "Famous Whiskey Insurrection in Pennsylvania, 19th-century engraving (Devens)",
-   "alt": "Engraving of a large crowd carrying a tarred-and-feathered effigy on poles, with banners reading NO TAX and DOWN WITH TAX and a liquor store sign at the left",
-   "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Famous_Whiskey_Insurrection_in_Pennsylvania.jpg"
   }
  ]
 }

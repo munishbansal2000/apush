@@ -20,7 +20,7 @@
  "stimulus": {
   "kind": "table",
   "text": "| State | Population, 1790 census |\n|---|---:|\n| Virginia | 747,610 |\n| Pennsylvania | 434,373 |\n| North Carolina | 393,751 |\n| Massachusetts | 378,787 |\n| New York | 340,120 |\n| Maryland | 319,728 |\n| South Carolina | 249,073 |\n| Connecticut | 237,946 |\n| New Jersey | 184,139 |\n| New Hampshire | 141,885 |\n| Georgia | 82,548 |\n| Rhode Island | 68,825 |\n| Delaware | 59,094 |",
-  "source_note": "First Census of the United States, 1790, as reported by Secretary of State Thomas Jefferson, October 24, 1791. Public domain."
+  "source_note": "First Census of the United States, 1790, as reported by Secretary of State Thomas Jefferson, October 24, 1791."
  },
  "source": "original; table drawn from the First Census of the United States, 1790, as reported by Thomas Jefferson, October 24, 1791, public domain.",
  "grounding": {
@@ -49,18 +49,18 @@
  "options": [
   {
    "key": "A",
-   "text": "Pennsylvania had the most votes in Congress",
-   "misconception": "Every state had one vote, so no state had the most votes."
+   "text": "Pennsylvania had the most votes of any state in Congress under the rule",
+   "misconception": "Crowns one equal vote as the most."
   },
   {
    "key": "B",
-   "text": "the largest states paid the most taxes to the national government",
-   "misconception": "The table shows population, not taxes. Background: requisitions were set by land value."
+   "text": "the largest states paid the most taxes to the national government each year",
+   "misconception": "Reads population figures as evidence about tax burdens."
   },
   {
    "key": "C",
-   "text": "Rhode Island had no vote in Congress",
-   "misconception": "Every state, including Rhode Island, had one vote."
+   "text": "Rhode Island had no vote at all in Congress under the rule",
+   "misconception": "Denies Rhode Island the equal single vote every state held."
   },
   {
    "key": "D",
@@ -71,8 +71,8 @@
  "rationales": {
   "D": "The table gives Virginia 747,610 people and Delaware 59,094, which is more than twelve times as many, yet each state cast one vote in Congress.",
   "A": "Each state had one vote, so Pennsylvania had one vote like every other state.",
-  "B": "The table shows population, not taxes. Background: requisitions were set by the value of land.",
+  "B": "The table shows population, not taxes. Requisitions were set by the value of land.",
   "C": "Rhode Island had one vote in Congress, like every other state.",
-  "general": "1. Read the two numbers. Virginia has 747,610 people; Delaware has 59,094.\n2. Divide: 747,610 is more than twelve times 59,094.\n3. Background: under the Articles each state cast one vote, whatever its size.\n4. The biggest state and the smallest state counted exactly the same in Congress.\nRemember: one vote each means the smallest state counted as much as the largest."
+  "general": "1. Read the two numbers. Virginia has 747,610 people; Delaware has 59,094.\n2. Divide: 747,610 is more than twelve times 59,094.\n3. Under the Articles each state cast one vote, whatever its size.\n4. The biggest state and the smallest state counted exactly the same in Congress.\nRemember: one vote each means the smallest state counted as much as the largest."
  }
 }

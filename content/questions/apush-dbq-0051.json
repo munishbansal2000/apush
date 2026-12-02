@@ -1,153 +1,166 @@
 {
-  "difficulty": 4,
-  "documents": [
-    {
-      "date": "January 1, 1863",
-      "kind": "text",
-      "n": 1,
-      "source": "Abraham Lincoln, Emancipation Proclamation, January 1, 1863. Public domain.",
-      "sourcing": "Lincoln, as commander in chief, issuing a wartime order that freed enslaved people in designated Confederate-held areas.",
-      "text": "And by virtue of the power, and for the purpose aforesaid, I do order and declare that all persons held as slaves within said designated States, and parts of States, are, and henceforward shall be free; and that the Executive government of the United States, including the military and naval authorities thereof, will recognize and maintain the freedom of said persons.",
-      "title": "Emancipation Proclamation"
-    },
-    {
-      "date": "1865–1866",
-      "kind": "text",
-      "n": 2,
-      "source": "Freedmen’s Bureau Act and report, 1865–1866. Paraphrased.",
-      "sourcing": "A federal agency created to assist formerly enslaved people, reporting on its own work; its account stresses what freedpeople wanted most.",
-      "text": "The Bureau has issued rations to destitute freedmen and refugees. Schools have been established in nearly every Southern state. Freedmen seek above all things land and education as the foundations of freedom.",
-      "title": "The Freedmen’s Bureau at work"
-    },
-    {
-      "date": "November 1865",
-      "kind": "text",
-      "n": 3,
-      "source": "Mississippi Black Code, November 1865. Public domain.",
-      "sourcing": "A Southern state legislature writing a law to define freedpeople’s rights and control their labor.",
-      "text": "Be it enacted . . . that . . . all . . . freedmen, free negroes and mulattoes . . . shall . . . have . . . the . . . right . . . to . . . acquire . . . personal property . . . [but] . . . if . . . any . . . freedman . . . shall . . . be . . . found . . . without . . . lawful . . . employment . . . he . . . shall . . . be . . . deemed . . . a . . . vagrant . . . and . . . fined . . . and . . . hired . . . out . . . to . . . labor.",
-      "title": "Mississippi Black Code"
-    },
-    {
-      "date": "1868",
-      "kind": "text",
-      "n": 4,
-      "source": "Fourteenth Amendment to the U.S. Constitution, ratified 1868. Public domain.",
-      "sourcing": "A constitutional amendment defining citizenship and limiting what states may do to any person.",
-      "text": "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.",
-      "title": "Fourteenth Amendment"
-    },
-    {
-      "date": "1867",
-      "kind": "text",
-      "n": 5,
-      "source": "Sharecropping contract, Georgia, 1867. Paraphrased from contemporary contracts.",
-      "sourcing": "A labor contract between a landowner and freedmen, showing the terms on which freedpeople worked the land.",
-      "text": "The said freedmen agree to work on the plantation for one year and to receive one-half of the crop after debts for supplies are paid. The landowner shall furnish tools, seed, and housing.",
-      "title": "Sharecropping contract"
-    },
-    {
-      "date": "November 16, 1867",
-      "figure": "pt01/waud-first-vote-1867.jpg",
-      "kind": "image",
-      "n": 6,
-      "source": "Alfred R. Waud, “The First Vote,” Harper’s Weekly, November 16, 1867. Public domain.",
-      "sourcing": "A Northern illustrated magazine presenting Black voting as orderly and dignified, to persuade Northern readers that Reconstruction is working.",
-      "text": "A Black man in formal clothing places a ballot in a box. Other men, Black and white, stand nearby. The scene is calm and orderly, emphasizing citizenship and participation.",
-      "title": "The First Vote"
-    },
-    {
-      "date": "1871",
-      "kind": "text",
-      "n": 7,
-      "source": "Testimony of a formerly enslaved woman before a congressional committee investigating violence in the South, 1871. Paraphrased.",
-      "sourcing": "A formerly enslaved woman testifying to Congress about night violence; her purpose is to document terror and seek federal protection.",
-      "text": "They came at night in disguise and told us we must not vote or hold meetings. We had thought freedom meant we could live without fear and make our own choices.",
-      "title": "Testimony before a congressional committee"
-    }
-  ],
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 7",
-        "section": "Topic 5.10 Reconstruction"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 16",
-        "section": "Era of Reconstruction (1865–1877)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 9"
-      }
-    ],
-    "primary_sources": [
-      "Abraham Lincoln, Emancipation Proclamation (1863)",
-      "Fourteenth Amendment to the U.S. Constitution (1868)",
-      "Mississippi Black Code (1865)"
-    ]
+ "difficulty": 4,
+ "documents": [
+  {
+   "date": "1877",
+   "kind": "text",
+   "n": 1,
+   "source": "U.S. Supreme Court, Munn v. Illinois, 94 U.S. 113 (1877).",
+   "sourcing": "The Court’s own words upholding state regulation of grain warehouses; shows the legal basis for regulating business.",
+   "text": "“When private property is devoted to a public use, it is subject to public regulation.”",
+   "title": "Munn v. Illinois"
   },
-  "id": "apush-dbq-0051",
-  "lesson": "apush-u5-l5",
-  "modelOutline": "Thesis: The Civil War and Reconstruction fundamentally redefined freedom for African Americans from a condition of enslavement to a claim to citizenship, political participation, and economic autonomy, but that redefinition remained incomplete because white violence, Black Codes, and sharecropping limited how fully freedom could be exercised.\n\nLegal change: the Emancipation Proclamation (Doc 1) and the Fourteenth Amendment (Doc 4) moved freedom from a wartime measure to constitutional citizenship.\n\nInstitutional support: the Freedmen’s Bureau (Doc 2) and voting (Doc 6) show new schools, contracts, and political participation.\n\nLimits: Black Codes (Doc 3), sharecropping (Doc 5), and night violence (Doc 7) show freedom constrained by law, debt, and terror.\n\nOutside evidence: the Thirteenth and Fifteenth Amendments, the Ku Klux Klan and the Enforcement Acts, and the Compromise of 1877 with the withdrawal of federal troops.\n\nComplexity: freedom expanded legally and politically but was constrained economically and by violence, so the change was profound but incomplete.",
-  "pool": "test",
-  "prompt": "Evaluate the extent to which the Civil War and Reconstruction changed the meaning of freedom for African Americans in the United States in the period 1861–1877.",
-  "reasoning": "continuity-change",
-  "rubric": [
-    {
-      "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Civil War and Reconstruction changed the meaning of freedom for African Americans, with a clear line of reasoning.",
-      "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as antebellum slavery, the sectional crisis, or the war’s transformation of federal power.",
-      "notEarned": "A sentence of background with no link to the argument does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the meaning of freedom.",
-      "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-      "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Thirteenth and Fifteenth Amendments, the Freedmen’s Bureau schools, the Ku Klux Klan and the Enforcement Acts, or the Compromise of 1877.",
-      "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least three documents.",
-      "notEarned": "Identifying an author without explaining why it matters, or sourcing fewer than three documents, does not earn the point.",
-      "points": 1
-    },
-    {
-      "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of change, explaining why change was uneven, or showing that different groups defined freedom differently.",
-      "notEarned": "A second example with no qualification or weighing does not earn the point.",
-      "points": 1
-    }
+  {
+   "date": "1890",
+   "kind": "text",
+   "n": 2,
+   "source": "Sherman Antitrust Act, Section 1, approved July 2, 1890.",
+   "sourcing": "The law itself; shows the federal response to combinations in restraint of trade.",
+   "text": "“Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal.”",
+   "title": "Sherman Antitrust Act, Section 1"
+  },
+  {
+   "date": "1889",
+   "figure": "u6/original-u6-tech-12.jpg",
+   "kind": "image",
+   "n": 3,
+   "source": "Joseph Keppler, “The Bosses of the Senate,” Puck, January 23, 1889. Library of Congress.",
+   "sourcing": "A cartoon of trusts looming over the Senate; shows the claim that business power reached into government itself.",
+   "title": "The Bosses of the Senate"
+  },
+  {
+   "date": "1895",
+   "kind": "text",
+   "n": 4,
+   "source": "Paraphrase of the Supreme Court's opinion in United States v. E. C. Knight Company (1895).",
+   "sourcing": "A paraphrase of the Court’s ruling; shows how judges narrowed the antitrust law.",
+   "text": "In 1895 the Supreme Court ruled that the American Sugar Refining Company’s acquisition of the E. C. Knight Company and three other Philadelphia refineries — giving it control of about 98 percent of the sugar refining in the United States — had not violated the Sherman Antitrust Act. The Court held that manufacturing was local activity, not interstate commerce, so the act did not reach it.",
+   "title": "The Court limits the Sherman Act"
+  },
+  {
+   "date": "1865-1890",
+   "kind": "table",
+   "n": 5,
+   "source": "Emory R. Johnson, American Railway Transportation (1908), using Interstate Commerce Commission figures.",
+   "sourcing": "Official railroad figures across the period; shows the scale of the industry government tried to regulate.",
+   "text": "| Year | Miles of railroad |\n| 1865 | 35,085 |\n| 1870 | 52,922 |\n| 1880 | 93,296 |\n| 1890 | 163,597 |",
+   "title": "Miles of railroad in operation"
+  },
+  {
+   "date": "1890",
+   "kind": "text",
+   "n": 6,
+   "source": "Senator John Sherman, speech in the Senate, March 21, 1890 (Congressional Record, vol. 21, p. 2457).",
+   "sourcing": "The bill's author on the Senate floor; shows why Congress believed the trusts had to be checked.",
+   "text": "“If we will not endure a king as a political power we should not endure a king over the production, transportation, and sale of any of the necessaries of life.”",
+   "title": "Senator Sherman defends his bill"
+  },
+  {
+   "date": "1880",
+   "figure": "u6/original-u6-tech-22.jpg",
+   "kind": "image",
+   "n": 7,
+   "source": "John D. Rockefeller, photographed by Napoleon Sarony, 1880.",
+   "sourcing": "A portrait of the founder of Standard Oil; shows the man whose company the government tried, and largely failed, to check.",
+   "title": "John D. Rockefeller"
+  }
+ ],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.6 The Rise of Industrial Capitalism"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "Big Business"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "Industrialization, Corporate Consolidation, and the Gospel of Wealth"
+   }
   ],
-  "skills": [
-    "6.A",
-    "6.B"
-  ],
-  "source": "original; documents are public-domain primary sources or paraphrases of them (see each document’s sourcing note)",
-  "status": "final",
-  "stimulus_set": null,
-  "themes": [
-    "PCE",
-    "SOC"
-  ],
-  "topics": [
-    "5.10",
-    "5.9"
-  ],
-  "totalPoints": 7,
-  "type": "dbq",
-  "unit": 5
+  "primary_sources": [
+   "U.S. Supreme Court, Munn v. Illinois (1877)",
+   "Sherman Antitrust Act, Section 1 (1890)",
+   "Senator John Sherman, speech in the Senate, March 21, 1890"
+  ]
+ },
+ "id": "apush-dbq-0051",
+ "lesson": "apush-u6-l3",
+ "modelOutline": "Thesis: Between 1865 and 1898 government action limited the power of big business only slightly, because the laws were broad but the courts and the regulators were weak, and the great combinations stayed whole until the next century.\nContext: After the Civil War the government promoted growth with land grants and patents, and most leaders believed in laissez-faire, leaving business to the market.\nEvidence: Documents 1 and 2 show the tools government had: Munn upheld state regulation of property devoted to a public use, and the Sherman Act banned combinations in restraint of trade.\nEvidence continued: Documents 3 and 7 show the limits: trusts loomed over the Senate in Keppler’s cartoon, and Rockefeller’s Standard Oil kept growing. Document 4 shows the courts narrowing the law, as the Knight ruling put manufacturing beyond the Sherman Act. Document 5 shows the scale government faced, with railroads growing to about 164,000 miles by 1890, and Document 6 shows why Congress acted: Sherman warned Americans should not endure a king over the production and sale of necessities.\nSourcing: Document 3 is Joseph Keppler's 1889 cartoon in Puck showing trusts looming over the Senate. Satire for magazine readers, it proves the public claim business power had reached into government, not that any vote was bought. Document 6 is Senator John Sherman defending his antitrust bill in 1890, warning against a king over production and sale of necessities. As author seeking passage, Sherman proves why Congress believed trusts needed checking, not whether his law would check them — the words-versus-practice gap.\nOutside evidence: the Interstate Commerce Act of 1887 and its weak commission, and the Wabash decision of 1886 limiting state railroad regulation.\nComplexity: government action was real but uneven, winning the principle of regulation in Munn and the words of the Sherman Act while losing the practice to narrow court readings and business influence.",
+ "pool": "practice",
+ "prompt": "Evaluate the extent to which government action limited the power of big business in the United States between 1865 and 1898.",
+ "reasoning": "causation",
+ "rubric": [
+  {
+   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which government action limited the power of big business in the United States between 1865 and 1898, with a line of reasoning.",
+   "notEarned": "A thesis that merely restates the prompt, or one that makes no claim about extent, does not earn the point.",
+   "workedExample": "Between 1865 and 1898, government action limited big business only to a small extent: Congress and the courts established the principle that corporations could be regulated, but narrow judicial readings and weak enforcement left the great trusts intact and still growing at century's end.",
+   "points": 1,
+   "skill": "6.A"
+  },
+  {
+   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as post-Civil War industrialization, the growth of corporations, or the settlement of the West.",
+   "notEarned": "A context that is only background on one document, or one set outside the period, does not earn the point.",
+   "workedExample": "After the Civil War, the federal government promoted industrial growth with railroad land grants and protective tariffs while most political leaders trusted laissez-faire. Railroads, steel, and oil combined into national corporations whose size dwarfed anything the antebellum economy had produced, forcing governments to decide whether concentrated private power was a public problem.",
+   "points": 1,
+   "skill": "4.B"
+  },
+  {
+   "criterion": "Earns the point for using the content of at least three documents to support the argument.",
+   "notEarned": "Using fewer than three documents, or quoting documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Document 1, the Supreme Court's ruling in Munn v. Illinois, supports the claim that government gained real regulatory tools, because the Court held that property 'devoted to a public use' was 'subject to public regulation.' Document 2, the Sherman Act's ban on combinations 'in restraint of trade,' shows Congress claiming federal power over trusts. But Document 4 shows the limit: in the Knight case the Court let a company controlling about 98 percent of sugar refining stand, because manufacturing was local, not interstate commerce.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for using at least six documents to support the argument, with specific evidence from each.",
+   "notEarned": "Using fewer than six documents, or listing documents without using their content, does not earn the point.",
+   "workedExample": "The tools and their limits appear together. Document 1 upheld state regulation of property devoted to public use, and Document 2 declared combinations in restraint of trade illegal, yet Document 4 exempted a company controlling about 98 percent of sugar refining because manufacturing was local. Document 5's 163,597 railroad miles by 1890 show the scale regulators faced, Document 6 records Sherman warning against a 'king' over necessities, Document 3 shows trusts looming over the Senate, and Document 7's Rockefeller portrait marks the Standard Oil power that survived.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for using at least one piece of specific outside evidence, such as the transcontinental railroad, the Bessemer process, or the Interstate Commerce Act, to support the argument.",
+   "notEarned": "Repeating document content without adding outside evidence does not earn the point.",
+   "workedExample": "The Interstate Commerce Act of 1887 created the first federal regulatory commission to oversee railroad rates, but the commission could not set rates itself and saw its orders repeatedly overturned in court. That weakness supports the argument that Gilded Age regulation announced limits on corporate power more effectively than it imposed them.",
+   "points": 1,
+   "skill": "6.B"
+  },
+  {
+   "criterion": "Earns the point for explaining how at least one document’s point of view, purpose, historical situation, or audience matters to the argument.",
+   "notEarned": "Identifying a document’s author without explaining why that matters does not earn the point.",
+   "workedExample": "Document 3 is Joseph Keppler's 1889 cartoon in Puck, a humor magazine, showing giant trusts looming over the Senate. Because Keppler drew satire to sell magazines and shame politicians, the cartoon is strong evidence that Americans believed business power had captured government, but it cannot prove any particular vote was bought. Document 6 is Senator John Sherman defending his own antitrust bill in 1890, warning against a 'king' over the necessaries of life. Because Sherman was arguing for passage, his speech proves why Congress thought trusts needed checking, not that his law actually checked them.",
+   "points": 1,
+   "skill": "3.B"
+  },
+  {
+   "criterion": "Earns the point for a complex argument, such as showing that big business transformed some parts of American life while leaving others unchanged, or that the same changes helped some Americans and hurt others.",
+   "notEarned": "A one-sided argument that ignores counter-evidence, or a complexity move stated without support, does not earn the point.",
+   "workedExample": "Government action was real but uneven across levels and over time. The same decades that produced Munn's regulatory principle and the Sherman Act's sweeping words also produced the Knight decision's narrow reading and a Senate pictured under the trusts' shadow, so the era won the idea of regulation while losing most of its practice until the next century.",
+   "points": 1,
+   "skill": "6.D"
+  }
+ ],
+ "skills": [
+  "6.A",
+  "6.B"
+ ],
+ "source": "original; documents are public-domain primary sources, public data, or labeled paraphrases (see each document’s sourcing note)",
+ "status": "final",
+ "stimulus_set": null,
+ "themes": [
+  "WXT",
+  "SOC"
+ ],
+ "topics": [
+  "6.6"
+ ],
+ "totalPoints": 7,
+ "type": "dbq",
+ "unit": 6
 }

@@ -3,19 +3,19 @@
  "type": "saq",
  "unit": 8,
  "topics": [
-  "8.3"
+  "8.15"
  ],
- "lesson": "apush-u8-l1",
+ "lesson": "apush-u8-l5",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
  "skills": [
-  "1.B",
-  "4.A"
+  "2.A",
+  "6.B"
  ],
  "themes": [
   "PCE",
-  "NAT"
+  "SOC"
  ],
  "reasoning": "continuity-change",
  "grounding": {
@@ -23,64 +23,65 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 10",
-    "section": "Topic 8.3 The Red Scare"
+    "section": "Watergate, the Undoing of President Nixon, and the Limits of Presidential Power"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 25",
-    "section": "Joseph McCarthy and McCarthyism"
+    "chapter": "Chapter 28",
+    "section": "Decline and Rebirth (1968-1988)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12"
    }
-  ],
-  "primary_sources": [
-   "Richard Hofstadter, 'The Paranoid Style in American Politics' (1964)"
   ]
  },
- "source": "original; stimulus paraphrased from Richard Hofstadter's argument about the paranoid style",
- "saq_slot": 1,
+ "source": "original; stimulus paraphrased from President Richard Nixon's address to the nation, August 8, 1974",
+ "saq_slot": 2,
  "totalPoints": 3,
  "stimulus": {
   "kind": "text",
-  "source_note": "Paraphrase of the historian Richard Hofstadter's argument about the paranoid style in American politics. Paraphrased, not quoted.",
-  "text": "The historian Richard Hofstadter argued that American politics has often shown a paranoid style, marked by heated exaggeration, suspiciousness, and conspiratorial fantasy. He traced this style through movements from the Anti-Masonic Party of the 1820s to the Ku Klux Klan of the 1920s, and he saw it again in the anti-communist politics of the 1950s."
+  "source_note": "President Richard Nixon's address to the nation, August 8, 1974.",
+  "text": "Paraphrase of President Richard Nixon's address to the nation, August 8, 1974. Nixon said he would resign the presidency effective at noon the next day. He said he no longer had a strong enough political base in Congress to justify continuing in office, and he said the country needed a full-time president and a full-time Congress, particularly at this time, with problems at home and abroad, rather than a presidency consumed by the Watergate matter."
  },
  "stimulus_set": null,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one feature of the paranoid style that Hofstadter names.",
-   "modelAnswer": "Hofstadter names heated exaggeration as one feature of the paranoid style, the habit of blowing a threat far beyond its size. He also names suspiciousness and conspiratorial fantasy, the habit of seeing hidden plots behind ordinary events.",
+   "prompt": "Identify one thing Nixon announced in the address.",
+   "modelAnswer": "Nixon announced that he would resign the presidency. He said the resignation would take effect at noon the next day.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one feature Hofstadter names, such as heated exaggeration, suspiciousness, or conspiratorial fantasy.",
-     "notEarned": "Naming a feature Hofstadter does not list, such as violence or secrecy, does not earn the point."
+     "criterion": "Earns the point for identifying one announcement from the passage, such as his resignation or its effective time of noon the next day.",
+     "notEarned": "Naming a fact about Nixon that the passage does not state does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how McCarthyism showed the paranoid style.",
-   "modelAnswer": "McCarthyism showed heated exaggeration when McCarthy claimed that 205 communists worked in the State Department without ever showing the list. It showed conspiratorial fantasy when his followers treated every setback in the Cold War as proof that hidden communists were at work inside the government.",
+   "prompt": "Explain one reason Nixon resigned.",
+   "modelAnswer": "Background: Nixon resigned because of the Watergate scandal, in which a break-in at the Democratic Party headquarters and the cover-up that followed destroyed his support. Background: By August 1974 the House was moving toward impeachment and his support in Congress had collapsed, so he chose to resign rather than face removal.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how McCarthyism showed the paranoid style, such as the unproven list of 205 names or treating Cold War setbacks as proof of hidden plots.",
-     "notEarned": "Restating a feature of the paranoid style without linking it to McCarthyism does not earn the point."
+     "criterion": "Background: Earns the point for explaining one reason, such as the Watergate break-in and cover-up, the loss of support in Congress, or the prospect of impeachment and conviction.",
+     "notEarned": "Restating that Nixon resigned, without a reason, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one way the Red Scare of the 1950s differed from the earlier movements Hofstadter names.",
-   "modelAnswer": "The Red Scare of the 1950s was driven by the federal government itself, through loyalty boards, HUAC hearings, and Senate investigations, while the Anti-Masonic Party and the Ku Klux Klan were movements outside the government. It also rested on real espionage cases, like the Hiss case and the Rosenberg case, which gave the fear a basis that earlier panics lacked.",
+   "prompt": "Explain one way Nixon's resignation changed the presidency by 1980.",
+   "modelAnswer": "Background: The resignation showed that a president could be forced from office. Background: Later presidents, including Ford and Carter, governed under closer congressional watch.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one difference, such as the federal government driving the scare or real espionage cases giving the fear a basis.",
-     "notEarned": "Naming a difference without explaining it, or describing a similarity instead of a difference, does not earn the point."
+     "criterion": "Background: Earns the point for explaining one change, such as closer congressional oversight, the pardon of Nixon shaping Ford's presidency, or a president being forced from office.",
+     "notEarned": "Restating that Nixon resigned, without a change to the presidency, does not earn the point."
     }
    ]
   }

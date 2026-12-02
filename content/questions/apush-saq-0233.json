@@ -1,91 +1,96 @@
 {
-  "id": "apush-saq-0233",
-  "type": "saq",
-  "unit": 7,
-  "topics": [
-    "7.15"
+ "id": "apush-saq-0233",
+ "type": "saq",
+ "unit": 8,
+ "topics": [
+  "8.12"
+ ],
+ "lesson": "apush-u8-l4",
+ "status": "final",
+ "pool": "practice",
+ "difficulty": 3,
+ "skills": [
+  "2.A",
+  "3.B"
+ ],
+ "themes": [
+  "SOC",
+  "ARC"
+ ],
+ "reasoning": "causation",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "The British Invasion"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.12 Youth Culture of the 1960s"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Expansion of Rights Movements"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "The New Left, Feminism, and the Counterculture"
+   }
   ],
-  "lesson": "apush-u7-l5",
-  "status": "final",
-  "pool": "practice",
-  "difficulty": 3,
-  "skills": [
-    "2.A",
-    "3.B"
-  ],
-  "themes": [
-    "PCE",
-    "WXT"
-  ],
-  "reasoning": "comparison",
-  "grounding": {
-    "books": [
-      {
-        "book": "barrons-2027",
-        "chapter": "Chapter 9",
-        "section": "Topic 7.4 The Progressives"
-      },
-      {
-        "book": "5steps-2024",
-        "chapter": "Chapter 23",
-        "section": "Great Depression and the New Deal (1929-1939)"
-      },
-      {
-        "book": "princeton-25e",
-        "chapter": "Chapter 11",
-        "section": "Progressive Era and WWI (1900-1920)"
-      }
-    ],
-    "primary_sources": []
-  },
-  "stimulus": {
-    "kind": "text",
-    "text": "A historian writes: \"Progressive reformers and New Dealers both turned to Washington, but they asked Washington to do different jobs. The Progressives of Theodore Roosevelt and Woodrow Wilson wanted the federal government to referee a market economy: break up trusts, regulate railroads and food, and give voters a direct voice. The New Dealers of Franklin Roosevelt wanted the federal government to rescue people the market had failed: feed the hungry, employ the jobless, insure bank deposits, and pay pensions to the old. Both movements left the federal government far larger than they found it, and both left the racial order of the South largely untouched.\"",
-    "source_note": "Original secondary text written for this question from Barron's Premium 2027, Chapter 9, Topics 7.4 and 7.10, and 5 Steps to a 5, 2024, Chapters 20 and 23."
-  },
-  "stimulus_set": null,
-  "source": "original; stimulus is original secondary text comparing Progressive and New Deal reform",
-  "saq_slot": 1,
-  "totalPoints": 3,
-  "parts": [
+  "primary_sources": []
+ },
+ "source": "original; stimulus is a secondary account drawn from the grounding books",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "stimulus": {
+  "kind": "text",
+  "source_note": "The British Invasion, 1964",
+  "text": "In 1964, the Beatles’ first American tour drew screaming crowds of teenagers, and British bands soon filled American radio. Young listeners heard in the new music a sound of their own, distinct from the music of their parents. The bands’ long hair and informal style unsettled many adults, who saw the new fashion as a rejection of respectable behavior. By the end of the decade, rock music had become the largest-selling popular music in the country, and its stars were among the richest entertainers in America."
+ },
+ "stimulus_set": null,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Identify one way the Beatles changed American popular culture in the 1960s.",
+   "modelAnswer": "The Beatles brought British rock music to the top of American popular culture, drawing screaming crowds of teenagers and filling American radio with British bands. Young listeners heard in the new music a sound of their own, distinct from the music of their parents.",
+   "scoring": [
     {
-      "part": "a",
-      "points": 1,
-      "prompt": "Identify ONE way Progressive Era reform differed from New Deal reform.",
-      "modelAnswer": "Progressive reform mainly used federal power to regulate business and open up politics, while the New Deal mainly used federal power to provide relief, jobs, and income security to people hurt by the Depression. The difference was referee versus provider.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Names a difference between the two movements, such as regulating business versus providing relief and security.",
-          "notEarned": "Naming a reform from one era with no comparison to the other."
-        }
-      ]
-    },
-    {
-      "part": "b",
-      "points": 1,
-      "prompt": "Explain ONE continuity between Progressive Era reform and New Deal reform.",
-      "modelAnswer": "Both movements expanded the federal government's role in American life, using Washington to solve problems states and markets had left unsolved. The Progressive creation of the Federal Reserve and the income tax gave Washington tools the New Deal then used on a much larger scale.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a continuity, such as both expanding federal power or the New Deal building on Progressive tools.",
-          "notEarned": "Naming a reform from one era with no link to the other era."
-        }
-      ]
-    },
-    {
-      "part": "c",
-      "points": 1,
-      "prompt": "Explain ONE limitation shared by both reform movements.",
-      "modelAnswer": "Neither movement ended racial exclusion: Progressive reformers largely left Jim Crow in the South alone, and New Deal programs often excluded farm and domestic workers, who were disproportionately Black, from protections such as Social Security. Both movements improved life for many Americans while leaving the racial order mostly intact.",
-      "scoring": [
-        {
-          "points": 1,
-          "criterion": "Explains a shared limitation, such as leaving racial exclusion intact in both eras.",
-          "notEarned": "Naming a limitation of one movement with no link to the other movement."
-        }
-      ]
+     "points": 1,
+     "criterion": "Earns the point for identifying one change from the passage, such as British bands filling American radio, teenagers adopting a sound of their own, or rock becoming the largest-selling popular music.",
+     "notEarned": "Naming the Beatles without a change from the passage does not earn the point."
     }
-  ]
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Explain one reason young people embraced rock music in the 1960s.",
+   "modelAnswer": "Background: Young listeners embraced rock because it sounded like their own generation, distinct from their parents’ music. Background: The music and the long hair that came with it let teenagers mark themselves apart from adult respectability.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Background: Earns the point for explaining one reason, such as the music sounding distinct from parents’ music, the stars’ style letting teenagers mark themselves apart, or rock stars speaking to young people’s hopes and fears.",
+     "notEarned": "Restating that young people liked rock music, without a reason, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Explain one way youth culture challenged the values of the postwar consensus in the 1960s.",
+   "modelAnswer": "Background: Youth culture challenged the postwar consensus by rejecting materialism and conformity, the values of suburban life in the 1950s. Background: Hippies lived communally and experimented with drugs, while student activists attacked liberal institutions from the left, insisting that prosperity alone had not made America just.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Background: Earns the point for explaining one challenge, such as rejecting materialism and conformity, living communally, experimenting with psychedelic drugs, or student activists charging liberals with failing to transform society.",
+     "notEarned": "Saying only that young people were rebellious, without a specific challenge to postwar values, does not earn the point."
+    }
+   ]
+  }
+ ]
 }

@@ -1,92 +1,98 @@
 {
  "id": "apush-saq-0282",
  "type": "saq",
- "pool": "test",
- "unit": 9,
+ "unit": 4,
  "topics": [
-  "9.4"
+  "4.11"
  ],
+ "lesson": "apush-u4-l5",
+ "status": "final",
+ "pool": "test",
+ "difficulty": 3,
  "skills": [
-  "2.B",
-  "3.B"
+  "3.A",
+  "4.A"
  ],
  "themes": [
+  "SOC",
   "PCE"
  ],
- "reasoning": "causation",
- "difficulty": 3,
- "status": "final",
- "lesson": "apush-u9-l3",
- "source": "original; stimulus from the shared image pool or paraphrased from the grounding books",
+ "reasoning": "continuity-change",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "A. The Ascendancy of the New Right"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 28",
-    "section": "Decline and Rebirth (1968-1988)"
+    "chapter": "Chapter 6",
+    "section": "Topic 4.11 An Age of Reform, D. The Women's Rights Movement"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 13",
-    "section": "Military Spending and Budget Deficits"
+    "chapter": "Chapter 8",
+    "section": "Religious and Social Movements"
    }
   ],
   "primary_sources": [
-   "President Ronald Reagan, address to a joint session of Congress on the Program for Economic Recovery, February 18, 1981 (paraphrased)"
+   "Declaration of Sentiments, Seneca Falls, 1848"
   ]
  },
+ "saq_slot": 3,
+ "totalPoints": 3,
  "stimulus": {
-  "kind": "text",
-  "source_note": "Paraphrase of President Ronald Reagan's address to a joint session of Congress, February 18, 1981. Post-1929 material is paraphrased, not quoted.",
-  "text": "Paraphrase of President Ronald Reagan's address to a joint session of Congress, February 18, 1981: Reagan told Congress that taxes and regulations had grown so heavy that they were strangling American enterprise. He proposed deep cuts in taxes and federal spending, arguing that freeing businesses from the tax burden would unleash investment, create jobs, and restore growth."
+  "kind": "image",
+  "text": "A printed document dated July 19–20, 1848, from Seneca Falls, New York. A heading in capital letters appears above a list of signatures, with a title printed at the top.",
+  "source_note": "Printed document, Seneca Falls, New York, July 19–20, 1848, Library of Congress."
  },
  "stimulus_set": null,
- "saq_slot": 2,
+ "source": "original; stimulus image from the shared pool, Roll of Honor, 1848, public domain",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly describe Reagan's view of the problem facing the American economy, as shown in the passage.",
-   "modelAnswer": "Reagan believed that high taxes and heavy regulation were strangling American enterprise. He argued that the tax burden was so large that businesses could not invest, hire, or grow.",
+   "prompt": "Briefly identify ONE feature shown in the image.",
+   "modelAnswer": "The image shows a printed list of signatures headed \"LADIES,\" beginning with Lucretia Mott and Elizabeth Cady Stanton. It records the names of the women who signed the Declaration of Sentiments at Seneca Falls.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for describing Reagan's view that taxes and regulation were strangling enterprise and blocking investment and growth.",
-     "notEarned": "Naming taxes or regulation with no description of Reagan's view does not earn the point."
+     "criterion": "Earns the point for naming one visible feature, such as the \"LADIES\" heading, the names of Mott or Stanton, or the convention's title and dates.",
+     "notEarned": "Naming a feature that does not appear in the image does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE reason Reagan proposed tax cuts in 1981.",
-   "modelAnswer": "The 1970s had brought stagflation, with inflation and unemployment rising together, and many Americans had lost faith in government management of the economy. Reagan offered tax cuts as a new answer after the old Keynesian playbook failed.",
+   "prompt": "Briefly explain what the image shows about how the women's rights movement began.",
+   "modelAnswer": "The image shows that the movement began with women putting their names publicly to a written demand for equal rights. Signing a roll of honor meant owning the demand in public, not whispering it in private.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason, such as stagflation, the failure of 1970s economic policy, or the conservative turn against big government.",
-     "notEarned": "Naming a reason with no explanation, or describing a later effect of the cuts, does not earn the point."
+     "criterion": "Earns the point for explaining one thing the image shows, such as the public signing, the leading role of abolitionist women, or the movement's roots in upstate New York reform networks.",
+     "notEarned": "Describing the image without explaining what it shows about the movement does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE effect of Reagan's economic program.",
-   "modelAnswer": "The tax cuts plus the military buildup left the government spending far more than it collected, and the national debt more than doubled between 1980 and 1986. Growth returned, but so did huge deficits and wider inequality.",
+   "prompt": "Briefly explain ONE limitation of the image as evidence about the women's rights movement.",
+   "modelAnswer": "The image lists names but not arguments, so it cannot show what the signers believed beyond signing. It also shows only the people who attended one convention in upstate New York, not women elsewhere.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one effect, such as the growing debt and deficits, the return of growth, or widening inequality.",
-     "notEarned": "Naming an effect with no explanation, or describing a policy from another presidency, does not earn the point."
+     "criterion": "Earns the point for explaining one limit, such as the absence of arguments, the small and local group of signers, or the absence of enslaved women and most working women.",
+     "notEarned": "Saying the image is incomplete without naming what it leaves out does not earn the point."
     }
    ]
   }
  ],
- "totalPoints": 3
+ "figures": [
+  {
+   "id": "fig-apush-saq-0126",
+   "file": "u4/barrons-2027-pt1-50.jpg",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Declaration_sentiments_foote_lrg.jpg",
+   "license": "Public domain",
+   "caption": "Printed document, Seneca Falls, 1848",
+   "alt": "Printed list of signatures with a capitalized heading and a title at the top, dated July 19-20, 1848"
+  }
+ ]
 }

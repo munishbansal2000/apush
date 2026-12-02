@@ -77,13 +77,13 @@ questions:
   - apush-mcq-2936
   - apush-mcq-2937
   - apush-mcq-2938
-  - apush-saq-0282
-  - apush-saq-0283
-  - apush-saq-0284
-  - apush-saq-0285
-  - apush-saq-0286
-  - apush-leq-0094
-  - apush-leq-0095
+  - apush-saq-0299
+  - apush-saq-0254
+  - apush-saq-0255
+  - apush-saq-0256
+  - apush-saq-0257
+  - apush-leq-0085
+  - apush-leq-0086
 status: final
 ---
 
@@ -113,7 +113,7 @@ Firms moved production south, then abroad, chasing lower wages. The power that f
 Look at the photograph: an abandoned section of the Bethlehem Steel rail mill in 1989, weeds growing in the empty yard, no workers or machinery in sight.
 
 ![Abandoned Bethlehem Steel rail mill, 1989](u9/bethlehem-steel-abandoned-mill-1989.jpg)
-Figure 2: An abandoned section of the Bethlehem Steel rail mill, Bethlehem, Pennsylvania, 1989. Public domain (U.S. federal government work).
+Figure 2: An abandoned section of the Bethlehem Steel rail mill, Bethlehem, Pennsylvania, 1989.
 
 The loss fed resentment that would later power populist revolts against globalization. For families that had counted on factory wages for generations, the new service jobs paid less and offered less security. A job was not only a paycheck; it was a place in a community, and whole towns lost both at once.
 
@@ -152,7 +152,7 @@ That anger fed populist fury on both sides: the Tea Party on the right and Occup
 
 ## Worked items
 
-### Worked item 1 — apush-saq-0282 (Topic 9.4)
+### Worked item 1 — apush-saq-0299 (Topic 9.4)
 
 The stimulus is a paraphrase of President Ronald Reagan's address to a joint session of Congress, February 18, 1981: Reagan told Congress that taxes and regulations had grown so heavy that they were strangling American enterprise. He proposed deep cuts in taxes and federal spending, arguing that freeing businesses from the tax burden would unleash investment, create jobs, and restore growth.
 
@@ -170,9 +170,9 @@ Model answer: The tax cuts plus the military buildup left the government spendin
 
 How to think about it: part a asks for Reagan's view of the problem, so take it from the passage — taxes and rules strangling enterprise. Part b asks why he proposed tax cuts, so name what had failed before: the Keynesian answer to stagflation. Part c asks for an effect, so name a result of the program — the debt more than doubled.
 
-### Worked item 2 — apush-saq-0284 (Topic 9.4)
+### Worked item 2 — apush-saq-0255 (Topic 9.4)
 
-The stimulus is an original summary based on the grounding books: Historians describe the Great Recession as a crisis built in layers: banks made risky subprime mortgages, Wall Street bundled them into investments sold worldwide, and the 1999 repeal of most of the Glass-Steagall Act had removed the wall between everyday banking and risky investing. When house prices fell in 2007, the layers collapsed together, freezing lending and throwing millions out of work.
+Historians describe the Great Recession as a crisis built in layers: banks made risky subprime mortgages, Wall Street bundled them into investments sold worldwide, and the 1999 repeal of most of the Glass-Steagall Act had removed the wall between everyday banking and risky investing. When house prices fell in 2007, the layers collapsed together, freezing lending and throwing millions out of work.
 
 a. Briefly describe ONE layer of the crisis described in the passage.
 
@@ -188,7 +188,7 @@ Model answer: The Great Recession was the worst downturn since the Depression, w
 
 How to think about it: part a asks for one layer, so pick one from the passage — risky loans, bundling, or deregulation. Part b asks why the crisis spread, so follow the bundling: risk sold worldwide meant failure anywhere hit everywhere. Part c asks for a comparison, so name what the two downturns shared: the worst since the 1930s, and government stepping in on a large scale.
 
-### Worked item 3 — apush-saq-0286 (Topic 9.4)
+### Worked item 3 — apush-saq-0257 (Topic 9.4)
 
 The stimulus is a photograph of an abandoned section of the Bethlehem Steel rail mill in Bethlehem, Pennsylvania, 1989. The mill's roof has been removed, weeds grow in the empty yard, and no workers or machinery are in sight. The photograph appears as Figure 2 in this lesson.
 

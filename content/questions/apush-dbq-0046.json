@@ -1,162 +1,162 @@
 {
  "id": "apush-dbq-0046",
  "type": "dbq",
- "unit": 5,
- "topics": [
-  "5.8"
- ],
- "lesson": "apush-u5-l4",
+ "unit": 6,
+ "lesson": "apush-u6-l1",
  "status": "final",
  "pool": "practice",
  "difficulty": 4,
+ "topics": [
+  "6.2"
+ ],
  "skills": [
   "6.A",
   "6.B"
  ],
  "themes": [
-  "WOR",
-  "PCE"
+  "PCE",
+  "WXT"
  ],
  "reasoning": "causation",
+ "stimulus_set": null,
+ "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.8 Military Conflict in the Civil War"
+    "chapter": "Chapter 8",
+    "section": "Topic 6.2 Westward Expansion: Economic Development"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 15",
-    "section": "Union Divided: The Civil War (1861–1865)"
+    "chapter": "Chapter 17",
+    "section": "Government Encouragement of Western Settlement"
    },
    {
     "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
+    "chapter": "Chapter 10",
+    "section": "The Railroads and Developments in the West"
    }
   ],
-  "primary_sources": [
-   "Abraham Lincoln, First Inaugural Address (March 4, 1861)",
-   "Abraham Lincoln, letter to Horace Greeley (August 22, 1862)",
-   "Abraham Lincoln, Emancipation Proclamation (January 1, 1863)",
-   "Abraham Lincoln, Gettysburg Address (November 19, 1863)",
-   "Frederick Douglass, “Men of Color, to Arms!” (March 1863)"
-  ]
+  "primary_sources": []
  },
- "source": "original; documents are public-domain primary sources and real data (see each document’s sourcing note)",
- "stimulus_set": null,
- "prompt": "Evaluate the extent to which the Civil War changed the meaning of the war for the Union between 1861 and 1865.",
- "totalPoints": 7,
+ "prompt": "Evaluate the extent to which federal government policy promoted the economic development of the American West between 1862 and 1890.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "March 4, 1861",
-   "title": "Lincoln: no interference with slavery",
-   "source": "Abraham Lincoln, First Inaugural Address, March 4, 1861. Public domain.",
-   "sourcing": "President Lincoln, on the day of his inauguration, reassuring the South before any fighting began.",
-   "text": "“I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists. I believe I have no lawful right to do so, and I have no inclination to do so.”"
+   "date": "1862",
+   "title": "The Homestead Act",
+   "source": "Homestead Act of 1862, Sections 1-2.",
+   "sourcing": "An act of Congress offering public land to settlers; the government's main tool for peopling the Plains with farmers.",
+   "text": "\"That any person who is the head of a family, or who has arrived at the age of twenty-one years, and is a citizen of the United States, or who shall have filed his declaration of intention to become such, ... shall ... be entitled to enter one quarter section or a less quantity of unappropriated public lands...\"\n\n\"And upon filing the said affidavit with the register or receiver, and on payment of ten dollars, he or she shall thereupon be permitted to enter the quantity of land specified: Provided, however, That no certificate shall be given or patent issued therefor until the expiration of five years from the date of such entry.\""
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "August 22, 1862",
-   "title": "Lincoln: whatever saves the Union",
-   "source": "Abraham Lincoln, letter to Horace Greeley, August 22, 1862. Public domain.",
-   "sourcing": "President Lincoln, answering a Northern editor’s demand for immediate emancipation by stating his war aims in public.",
-   "text": "“If I could save the Union without freeing any slave I would do it, and if I could save it by freeing all the slaves I would do it . . . What I do about slavery, and the colored race, I do because I believe it helps to save the Union. . . .”"
+   "date": "1862",
+   "title": "The Pacific Railway Act",
+   "source": "Pacific Railway Act of 1862, Section 3.",
+   "sourcing": "An act of Congress subsidizing the transcontinental railroad; shows the government paying for construction with public land.",
+   "text": "\"That there be, and is hereby, granted to the said company, for the purpose of aiding in the construction of said railroad and telegraph line, and to secure the safe and speedy transportation of the mails, troops, munitions of war, and public stores thereon, every alternate section of public land, designated by odd numbers, to the amount of five alternate sections per mile on each side of said railroad...\""
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "January 1, 1863",
-   "title": "Emancipation as a war measure",
-   "source": "Abraham Lincoln, Emancipation Proclamation, as issued January 1, 1863. Public domain.",
-   "sourcing": "President Lincoln, acting as commander in chief, freeing enslaved people in the states still in rebellion.",
-   "text": "“That on the first day of January, in the year of our Lord one thousand eight hundred and sixty-three, all persons held as slaves within any State or designated part of a State, the people whereof shall then be in rebellion against the United States, shall be then, thenceforward, and forever free . . .”"
+   "date": "1862",
+   "title": "The Morrill Land-Grant Act",
+   "source": "Morrill Land-Grant Act of 1862, Section 1.",
+   "sourcing": "An act of Congress granting public land to the states for colleges; shows the government using land to build agricultural knowledge.",
+   "text": "\"That there be granted to the several States, for the purposes hereinafter mentioned, an amount of public land, to be apportioned to each State a quantity equal to thirty thousand acres for each senator and representative in Congress to which the States are respectively entitled by the apportionment under the census of eighteen hundred and sixty.\""
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "November 19, 1863",
-   "title": "Gettysburg: a new birth of freedom",
-   "source": "Abraham Lincoln, Gettysburg Address, November 19, 1863 (Bliss copy). Public domain.",
-   "sourcing": "President Lincoln, dedicating a military cemetery four months after the Battle of Gettysburg.",
-   "text": "“Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal. . . . that this nation, under God, shall have a new birth of freedom—and that government of the people, by the people, for the people, shall not perish from the earth.”"
+   "date": "1872",
+   "title": "Mark Twain on Virginia City",
+   "source": "Mark Twain, Roughing It (1872), Chapter 52.",
+   "sourcing": "A journalist who lived in the mining town, describing its boom; shows what mineral wealth did for settlement.",
+   "text": "\"The year 1863 was perhaps the very top blossom and culmination of the 'flush times.' Virginia swarmed with men and vehicles to that degree that the place looked like a very hive... Speculation ran riot, and yet there was a world of substantial business going on, too.\"\n\n\"All along under the center of Virginia and Gold Hill, for a couple of miles, ran the great Comstock silver lode — a vein of ore from fifty to eighty feet thick between its solid walls of rock — a vein as wide as some of New York's streets.\""
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "March 1863",
-   "title": "Douglass: men of color, to arms",
-   "source": "Frederick Douglass, “Men of Color, to Arms!” March 1863. Public domain.",
-   "sourcing": "Frederick Douglass, the leading Black abolitionist, recruiting Black soldiers for the Union army after the Emancipation Proclamation.",
-   "text": "“Once let the black man get upon his person the brass letter, U.S., let him get an eagle on his button, and a musket on his shoulder and bullets in his pocket, there is no power on earth that can deny that he has earned the right to citizenship.”"
+   "date": "1877",
+   "title": "Munn v. Illinois",
+   "source": "Munn v. Illinois, 94 U.S. 113 (1877), opinion of Chief Justice Waite.",
+   "sourcing": "A Supreme Court decision upholding state regulation of grain elevators; shows the government answering farmers' complaints about corporate power.",
+   "text": "\"Property does become clothed with a public interest when used in a manner to make it of public consequence, and affect the community at large. When, therefore, one devotes his property to a use in which the public has an interest, he, in effect, grants to the public an interest in that use, and must submit to be controlled by the public for the common good, to the extent of the interest he has thus created.\""
   },
   {
    "n": 6,
-   "kind": "image",
-   "date": "1864",
-   "title": "The Pending Contest",
-   "source": "The Pending Contest, published by Oliver Evans Woods, Philadelphia, 1864 (Library of Congress, LCCN2008661659). Public domain; image from the shared image pool.",
-   "sourcing": "A Northern cartoon published in 1864, showing the war as a contest between Secession and the people’s right to rule.",
-   "figure": "u5/5s24-ch15-mcq-05.jpg",
-   "text": "The cartoon shows a man labeled “SECESSION” fighting a man labeled “The PEOPLE shall Rule!” while Napoleon of France and John Bull of England watch, and its caption distinguishes Copperheads from other Democrats."
+   "kind": "text",
+   "date": "1887",
+   "title": "The Dawes Severalty Act",
+   "source": "Dawes Severalty Act of 1887, Section 1.",
+   "sourcing": "An act of Congress dividing reservations into individual allotments; shows federal policy toward Native peoples as part of opening the West.",
+   "text": "\"To each head of a family, one-quarter of a section; To each single person over eighteen years of age, one-eighth of a section; To each orphan child under eighteen years of age, one-eighth of a section; and To each other single person under eighteen years now living... one-sixteenth of a section...\"\n\n(Paraphrase of Section 5: the United States would hold each allotment in trust for twenty-five years, after which the owner would receive title and citizenship.)"
   },
   {
    "n": 7,
    "kind": "table",
-   "date": "1863–1865",
-   "title": "Black soldiers in the Union army",
-   "source": "U.S. War Department records, as commonly cited in Civil War histories. Figures are rounded.",
-   "sourcing": "The War Department’s record of who served, showing what emancipation added to the Union army.",
-   "text": "| Black soldiers in the Union army, 1863–1865 |\n| Men who served | about 180,000 |\n| Share of all Union soldiers | about 1 in 10 |\n| Men who died in service | about 40,000 |"
+   "date": "1862-1900",
+   "title": "Who got the public land",
+   "source": "Land-grant and homestead figures, 1862–1900.",
+   "sourcing": "A table of how the federal government disposed of western land.",
+   "text": "| Recipient | Amount |\n| Railroad companies, in land grants to finance construction | more than 175 million acres |\n| Railroad companies, money earned from selling grant land | about $435 million |\n| Homesteaders, land transferred into private hands by 1900 | 85 million acres, in 610,000 claims |\n| Homesteaders who had given up their farms by 1900 | about two-thirds |"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Civil War changed the meaning of the war for the Union between 1861 and 1865, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which federal policy promoted western economic development between 1862 and 1890, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent of promotion does not earn the point.",
+   "workedExample": "Between 1862 and 1890 federal policy promoted western economic development to a great extent, more than any other single force, by giving away public land and charters that built farms, railroads, colleges, and mining towns. The same policies enriched railroad corporations far beyond individual settlers and dispossessed Native peoples, so promotion meant development for some Americans through the transfer of land from others."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the sectional crisis of the 1850s, secession, or the coming of war in 1861.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Civil War's end freeing the government to turn west, the nation's industrial growth, or the earlier history of federal land policy.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Civil War left the federal government holding a vast public domain acquired through earlier cessions and purchases, while eastern industry and cities demanded western grain, meat, timber, and minerals. Congress therefore treated land as capital to spend on settlement and transportation, a policy made politically possible by Southern secession removing opposition to homestead and railroad legislation in 1862."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about the prompt.",
-   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing specific and relevant evidence from at least three documents to support an argument about federal policy and western development.",
+   "notEarned": "Using fewer than three documents, or quoting documents without describing what they show, does not earn the point.",
+   "workedExample": "Document 1, the Homestead Act entitling settlers to a quarter section after five years and a ten-dollar filing fee, supports the claim that Washington peopled the Plains by law because family farms required federal title. Document 2, the Pacific Railway Act granting five alternate sections per mile on each side of the line, shows Congress paying for transcontinental construction with land. Document 3, the Morrill Act granting thirty thousand acres per senator and representative for colleges, shows land converted into agricultural knowledge."
   },
   {
    "points": 1,
    "skill": "6.B",
    "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support an argument, with the evidence accurately described and tied to the claim.",
-   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point."
+   "notEarned": "Using fewer than six documents, or listing documents without connecting them to the argument, does not earn the point.",
+   "workedExample": "Together the documents measure promotion's scale and its beneficiaries. Document 1 offers homesteads, Document 2 subsidizes railroads with alternate sections, and Document 3 funds land-grant colleges. Document 4, Twain describing Virginia City swarming like a hive above the Comstock lode, shows mineral development flourishing under federal territorial order, Document 6 divides reservations into allotments held in trust for twenty-five years, and Document 7 records railroads receiving over one hundred seventy-five million acres against eighty-five million homesteaded, with about two-thirds of homesteaders failing."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Battle of Antietam in September 1862, the New York City draft riots of July 1863, or the Thirteenth Amendment.",
-   "notEarned": "A general statement with no specific example beyond the documents does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific and relevant example beyond the documents, such as the Timber Culture Act of 1873, the Desert Land Act of 1877, the Timber and Stone Act of 1878, or the opening of Oklahoma in 1889.",
+   "notEarned": "A general statement with no specific example beyond the documents does not earn the point.",
+   "workedExample": "The Oklahoma Land Run of April 22, 1889, opened the Unassigned Lands in Indian Territory to white settlers after Congress authorized settlement, and tens of thousands raced to stake town lots and farm claims in a single day. That opening supports the promotion argument because federal action created a new farming frontier overnight, while also showing development proceeding by converting land reserved for Native peoples into settler property."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document’s author, purpose, audience, or historical situation to the argument, for at least two documents.",
-   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation to the argument, for at least two documents.",
+   "notEarned": "Identifying an author without explaining why it matters, or sourcing only one document, does not earn the point.",
+   "workedExample": "Because Document 2 is Congress's own statute granting alternate sections to aid railroad construction and secure transport of mails and troops, it is useful for proving federal intent and mechanism in the government's words, not for proving railroads used every acre efficiently. Because Mark Twain wrote Document 4 as a journalist who had lived in Virginia City during its flush times, his hive and speculation imagery proves the mining boom as experienced inside the town, grounding abstract land policy in lived economic frenzy."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of the claim, showing how the same development pulled in opposite directions, or weighing change against continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for demonstrating a complex understanding, such as qualifying the extent of promotion, showing that policy helped some groups while harming others, or explaining why the same policies produced different results for settlers, companies, and Native peoples.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "Promotion was real but uneven because the land laws that settled families in Document 1 made railroads the West's greatest landlords in Document 7, earning about four hundred thirty-five million dollars from grant-land sales. Munn in Document 5 then upheld state control of grain elevators clothed with public interest, showing government answering corporate power its subsidies created, while Dawes allotment in Document 6 broke tribal landholding, so development and dispossession advanced together."
   }
  ],
- "modelOutline": "Thesis: The Civil War changed the meaning of the war for the Union to a great extent, from a war to restore the Union alone to a war for the Union and human equality, though the change was gradual and contested: Lincoln’s first aim never left, and the new aim had to be fought for at every step.\nGrouping 1 — the war as Union alone: Lincoln’s First Inaugural (Doc 1) promises not to touch slavery where it exists, and his Greeley letter (Doc 2) still weighs emancipation only by whether it saves the Union.\nGrouping 2 — the turn to emancipation: the Proclamation (Doc 3) frees enslaved people in the rebel states as a war measure, and Douglass (Doc 5) ties Black military service to citizenship, with the table (Doc 7) showing about 180,000 Black men in uniform.\nGrouping 3 — the new meaning stated: the Gettysburg Address (Doc 4) calls the war a test of equality and a new birth of freedom, and the 1864 cartoon (Doc 6) frames the fight as the people’s right to rule against secession.\nOutside evidence: the Battle of Antietam in September 1862, which gave Lincoln the victory he needed to issue the proclamation; the New York City draft riots of July 1863, showing Northern opposition to the war’s new meaning; and the Thirteenth Amendment, proposed in 1865, which finished the legal work.\nComplexity: the same war that widened its meaning also divided the North over that meaning, as the draft riots and the Copperheads show; the Union’s purpose changed, but the change was argued over in every year of the war."
+ "modelOutline": "Thesis: Between 1862 and 1890 federal policy did more than any other single force to drive the economic development of the West, giving away the land and the charters that built farms, railroads, and mines, though the same policies enriched corporations and dispossessed Native peoples.\nContext: The Civil War ended with the federal government holding a vast public domain and a new appetite for national projects, while eastern industry demanded western grain, meat, and minerals.\nEvidence: Documents 1-3 show the three great land laws of 1862, Homestead, Pacific Railway, and Morrill, all giving public land away to build settlement, transport, and knowledge. Document 4 shows the mining economy those policies unleashed at Virginia City. Document 5 shows the government answering the corporate power its own policies created, and Document 6 shows the same state power turned against Native landholding. Document 7 measures the scale: railroads took more than twice the land homesteaders did, and two-thirds of homesteaders failed.\nBeyond the documents: The Timber Culture and Desert Land Acts enlarged homestead claims because 160 acres proved too small, and the 1889 Oklahoma land run opened Indian land to settlers.\nSourcing: Document 2, Congress's Pacific Railway Act of 1862, granting alternate public-land sections for railroad construction and transport of mails and troops, proves federal intent and mechanism in government's words, not how efficiently companies used it. Document 4, Mark Twain, a journalist who lived in Virginia City, recalled its 1863 'flush times,' speculation running riot above the Comstock lode, proving the mining boom as experienced inside the town. Together they show Washington driving development by land subsidy, mineral frenzy supplying local energy that policy alone cannot explain.\nComplexity: Promotion was real but uneven. The same land laws that settled families also made railroads the West's greatest landlords, and the same government that built the West broke the peoples who already lived there.",
+ "totalPoints": 7
 }

@@ -1,93 +1,101 @@
 {
+ "id": "apush-saq-0043",
+ "lesson": "apush-u2-l3",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 2,
+ "topics": [
+  "2.4"
+ ],
+ "skills": [
+  "3.A",
+  "2.C"
+ ],
+ "themes": [
+  "WXT",
+  "GEO"
+ ],
+ "reasoning": "causation",
  "difficulty": 3,
+ "saq_slot": 3,
+ "stimulus_set": "bowen-chart-saq",
+ "stimulus": {
+  "kind": "image",
+  "source_note": "Emanuel Bowen, chart of the Atlantic Ocean, published in London on 5 September 1740.",
+  "text": "A chart by Emanuel Bowen, published in London on 5 September 1740. It maps an ocean between landmasses on the left and landmasses on the right, with straight lines radiating from compass roses across the ocean and lettering printed across the middle. A long title appears on the chart."
+ },
+ "source": "original; stimulus image from the shared pool, Emanuel Bowen, chart of the Atlantic Ocean (1740), public domain (CC0)",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 4",
-    "section": "B. The New England Colonies"
+    "section": "A. The Atlantic Economy and the Evolution of Colonial Economies"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 7",
-    "section": "Massachusetts and the New England Colonies"
+    "chapter": "Chapter 8",
+    "section": "British Empire in America: Growth and Conflict (1650-1750)"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 6",
-    "section": "Massachusetts Bay"
+    "section": "THE AGE OF SALUTARY NEGLECT (1650-1750)"
    }
   ],
-  "primary_sources": [
-   "Fundamental Orders of Connecticut (1639)"
-  ]
+  "primary_sources": []
  },
- "id": "apush-saq-0043",
- "lesson": "apush-u2-l2",
+ "status": "final",
  "parts": [
   {
-   "modelAnswer": "The Fundamental Orders set out how Connecticut would govern itself, creating regular assemblies and elected offices. They gave the colony a written frame of government.",
    "part": "a",
+   "prompt": "Identify one feature of Atlantic commerce the chart shows.",
+   "modelAnswer": "The chart labels the trade winds twice across the Atlantic and maps the course of sailing from one continent to the other. It shows the wind patterns that sailing ships depended on to cross the ocean.",
    "points": 1,
-   "prompt": "Identify the purpose of the Fundamental Orders.",
    "scoring": [
     {
-     "criterion": "Earns the point for identifying the purpose, such as setting out Connecticut's government or creating regular assemblies.",
-     "notEarned": "Restating the excerpt with no purpose, or naming a purpose the Orders do not serve, does not earn the point.",
+     "criterion": "Earns the point for identifying one feature, such as the trade winds, the sailing courses, or the ocean between the continents.",
+     "notEarned": "Naming a feature the chart does not show, or describing the chart with no feature, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "The Orders created assemblies that met on a regular schedule and chose the colony's leaders. They put government on a written footing, with elections and set meetings rather than a governor's whim.",
    "part": "b",
+   "prompt": "Explain how the trade winds shaped the sailing routes the chart maps.",
+   "modelAnswer": "Sailing ships could only move with the wind, so captains followed the trade winds on fixed routes across the Atlantic. The chart maps those wind-driven routes so merchants and captains could plan their crossings.",
    "points": 1,
-   "prompt": "Describe one way the Fundamental Orders reflected the colonists' ideas about government.",
    "scoring": [
     {
-     "criterion": "Earns the point for describing one accurate reflection, such as regular elected assemblies or a written frame of government.",
-     "notEarned": "Stating only that the Orders created a government, with no connection to the colonists' ideas, does not earn the point.",
+     "criterion": "Earns the point for explaining the link between the winds and the routes, such as ships following the winds or the chart mapping wind-driven courses.",
+     "notEarned": "Stating only that the winds blew, with no link to the sailing routes, does not earn the point.",
      "points": 1
     }
    ]
   },
   {
-   "modelAnswer": "Connecticut's Orders gave the vote more broadly than Massachusetts Bay, where only church members could vote. Hooker's colony also wrote its government down in 1639, while Massachusetts Bay ruled by charter and church membership.",
    "part": "c",
+   "prompt": "Explain one limit of the chart as evidence about how much trade crossed the Atlantic.",
+   "modelAnswer": "The chart shows routes and winds, not cargoes or volumes, so it cannot say how much trade crossed the ocean. It is a navigator's tool, and it tells us where ships sailed, not how many sailed or what they carried.",
    "points": 1,
-   "prompt": "Explain one way the Fundamental Orders differed from the government of Massachusetts Bay.",
    "scoring": [
     {
-     "criterion": "Earns the point for explaining one accurate difference, such as Connecticut's broader vote or its written frame of government.",
-     "notEarned": "Naming a difference with no explanation, or a difference that does not distinguish the two colonies, does not earn the point.",
+     "criterion": "Earns the point for explaining one limit, such as the chart showing routes but not volumes, or being a navigational tool rather than a trade record.",
+     "notEarned": "Stating only that the chart is old, with no limit on what it can show, does not earn the point.",
      "points": 1
     }
    ]
   }
  ],
- "pool": "practice",
- "reasoning": "causation",
- "saq_slot": 2,
- "skills": [
-  "2.B",
-  "4.B"
- ],
- "source": "original; stimulus is the Fundamental Orders of Connecticut (1639), verbatim, public domain",
- "status": "final",
- "stimulus": {
-  "kind": "text",
-  "source_note": "Verbatim excerpt from the Fundamental Orders of Connecticut (1639), public domain.",
-  "text": "The Fundamental Orders of Connecticut (1639): '\u2026it is Ordered, sentenced and decreed, that there shall be yearly two several General Assemblies or Courts, the one the second Thursday in April, the other the seventh Thursday after the election of Governor, or the first Thursday in October\u2026'"
- },
- "stimulus_set": "saq-fundamental-orders",
- "themes": [
-  "SOC",
-  "PCE"
- ],
- "topics": [
-  "2.3"
- ],
  "totalPoints": 3,
- "type": "saq",
- "unit": 2
+ "figures": [
+  {
+   "id": "fig-apush-saq-0048",
+   "file": "u2/original-u1-trade-02.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20new%20chart%20of%20the%20vast%20Atlantic%20Ocean%20-%20exhibiting%20the%20seat%20of%20war%2C%20both%20in%20Europe%20and%20America%2C%20likewise%20the%20trade%20winds%20%26%20course%20of%20sailing%20from%20one%20continent%20to%20the%20other%2C%20with%20the%20banks%2C%20shoals%20NYPL434669.tiff?width=1200",
+   "license": "Public domain (CC0)",
+   "caption": "Emanuel Bowen, chart, London, 1740",
+   "alt": "Chart of an ocean between continents, with compass roses, radiating lines, and lettering across the middle"
+  }
+ ]
 }

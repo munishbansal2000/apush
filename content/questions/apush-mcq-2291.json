@@ -39,8 +39,8 @@
  },
  "stimulus": {
   "kind": "text",
-  "text": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23: The Wagner Act of 1935 guaranteed workers the right to organize unions and bargain collectively, banned employers from punishing workers who organized, and created the National Labor Relations Board to enforce the law. Union membership rose from about 3 million in 1933 to 10.5 million by 1941. In the winter of 1936-1937, autoworkers at the General Motors plant in Flint, Michigan, used a new tactic, the sit-down strike: they stopped work and refused to leave the shop floor, so the company could not reopen with replacement workers.",
-  "source_note": "Paraphrase of Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23."
+  "text": "The Wagner Act of 1935 guaranteed workers the right to organize unions and bargain collectively, banned employers from punishing workers who organized, and created the National Labor Relations Board to enforce the law. Union membership rose from about 3 million in 1933 to 10.5 million by 1941. In the winter of 1936-1937, autoworkers at the General Motors plant in Flint, Michigan, used a new tactic, the sit-down strike: they stopped work and refused to leave the shop floor, so the company could not reopen with replacement workers.",
+  "source_note": "The Wagner Act and the Flint sit-down strike, 1935–1937"
  },
  "stimulus_set": "wagner-flint-1937",
  "source": "original; stimulus paraphrased from Barron's Premium 2027, Chapter 9, Topic 7.10, and 5 Steps to a 5 2024, Chapter 23",
@@ -49,12 +49,12 @@
   {
    "key": "A",
    "text": "Left the plant and picketed outside its gates",
-   "misconception": "Leaving the plant would have let the company reopen with replacement workers; the sit-down kept workers inside."
+   "misconception": "Empties a plant occupation kept occupied instead."
   },
   {
    "key": "B",
    "text": "Asked the Supreme Court to order them a raise",
-   "misconception": "The Court did not order raises; the strikers won by staying inside the plant."
+   "misconception": "Wins raises through court order never issued."
   },
   {
    "key": "C",
@@ -63,15 +63,15 @@
   {
    "key": "D",
    "text": "Refused to join any labor union at all",
-   "misconception": "The Flint strikers were autoworkers organizing under the CIO; refusing to join a union is the opposite of what they did."
+   "misconception": "Refuses unions strikers organized to win recognition."
   }
  ],
  "answerKey": "C",
  "rationales": {
-  "A": "Background from the books: a walkout leaves the shop floor empty, while the sit-down kept the plant occupied.",
-  "B": "Background from the books: no court ordered the raise; the tactic itself forced the company to bargain.",
-  "C": "Background from the books: by stopping work and refusing to leave the floor, the strikers kept the company from reopening with replacement workers.",
-  "D": "Background from the books: the Flint strikers were union autoworkers, and their strike won recognition for their union.",
+  "A": "A walkout leaves the shop floor empty, while the sit-down kept the plant occupied.",
+  "B": "No court ordered the raise; the tactic itself forced the company to bargain.",
+  "C": "By stopping work and refusing to leave the floor, the strikers kept the company from reopening with replacement workers.",
+  "D": "The Flint strikers were union autoworkers, and their strike won recognition for their union.",
   "general": "1. The passage defines the sit-down strike: workers stopped work and stayed on the floor.\n2. A plant full of strikers cannot be reopened with replacement workers.\n3. That is the whole point of the tactic, and it differs from a walkout.\n4. So the strike worked by occupying the plant, not by leaving it.\nRemember: a tactic's name tells you its move; a sit-down strike sits down inside."
  }
 }

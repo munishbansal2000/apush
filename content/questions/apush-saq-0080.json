@@ -1,87 +1,94 @@
 {
  "id": "apush-saq-0080",
+ "lesson": "apush-u3-l4",
  "type": "saq",
- "unit": 3,
- "lesson": "apush-u3-l3",
- "status": "final",
  "pool": "practice",
- "difficulty": 3,
+ "unit": 3,
  "topics": [
-  "3.5"
+  "3.8"
  ],
  "skills": [
-  "1.B",
-  "2.C"
+  "3.A",
+  "2.B"
  ],
  "themes": [
-  "WOR"
+  "NAT",
+  "PCE"
  ],
  "reasoning": "causation",
+ "difficulty": 3,
  "stimulus_set": null,
- "source": "original; stimulus is original secondary prose written for this question.",
+ "source": "original; stimulus viewed before writing — Patrick Henry, speech at the Virginia Ratifying Convention, June 4, 1788, public domain.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.5 The American Revolution, A. The War for Independence"
+    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, C. Federalists, Anti-Federalists, and the Adoption of the Bill of Rights"
    },
    {
     "book": "5steps-2024",
-    "chapter": "Chapter 10"
+    "chapter": "Chapter 11",
+    "section": "The Ratification Battle"
    },
    {
     "book": "princeton-25e",
     "chapter": "Chapter 7",
-    "section": "Fighting the Revolution"
+    "section": "A New Constitution"
    }
   ],
-  "primary_sources": []
+  "primary_sources": [
+   "Patrick Henry, speech at the Virginia Ratifying Convention, June 4, 1788"
+  ]
  },
- "saq_slot": 1,
+ "status": "final",
+ "saq_slot": 2,
  "stimulus": {
   "type": "text",
-  "text": "When Nathanael Greene took command of the southern army in December 1780, the American cause in the South looked lost: Charleston had fallen, the army had been routed at Camden, and the British held the major towns. Greene did not try to win a single great battle. Instead he divided his small army, kept it moving, and forced the British under Cornwallis to chase him across the Carolinas, fighting sharp engagements at Cowpens and Guilford Courthouse and then slipping away. Greene never won a pitched battle, but by the spring of 1781 the British held only a few coastal posts, their army worn down by marching, hunger, and constant small losses.",
-  "source": "Original secondary passage written for this question.",
-  "rights": "Original secondary text; no verbatim quotation used.",
-  "source_note": "Original secondary passage written for this question, drawn from Barron's Premium 2027, Chapter 5, and 5 Steps to a 5 2024, Chapter 10."
+  "text": "“Who authorized them to speak the language of We, the people, instead of We, the States? States are the characteristics and the soul of a confederation. If the states be not the agents of this compact, it must be one great, consolidated, national government, of the people of all the states.”\n\n—Patrick Henry, speech at the Virginia Ratifying Convention, June 4, 1788",
+  "source": "Patrick Henry, speech at the Virginia Ratifying Convention, June 4, 1788. Public domain.",
+  "rights": "Public domain.",
+  "source_note": "Patrick Henry, speech at the Virginia Ratifying Convention, June 4, 1788."
  },
  "parts": [
   {
    "part": "a",
-   "prompt": "Identify ONE strategy Greene used in the southern campaign.",
-   "modelAnswer": "Greene divided his small army and kept it moving, forcing the British to chase him across the Carolinas instead of meeting them in one great battle. He fought sharp, limited engagements such as Cowpens and Guilford Courthouse and then slipped away before the British could destroy his force. The strategy traded ground for time, wearing the British down while keeping his own army alive.",
+   "points": 1,
+   "prompt": "Identify ONE claim Henry makes about the Constitution in this passage.",
+   "modelAnswer": "Henry claims the Constitution creates one great, consolidated national government rather than a confederation of states. He says the opening words, We the People, show that the states are no longer the agents of the compact.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one strategy Greene used, such as dividing his army, keeping it moving, avoiding a decisive battle, or fighting limited engagements and retreating."
+     "criterion": "Names one claim Henry makes, such as the Constitution creating a consolidated national government, the states losing their place as agents of the compact, or the phrase We the People replacing We the States.",
+     "notEarned": "Restating Henry's words without naming a claim, or naming a claim Henry does not make, does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "b",
-   "prompt": "Explain ONE reason Greene's strategy worked even though he never won a pitched battle.",
-   "modelAnswer": "The strategy worked because it made the British pay for every mile: Cornwallis had to march long distances through hostile country, losing men to hunger, desertion, and small fights, while Greene's army stayed intact and kept recruiting. A British victory like Guilford Courthouse cost so many men that it weakened the winners more than the losers. In the end the British held the battlefield and lost the countryside, which was the only ground that mattered.",
+   "points": 1,
+   "prompt": "Explain ONE way Henry's argument reflects Anti-Federalist concerns about the Constitution.",
+   "modelAnswer": "Henry's argument reflects the Anti-Federalist fear that a distant national government would swallow the states, which they saw as the best defenders of the people's rights. His attack on We the People shows the fear that power was moving away from the governments closest to the people.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one reason the strategy worked without a pitched victory, such as wearing the British down through marching and attrition, making British victories too costly, or keeping the American army alive while the British lost control of the countryside."
+     "criterion": "Explains one way Henry's argument reflects Anti-Federalist concerns, such as fear of consolidation, fear of distant authority, or the view that the states best defend the people's rights.",
+     "notEarned": "Saying only that Henry opposed the Constitution, without connecting his argument to an Anti-Federalist concern, does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   },
   {
    "part": "c",
-   "prompt": "Explain ONE way the southern campaign contributed to the American victory in the war.",
-   "modelAnswer": "The southern campaign drove Cornwallis north into Virginia, where he fortified Yorktown and was cut off by Washington and the French fleet in the autumn of 1781. Greene's wearing-down of the British in the Carolinas left Cornwallis with too few men and too little support to hold the South. The campaign therefore set up the final surrender: the British lost the South first, and then lost their last southern army at Yorktown.",
+   "points": 1,
+   "prompt": "Explain ONE way Federalists answered arguments like Henry's.",
+   "modelAnswer": "Federalists answered that the Constitution divided power so no one part could dominate, with checks and balances among the branches and powers reserved to the states. Madison argued in Federalist No. 10 that a large republic with many interests would keep any one faction from taking control.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the southern campaign contributed to victory, such as driving Cornwallis to Yorktown, wearing down the British army so it could not hold the South, or leaving the British confined to coastal posts."
+     "criterion": "Explains one Federalist answer, such as checks and balances, the separation of powers, reserved powers, or Madison's extended-republic argument in Federalist No. 10.",
+     "notEarned": "Saying only that Federalists disagreed, without naming an argument they made, does not earn the point."
     }
-   ],
-   "points": 1
+   ]
   }
  ],
  "totalPoints": 3

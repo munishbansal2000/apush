@@ -41,7 +41,7 @@
  },
  "stimulus": {
   "kind": "image",
-  "source_note": "British Parliamentary Recruiting Committee poster, 1915 (public domain; Library of Congress cph.3g10930). Text quoted from the poster itself.",
+  "source_note": "British Parliamentary Recruiting Committee poster, 1915 (Library of Congress cph.3g10930). Text quoted from the poster itself.",
   "text": "British recruiting poster, 1915. Large red letters at the top read \"REMEMBER THE 'LUSITANIA'\". Below, smaller print quotes a jury's verdict: the dead \"died from their prolonged immersion and exhaustion in the sea eight miles south-south-west of the Old Head of Kinsale on Friday, May 7th, 1915, owing to the sinking of the R.M.S. 'Lusitania' by a torpedo fired without warning from a German submarine.\" The verdict calls the sinking a crime \"contrary to international law\" and charges \"the officers of the said submarine and the Emperor and Government of Germany\" with \"wilful and wholesale murder.\" Large red letters at the bottom read \"IT IS YOUR DUTY TO TAKE UP THE SWORD OF JUSTICE TO AVENGE THIS DEVIL'S WORK\" and \"ENLIST TO-DAY\". Small print at the bottom names the Parliamentary Recruiting Committee, London."
  },
  "stimulus_set": "lusitania-poster",
@@ -50,8 +50,8 @@
  "options": [
   {
    "key": "A",
-   "text": "was an accident caused by bad weather in the Irish Sea",
-   "misconception": "The verdict says the ship was sunk by a torpedo fired without warning. Weather is not mentioned anywhere on the poster."
+   "text": "was an accident caused by bad weather",
+   "misconception": "Blames Irish Sea weather verdict blamed torpedo without warning."
   },
   {
    "key": "B",
@@ -59,19 +59,19 @@
   },
   {
    "key": "C",
-   "text": "killed more British soldiers than any battle of 1915",
-   "misconception": "Background from the books: the Lusitania carried civilians, not soldiers, and the poster gives no battle comparison. The verdict is about how the ship sank, not about battle deaths."
+   "text": "killed more soldiers than any battle of 1915",
+   "misconception": "Compares civilian Lusitania deaths to 1915 battle tolls poster never gives."
   },
   {
    "key": "D",
-   "text": "was ordered by the British government to draw America into the war",
-   "misconception": "The poster blames Germany, not Britain. Nothing on it suggests the British government ordered its own ship sunk."
+   "text": "was ordered by Britain to draw America into war",
+   "misconception": "Blames Britain for sinking verdict charged Germany with murdering."
   }
  ],
  "rationales": {
   "A": "The verdict says the ship was sunk by a torpedo fired without warning. Weather is not mentioned anywhere on the poster.",
   "B": "The verdict calls the sinking a crime contrary to international law and the conventions of all civilized nations. That is a claim that Germany broke the accepted rules of war at sea.",
-  "C": "Background from the books: the Lusitania carried civilians, not soldiers, and the poster gives no battle comparison. The verdict is about how the ship sank, not about battle deaths.",
+  "C": "The Lusitania carried civilians, not soldiers, and the poster gives no battle comparison. The verdict is about how the ship sank, not about battle deaths.",
   "D": "The poster blames Germany, not Britain. Nothing on it suggests the British government ordered its own ship sunk.",
   "general": "1. Read the verdict as a legal charge. It says the sinking was contrary to international law.\n2. Note the detail that makes it a crime. The torpedo was fired without warning, so passengers had no chance to escape.\n3. Check what the verdict does not say. It says nothing about weather, soldiers, or a British order.\nRemember: when a source quotes a verdict, the crime it names is the claim the source is asking you to accept."
  },

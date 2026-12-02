@@ -39,8 +39,8 @@
  },
  "stimulus": {
   "kind": "table",
-  "source_note": "Figures: battle deaths (385) and total deaths (2,446) per Barron's Premium 2027, Chapter 9, and 5 Steps to a 5 2024, Chapter 19; disease deaths (2,061) are the total minus the battle deaths.",
-  "text": "| Cause of death | American deaths in the Spanish-American War, 1898 |\n| Killed in battle | 385 |\n| Died of disease | 2,061 |\n| Total | 2,446 |\nSource: battle deaths (385) and total deaths (2,446) per Barron's Premium 2027, Chapter 9, and 5 Steps to a 5 2024, Chapter 19; disease deaths (2,061) are the total minus the battle deaths."
+  "source_note": "American deaths in the Spanish-American War, 1898",
+  "text": "| Cause of death | American deaths in the Spanish-American War, 1898 |\n| Killed in battle | 385 |\n| Died of disease | 2,061 |\n| Total | 2,446 |\nDisease deaths (2,061) are the total deaths minus the battle deaths."
  },
  "stimulus_set": "two-wars-table",
  "source": "original; stimulus is a data table drawn from the course books",
@@ -49,7 +49,7 @@
   {
    "key": "A",
    "text": "Battle, not disease",
-   "misconception": "The table lists 385 battle deaths against 2,061 disease deaths; battle is the smaller number."
+   "misconception": "Reverses the table's majority, crowning the smaller toll."
   },
   {
    "key": "B",
@@ -57,13 +57,13 @@
   },
   {
    "key": "C",
-   "text": "The sinking of the Maine",
-   "misconception": "The Maine's 266 dead are part of the total, but the table divides deaths by battle and disease, not by ship."
+   "text": "Sinking of the Maine",
+   "misconception": "Reads a battle-versus-disease split as a ship-specific tally."
   },
   {
    "key": "D",
-   "text": "Combat in the Philippines",
-   "misconception": "The table covers the Spanish-American War of 1898, not the Philippine-American War that followed."
+   "text": "Combat in Philippines",
+   "misconception": "Shifts this war's toll onto the following Philippine war."
   }
  ],
  "rationales": {

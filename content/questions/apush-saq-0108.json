@@ -3,21 +3,21 @@
  "type": "saq",
  "unit": 4,
  "topics": [
-  "4.4"
+  "4.8"
  ],
- "lesson": "apush-u4-l2",
+ "lesson": "apush-u4-l4",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
- "saq_slot": 1,
+ "saq_slot": 3,
  "totalPoints": 3,
  "skills": [
-  "1.B",
-  "5.B"
+  "3.A",
+  "2.C"
  ],
  "themes": [
-  "WXT",
-  "PCE"
+  "MIG",
+  "GEO"
  ],
  "reasoning": "causation",
  "grounding": {
@@ -25,62 +25,72 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 6",
-    "section": "Topic 4.4 America on the World Stage, A. Trade, Diplomacy, and the Expansion of American Influence"
+    "section": "Topic 4.8 Jackson and Federal Power, B. Contention Between Whites and American Indians over Western Lands"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 13",
-    "section": "The Rise of Manufacturing"
+    "section": "Native American Removal"
    }
   ],
   "primary_sources": []
  },
  "stimulus": {
-  "kind": "text",
-  "text": "Paraphrase of Barron's Premium 2027, Chapter 6, on Topic 4.4: In the early 1800s the United States tried to build trade across both oceans. In the Mediterranean, the Barbary states of North Africa demanded tribute payments from trading nations and seized the ships of those that refused. Jefferson refused a higher demand from Tripoli in 1801, and the First Barbary War followed; a second war in 1815 finally ended American tribute payments. In Asia, American merchants opened a profitable trade with China after the Revolution, selling furs and buying tea, porcelain, and silk. The Chinese saw this trade as a favor granted by the emperor in return for tribute, while Americans saw trade as a right. In 1844 the Treaty of Wanghia gave the United States the same trading privileges in China that Britain held.",
-  "source_note": "Secondary text: paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.4 A. Paraphrased, not quoted."
+  "kind": "map",
+  "text": "A National Park Service map with lines running westward across the Southeast and Midwest toward a destination in the west. One dotted line passes through several marked towns; one blue line follows two major rivers; additional lines in another color mark further routes.",
+  "source_note": "Map: 'Trail of Tears National Historic Trail,' U.S. National Park Service."
  },
  "stimulus_set": null,
- "source": "original; stimulus is a secondary-text paraphrase of Barron's Premium 2027, Chapter 6, Topic 4.4 A",
+ "source": "original; stimulus as described in the stimulus source note",
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Briefly explain ONE reason the United States fought the Barbary Wars in the early 1800s.",
-   "modelAnswer": "The Barbary states demanded tribute payments and seized American merchant ships that did not pay. Jefferson refused Tripoli's higher demand in 1801, and the war was fought to protect American shipping in the Mediterranean without paying tribute.",
+   "prompt": "Briefly identify ONE route shown on the map.",
+   "modelAnswer": "The map shows a dotted land route running west from Tennessee through Nashville, Hopkinsville, and Cape Girardeau to Oklahoma. It also shows a blue water route along the Tennessee and Mississippi Rivers.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one reason the United States fought the Barbary Wars, such as protecting American shipping from seizure or refusing to pay tribute.",
-     "notEarned": "Naming the Barbary Wars with no reason for fighting them does not earn the point."
+     "criterion": "Earns the point for identifying one route shown on the map, such as the dotted land route, the blue water route, or a named town along a route.",
+     "notEarned": "Naming the Trail of Tears without identifying a route does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Briefly explain ONE way American trade with China differed from the way the Chinese government viewed that trade.",
-   "modelAnswer": "Americans saw trade as a basic right and a way to build wealth, so they expected open commerce. Chinese officials saw trade as a favor the emperor granted in return for tribute, and they looked down on commerce itself.",
+   "prompt": "Briefly explain ONE reason the Cherokee were forced to travel these routes.",
+   "modelAnswer": "The Indian Removal Act of 1830 authorized moving eastern tribes west, and Georgia pressed for Cherokee land after gold was found there. In 1838 federal troops rounded up the Cherokee and escorted them west.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one difference between the American and Chinese views of trade, such as trade as a right versus trade as an imperial favor for tribute.",
-     "notEarned": "Naming a traded good with no difference in views explained does not earn the point."
+     "criterion": "Earns the point for explaining one reason for the removal, such as the Removal Act, Georgia's demand for Cherokee land, the gold discovery, or Jackson's refusal to enforce Worcester.",
+     "notEarned": "Saying the Cherokee moved west without giving a reason does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Briefly explain ONE similarity between the Barbary Wars and the China trade as examples of early American foreign policy.",
-   "modelAnswer": "Both show the United States pushing American commerce into new parts of the world. In the Mediterranean it used warships to protect its merchants, and in China it used diplomacy to win the same trading rights Britain held.",
+   "prompt": "Briefly explain ONE limitation of the map as evidence about the Cherokee removal.",
+   "modelAnswer": "The map shows lines on a landscape, but it cannot show what the journey felt like or how many died along the way. A reader learns the routes but not the suffering, coercion, or deaths of the march.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining one similarity between the Barbary Wars and the China trade, such as both extending American commerce abroad by force or by diplomacy.",
-     "notEarned": "Repeating the answer to part (a) or part (b) with no similarity drawn does not earn the point."
+     "criterion": "Earns the point for explaining one limit of the map, such as its silence on deaths, suffering, coercion, or the Cherokee point of view.",
+     "notEarned": "Saying the map is incomplete without naming what it leaves out does not earn the point."
     }
    ]
+  }
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-saq-0119",
+   "file": "u4/pr25e-test3-q19.jpg",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Trail_of_tears_map_NPS.jpg",
+   "license": "Public domain",
+   "caption": "National Park Service trail map",
+   "alt": "Map with dotted, blue, and additional colored lines running westward, the blue line following rivers and the dotted line passing through marked towns"
   }
  ]
 }

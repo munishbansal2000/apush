@@ -1,91 +1,101 @@
 {
  "id": "apush-saq-0154",
  "type": "saq",
- "unit": 5,
+ "unit": 6,
  "topics": [
-  "5.7"
+  "6.2"
  ],
- "lesson": "apush-u5-l4",
+ "lesson": "apush-u6-l1",
  "status": "final",
  "pool": "practice",
  "difficulty": 3,
+ "saq_slot": 3,
+ "totalPoints": 3,
  "skills": [
-  "2.B",
-  "3.A"
+  "1.B",
+  "5.A"
  ],
  "themes": [
-  "PCE",
-  "GEO"
+  "GEO",
+  "MIG"
  ],
- "reasoning": "comparison",
- "grounding": {
-  "books": [
-   {
-    "book": "barrons-2027",
-    "chapter": "Chapter 7",
-    "section": "Topic 5.7 Election of 1860 and Secession"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 14",
-    "section": "Union Expanded and Challenged (1835–1860)"
-   },
-   {
-    "book": "princeton-25e",
-    "chapter": "Chapter 9",
-    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
-   }
-  ],
-  "primary_sources": []
- },
- "source": "original; stimulus as noted in stimulus.source_note",
- "saq_slot": 3,
+ "reasoning": "continuity-change",
  "stimulus": {
-  "kind": "table",
-  "source_note": "Election returns as published by the Library of Congress, Presidential Election of 1860: A Resource Guide (guides.loc.gov/presidential-election-1860), and the American Presidency Project (presidency.ucsb.edu/statistics/elections/1860). Popular-vote totals differ slightly between sources because of fusion tickets in New York and New Jersey.",
-  "text": "Results of the presidential election of November 6, 1860. The Electoral College had 303 votes; 152 were needed to win.\n\n| Candidate | Party | States carried | Popular votes | Electoral votes |\n| Abraham Lincoln | Republican | 18 | 1,865,908 | 180 |\n| Stephen A. Douglas | Democratic | 1 | 1,380,202 | 12 |\n| John C. Breckinridge | Southern Democratic | 11 | 848,019 | 72 |\n| John Bell | Constitutional Union | 3 | 590,901 | 39 |"
+  "kind": "image",
+  "source_note": "Solomon Butcher, photograph of four sisters before a sod house on the Nebraska Plains, 1886 (Wikimedia Commons).",
+  "text": "A photograph by Solomon Butcher, 1886, showing four sisters standing before a low house on the Nebraska Plains, with two saddled horses and open grassland around them. The house walls and roof show layered blocks with grass growing on top."
  },
  "stimulus_set": null,
- "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one pattern in the election results shown in the table.",
-   "modelAnswer": "One pattern is that Lincoln won the most electoral votes by far, 180, while winning under 40 percent of the popular vote. No other candidate won more than 72 electoral votes. The winner of the Electoral College was not the choice of most voters.",
+   "prompt": "Identify one challenge of farming on the Great Plains that is visible in the photograph.",
+   "modelAnswer": "The house itself shows the challenge: with almost no trees on the Plains, the sisters built their home from blocks of cut sod. Settlers had to cut through thick prairie sod to reach soil they could farm.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one pattern in the table, such as Lincoln's 180 electoral votes with under 40 percent of the popular vote, or Douglas's second-place popular vote with only 12 electoral votes.",
-     "notEarned": "Naming a candidate with no pattern identified does not earn the point."
+     "criterion": "Earns the point for identifying one visible challenge, such as the lack of timber shown by the sod house, the treeless open prairie, or the isolation of the farm.",
+     "notEarned": "Describing the photograph without identifying a farming challenge, or naming a challenge that is not visible in it, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain how the results in the table show the sectional division of the country.",
-   "modelAnswer": "The table shows a sectional split because Lincoln's 180 electoral votes came from the free states, while Breckinridge's 72 came from the Deep South and Bell's 39 from the Upper South. Each candidate's strength lay in one region, and no candidate won support across the whole country. The vote totals map onto the sections, not onto a national contest.",
+   "prompt": "Briefly explain one way American settlement rapidly transformed the West in the 25 years following the Civil War.",
+   "modelAnswer": "The Homestead Act of 1862 offered 160 acres to settlers, and the transcontinental railroad, completed in 1869, carried families west and their wheat east. Millions of settlers poured onto the Plains, and eight new western states joined the Union by 1890.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how the results show sectional division, such as Lincoln's strength in the free states against Breckinridge's in the Deep South and Bell's in the Upper South.",
-     "notEarned": "Restating the vote totals with no explanation of the sectional pattern does not earn the point."
+     "criterion": "Earns the point for explaining one transformation, such as homesteading, railroad building, the growth of farming or ranching, or the admission of new states.",
+     "notEarned": "Naming a transformation with no explanation, or describing a change from another period, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain how the election results help explain why South Carolina seceded within weeks of the election.",
-   "modelAnswer": "Lincoln won the presidency with 180 electoral votes and no support in the South, so Southerners read the result as a sectional verdict against them. Background: South Carolina's leaders believed a Republican president would in time destroy slavery, even though Lincoln promised not to touch it where it existed. The state adopted its ordinance of secession on December 20, 1860, six weeks after the election.",
+   "prompt": "Briefly explain one way Native Americans attempted to resist American settlement in the West in the 25 years following the Civil War.",
+   "modelAnswer": "The Sioux and their Cheyenne allies destroyed Custer's command at the Battle of the Little Bighorn in 1876, the most famous Native victory of the Indian wars. Later, the Ghost Dance movement offered spiritual resistance, promising the return of the buffalo and the disappearance of white settlers.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining how the results help explain South Carolina's secession, such as Lincoln winning with no Southern support, or the South reading the result as a threat to slavery.",
-     "notEarned": "Naming the secession date with no link to the election results does not earn the point."
+     "criterion": "Earns the point for explaining one form of resistance, such as armed resistance at Little Bighorn, the Ghost Dance movement, or another specific resistance.",
+     "notEarned": "Naming a resistance with no explanation, or describing cooperation rather than resistance, does not earn the point."
     }
    ]
+  }
+ ],
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.2 Westward Expansion: Economic Development"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 17",
+    "section": "Challenges for Western Farmers"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 17",
+    "section": "The End of Native American Independence"
+   }
+  ],
+  "primary_sources": []
+ },
+ "source": "original; stimulus verified against its source (see source_note)",
+ "figures": [
+  {
+   "id": "fig-apush-saq-0172",
+   "file": "u6/5s24-ch17-mcq-01.jpg",
+   "caption": "Solomon Butcher, photograph, Nebraska, 1886",
+   "alt": "Four young women in long dresses stand in tall prairie grass before a low house with layered block walls, with two saddled horses at either side and open grassland behind",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chrisman_sisters_by_Solomon_Butcher.jpg"
   }
  ]
 }

@@ -1,100 +1,96 @@
 {
  "id": "apush-saq-0276",
+ "lesson": "apush-u2-l4",
  "type": "saq",
- "pool": "practice",
- "unit": 9,
+ "pool": "test",
+ "unit": 2,
  "topics": [
-  "9.2"
+  "2.6"
  ],
  "skills": [
-  "1.B",
-  "4.A"
+  "3.A",
+  "2.C"
  ],
  "themes": [
-  "PCE"
+  "WXT",
+  "SOC"
  ],
- "reasoning": "continuity-change",
+ "reasoning": "causation",
  "difficulty": 3,
- "status": "final",
- "lesson": "apush-u9-l1",
- "source": "original; stimulus paraphrased from the grounding books or drawn from the shared image pool",
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "image",
+  "text": "A painting dated 1670, artist and place unknown. Workers handle broad leaves under open-sided sheds, a large house stands in the center background, and a fire burns in the foreground.",
+  "source_note": "Painting dated 1670, artist unknown. The painting's place is not established."
+ },
+ "source": "original; stimulus is a real historical image from the shared pool",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "A. The Ascendancy of the New Right"
+    "chapter": "Chapter 4",
+    "section": "Topic 2.6 Slavery in the British Colonies"
    },
    {
-    "book": "barrons-2027",
-    "chapter": "Chapter 11",
-    "section": "C. Reducing Big Government: Rhetoric and Reality"
-   },
-   {
-    "book": "5steps-2024",
-    "chapter": "Chapter 28",
-    "section": "Decline and Rebirth (1968-1988)"
+    "book": "princeton-25e",
+    "chapter": "Chapter 6",
+    "section": "Slavery in the Early Colonies"
    }
   ],
   "primary_sources": []
  },
- "stimulus": {
-  "kind": "image",
-  "source_note": "Official White House portrait of President Ronald Reagan, 1981; U.S. federal government photograph, public domain.",
-  "text": "Official portrait of President Ronald Reagan, 1981. He smiles at the camera in a dark suit, with the American flag behind him."
- },
- "stimulus_set": null,
+ "status": "final",
  "saq_slot": 3,
+ "totalPoints": 3,
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify one policy associated with the Reagan administration.",
-   "modelAnswer": "The Reagan administration cut taxes through the Economic Recovery Tax Act of 1981. It also deregulated banking, industry, and energy, and sharply increased military spending.",
+   "prompt": "Identify one thing the painting shows about labor on a tobacco plantation.",
+   "modelAnswer": "The painting shows enslaved African laborers doing the hand work of tobacco: handling and curing leaves under open-sided sheds. The work is done by hand, in groups, leaf by leaf.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for identifying one Reagan policy, such as the 1981 tax cuts, deregulation, the military buildup, or the PATCO firing.",
-     "notEarned": "Naming a policy from another presidency does not earn the point."
+     "criterion": "Earns the point for naming one accurate thing the painting shows, such as hand labor, curing tobacco under sheds, or enslaved workers doing the work.",
+     "notEarned": "Stating only that the painting shows a plantation, with nothing about the labor, does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain one reason Reagan's election in 1980 marked a turn toward conservatism.",
-   "modelAnswer": "Reagan's victory broke the New Deal coalition that had dominated national politics for nearly fifty years. He won traditionally Democratic blue-collar voters who had grown alienated from their party's liberal positions on abortion, taxes, and the role of government.",
+   "prompt": "Explain what the painting illustrates about the labor system on tobacco plantations.",
+   "modelAnswer": "The painting shows Black workers, not white servants, doing the tobacco work by hand under the sheds. It illustrates the enslaved African labor planters increasingly relied on as the demand for tobacco hands grew.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining a reason, such as the repudiation of 1960s liberalism, the appeal of supply-side economics, or the rise of the New Right.",
-     "notEarned": "Naming a reason with no explanation does not earn the point."
+     "criterion": "Earns the point for explaining how the image shows the enslaved workforce that replaced indentured servants in tobacco labor.",
+     "notEarned": "Stating only that slavery existed, with no link to the shift from servants, does not earn the point."
     }
    ]
   },
   {
    "part": "c",
    "points": 1,
-   "prompt": "Explain one limit of the conservative turn during Reagan's presidency.",
-   "modelAnswer": "Reagan could not shrink the popular core of the federal government, since Social Security and Medicare were too popular to cut. His tax cuts and military buildup also doubled the national debt, leaving the government larger and more indebted than he promised.",
+   "prompt": "Explain one limitation of the painting as evidence about tobacco labor in Virginia.",
+   "modelAnswer": "The painting's place and artist are unknown, and the palm trees suggest it may show a Caribbean plantation rather than the Chesapeake. It cannot prove where the scene was painted or that Virginia's sheds looked exactly like these.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Earns the point for explaining a limit, such as the survival of Social Security and Medicare, the growth of the debt, or the failure to end abortion rights by amendment.",
-     "notEarned": "Naming a limit with no explanation does not earn the point."
+     "criterion": "Earns the point for explaining one limitation, such as the unknown place or artist, or that the scene may not be Virginian.",
+     "notEarned": "Stating only that the painting is old, with no limitation explained, does not earn the point."
     }
    ]
   }
  ],
- "totalPoints": 3,
  "figures": [
   {
-   "id": "fig-apush-saq-0276",
-   "file": "u9/pr25e-ch13-q01.jpg",
-   "caption": "President Ronald Reagan, official portrait, 1981",
-   "alt": "Official portrait of President Ronald Reagan in 1981, smiling in a dark suit with the American flag behind him",
-   "license": "Public domain (U.S. federal government work)",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Portrait_of_President_Reagan_1981.jpg"
+   "id": "fig-apush-saq-0056",
+   "file": "u2/tobacco-sheds-1670.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Slaves_working_in_the_tobacco_sheds_on_a_plantation_(1670_painting).jpg",
+   "license": "Public domain",
+   "caption": "Painting, 1670, artist unknown",
+   "alt": "Painting of workers handling broad leaves under open-sided sheds, with a large house in the background"
   }
  ]
 }

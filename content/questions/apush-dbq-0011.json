@@ -2,10 +2,10 @@
  "id": "apush-dbq-0011",
  "lesson": "apush-u3-l4",
  "type": "dbq",
- "pool": "test",
+ "pool": "practice",
  "unit": 3,
  "topics": [
-  "3.8"
+  "3.9"
  ],
  "skills": [
   "6.A",
@@ -15,26 +15,26 @@
   "PCE",
   "NAT"
  ],
- "reasoning": "comparison",
+ "reasoning": "causation",
  "difficulty": 4,
  "stimulus_set": null,
- "source": "original; documents viewed before writing \u2014 all pre-1930 public-domain sources or tables drawn from public record.",
+ "source": "original; documents viewed before writing — all pre-1930 public-domain sources.",
  "grounding": {
   "books": [
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification"
+    "section": "Topic 3.9 The Constitution"
    },
    {
     "book": "barrons-2027",
     "chapter": "Chapter 5",
-    "section": "Topic 3.8 The Constitutional Convention and Debates over Ratification, C. Federalists, Anti-Federalists, and the Adoption of the Bill of Rights"
+    "section": "Topic 3.9 The Constitution, Federalism—the National Government and the States"
    },
    {
     "book": "5steps-2024",
     "chapter": "Chapter 11",
-    "section": "The Ratification Battle"
+    "section": "The Bill of Rights"
    },
    {
     "book": "princeton-25e",
@@ -43,130 +43,145 @@
    }
   ],
   "primary_sources": [
-   "Publius (James Madison), Federalist No. 10 (November 22, 1787)",
-   "Brutus, No. 1 (October 18, 1787)",
-   "Publius, Federalist No. 51 (February 1788)",
-   "George Mason, Objections to the Constitution of Government formed by the Convention (September 1787)",
-   "George Washington to James Madison, November 5, 1786",
-   "Massachusetts Ratifying Convention, Form of Ratification (February 6, 1788)",
-   "Ratification votes of the state conventions, 1787-1790"
+   "Constitution of the United States, Preamble, Article I, Section 8, and Article VI (September 17, 1787)",
+   "James Madison, speech in the House of Representatives, June 8, 1789",
+   "First and Tenth Amendments (proposed September 25, 1789; ratified December 15, 1791)",
+   "The engrossed Bill of Rights, proposed September 25, 1789"
   ]
  },
  "status": "final",
  "totalPoints": 7,
  "stimulus": {
   "kind": "mixed",
-  "source_note": "Seven documents, 1786-1790. See documents."
+  "source_note": "Seven documents, 1787-1791. See documents."
  },
- "prompt": "Evaluate the extent to which the debates over ratification of the Constitution reflected competing visions of republican government in the period 1787\u20131791.",
+ "prompt": "Evaluate the extent to which the Constitution created a government that balanced power with liberty in the period 1787–1791.",
  "documents": [
   {
    "n": 1,
    "kind": "text",
-   "date": "November 22, 1787",
-   "title": "Publius (James Madison), Federalist No. 10",
-   "source": "Publius (James Madison), Federalist No. 10, New York Daily Advertiser, November 22, 1787. Public domain.",
-   "sourcing": "A newspaper essay by Madison, written as Publius to persuade New Yorkers to ratify the Constitution.",
-   "text": "\u201cBy a faction, I understand a number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adversed to the rights of other citizens, or to the permanent and aggregate interests of the community. . . . Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens.\u201d"
+   "date": "September 17, 1787",
+   "title": "Preamble to the Constitution",
+   "source": "Constitution of the United States, Preamble, signed September 17, 1787.",
+   "sourcing": "The opening words of the Constitution, stating the purposes the new government was meant to serve.",
+   "text": "“We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.”"
   },
   {
    "n": 2,
    "kind": "text",
-   "date": "October 18, 1787",
-   "title": "Brutus, No. 1",
-   "source": "Brutus, No. 1, New-York Journal, October 18, 1787. Public domain.",
-   "sourcing": "An Anti-Federalist essay, written under a pseudonym for New York readers weighing ratification.",
-   "text": "\u201cThe first question that presents itself on the subject is, whether a confederated government be the best for the United States or not? Or in other words, whether the thirteen United States should be reduced to one great republic, governed by one legislature, and under the direction of one executive and judicial; or whether they should continue thirteen confederated republics, under the direction and controul of a supreme federal head for certain defined national purposes only? . . . This government is to possess absolute and uncontroulable power, legislative, executive and judicial, with respect to every object to which it extends.\u201d"
+   "date": "September 17, 1787",
+   "title": "Constitution of the United States, Article I, Section 8",
+   "source": "Constitution of the United States, Article I, Section 8, signed September 17, 1787.",
+   "sourcing": "The Constitution's own list of Congress's powers, showing how far the national government's reach extended.",
+   "text": "“The Congress shall have Power To lay and collect Taxes, Duties, Imposts and Excises, to pay the Debts and provide for the common Defence and general Welfare of the United States; . . . To regulate Commerce with foreign Nations, and among the several States, and with the Indian Tribes; . . . To coin Money, regulate the Value thereof, and of foreign Coin; . . . To declare War, grant Letters of Marque and Reprisal, and make Rules concerning Captures on Land and Water; . . . To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers.”"
   },
   {
    "n": 3,
    "kind": "text",
-   "date": "February 1788",
-   "title": "Publius, Federalist No. 51",
-   "source": "Publius, Federalist No. 51, February 1788. Public domain.",
-   "sourcing": "A Federalist essay defending the Constitution's structure to New York readers during ratification.",
-   "text": "\u201cAmbition must be made to counteract ambition. . . . If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controuls on government would be necessary. In framing a government which is to be administered by men over men, the great difficulty lies in this: you must first enable the government to controul the governed; and in the next place, oblige it to controul itself.\u201d"
+   "date": "September 17, 1787",
+   "title": "Constitution of the United States, Article VI",
+   "source": "Constitution of the United States, Article VI, signed September 17, 1787.",
+   "sourcing": "The Constitution's own words on which law stands highest when laws clash.",
+   "text": "“This Constitution, and the Laws of the United States which shall be made in Pursuance thereof; and all Treaties made, or which shall be made, under the Authority of the United States, shall be the supreme Law of the Land; and the Judges in every State shall be bound thereby, any Thing in the Constitution or Laws of any State to the Contrary notwithstanding.”"
   },
   {
    "n": 4,
    "kind": "text",
-   "date": "September 1787",
-   "title": "George Mason's Objections to the Constitution",
-   "source": "George Mason, Objections to the Constitution of Government formed by the Convention, September 1787. Public domain.",
-   "sourcing": "A memorandum by a Virginia delegate who refused to sign, circulated to persuade others against the document.",
-   "text": "\u201cThere is no Declaration of Rights; and the Laws of the general Government being paramount to the Laws & Constitution of the several States, the Declarations of Rights in the separate States are no Security. . . . In the House of Representatives there is not the Substance, but the Shadow only of Representation. . . . There is no Declaration of any kind for preserving the Liberty of the Press, the Tryal by jury in civil Causes; nor against the Danger of standing Armies in time of Peace.\u201d"
+   "date": "June 8, 1789",
+   "title": "James Madison, Speech in the House of Representatives",
+   "source": "After James Madison, speech in the House of Representatives, June 8, 1789.",
+   "sourcing": "Madison speaking to the House to win support for amendments, showing why he thought the Constitution needed them.",
+   "text": "Madison said that many who opposed the Constitution disliked it because it contained no guard for particular rights. He urged Congress to add amendments protecting freedom of conscience, freedom of speech, freedom of the press, and trial by jury, arguing that adding such amendments would give the government the confidence of the people and quiet the fears of those who doubted it."
   },
   {
    "n": 5,
    "kind": "text",
-   "date": "November 5, 1786",
-   "title": "George Washington to James Madison",
-   "source": "George Washington to James Madison, Mount Vernon, November 5, 1786. Public domain.",
-   "sourcing": "A private letter from Washington, written as Shays's Rebellion alarmed national leaders.",
-   "text": "\u201cWithout some alteration in our political creed, the superstructure we have been seven years raising at the expence of much blood and treasure, must fall. We are fast verging to anarchy and confusion! . . . Thirteen sovereignties pulling against each other, and all tugging at the Federal head, will soon bring ruin on the whole; whereas a liberal and energetic Constitution, well guarded and closely watched, to prevent encroachments, might restore us to that degree of respectability and consequence, to which we are entitled.\u201d"
+   "date": "Proposed September 25, 1789; ratified December 15, 1791",
+   "title": "First Amendment",
+   "source": "First Amendment to the Constitution, proposed September 25, 1789, ratified December 15, 1791.",
+   "sourcing": "The first of the amendments added to the Constitution, limiting what Congress may do.",
+   "text": "“Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.”"
   },
   {
    "n": 6,
    "kind": "text",
-   "date": "February 6, 1788",
-   "title": "Massachusetts Ratifying Convention: Ratification and Recommended Amendments",
-   "source": "Massachusetts Ratifying Convention, Form of Ratification, February 6, 1788. Public domain.",
-   "sourcing": "The form by which Massachusetts ratified, with recommended amendments attached to win over opponents.",
-   "text": "\u201cThe Convention, having impartially discussed and fully considered the Constitution for the United States of America . . . do, in the name and in behalf of the people of the commonwealth of Massachusetts, assent to and ratify the said Constitution for the United States of America. And, as it is the opinion of this Convention, that certain amendments and alterations in the said Constitution would remove the fears and quiet the apprehensions of many of the good people of the commonwealth . . . the Convention do therefore recommend that the following alterations and provisions be introduced into the said Constitution: First. That it be explicitly declared, that all powers not expressly delegated by the aforesaid Constitution are reserved to the several states, to be by them exercised.\u201d"
+   "date": "Proposed September 25, 1789; ratified December 15, 1791",
+   "title": "Tenth Amendment",
+   "source": "Tenth Amendment to the Constitution, proposed September 25, 1789, ratified December 15, 1791.",
+   "sourcing": "The last amendment of the Bill of Rights, on the powers the states and the people kept.",
+   "text": "“The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.”"
   },
   {
    "n": 7,
-   "kind": "table",
-   "date": "1787-1790",
-   "title": "Ratification votes of the state conventions",
-   "source": "Table drawn from the ratification votes of the thirteen state conventions, 1787-1790. National Archives.",
-   "sourcing": "The recorded votes of all thirteen state conventions, showing where ratification was easy and where it was close.",
-   "text": "| State | Date ratified | Votes for | Votes against |\n|---|---|---:|---:|\n| Delaware | December 7, 1787 | 30 | 0 |\n| Pennsylvania | December 12, 1787 | 46 | 23 |\n| New Jersey | December 18, 1787 | 38 | 0 |\n| Georgia | January 2, 1788 | 26 | 0 |\n| Connecticut | January 9, 1788 | 128 | 40 |\n| Massachusetts | February 6, 1788 | 187 | 168 |\n| Maryland | April 28, 1788 | 63 | 11 |\n| South Carolina | May 23, 1788 | 149 | 73 |\n| New Hampshire | June 21, 1788 | 57 | 47 |\n| Virginia | June 25, 1788 | 89 | 79 |\n| New York | July 26, 1788 | 30 | 27 |\n| North Carolina | November 21, 1789 | 194 | 77 |\n| Rhode Island | May 29, 1790 | 34 | 32 |"
+   "kind": "image",
+   "date": "September 25, 1789",
+   "title": "The Engrossed Bill of Rights",
+   "source": "The engrossed Bill of Rights, proposed September 25, 1789, National Archives and Records Administration.",
+   "sourcing": "The page Congress sent to the states, showing twelve proposed articles where the Bill of Rights would later hold ten.",
+   "figure": "u3/bill-of-rights-engrossed-1789.jpg",
+   "text": "The page opens “Congress of the United States, begun and held at the City of New York, on Wednesday the fourth of March, one thousand seven hundred and eighty nine.” It records Congress resolving, with two-thirds of both houses concurring, to propose “Articles in addition to, and Amendment of the Constitution,” and twelve articles follow, headed “Article the first” through “Article the twelfth.”"
+  }
+ ],
+ "figures": [
+  {
+   "id": "fig-apush-dbq-0013",
+   "file": "u3/bill-of-rights-engrossed-1789.jpg",
+   "caption": "The engrossed Bill of Rights, proposed September 25, 1789",
+   "alt": "Handwritten first page of the proposed amendments headed Congress of the United States, listing twelve articles and signed by Frederick Augustus Muhlenberg and John Adams",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bill_of_Rights_Pg1of1_AC.jpg"
   }
  ],
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the ratification debates reflected competing visions of republican government, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the Constitution balanced power with liberty, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about the extent does not earn the point.",
+   "workedExample": "The Constitution balanced power with liberty to a great extent between 1787 and 1791, because it granted Congress taxing, commercial, monetary, and war powers enforceable as supreme law, yet divided authority with the states, reserved undelegated powers, and added a Bill of Rights placing religion, speech, press, assembly, and petition beyond congressional reach — a balance that protected citizens' liberty while leaving enslaved people and Native nations outside its full protection."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the weaknesses of the Articles of Confederation, Shays's Rebellion, or the fear of distant authority after British rule.",
-   "notEarned": "A sentence of background with no link to the argument does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the weaknesses of the Articles of Confederation, the fear of distant authority after British rule, or the demand for a bill of rights during ratification.",
+   "notEarned": "A sentence of background with no link to the argument does not earn the point.",
+   "workedExample": "The Articles of Confederation had left Congress unable to tax, raise troops reliably, or suppress disorders, so the new government needed powers the old league lacked. Americans who had resisted British taxation and standing armies nevertheless feared distant power and demanded guards against it. The framers therefore faced opposing lessons from recent experience: weakness invited anarchy, but unchecked strength invited tyranny, and the Constitution had to answer both memories at once."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about competing visions of republican government.",
-   "notEarned": "Quoting documents without describing what they show does not earn the point."
+   "criterion": "Evidence from documents (first point): earns the point for describing the content of at least three documents relevant to the argument about how the Constitution balanced power with liberty.",
+   "notEarned": "Quoting documents without describing what they show does not earn the point.",
+   "workedExample": "Document 2, Article I granting Congress power to tax, regulate commerce, coin money, declare war, and make necessary and proper laws, supports the claim that the Constitution created real national power because the federal government could now act without state permission. Document 3's supremacy clause making federal law the supreme law of the land gives those powers force against conflicting state law. Document 5's First Amendment barring Congress from establishing religion or abridging speech and press shows that enlarged power simultaneously fenced off from named liberties."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents from both the Federalist and the Anti-Federalist sides.",
-   "notEarned": "Using fewer than six documents, or using six from one side only, does not earn the point."
+   "criterion": "Evidence from documents (second point): earns the point for using the content of at least six documents to support the argument, including documents showing both the powers the Constitution granted and the limits it set.",
+   "notEarned": "Using fewer than six documents, or using six without tying them to the argument, does not earn the point.",
+   "workedExample": "Document 2's Article I powers to tax, regulate commerce, and declare war show national power granted; Document 3's supremacy clause binding state judges shows that power made enforceable; Document 4's Madison urging rights amendments to win public confidence shows liberty added by political demand; Document 5's First Amendment protecting speech, press, assembly, and petition shows Congress expressly limited; Document 6's Tenth Amendment reserving undelegated powers shows states retaining a sphere; Document 7's twelve articles proposed by two-thirds of Congress shows amendment itself balancing change with consent."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as Patrick Henry's attack on We the People at the Virginia convention, the three delegates who refused to sign, or the Bill of Rights ratified in 1791.",
-   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point."
+   "criterion": "Evidence beyond the documents: earns the point for describing a specific relevant example not in the documents, such as the Article V amendment process, the president's veto and Congress's override, the life tenure of federal judges, or the Judiciary Act of 1789.",
+   "notEarned": "A vague reference to outside knowledge with no specific example does not earn the point.",
+   "workedExample": "The president may veto a bill passed by Congress, but Congress may enact it anyway with a two-thirds vote in both houses. That check proves balance operated inside the national government as well as between nation and states: executive energy could slow hasty or oppressive legislation, yet a broad legislative consensus could still govern, so neither branch ruled alone even when federal power was being exercised."
   },
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as the Federalist essays written to win New York, Brutus writing under a pseudonym, or Mason's objections as a refusal to sign.",
-   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point."
+   "criterion": "Sourcing: earns the point for explaining how the audience, purpose, historical situation, or point of view of at least two documents shapes the argument, such as Madison speaking to persuade the House, the Preamble stating purposes rather than powers, or the engrossed page as the official proposal sent to the states.",
+   "notEarned": "Naming a document's author without explaining how it shapes the argument does not earn the point.",
+   "workedExample": "Because Article I, Section 8 is an operative grant of legal authority rather than a speech, Document 2's list of taxing, commercial, and war powers is useful for proving what the national government could actually do. Because Madison spoke in the House in June 1789 to persuade skeptics, Document 4's argument that rights amendments would give government the people's confidence is useful for showing the Bill of Rights as a settlement restoring trust after ratification, not merely a framers' afterthought."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing where the two visions shared ground, or weighing which vision won and what it cost, as in the promised Bill of Rights.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "criterion": "Complexity: earns the point for a complex argument, such as qualifying the thesis by showing that the balance protected liberty for some while leaving slavery and the status of Native peoples unaddressed, or that the same document that limited power also made the national government far stronger than before.",
+   "notEarned": "A second example with no qualification or weighing does not earn the point.",
+   "workedExample": "The balance was genuine but partial, because the Constitution that limited Congress also counted enslaved people toward representation and protected the slave trade until 1808, enlarging slave-state power while denying liberty to the counted. Federal supremacy and reserved rights therefore coexisted with slavery's constitutional shelter, so power was balanced with liberty most completely for citizens already recognized as political persons."
   }
  ],
- "modelOutline": "Thesis: The ratification debates reflected two competing visions of republican government to a great extent, because Federalists and Anti-Federalists disagreed over whether liberty was safer in a large republic with checks or in small republics close to the people, though both sides claimed to defend liberty and the Bill of Rights closed the gap.\nContext: The Articles of Confederation had left Congress unable to tax, raise troops, or stop Shays's Rebellion, and nationalists called for a stronger government while many Americans still feared distant authority after British rule.\nFederalist vision: Document 1 shows Madison arguing that an extended republic controls faction by taking in more interests. Document 3 shows the checks-and-balances answer: ambition checks ambition, and government must both govern and restrain itself. Document 5 shows Washington calling for a liberal and energetic Constitution.\nAnti-Federalist vision: Document 2 shows Brutus warning that the Constitution would reduce thirteen confederated republics to one great republic. Document 4 shows Mason's first objection, the missing declaration of rights, and his warning that federal law would override state protections.\nThe fight and its settlement: Document 6 shows Massachusetts ratifying only with recommended amendments attached. Document 7 shows the pattern: small states ratified quickly and unanimously, while Massachusetts, Virginia, and New York were slow and nearly tied.\nBeyond the documents: Patrick Henry attacked We the People at the Virginia convention, three delegates refused to sign at Philadelphia, and the Bill of Rights was ratified in 1791.\nComplexity: The visions shared the language of liberty and the fear of tyranny, and the Federalist victory was conditioned on the Bill of Rights, so the debate ended in a bargain rather than a rout."
+ "modelOutline": "Thesis: The Constitution balanced power with liberty to a great extent, because it gave the national government real power to act while binding it with divided powers, a supreme law that still left the states their own sphere, and a Bill of Rights that put named freedoms beyond the government's reach, though the balance left slavery and Native peoples outside its protection.\nContext: The Articles had left Congress unable to tax, raise troops, or stop disorders, and Americans still feared distant power after British rule, so the framers had to build a government strong enough to work and limited enough to trust.\nPower granted: Document 2 shows Congress given the powers to tax, regulate trade, coin money, and declare war, and Document 3 shows federal law made supreme over state law, so the new government could act where the Articles could not.\nPower divided: Document 1 lists the purposes the government must serve, and Document 6 reserves the powers not delegated to the states or the people, so the grant of power in Document 2 was bounded by a federal division.\nLiberty guarded: Document 5 bars Congress from establishing a church or abridging speech, press, assembly, and petition, and Document 4 shows Madison urging these amendments so the government would win the people's confidence.\nThe proposal itself: Document 7 shows the twelve articles Congress sent to the states in 1789, of which ten were ratified by December 15, 1791, so the Bill of Rights was itself the product of the amendment process.\nSourcing: Document 2 is the Constitution's list of Congress's powers in Article I, Section 8, an operative legal grant rather than a speech, so it proves what the national government could actually do. Document 4 is Madison speaking in the House in June 1789 to win support for amendments, so it shows the Bill of Rights offered to restore public confidence after ratification. Together they prove the balance was not simply designed in 1787: power was granted in text, liberty protections added as a political settlement.\nBeyond the documents: The Article V amendment process, the president's veto with Congress's two-thirds override, and the life tenure of federal judges were further checks that kept any one branch from ruling alone.\nComplexity: The balance was real but partial, because the same Constitution that limited power also counted enslaved people for representation and protected the slave trade until 1808, so liberty was guarded for some while denied to others."
 }
