@@ -18,7 +18,7 @@
  "reasoning": "continuity-change",
  "difficulty": 3,
  "stimulus_set": null,
- "source": "original; stimulus viewed before writing — The Capitol in 1800, from Glenn Brown, History of the United States Capitol, plate 38, Library of Congress, public domain.",
+ "source": "original; stimulus viewed before writing — The Capitol in 1800, Glenn Brown, History of the United States Capitol (1900–1903), plate 38, Library of Congress, public domain; a later reconstruction.",
  "grounding": {
   "books": [
    {
@@ -45,35 +45,35 @@
  "saq_slot": 3,
  "stimulus": {
   "type": "image",
-  "text": "The drawing, titled “The Capitol in 1800,” shows the north wing of the United States Capitol in Washington, taken from an advanced proof of plate 38 in Glenn Brown’s History of the United States Capitol. The building stands nearly alone on open ground, with a small cluster of low buildings at the left and two tiny figures for scale.",
-  "source": "The Capitol in 1800, from an advanced proof of plate 38, History of the United States Capitol by Glenn Brown. Library of Congress. Public domain.",
+  "text": "Drawing titled “The Capitol in 1800,” from Glenn Brown’s History of the United States Capitol (1900–1903), plate 38. Brown reconstructed the Capitol’s north wing as it stood when Congress first met in Washington in November 1800.",
+  "source": "Glenn Brown, History of the United States Capitol (1900–1903), plate 38, advanced proof. Library of Congress. Public domain. A later reconstruction, not a drawing made in 1800.",
   "rights": "Public domain.",
-  "source_note": "The Capitol in 1800, from Glenn Brown, History of the United States Capitol, plate 38, Library of Congress."
+  "source_note": "The Capitol in 1800, Glenn Brown (1900–1903), a reconstruction of the north wing in 1800. Library of Congress."
  },
  "parts": [
   {
    "part": "a",
    "points": 1,
-   "prompt": "Identify ONE detail in the drawing that shows the building is the home of Congress.",
-   "modelAnswer": "One detail is the title itself, “The Capitol in 1800,” since the Capitol is the building where Congress meets. The large stone building standing nearly alone on open ground is the Capitol, the seat of Congress.",
+   "prompt": "Identify ONE detail in the drawing that shows the Capitol was unfinished in 1800.",
+   "modelAnswer": "Only one wing of the building stands complete. To its left are low, roofless walls and foundations where the rest of the Capitol had yet to be built, and there is no dome or center section.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Names one detail showing the building is the home of Congress, such as the title “The Capitol” or the size and form of the building.",
-     "notEarned": "Describing the building without connecting a detail to Congress does not earn the point."
+     "criterion": "Names one visible detail showing the Capitol was unfinished, such as the single completed wing, the low unfinished walls at the left, or the missing dome and center.",
+     "notEarned": "Naming the building or its title without pointing to a visible sign of incompletion does not earn the point."
     }
    ]
   },
   {
    "part": "b",
    "points": 1,
-   "prompt": "Explain ONE way the drawing reflects the Constitution's design for Congress.",
-   "modelAnswer": "The drawing shows one building for Congress, matching the Constitution's design of a single Congress holding all legislative power. Article I vests that power in one Congress of two houses, the Senate and the House.",
+   "prompt": "Explain ONE way the drawing reflects the position of the federal government in 1800.",
+   "modelAnswer": "The drawing shows a government that had just taken its permanent seat but was still being built. Congress first met in Washington in November 1800, with the Senate in this completed north wing and both houses crowded into the single finished north wing, and the classical stone wing standing alone on open ground asserted the republic’s permanence even while its capital remained mostly unbuilt.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one way the drawing reflects the Constitution's design for Congress, such as the single building for one Congress or the Capitol as the seat of the legislative branch.",
-     "notEarned": "Saying only that Congress meets in the Capitol, without linking the drawing to the Constitution's design, does not earn the point."
+     "criterion": "Explains one way a visible detail reflects the federal government in 1800, such as the single finished wing showing a newly seated Congress in an unfinished capital, or the classical stone architecture asserting the new republic’s legitimacy and permanence.",
+     "notEarned": "Describing the building without connecting a visible detail to the federal government’s position in 1800 does not earn the point."
     }
    ]
   },
@@ -81,11 +81,11 @@
    "part": "c",
    "points": 1,
    "prompt": "Explain ONE limit of the drawing as evidence about Congress in 1800.",
-   "modelAnswer": "The drawing shows only the outside of one wing, not Congress at work, so it cannot show what the Senate or the House debated or decided. It is also a later rendering from Glenn Brown's history, not a view made in 1800, so it shows the building as the historian reconstructed it.",
+   "modelAnswer": "The drawing is Glenn Brown’s reconstruction published in 1900–1903, a century after the scene it depicts, so it shows the building as a later historian rebuilt it from records rather than as anyone saw it in 1800. It also shows only the building’s exterior, so it cannot show Congress debating, voting, or dividing between its two houses.",
    "scoring": [
     {
      "points": 1,
-     "criterion": "Explains one limit of the drawing as evidence, such as that it shows only the building's outside, that it shows no session of Congress, or that it is a later rendering rather than a view made in 1800.",
+     "criterion": "Explains one limit of the drawing as evidence, such as that it is a 1900–1903 reconstruction rather than an 1800 view, or that an exterior view cannot show Congress at work.",
      "notEarned": "Saying only that one drawing cannot show everything, with no specific limit, does not earn the point."
     }
    ]
@@ -101,5 +101,6 @@
    "license": "Public domain",
    "source_url": "https://commons.wikimedia.org/wiki/File:The_Capitol_in_1800_taken_from_advanced_proof_of_plate_38_History_of_the_United_States_Capitol_by_Glenn_Brown_LCCN2014649261.jpg"
   }
- ]
+ ],
+ "title": "The Capitol in 1800, Glenn Brown reconstruction"
 }
