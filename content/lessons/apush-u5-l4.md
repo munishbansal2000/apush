@@ -296,7 +296,7 @@ How to think about it: part a asks for Rhodes’s claim, so restate what each si
 
 ### Worked item 2 — Military Conflict in the Civil War
 
-The stimulus is a paraphrase of historian James McPherson’s argument that Americans on both sides expected a short, glorious war in 1861, yet the conflict dragged on for four years. He writes that the South’s will to resist and the North’s need to conquer an entire society made anything swift impossible.
+The stimulus is a paraphrase of historian James McPherson’s argument that Americans on both sides expected a short, glorious war in 1861, yet the conflict dragged on for four years. He writes that both sides were determined to fight for incompatible aims — Union and independence — and that early battles destroyed neither army, as soldiers learned to entrench and absorb heavy losses without collapsing. As the war lengthened, its purposes widened: by 1863 the Union was fighting to end slavery as well as to restore the Union.
 
 a. Briefly explain ONE reason the Civil War lasted longer than people in 1861 expected.
 
@@ -306,11 +306,11 @@ b. Briefly explain a SECOND reason the Civil War lasted longer than people in 18
 
 Model answer: A second reason was new weaponry. The rifled musket made close fighting far deadlier and gave the defense the advantage over the offense, so battles became longer-range firefights and less decisive, and neither army could win the war with one victory.
 
-c. Briefly explain ONE important turning point of the Civil War.
+c. Briefly explain ONE way the war's length, as described in the passage, changed what the war was fought over.
 
-Model answer: One turning point came in July 1863, when the Union won at Gettysburg and captured Vicksburg in the same week. Lee’s invasion of the North failed, and Grant’s victory gave the Union the whole Mississippi River and split the Confederacy in two. After that summer the Confederacy was in retreat.
+Model answer: Because the war dragged on, the Union's purposes widened: by 1863, with emancipation proclaimed, the North was fighting to end slavery as well as to restore the Union, as the passage describes.
 
-How to think about it: parts a and b ask for two different reasons the war lasted, so name the size of the task first and the weapons second. Part c asks for one turning point, so name July 1863 and say what changed on both fronts.
+How to think about it: parts a and b ask for two different reasons the war lasted, so name the size of the task first and the weapons second. Part c asks how the war's length changed what the war was fought over, so point to the passage's last idea: by 1863 the Union was fighting to end slavery as well as to restore the Union.
 
 ### Worked item 3 — Government Policies During the Civil War
 
