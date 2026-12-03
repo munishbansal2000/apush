@@ -43,7 +43,7 @@
   ]
  },
  "stimulus_set": null,
- "source": "original; documents drawn from paraphrases of public-domain federal documents, book-grounded data, and a description of a wartime poster",
+ "source": "original; documents are public-domain primary sources (see each document's source line)",
  "title": "War Mobilization and Society, 1941–1945",
  "prompt": "Evaluate the extent to which mobilization for World War II changed American society between 1941 and 1945.",
  "documents": [
@@ -51,18 +51,18 @@
    "n": 1,
    "kind": "text",
    "date": "1941",
-   "title": "Summary: Executive Order 8802",
-   "source": "Signed June 25, 1941, summarized.",
-   "text": "There shall be no discrimination in defense industries or in government training programs because of race, creed, color, or national origin. A Fair Employment Practices Committee shall receive and investigate complaints of discrimination.",
+   "title": "Executive Order 8802, 1941",
+   "source": "Executive Order 8802, June 25, 1941 (Franklin D. Roosevelt Library).",
+   "text": "there shall be no discrimination in the employment of workers in defense industries or government because of race, creed, color, or national origin ... administered without discrimination because of race, creed, color, or national origin ... There is established in the Office of Production Management a Committee on Fair Employment Practice. ... The Committee shall receive and investigate complaints of discrimination",
    "sourcing": "A presidential order issued before the United States entered the war. It states a rule for employers, and it creates a committee to hear complaints."
   },
   {
    "n": 2,
    "kind": "text",
    "date": "1942",
-   "title": "Summary: Executive Order 9066",
-   "source": "Signed February 19, 1942, summarized.",
-   "text": "Military commanders may exclude any or all persons from designated military areas. The order names no group, but it gives commanders the power to remove people from the West Coast.",
+   "title": "Executive Order 9066, 1942",
+   "source": "Executive Order 9066, February 19, 1942 (National Park Service).",
+   "text": "I hereby authorize and direct the Secretary of War, and the Military Commanders whom he may from time to time designate, whenever he or any designated Commander deems such action necessary or desirable, to prescribe military areas in such places and of such extent as he or the appropriate Military Commander may determine, from which any or all persons may be excluded…",
    "sourcing": "A presidential order signed weeks after Pearl Harbor. It gives commanders broad power and names no group, so the reader must see who it was used against."
   },
   {
@@ -78,9 +78,9 @@
    "n": 4,
    "kind": "text",
    "date": "1942",
-   "title": "Summary: The Bracero agreement",
-   "source": "The United States-Mexico farm labor agreement, August 1942, summarized.",
-   "text": "The United States and Mexico agree that Mexican workers may enter the United States on temporary contracts to work on farms. The workers shall not be drafted into the military, and the agreement covers the wartime emergency.",
+   "title": "Bracero agreement, 1942",
+   "source": "Agreement between the United States and Mexico for the Temporary Migration of Mexican Agricultural Workers, August 4, 1942; General Provisions as revised April 26, 1943, 57 Stat. 1152.",
+   "text": "For the Temporary Migration of Mexican Agricultural Workers to the United States ... It is understood that Mexicans contracting to work in the United States shall not be engaged in any military service. ... Mexicans entering the United States under this understanding shall not be employed to displace other workers, or for the purpose of reducing rates of pay previously established.",
    "sourcing": "An agreement between two governments, signed in wartime. It arranges temporary labor, not permanent settlement."
   },
   {
@@ -96,9 +96,9 @@
    "n": 6,
    "kind": "text",
    "date": "1944",
-   "title": "Summary: The Korematsu decision",
-   "source": "Justice Hugo Black's majority opinion, Korematsu v. United States, decided December 1944, summarized.",
-   "text": "The exclusion order rested not on racial hostility but on wartime military judgments about invasion fears and security, which Congress had empowered the military to act upon. Courts must defer to military judgments in wartime.",
+   "title": "Korematsu v. United States, 1944",
+   "source": "Korematsu v. United States, 323 U.S. 214 (1944), opinion of the Supreme Court by Justice Black (Cornell Legal Information Institute).",
+   "text": "we are unable to conclude that it was beyond the war power of Congress and the Executive to exclude those of Japanese ancestry from the West Coast war area at the time they did. ... The judgment that exclusion of the whole group was for the same reason a military imperative answers the contention that the exclusion was in the nature of group punishment based on antagonism to those of Japanese origin.",
    "sourcing": "A Supreme Court majority opinion, written by a justice defending the government's action. It states the Court's reasoning, not a neutral history."
   },
   {

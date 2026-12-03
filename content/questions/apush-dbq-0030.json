@@ -52,7 +52,7 @@
   "source_note": "Seven documents, 1800-1845. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "source": "original; documents are public-domain primary sources (see each document's source line)",
  "title": "Slavery and Southern Society, 1800–1848",
  "prompt": "Evaluate the extent to which slavery shaped the development of Southern society in the period 1800–1848.",
  "documents": [
@@ -69,28 +69,28 @@
    "n": 2,
    "kind": "text",
    "date": "1808",
-   "title": "Summary: The trade ends, slavery grows",
-   "source": "Act Prohibiting Importation of Slaves, 1807 (effective January 1, 1808); United States census counts, summarized.",
+   "title": "Act Prohibiting Importation of Slaves (1807) and Census Returns",
+   "source": "Act Prohibiting Importation of Slaves, 2 Stat. 426 (1807), Statutes at Large; United States census returns for 1800 and 1820.",
    "sourcing": "A federal law and census counts; the law ended imports, not slavery itself.",
-   "text": "In 1808 Congress banned the importation of enslaved people into the United States, as the Constitution had allowed it to do. Yet the enslaved population kept growing, from 893,602 in 1800 to 1,538,022 in 1820, by natural increase and the domestic slave trade."
+   "text": "That from and after the first day of January, one thousand eight hundred and eight, it shall not be lawful to import or bring into the United States or the territories thereof from any foreign kingdom, place, or country, any negro, mulatto, or person of colour, with intent to hold, sell, or dispose of such negro, mulatto, or person of colour, as a slave, or to be held to service or labour. [Census — slaves: 1800, 893,602; 1820, 1,538,022.]"
   },
   {
    "n": 3,
    "kind": "text",
    "date": "1822",
-   "title": "Summary: A conspiracy in Charleston",
-   "source": "Summary of the record of the Denmark Vesey conspiracy, Charleston, South Carolina, 1822.",
+   "title": "James Hamilton Jr., An Account of the Late Intended Insurrection (Charleston, 1822)",
+   "source": "James Hamilton Jr., An Account of the Late Intended Insurrection Among a Portion of the Blacks of This City (Charleston, 1822), Project Gutenberg.",
    "sourcing": "An account based on trial records, which white officials wrote and may have shaped.",
-   "text": "In 1822, Denmark Vesey, a free Black carpenter in Charleston, South Carolina, was accused of planning a rising of enslaved people. Vesey and dozens of others were hanged, and South Carolina tightened its laws on Black movement and assembly."
+   "text": "...many of us are determined to right ourselves! ... we are determined to shake off our bondage, and for this purpose we stand on a good foundation, many have joined... Sentence of death was passed on these six men, on the 28th of June, and they were executed on the 2d of July. ... there is nothing they are bad enough to do, that we are not powerful enough to punish."
   },
   {
    "n": 4,
    "kind": "text",
    "date": "1831",
-   "title": "Summary: Turner's rebellion",
-   "source": "Summary of the record of Nat Turner's rebellion, Southampton County, Virginia, August 1831.",
-   "sourcing": "A summary of the rebellion and its aftermath, drawn from Virginia records.",
-   "text": "In August 1831, Nat Turner led enslaved people in Southampton County, Virginia, in a rebellion that killed more than fifty white people. The rising was put down, Turner was hanged, and the Virginia legislature debated emancipation in the winter of 1831–32 before rejecting it and tightening the state's slave codes."
+   "title": "The Confessions of Nat Turner (1831)",
+   "source": "The Confessions of Nat Turner (Southampton County, Virginia, 1831), as taken down by Thomas R. Gray, Internet Archive.",
+   "sourcing": "Turner's confession, dictated to a white lawyer in his jail cell and published in 1831.",
+   "text": "...it was quickly agreed we should commence at home (Mr. J. Travis') on that night, and until we had armed and equipped ourselves, and gathered sufficient force, neither age nor sex was to be spared, (which was invariably adhered to.) ... The murder of this family, five in number, was the work of a moment, not one of them awoke... Our number amounted now to fifty or sixty, all mounted and armed with guns, axes, swords and clubs..."
   },
   {
    "n": 5,
@@ -114,10 +114,10 @@
    "n": 7,
    "kind": "text",
    "date": "1845",
-   "title": "Summary: Texas joins the Union",
-   "source": "Summary of the annexation of Texas, 1845.",
-   "sourcing": "A summary of the annexation of Texas: Texas asked to join the Union in 1836 and was admitted in 1845.",
-   "text": "In 1845 the United States annexed Texas, a republic founded by American settlers who had brought slavery with them onto cotton land. Texas entered as a slave state, and its admission had been delayed for nine years because presidents feared it would deepen the sectional fight over slavery."
+   "title": "Joint Resolution for Annexing Texas (1845)",
+   "source": "Joint Resolution for Annexing Texas, 5 Stat. 797, approved March 1, 1845, Statutes at Large, Library of Congress.",
+   "sourcing": "Congress consents to admit Texas as a state, on conditions about slavery in states carved from it.",
+   "text": "That Congress doth consent that the territory properly included within, and rightfully belonging to the Republic of Texas, may be erected into a new State, to be called the State of Texas... lying south of thirty-six degrees thirty minutes north latitude, commonly known as the Missouri compromise line, shall be admitted into the Union with or without slavery, as the people of each State asking admission may desire."
   }
  ],
  "rubric": [

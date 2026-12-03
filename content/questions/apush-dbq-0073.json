@@ -43,7 +43,7 @@
   ]
  },
  "stimulus_set": null,
- "source": "original; documents drawn from paraphrases of public-domain federal documents and commanders' orders, book-grounded battle figures, and a description of a wartime photograph",
+ "source": "original; documents are public-domain primary sources (see each document's source line)",
  "title": "American Strategy in World War II, 1941–1945",
  "prompt": "Evaluate the extent to which American military strategy contributed to the Allied victory in World War II between 1941 and 1945.",
  "documents": [
@@ -51,9 +51,9 @@
    "n": 1,
    "kind": "text",
    "date": "1941",
-   "title": "Summary: The Europe-first decision",
-   "source": "The agreement reached by President Roosevelt and Prime Minister Churchill at the Washington conference, December 1941-January 1942, summarized.",
-   "text": "The United States and Britain agreed that Germany would be defeated first, even though Japan had attacked the United States directly. Germany, with its armies and industry in Europe, was judged the greater danger to Britain and the Soviet Union.",
+   "title": "Europe-first strategy paper, 1941",
+   "source": "Paper WW-1 (U.S. Revised), 'American-British Strategy,' Washington Conference, December 1941, Proceedings of the American-British Joint Chiefs of Staff Conferences (U.S. Government Printing Office).",
+   "text": "Germany was the predominant member of the Axis Powers, and consequently the Atlantic and European area was considered to be the decisive theatre. ... Much has happened since February last, but notwithstanding the entry of Japan into the War, our view remains that Germany is still the prime enemy and her defeat is the key to victory. Once Germany is defeated, the collapse of Italy and the defeat of Japan must follow.",
    "sourcing": "An agreement between two allied leaders, made before American troops had fought a major battle. It states a priority, not a report of what happened."
   },
   {
@@ -69,27 +69,27 @@
    "n": 3,
    "kind": "text",
    "date": "1942",
-   "title": "Summary: The fight for Guadalcanal",
-   "source": "U.S. Marine Corps accounts of the Guadalcanal campaign, August 1942-February 1943, summarized.",
-   "text": "Marines landed on Guadalcanal in August 1942, the first American offensive in the Pacific. Months of jungle fighting followed, and the Japanese fought fiercely for the island before withdrawing in February 1943.",
+   "title": "Guadalcanal campaign, 1942-1943",
+   "source": "U.S. Army Center of Military History, American Military History, chapter 23 (history.army.mil).",
+   "text": "... the objective of their first offensive. The offensive began on August 7, 1942, when the 1st Marine Division landed on Guadalcanal and nearby islands in the southern Solomons. The Japanese reacted vigorously. ... The last act came in February 1943, when the 43d Division moved into the Russell Islands, thirty-five miles northwest of Guadalcanal. ... in the jungles of Guadalcanal",
    "sourcing": "An account written from the Marines' side of the fighting. It describes what the campaign cost, not what it proved."
   },
   {
    "n": 4,
    "kind": "text",
    "date": "1943",
-   "title": "Summary: The landings in Sicily",
-   "source": "Allied reports on the invasion of Sicily, July 1943, summarized.",
-   "text": "Allied troops landed in Sicily in July 1943 and took the island within weeks. The landing led the Italian king to dismiss Mussolini, and a new Italian government left the Axis, but German troops kept fighting up the Italian peninsula.",
+   "title": "Sicily campaign, 1943",
+   "source": "Albert N. Garland and Howard McGaw Smyth, Sicily and the Surrender of Italy, U.S. Army in World War II (U.S. Army Center of Military History).",
+   "text": "Not until 15 July—five days after the invasion—did the Combined Staff Planners draft a proposed reply ... Allied success achieved in Sicily as early as the first three days of operations ... About 1700, 25 July, the Italian monarch summoned Marshal Badoglio, informed him of his appointment as Head of Government ... formally decided to separate Italy from the alliance with Germany and to seek an armistice with the Allies",
    "sourcing": "An Allied report on a successful landing. It records both the gain and the limit: Italy left the Axis, but German resistance continued."
   },
   {
    "n": 5,
    "kind": "text",
    "date": "1944",
-   "title": "Summary: Eisenhower's order for D-Day",
-   "source": "General Dwight D. Eisenhower's Order of the Day to the troops, June 6, 1944, summarized.",
-   "text": "On June 6, 1944, General Eisenhower told the troops landing in Normandy that they were beginning a great crusade to destroy German tyranny and free the peoples of Europe. He said the eyes of the world were upon them, and the hopes of liberty-loving people everywhere marched with them.",
+   "title": "Eisenhower's Order of the Day, 1944",
+   "source": "General Dwight D. Eisenhower, Order of the Day, June 6, 1944, in Forrest C. Pogue, The Supreme Command, U.S. Army in World War II, Appendix F (U.S. Army Center of Military History).",
+   "text": "You are about to embark upon the Great Crusade, toward which we have striven these many months. The eyes of the world are upon you. The hopes and prayers of liberty-loving people everywhere march with you. In company with our brave Allies and brothers-in-arms on other Fronts you will bring about the destruction of the German war machine, the elimination of Nazi tyranny over oppressed peoples of Europe, and security for ourselves in a free world.",
    "sourcing": "A commander's message to his troops on the morning of the invasion. It was written to inspire, not to report facts."
   },
   {
@@ -105,9 +105,9 @@
    "n": 7,
    "kind": "text",
    "date": "1945",
-   "title": "Summary: The Japanese surrender",
-   "source": "Summary of the surrender ceremony aboard the battleship USS Missouri in Tokyo Bay, September 2, 1945.",
-   "text": "On September 2, 1945, Japanese representatives signed the surrender aboard the battleship USS Missouri in Tokyo Bay, in the presence of General Douglas MacArthur and Allied officers. The signing ended World War II.",
+   "title": "Japanese surrender instrument, 1945",
+   "source": "Japanese Instrument of Surrender, signed aboard USS Missouri, Tokyo Bay, September 2, 1945, 59 Stat. 1733 (govinfo).",
+   "text": "We hereby proclaim the unconditional surrender to the Allied Powers of the Japanese Imperial General Headquarters and of all Japanese armed forces and all armed forces under Japanese control wherever situated. We hereby command all Japanese forces wherever situated and the Japanese people to cease hostilities forthwith. ... Signed at TOKYO BAY, JAPAN ... on the SECOND day of SEPTEMBER 1945",
    "sourcing": "A formal ceremony staged for the world to see. It marks the end of the war, not the fighting that led to it."
   }
  ],

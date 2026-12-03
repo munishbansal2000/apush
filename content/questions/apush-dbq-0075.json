@@ -46,7 +46,7 @@
   ]
  },
  "stimulus_set": null,
- "source": "original; documents drawn from paraphrases of 1910-1942 laws, orders, and speeches, and a description of a 1937 government poster",
+ "source": "original; documents are public-domain primary sources (see each document's source line)",
  "title": "Federal Role in Society and Economy, 1900–1945",
  "prompt": "Evaluate the extent to which the federal government's role in American society and the economy changed from 1900 to 1945.",
  "documents": [
@@ -54,45 +54,45 @@
    "n": 1,
    "kind": "text",
    "date": "1910",
-   "title": "Summary: The New Nationalism",
-   "source": "President Theodore Roosevelt's \"New Nationalism\" speech, Osawatomie, Kansas, August 31, 1910, summarized.",
-   "text": "Roosevelt said the executive power should act as the steward of the public welfare, and that government should serve human welfare rather than property and represent all the people rather than any one class.",
+   "title": "The New Nationalism, 1910",
+   "source": "Theodore Roosevelt, 'The New Nationalism,' speech at Osawatomie, Kansas, August 31, 1910, in The New Nationalism (Outlook Co., 1910) (American Yawp Reader).",
+   "text": "This New Nationalism regards the executive power as the steward of the public welfare. It demands of the judiciary that it shall be interested primarily in human welfare rather than in property, just as it demands that the representative body shall represent all the people rather than any one class or section of the people. ... The object of government is the welfare of the people.",
    "sourcing": "A campaign speech by a former president setting out a reform program. It states an aim, not a law already passed."
   },
   {
    "n": 2,
    "kind": "text",
    "date": "1913",
-   "title": "Summary: New tools for Washington",
-   "source": "Summary of the Sixteenth Amendment and the Federal Reserve Act, 1913.",
-   "text": "In 1913 the Sixteenth Amendment gave Congress power to tax incomes, and the Federal Reserve Act created a central banking system to control credit and stabilize the money supply. For the first time the federal government had both a broad revenue base and a central bank.",
+   "title": "Income tax and the Federal Reserve, 1913",
+   "source": "Sixteenth Amendment to the Constitution, ratified 1913 (Congress.gov), and Federal Reserve Act of December 23, 1913, 38 Stat. 251.",
+   "text": "The Congress shall have power to lay and collect taxes on incomes, from whatever source derived, without apportionment among the several States, and without regard to any census or enumeration. ... To provide for the establishment of Federal reserve banks, to furnish an elastic currency, to afford means of rediscounting commercial paper, to establish a more effective supervision of banking in the United States",
    "sourcing": "Two 1913 measures described together. They gave Washington permanent tools, not just a one-time response to a crisis."
   },
   {
    "n": 3,
    "kind": "text",
    "date": "1917",
-   "title": "Summary: The Espionage Act",
-   "source": "June 1917, summarized.",
-   "text": "The act made it a crime to interfere with military recruiting or to speak against the war effort. The government jailed critics, including the Socialist leader Eugene V. Debs, and in Schenck v. United States (1919) the Supreme Court upheld the convictions.",
+   "title": "Debs v. United States, 1919",
+   "source": "Debs v. United States, 249 U.S. 211 (1919) (Cornell Legal Information Institute).",
+   "text": "This is an indictment under the Espionage Act of June 15, 1917. ... he obstructed and attempted to obstruct the recruiting and enlistment service of the United States. ... The defendant was found guilty and was sentenced to ten years' imprisonment on each of the two counts. ... we are of opinion that the verdict on the fourth count ... must be sustained. ... Judgment affirmed.",
    "sourcing": "A wartime law. Students should weigh its claim of military necessity against its effect on speech."
   },
   {
    "n": 4,
    "kind": "text",
    "date": "1924",
-   "title": "Summary: The National Origins Act",
-   "source": "1924, summarized.",
-   "text": "The act set yearly quotas for immigrants at 2 percent of each nationality's population in the United States in 1890, a formula that favored northern and western Europeans. It barred immigration from Asia almost entirely.",
+   "title": "Immigration Act of 1924",
+   "source": "Immigration Act of May 26, 1924, 43 Stat. 153, sections 11(a) and 13(c).",
+   "text": "The annual quota of any nationality shall be 2 per centum of the number of foreign-born individuals of such nationality resident in continental United States as determined by the United States census of 1890, but the minimum quota of any nationality shall be 100. ... No alien ineligible to citizenship shall be admitted to the United States unless such alien ... is not an immigrant as defined in section 3.",
    "sourcing": "A law that used federal power to choose who could enter the country. It shows Washington managing the population, not only the economy."
   },
   {
    "n": 5,
    "kind": "text",
    "date": "1935",
-   "title": "Summary: The Social Security Act",
-   "source": "August 1935, summarized.",
-   "text": "The act created old-age pensions for retired workers, unemployment insurance, and aid for dependent children, paid for by taxes on workers and employers. Farm and domestic workers, many of them Black and Latino, were left out of the pension system.",
+   "title": "Social Security Act, 1935",
+   "source": "Social Security Act of August 14, 1935, 49 Stat. 620 (FRASER).",
+   "text": "... establishing a system of Federal old-age benefits ... dependent and crippled children ... unemployment compensation laws ... The term 'employment' means any service, of whatever nature, performed within the United States by an employee for his employer, except (1) Agricultural labor; (2) Domestic service in a private home ...",
    "sourcing": "A New Deal law that made the federal government a permanent provider of income security. Its exclusions show the limits of that promise."
   },
   {
@@ -108,9 +108,9 @@
    "n": 7,
    "kind": "text",
    "date": "1942",
-   "title": "Summary: Executive Order 9066",
-   "source": "February 1942, summarized.",
-   "text": "President Roosevelt ordered the removal of about 120,000 Japanese Americans, most of them citizens, from the West Coast to camps in the interior. In Korematsu v. United States (1944) the Supreme Court upheld the order as a wartime necessity.",
+   "title": "Executive Order 9066, 1942",
+   "source": "Executive Order 9066, February 19, 1942 (National Park Service).",
+   "text": "I hereby authorize and direct the Secretary of War, and the Military Commanders whom he may from time to time designate, whenever he or any designated Commander deems such action necessary or desirable, to prescribe military areas in such places and of such extent as he or the appropriate Military Commander may determine, from which any or all persons may be excluded…",
    "sourcing": "A wartime order by the president alone, without a vote of Congress. Students should weigh its wartime setting against the rights of citizens."
   }
  ],

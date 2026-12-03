@@ -57,7 +57,7 @@
   "source_note": "Seven documents, 1830-1840. See documents."
  },
  "stimulus_set": null,
- "source": "original; documents are public-domain primary sources or paraphrases of them (see each document's sourcing note)",
+ "source": "original; documents are public-domain primary sources (see each document's source line)",
  "title": "Federal vs. State Power, 1828–1840",
  "prompt": "Evaluate the extent to which federal power grew relative to state power in the period 1828-1840.",
  "documents": [
@@ -65,28 +65,28 @@
    "n": 1,
    "kind": "text",
    "date": "1828",
-   "title": "Summary: Calhoun states the compact theory",
-   "source": "Summary of John C. Calhoun, South Carolina Exposition and Protest, 1828 (published anonymously).",
+   "title": "The South Carolina Exposition and Protest",
+   "source": "John C. Calhoun, South Carolina Exposition and Protest, adopted by the South Carolina legislature, December 1828 (Works of John C. Calhoun, vol. VI, 1855), Internet Archive.",
    "sourcing": "The vice president, writing anonymously, sets out the doctrine South Carolina later used.",
-   "text": "Calhoun argued that the Constitution was a compact among sovereign states. Since the states created the federal government, any state could declare a federal law it found unconstitutional null and void within its borders."
+   "text": "[A]ll powers not expressly delegated… are reserved… to the States or the people. … [T]he sovereignty resides in the people of the several States who created it. … [T]he act of Congress… imposing duties on imports,—not for revenue, but the protection of one branch of industry at the expense of others,—is unconstitutional, unequal, and oppressive… to determine in what manner they ought to be declared null and void within the limits of the State."
   },
   {
    "n": 2,
    "kind": "text",
    "date": "1830",
-   "title": "Summary: Hayne defends the states",
-   "source": "Summary of Robert Y. Hayne, speech in the Senate, January 1830.",
+   "title": "Hayne defends the states",
+   "source": "Senator Robert Y. Hayne, speech in reply to Daniel Webster, U.S. Senate, January 21 and 25, 1830 (Register of Debates, 21st Congress), U.S. Senate.",
    "sourcing": "A South Carolina senator answers Webster in the debate over tariffs and nullification.",
-   "text": "Hayne argued that the Union was created by the states to serve their interests, so the states kept the right to judge federal laws. He warned that the tariff served northern manufacturers at the South's expense."
+   "text": "We solemnly declare that we believe the system to be wholly unconstitutional, and a violation of the compact between the states and the Union… it has spread ruin and devastation through the land, and prostrated our hopes in the dust… a system, “which not enriches them, but makes us poor indeed.”"
   },
   {
    "n": 3,
    "kind": "text",
    "date": "1830",
-   "title": "Summary: The Removal Act",
-   "source": "Summary of the Indian Removal Act of 1830.",
-   "sourcing": "A summary of the federal law that set removal in motion.",
-   "text": "Congress passed the Indian Removal Act, authorizing the president to negotiate the removal of tribes east of the Mississippi to land west of the river. Jackson presented the move as protection for the tribes; Georgia pressed for Cherokee land."
+   "title": "The Removal Act",
+   "source": "Indian Removal Act, May 28, 1830, §§1 and 3 (4 Stat. 411), U.S. Statutes at Large via govinfo.",
+   "sourcing": "The federal law that set removal in motion, passed by Congress and signed by President Jackson.",
+   "text": "That it shall and may be lawful for the President of the United States to cause so much of any territory… to be divided into a suitable number of districts, for the reception of such tribes or nations of Indians as may choose to exchange the lands where they now reside, and remove there… [T]he United States will forever secure and guaranty to them, and their heirs or successors, the country so exchanged with them."
   },
   {
    "n": 4,
@@ -102,10 +102,10 @@
    "n": 5,
    "kind": "text",
    "date": "1833",
-   "title": "Summary: The Force Bill",
-   "source": "Summary of the Force Bill and the Compromise Tariff of 1833.",
-   "sourcing": "A summary of Congress's two-part answer to nullification.",
-   "text": "Congress passed the Force Bill, authorizing the president to use military force to collect the tariff in South Carolina. On the same day it passed a compromise tariff that cut rates gradually to 20 percent by 1842."
+   "title": "The Force Bill",
+   "source": "Force Act, March 2, 1833, §5 (4 Stat. 632), and Compromise Tariff Act, March 2, 1833, §1 (4 Stat. 629), U.S. Statutes at Large via govinfo.",
+   "sourcing": "Congress's two-part answer to nullification: a force act and a compromise tariff.",
+   "text": "…[I]s obstructed by the employment of military force, or by any other unlawful means, too great to be overcome by the ordinary course of judicial proceeding… the President shall be, and hereby is, authorized, promptly to employ such means to suppress the same, and to cause the said laws or process to be duly executed. … [W]here duties… shall exceed twenty per centum on the value thereof, one tenth part of such excess shall be deducted…"
   },
   {
    "n": 6,

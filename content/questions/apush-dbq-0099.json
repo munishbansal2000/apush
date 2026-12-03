@@ -39,7 +39,7 @@
   "primary_sources": []
  },
  "stimulus_set": null,
- "source": "original; documents drawn from public-domain sources, paraphrases, and book-grounded data",
+ "source": "original; documents are public-domain primary sources (see each document's source line); 1 document(s) marked Summary are labeled summaries of sources not in the public domain",
  "title": "The New Deal and Citizens, 1933–1939",
  "prompt": "Evaluate the extent to which the New Deal changed the relationship between the federal government and American citizens from 1933 to 1939.",
  "documents": [
@@ -47,19 +47,19 @@
    "n": 1,
    "kind": "text",
    "date": "1933",
-   "title": "Summary: Relief as a duty",
-   "source": "Summary of Franklin Roosevelt's view of government relief, 1933.",
-   "text": "President Roosevelt argued that relief for the unemployed must be extended by the government, not as a matter of charity, but as a matter of social duty. The government, he said, owed help to citizens who could not help themselves.",
-   "sourcing": "An account of Roosevelt's view, written long after the events. A summary of his position, not his own words."
+   "title": "Relief as a duty",
+   "source": "President Franklin D. Roosevelt, Address at the White House Governors' Conference, March 6, 1933; Message to Congress on Unemployment Relief, March 21, 1933.",
+   "text": "The Federal Government, of course, does have to prevent anybody from starving [...] If it is proven that they cannot do any more and the funds are still insufficient, it is the duty of the Federal Government to step in. [...] The overwhelming majority of unemployed Americans, who are now walking the streets and receiving private or public relief, would infinitely prefer to work.",
+   "sourcing": "Roosevelt, in his first month in office, telling the governors and Congress that preventing starvation was a federal duty."
   },
   {
    "n": 2,
    "kind": "text",
    "date": "1933",
-   "title": "Summary: Saving the banks",
-   "source": "Summary of the bank holiday and the Banking Act of 1933.",
-   "text": "When Roosevelt took office in March 1933, banks were failing as frightened depositors withdrew their money. He closed all banks for four days so the government could inspect them, and the Banking Act of 1933 then created the Federal Deposit Insurance Corporation, which insured individual deposits.",
-   "sourcing": "An account of the bank holiday, written long after the events. A summary of the policy, not a voice from 1933."
+   "title": "Saving the banks",
+   "source": "President Franklin D. Roosevelt, fireside chat on the banking crisis, March 12, 1933; Banking Act of 1933 (48 Stat. 162), section 12B. The bank holiday ran March 6–9, 1933, while banks were examined before reopening.",
+   "text": "It was then that I issued the proclamation providing for the nation-wide bank holiday, and this was the first step in the Government's reconstruction of our financial and economic fabric. [...] No sound bank is a dollar worse off than it was when it closed its doors last Monday. [...] There is hereby created a Federal Deposit Insurance Corporation [...] to insure [...] the deposits of all banks which are entitled to the benefits of insurance under this section.",
+   "sourcing": "Roosevelt's fireside chat of March 12, 1933, explaining the bank holiday, with the Banking Act's deposit-insurance provision."
   },
   {
    "n": 3,
@@ -83,19 +83,19 @@
    "n": 5,
    "kind": "text",
    "date": "1936",
-   "title": "Summary: The Court strikes back",
-   "source": "Summary of Supreme Court decisions striking down New Deal laws, 1935–1936.",
-   "text": "In 1935 the Supreme Court struck down the National Industrial Recovery Act in Schechter Poultry Corp. v. United States, holding that Congress could not hand its lawmaking power to the executive branch. In 1936 the Court struck down the Agricultural Adjustment Act in United States v. Butler.",
-   "sourcing": "An account of the decisions, written long after the events. A summary of the rulings, not the opinions themselves."
+   "title": "The Court strikes back",
+   "source": "A.L.A. Schechter Poultry Corp. v. United States, 295 U.S. 495 (1935); United States v. Butler, 297 U.S. 1 (1936).",
+   "text": "Extraordinary conditions do not create or enlarge constitutional power. [...] We think that the code-making authority thus conferred is an unconstitutional delegation of legislative power. [...] The act invades the reserved rights of the states. It is a statutory plan to regulate and control agricultural production, a matter beyond the powers delegated to the federal government.",
+   "sourcing": "The Court's own opinions striking down the NIRA codes and the AAA."
   },
   {
    "n": 6,
    "kind": "text",
    "date": "1935",
-   "title": "Summary: Pressure from the left",
-   "source": "Summary of left-wing pressure for a more far-reaching New Deal, 1935.",
-   "text": "Critics on the left said the New Deal did not go far enough. Dr. Francis Townsend proposed a 200-dollar monthly pension for Americans over 60, and Senator Huey Long built thousands of Share Our Wealth clubs around a plan to cap large fortunes and guarantee every family a minimum income.",
-   "sourcing": "An account of the left's pressure, written long after the events. A summary of the plans, not the critics' own words."
+   "title": "Pressure from the left",
+   "source": "Senator Huey P. Long, Share Our Wealth platform, Congressional Record, February 5, 1934; Dr. Francis E. Townsend, testimony before the House Committee on Ways and Means, February 1935.",
+   "text": "In every community get together at once and organize a share-our-wealth society [...] To limit fortunes to such a few million dollars as will allow the balance of the American people to share in the wealth and profits of the land. [...] every deserving family shall share in the wealth of America for not less than one third of the average wealth [...] place them upon a $200 per month basis of pensioning, by the time we got down to the 60-year-olds",
+   "sourcing": "Long's Share Our Wealth platform and Townsend's testimony to Congress — the critics' own demands for more."
   },
   {
    "n": 7,
@@ -146,9 +146,9 @@
   {
    "points": 1,
    "skill": "3.B",
-   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as a later account written long after the events, or the Liberty League’s appeal written to rally business opposition. The explanation must address two documents.",
+   "criterion": "Sourcing: earns the point for explaining the relevance of a document's author, purpose, audience, or historical situation, such as Roosevelt addressing the governors in his first month in office, or the Liberty League’s appeal written to rally business opposition. The explanation must address two documents.",
    "notEarned": "Naming an author without explaining why the authorship matters does not earn the point.",
-   "workedExample": "Because Document 1 is a later account summarizing Roosevelt's view rather than his own 1933 words, its statement that relief was a social duty is useful for the position attributed to him, though a summary written long after cannot show how he persuaded contemporaries. Because Document 7 counts official unemployment rather than arguing a case, its decline from 24.9 percent in 1933 to 17.2 percent in 1939 is useful for measuring partial recovery, while leaving open how much New Deal policy caused the fall."
+   "workedExample": "Because Document 1 gives Roosevelt's own words to the governors and Congress in March 1933, its statement that preventing starvation was a federal duty shows the new expectation as the president himself argued it to contemporaries. Because Document 7 counts official unemployment rather than arguing a case, its decline from 24.9 percent in 1933 to 17.2 percent in 1939 is useful for measuring partial recovery, while leaving open how much New Deal policy caused the fall."
   },
   {
    "points": 1,
@@ -158,6 +158,6 @@
    "workedExample": "The change was real but uneven in coverage and result. Document 3 built pensions and unemployment insurance, yet it left farm workers and domestic workers out at first, so the federal floor had racial and occupational gaps. Document 7 shows unemployment still at 17.2 percent in 1939 after peaking at 24.9 percent. Citizens therefore gained a durable expectation of federal protection before they gained full inclusion or full recovery, making the relationship transformed and unfinished together."
   }
  ],
- "modelOutline": "Thesis: The New Deal changed the relationship between the government and its citizens to a great extent: by 1939 Americans expected the federal government to protect them against hard times, a duty no president before 1933 had accepted.\nContext: The 1920s ran on limited government, with Coolidge cutting taxes and Hoover refusing direct federal relief, while earlier panics in 1893 and 1907 had already shown the economy could collapse.\nEvidence: Documents 1-3 show the new duty taking shape: Roosevelt called relief a social duty, the FDIC insured bank deposits, and the Social Security Act built pensions and unemployment insurance.\nEvidence: Documents 4-5 show the limits and the pushback: the Liberty League denounced the New Deal as bolshevism, and the Supreme Court struck down the NIRA and the AAA.\nEvidence: Documents 6-7 show pressure and results: critics on the left demanded more, while unemployment fell from 24.9 percent in 1933 to 17.2 percent in 1939 but never below 14 percent.\nBeyond the documents: the court-packing plan of 1937 showed Roosevelt fighting the Court, and the election of 1936, won 523 to 8, showed voters endorsing the new relationship.\nSourcing: Document 1, a later account summarizing Roosevelt's view that relief was a social duty, not his own 1933 words, proves the new expectation attributed to his presidency without showing how he persuaded contemporaries. Document 7, a Bureau of Labor Statistics table counting official unemployment, falling from 24.9 percent in 1933 to 17.2 percent in 1939, measures a partial recovery rather than arguing that New Deal policy caused the fall. Together they support a great change in expectation alongside limits the numbers alone cannot explain.\nComplexity: The change was real but uneven: farm and domestic workers were left out of Social Security at first, and the Depression itself did not end until wartime production, yet the expectation of a federal floor survived.",
+ "modelOutline": "Thesis: The New Deal changed the relationship between the government and its citizens to a great extent: by 1939 Americans expected the federal government to protect them against hard times, a duty no president before 1933 had accepted.\nContext: The 1920s ran on limited government, with Coolidge cutting taxes and Hoover refusing direct federal relief, while earlier panics in 1893 and 1907 had already shown the economy could collapse.\nEvidence: Documents 1-3 show the new duty taking shape: Roosevelt called relief a social duty, the FDIC insured bank deposits, and the Social Security Act built pensions and unemployment insurance.\nEvidence: Documents 4-5 show the limits and the pushback: the Liberty League denounced the New Deal as bolshevism, and the Supreme Court struck down the NIRA and the AAA.\nEvidence: Documents 6-7 show pressure and results: critics on the left demanded more, while unemployment fell from 24.9 percent in 1933 to 17.2 percent in 1939 but never below 14 percent.\nBeyond the documents: the court-packing plan of 1937 showed Roosevelt fighting the Court, and the election of 1936, won 523 to 8, showed voters endorsing the new relationship.\nSourcing: Document 1, Roosevelt's own words to the governors and Congress in March 1933, proves the new expectation in the president's voice as he persuaded contemporaries: preventing starvation was now a federal duty. Document 7, a Bureau of Labor Statistics table counting official unemployment, falling from 24.9 percent in 1933 to 17.2 percent in 1939, measures a partial recovery rather than arguing that New Deal policy caused the fall. Together they support a great change in expectation alongside limits the numbers alone cannot explain.\nComplexity: The change was real but uneven: farm and domestic workers were left out of Social Security at first, and the Depression itself did not end until wartime production, yet the expectation of a federal floor survived.",
  "totalPoints": 7
 }

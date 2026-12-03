@@ -49,7 +49,7 @@
   "source_note": "DBQ: documents below are the stimulus."
  },
  "stimulus_set": null,
- "source": "original; documents are paraphrases of public sources or compiled tables (see each document's sourcing note)",
+ "source": "original; documents are public-domain primary sources (see each document's source line); 1 document(s) marked Summary are labeled summaries of sources not in the public domain",
  "title": "Cold War Foreign Policy, 1945–1962",
  "prompt": "Evaluate the extent to which the Cold War changed American foreign policy between 1945 and 1962.",
  "documents": [
@@ -66,19 +66,19 @@
    "n": 2,
    "kind": "text",
    "date": "February 1946",
-   "title": "Summary: Kennan's Long Telegram",
-   "source": "George Kennan, Long Telegram from Moscow, February 1946. Summarized from the original.",
-   "sourcing": "Kennan, an American diplomat in Moscow, reporting to Washington on Soviet motives and what American policy should be. Summarized from the telegram.",
-   "text": "Kennan argued that the Soviet Union was driven by ideology and old Russian insecurity to press outward wherever it met no firm resistance, and he urged the United States to answer with firm and patient containment over many years."
+   "title": "Telegram from George F. Kennan to the Department of State (the “Long Telegram”), February 22, 1946",
+   "source": "U.S. Department of State, Foreign Relations of the United States, 1946, Vol. VI (National Archives, RG 59, 861.00/2-2246)",
+   "sourcing": "Kennan, an American diplomat in Moscow, reporting to Washington on Soviet motives and what American policy should be.",
+   "text": "At bottom of Kremlin's neurotic view of world affairs is traditional and instinctive Russian sense of insecurity. ... Soviet power, unlike that of Hitlerite Germany, is neither schematic nor adventuristic. ... Impervious to logic of reason, and it is highly sensitive to logic of force. For this reason it can easily withdraw—and usually does—when strong resistance is encountered at any point."
   },
   {
    "n": 3,
    "kind": "text",
    "date": "March 1947",
-   "title": "Summary: The Truman Doctrine",
-   "source": "Harry S. Truman, address to a joint session of Congress, March 12, 1947. Summarized from the original.",
-   "sourcing": "Truman, speaking to Congress to request aid for Greece and Turkey, stating the wider rule behind the request. Summarized from the address.",
-   "text": "Truman said the United States must support free peoples who were resisting attempted subjugation by armed minorities or by outside pressures, and he asked Congress for aid to Greece and Turkey, warning that the fall of Greece would spread disorder through the Middle East."
+   "title": "President Harry S. Truman, Special Message to the Congress on Greece and Turkey (the Truman Doctrine), March 12, 1947",
+   "source": "Harry S. Truman Presidential Library; National Archives, Milestone Documents: Truman Doctrine (1947)",
+   "sourcing": "Truman, speaking to Congress to request aid for Greece and Turkey, stating the wider rule behind the request.",
+   "text": "...it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures. ... If Greece should fall under the control of an armed minority, the effect upon its neighbor, Turkey, would be immediate and serious. ... I therefore ask the Congress to provide authority for assistance to Greece and Turkey in the amount of $400,000,000 for the period ending June 30, 1948."
   },
   {
    "n": 4,
@@ -93,28 +93,28 @@
    "n": 5,
    "kind": "text",
    "date": "April 1949",
-   "title": "Summary: The North Atlantic Treaty, Article 5",
-   "source": "North Atlantic Treaty, signed April 4, 1949. Summarized from the original.",
-   "sourcing": "The founding treaty of NATO, signed by the United States, Canada, and ten Western European nations, setting out the alliance's central promise. Summarized from the treaty.",
-   "text": "The treaty said that an armed attack against one member in Europe or North America would be treated as an attack against them all, and that each member would help the one attacked with such action as it judged necessary."
+   "title": "North Atlantic Treaty, Article 5, signed at Washington, April 4, 1949",
+   "source": "U.S. Department of State, Foreign Relations of the United States, 1949, Vol. IV (63 Stat. 2241)",
+   "sourcing": "The founding treaty of NATO, signed by the United States, Canada, and ten Western European nations, setting out the alliance's central promise.",
+   "text": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all; and consequently they agree that, if such an armed attack occurs, each of them ... will assist the Party or Parties so attacked by taking forthwith, individually and in concert with the other Parties, such action as it deems necessary, including the use of armed force..."
   },
   {
    "n": 6,
    "kind": "text",
    "date": "April 1950",
-   "title": "Summary: NSC-68 calls for a military buildup",
-   "source": "National Security Council Paper 68 (NSC-68), April 1950. Summarized from the original.",
-   "sourcing": "A secret government planning paper, drafted under Secretary of State Dean Acheson and Paul Nitze, urging a much larger American military effort. Summarized from the paper.",
-   "text": "The paper argued that the Soviet Union sought to expand its power everywhere and that the United States must assume leadership of the free world, raising taxes and spending far more on its military to meet the threat."
+   "title": "NSC 68: United States Objectives and Programs for National Security, April 7, 1950",
+   "source": "National Security Council report to the President, declassified; U.S. Department of State, Foreign Relations of the United States, 1950, Vol. I",
+   "sourcing": "A secret government planning paper, drafted under Secretary of State Dean Acheson and Paul Nitze, urging a much larger American military effort.",
+   "text": "...the Soviet Union ... seeks to impose its absolute authority over the rest of the world. ... This fact imposes on us ... the responsibility of world leadership. ... A more rapid building up of the political, economic, and military strength of the free world... Budgetary considerations will need to be subordinated to the stark fact that our very independence as a nation may be at stake."
   },
   {
    "n": 7,
    "kind": "text",
    "date": "October 1962",
-   "title": "Summary: Kennedy announces the quarantine of Cuba",
-   "source": "John F. Kennedy, address on the Cuban Missile Crisis, October 22, 1962. Summarized from the original.",
-   "sourcing": "Kennedy, speaking on television to announce the discovery of Soviet missiles in Cuba and the American answer. Summarized from the address.",
-   "text": "Kennedy announced a naval quarantine of Cuba and demanded the removal of the Soviet missiles, warning that any missile launched from Cuba against the Western Hemisphere would be treated as an attack by the Soviet Union itself."
+   "title": "President John F. Kennedy, Radio and Television Report to the American People on the Soviet Arms Buildup in Cuba, October 22, 1962",
+   "source": "John F. Kennedy Presidential Library and Museum, Cuban Missile Crisis documents",
+   "sourcing": "Kennedy, speaking on television to announce the discovery of Soviet missiles in Cuba and the American answer.",
+   "text": "First: To halt this offensive buildup, a strict quarantine on all offensive military equipment under shipment to Cuba is being initiated. ... Third: It shall be the policy of this Nation to regard any nuclear missile launched from Cuba ... as an attack by the Soviet Union on the United States, requiring a full retaliatory response upon the Soviet Union. ... I call upon Chairman Khrushchev to halt and eliminate this ... threat to world peace..."
   }
  ],
  "rubric": [
