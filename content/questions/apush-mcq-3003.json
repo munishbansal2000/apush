@@ -1,0 +1,78 @@
+{
+ "id": "apush-mcq-3003",
+ "lesson": "apush-u2-l5",
+ "type": "mcq",
+ "pool": "practice",
+ "unit": 2,
+ "topics": [
+  "2.8",
+  "2.3"
+ ],
+ "skills": [
+  "5.B"
+ ],
+ "themes": [
+  "GEO",
+  "SOC"
+ ],
+ "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus_set": "hard-2026-12-07-set-001",
+ "stimulus": {
+  "kind": "text",
+  "text": "You ask why our tobacco sells cheaper than it did in my father's time, and why I now keep twenty enslaved laborers where he kept six servants. Land here is plentiful and worn soil is soon abandoned for fresh ground, so a planter's wealth lies not in careful husbandry but in hands enough to clear and tend broad acres. When I traveled to Boston last year I found another world: compact towns, small farms worked by families, and merchants who profit more from ships than soil. Their winters are hard and their fields stony, yet their towns endure because each family holds a modest lot and the church and town meeting bind them close. Here our parishes stretch for miles, our neighbors are scattered, and without bound labor no man could plant for the London market and survive the fall in prices.\n\n— a Virginia tobacco planter, writing to his London factor (merchant agent), 1724",
+  "source_note": "Original composition in period voice, written for this question (hard-2026-12-07). Not a verbatim historical document."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original composition in period voice written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Topic 2.8 Subject to Debate"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "Regional Differences in British North America"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 4",
+    "section": "The Evolution of Governance in Colonial North America"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "stem": "The passage best supports which causal claim about regional divergence in British North America?",
+ "options": [
+  {
+   "key": "A",
+   "text": "Colonial assemblies caused regional climates and soils to diverge",
+   "misconception": "Reverses the cause, making assemblies create the climates and soils they adapted to."
+  },
+  {
+   "key": "B",
+   "text": "London merchants required all colonies to adopt identical labor systems",
+   "misconception": "Assumes London imposed one labor system everywhere, though the passage shows two systems side by side."
+  },
+  {
+   "key": "C",
+   "text": "Differences in land, crops, and labor needs produced distinct societies"
+  },
+  {
+   "key": "D",
+   "text": "New England towns deliberately copied Chesapeake plantation patterns",
+   "misconception": "Reads a passage built on regional contrast as New England copying the plantations."
+  }
+ ],
+ "answerKey": "C",
+ "rationales": {
+  "general": "1. List what differs. Virginia has abundant land, tobacco for London, and bound labor; New England has stony fields, family farms, and compact towns.\n2. Ask what came first. Land, soil, climate, and crop markets shaped what each region needed from labor.\n3. Follow the chain. Tobacco prices and broad acres pushed Virginia toward enslaved labor and scattered settlement.\n4. State the claim the evidence supports. Different land, crops, and labor needs produced distinct societies.\nRemember: A causal claim must run from conditions to outcomes, never from institutions back to climate.",
+  "A": "Climate and soil preceded colonial legislatures; assemblies adapted to those conditions rather than causing them.",
+  "B": "The passage shows divergent labor systems coexisting within the same empire, contradicting a uniform mandate.",
+  "C": "Abundant land and tobacco prices pushed Virginia toward bound labor and dispersed settlement, while stony soil and town lots sustained family farms and compact towns in New England.",
+  "D": "The planter presents Boston's world as another world, the opposite of copying plantations."
+ }
+}

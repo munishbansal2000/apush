@@ -1,0 +1,93 @@
+{
+ "id": "apush-saq-0304",
+ "lesson": "apush-u6-l5",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 6,
+ "topics": [
+  "6.13",
+  "6.12"
+ ],
+ "skills": [
+  "1.B",
+  "5.B"
+ ],
+ "themes": [
+  "PCE",
+  "WXT"
+ ],
+ "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "A Chicago newspaper in 1896 reports that Democratic nominee William Jennings Bryan, addressing farmers and silver miners, declared that gold-standard policy was crushing farmers and miners, while Republican newspapers warned that free silver would destroy savings and credit.",
+  "source_note": "Original summary composition, written for this question (hard-2026-12-07)."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original summary composition written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 8",
+    "section": "Topic 6.13 Politics in the Gilded Age"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 18",
+    "section": "Gilded Age Politics"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 10",
+    "section": "National Politics"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Briefly describe ONE POLITICAL development illustrated by the stimulus.",
+   "modelAnswer": "Politically, the People's Party fused with the Democrats behind Bryan in 1896, aligning farm and mining states against the industrial Northeast. Fusion made a farm-and-mining protest vote into a national presidential campaign.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a political fact illustrated by the stimulus, such as People's Party fusion with the Democrats, sectional party alignment, or Bryan's nomination, with specific detail.",
+     "notEarned": "An economic grievance offered where a political development is asked does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly describe ONE ECONOMIC grievance behind the silver campaign.",
+   "modelAnswer": "Economically, deflation under the gold standard raised the real burden of farm mortgages while crop prices fell, so debtors demanded cheaper silver money. Cheaper silver money promised debts repaid in dollars closer to the prices farmers received.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming an economic fact behind the silver campaign, such as deflation raising real debt, falling crop prices, high railroad rates, or tight credit, linked to farmers or miners.",
+     "notEarned": "A political slogan repeated without the underlying economic condition does not earn the point; a grievance from the wrong era, such as the 1929 stock crash, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE reason the silver campaign failed to win the presidency in 1896.",
+   "modelAnswer": "Bryan lost because many urban wage earners feared silver inflation would raise prices faster than wages and because Republican fundraising and gold-standard confidence held industrial states for McKinley. The campaign's debtor appeal thus stopped at the edge of the industrial states Bryan needed.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for stating a reason the silver campaign failed in 1896, such as urban workers fearing inflation, Republican campaign resources, gold-standard confidence among creditors, or McKinley's strength in industrial states, and explaining how it cost Bryan votes.",
+     "notEarned": "A reason asserted with no vote link explained does not earn the point; stating that Bryan lost because McKinley received more votes, with no cause, does not earn the point."
+    }
+   ]
+  }
+ ],
+ "title": "The Silver Campaign of 1896"
+}

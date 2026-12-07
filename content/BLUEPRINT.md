@@ -1,16 +1,25 @@
 # PassMaster APUSH Blueprint
 
+Version 1.1 — 2026-12-07 (hard-2026-12-07 extension tranche; see section 1).
 Version 1.0 — 2026-11-26. Quotas are fixed; changes require the parent's word.
 
 ## 1. Totals
 
 | Type | Total | Practice | Test |
 |---|---:|---:|---:|
-| MCQ | 3,000 | 2,450 | 550 |
-| SAQ | 300 | 270 | 30 |
-| DBQ | 100 | 90 | 10 |
-| LEQ | 100 | 90 | 10 |
-| **All** | **3,500** | **2,900** | **600** |
+| MCQ | 3,036 | 2,486 | 550 |
+| SAQ | 306 | 276 | 30 |
+| DBQ | 102 | 92 | 10 |
+| LEQ | 102 | 92 | 10 |
+| **All** | **3,546** | **2,946** | **600** |
+
+Extension tranche hard-2026-12-07 (2026-12-07, parent order) adds 46
+practice questions to the 3,500-question bank above (MCQ +36, SAQ +6,
+DBQ +2, LEQ +2; test pool unchanged). Per-unit practice additions:
+U2 MCQ +3; U3 MCQ +3, SAQ +1; U4 MCQ +6, SAQ +1; U5 MCQ +6, SAQ +1;
+U6 MCQ +9, SAQ +1, DBQ +1; U7 MCQ +6, SAQ +1, LEQ +2; U8 MCQ +3, SAQ +1,
+DBQ +1. Section 2 and 3 tables below record the original 3,500 quotas;
+the validator QUOTAS table carries the extended totals.
 
 Test pool = 10 full-length practice exams, each 55 MCQ + 3 SAQ + 1 DBQ +
 1 LEQ = 60 questions. No question in both pools.

@@ -1,0 +1,78 @@
+{
+ "id": "apush-mcq-3009",
+ "lesson": "apush-u4-l3",
+ "type": "mcq",
+ "pool": "practice",
+ "unit": 4,
+ "topics": [
+  "4.5",
+  "4.6"
+ ],
+ "skills": [
+  "5.B"
+ ],
+ "themes": [
+  "WXT",
+  "GEO"
+ ],
+ "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus_set": "hard-2026-12-07-set-003",
+ "stimulus": {
+  "kind": "text",
+  "text": "Dear Brother, since the canal opened our wheat no longer rots waiting for wagons to Pittsburgh. Last fall I sold forty bushels in Cleveland at a price I could not have dreamed of when we hauled by ox-cart, and with the money I bought a cast-iron plow and cloth woven in a Massachusetts mill. Half the young men on our road now work for wages on the canal boats in summer and talk of land farther west, while our wives buy tea and sugar at the village store instead of trading butter with neighbors. Come out before spring if you can; a man with strong arms and a little cash may rise here faster than on father's worn acres, though he will owe the storekeeper and watch distant prices more than father ever did.\n\n— an Ohio farmer, writing to his brother in Pennsylvania, February 1832",
+  "source_note": "Original composition in period voice, written for this question (hard-2026-12-07). Not a verbatim historical document."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original composition in period voice written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.5 Market Revolution: Economic Transformations, B. Advances in Technology"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.5 Market Revolution: Economic Transformations, D. Regional Specialization"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "The Rise of Manufacturing"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "stem": "The passage best supports which causal relationship in the early republic?",
+ "options": [
+  {
+   "key": "A",
+   "text": "Improved transportation linked western farms to eastern markets"
+  },
+  {
+   "key": "B",
+   "text": "Village stores caused the invention of canals and steamboats alike",
+   "misconception": "Reverses the cause, making village stores invent the canals that fed them."
+  },
+  {
+   "key": "C",
+   "text": "Distant prices ended all debt and dependence among Ohio farmers",
+   "misconception": "Reads new debts to storekeepers as proof that dependence had ended."
+  },
+  {
+   "key": "D",
+   "text": "Massachusetts mills moved west to escape canal competition entirely",
+   "misconception": "Moves Massachusetts mills west, though the passage has their cloth traveling west instead."
+  }
+ ],
+ "answerKey": "A",
+ "rationales": {
+  "general": "1. Find the change. Before the canal, wheat rotted waiting for wagons; after it, wheat reached Cleveland buyers.\n2. Follow the goods both ways. Ohio wheat moved east while Massachusetts cloth moved west.\n3. Note the new dependence. The farmer owes the storekeeper and watches distant prices.\n4. State the relationship. Improved transportation linked western farms to eastern markets.\nRemember: A causal claim needs the mechanism in the passage: transport first, then prices, credit, and stores.",
+  "A": "The canal let Ohio wheat reach Cleveland buyers and brought Massachusetts cloth west, tying farm income to distant prices.",
+  "B": "Stores expanded after transport cut freight costs; retail did not invent the canal system.",
+  "C": "He explicitly says a newcomer will owe the storekeeper and watch distant prices, so dependence changed form rather than ending.",
+  "D": "He buys cloth woven in Massachusetts, showing goods moved west while mills remained in the East."
+ }
+}

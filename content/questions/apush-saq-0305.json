@@ -1,0 +1,93 @@
+{
+ "id": "apush-saq-0305",
+ "lesson": "apush-u7-l5",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 7,
+ "topics": [
+  "7.12",
+  "7.6"
+ ],
+ "skills": [
+  "1.B",
+  "5.B"
+ ],
+ "themes": [
+  "WXT",
+  "SOC"
+ ],
+ "reasoning": "continuity-change",
+ "difficulty": 4,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "mixed",
+  "text": "A 1943 War Manpower Commission poster, described in a government report, urges women to take factory jobs building aircraft, while a union newspaper the same year demands equal pay and childcare for the new women workers.",
+  "source_note": "Original summary composition, written for this question (hard-2026-12-07)."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original summary composition written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 9",
+    "section": "Topic 7.12 World War II: Mobilization"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 24",
+    "section": "World War II (1933-1945)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 11",
+    "section": "New Deal and WWII (1934-1945)"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "saq_slot": 3,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Briefly describe ONE way the federal government mobilized the home front during the Second World War.",
+   "modelAnswer": "The federal government mobilized the home front through the War Production Board, which directed factories to war production, and through manpower campaigns recruiting women into aircraft plants. Federal direction replaced peacetime markets with planned output for war.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a specific federal mobilization action, such as War Production Board allocation, rationing, the draft, war-bond drives, or manpower recruitment, with detail.",
+     "notEarned": "A general statement that the government helped, with no named action, does not earn the point; a First World War action offered without wartime specificity does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly describe ONE change in women's work or status during the war.",
+   "modelAnswer": "Women entered heavy industry in large numbers, earning industrial wages in jobs previously reserved for men. Industrial wages and union membership followed women into jobs coded male before the war.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a change in women's work or status during the war, such as entry into heavy industry, higher wages, union membership, or military auxiliary service, with a specific fact.",
+     "notEarned": "A change asserted with no fact, such as women were empowered, does not earn the point; a postwar change offered as wartime does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE limit on wartime change for women or another group.",
+   "modelAnswer": "Change was limited because women often received lower pay for the same work and were pushed out of many industrial jobs after 1945, showing that wartime inclusion depended on emergency labor needs. Emergency need, not a settled commitment to equality, had opened those jobs.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a limit on wartime change, such as unequal pay, postwar layoffs, segregated job assignments, childcare shortages, or Japanese American incarceration, and explaining why change remained incomplete.",
+     "notEarned": "A limit named with no explanation does not earn the point; claiming change was total, with no limit acknowledged, does not earn the point."
+    }
+   ]
+  }
+ ],
+ "title": "Women Workers and Wartime Mobilization, 1943"
+}

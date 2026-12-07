@@ -1,0 +1,92 @@
+{
+ "id": "apush-saq-0301",
+ "lesson": "apush-u3-l2",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 3,
+ "topics": [
+  "3.3",
+  "3.4"
+ ],
+ "skills": [
+  "3.A",
+  "5.B"
+ ],
+ "themes": [
+  "PCE"
+ ],
+ "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "A Boston newspaper in 1765 urges readers to refuse stamped paper, arguing that a tax laid by a Parliament in which colonists choose no members takes property without consent, and that merchants should suspend imports until the measure is repealed.",
+  "source_note": "Original summary composition, written for this question (hard-2026-12-07)."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original summary composition written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 5",
+    "section": "A. Colonial Resistance to British Policies in the Aftermath of the French and Indian War"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 9",
+    "section": "Stamp Act Crisis"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 7",
+    "section": "The Sugar Act, the Currency Act, and the Stamp Act"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Briefly describe ONE constitutional argument colonists used to oppose British taxation after 1763.",
+   "modelAnswer": "Colonists argued that Parliament could not tax them because they elected no members to it, so the Stamp Act of 1765 took property without consent. The claim rested on consent: property could be taken only by representatives the taxed had chosen.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a specific constitutional argument colonists used against British taxation, such as taxation without representation, consent of the governed, or the rights of Englishmen, with a fact such as the Stamp Act of 1765 taxing printed materials.",
+     "notEarned": "A vague claim with no specific argument or fact, such as colonists disliked taxes, does not earn the point; an economic complaint only, without the constitutional claim asked for, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly describe ONE way colonists resisted British taxation in practice.",
+   "modelAnswer": "Merchants organized nonimportation agreements and crowds forced stamp agents to resign, making the tax impossible to collect. With no agents willing to sell the stamps, the tax could not be collected in practice.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a specific practice of resistance, such as boycott or nonimportation, Sons of Liberty intimidation, petitions, or stamp-agent resignations, tied to a place, group, or date.",
+     "notEarned": "A general statement that colonists protested, with no named practice, does not earn the point; describing British action when colonial resistance is asked does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE effect of colonial resistance on British policy or on relations between Britain and the colonies.",
+   "modelAnswer": "Because resistance made the Stamp Act unenforceable and hurt British trade, Parliament repealed it in 1766, but the accompanying Declaratory Act claimed full authority over the colonies, which deepened colonial distrust. Repeal rewarded resistance while the Declaratory Act preserved the principle colonists had challenged.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for stating an effect of resistance, such as repeal of the Stamp Act in 1766, the Declaratory Act asserting parliamentary authority, or deepening distrust, and explaining the link from resistance to that effect.",
+     "notEarned": "An effect named with no explained link does not earn the point; an effect from the wrong period, such as the Boston Tea Party of 1773 offered as the direct effect of Stamp Act resistance without the intervening chain, does not earn the point."
+    }
+   ]
+  }
+ ],
+ "title": "Colonial Resistance to British Taxation, 1765"
+}

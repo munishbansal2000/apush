@@ -1,5 +1,6 @@
 # PassMaster APUSH Question Bank — Specification
 
+Version 1.1 — 2026-12-07 (hard-2026-12-07 extension tranche; see section 1).
 Version 1.0 — 2026-11-26. Locked by the Step 0 coordinator. Changes require the
 parent's word and a version bump here.
 
@@ -11,6 +12,15 @@ all 9 APUSH units, in this format. Practice pool 2,900. Test pool 600 =
 1 DBQ + 1 LEQ). No question appears in both pools. No College Board stem,
 figure, or rubric text is copied anywhere; every question is original and
 CB-style. Sources are references only.
+
+Extension tranche hard-2026-12-07 (2026-12-07, parent order): +46 practice
+questions (36 MCQ apush-mcq-3001-3036, 6 SAQ apush-saq-0301-0306, 2 DBQ
+apush-dbq-0101-0102, 2 LEQ apush-leq-0101-0102), all difficulty 4, all
+practice pool. Bank totals become 3,546 (practice 2,946; test 600
+unchanged). Extension IDs sit beyond the section 4 ranges; unit correctness
+is carried by topics and lesson. The validator's EXT_RANGES and QUOTAS
+encode the tranche; the schema's rubric items gain workedExample to match
+the shipped DBQ bank convention.
 
 ## 2. Exam format (verified 2026-11-26)
 
@@ -69,6 +79,8 @@ unverified stays `draft` and out of the banks.
   U4 0034-0044, U5 0045-0055, U6 0056-0066, U7 0067-0077, U8 0078-0088,
   U9 0089-0100.
 - Filename = id + `.json`. The id infix must match the type.
+- Extension tranche hard-2026-12-07: MCQ 3001-3036, SAQ 0301-0306, DBQ
+  0101-0102, LEQ 0101-0102 (practice pool only; see section 1).
 
 ## 5. Common fields (every question)
 

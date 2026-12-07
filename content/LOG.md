@@ -6515,3 +6515,28 @@ Redo re-verifier (4e82e4be) from the properly stripped blind file: PASS, 3/3 par
   (Mar 21, 2010) and Senate 60-39 (Dec 24, 2009), all yes votes
   Democratic; Cao's yes was on the earlier House version, not the
   final law.
+
+## hard-2026-12-07 extension tranche (2026-12-07, bank-entry prep lane)
+
+- +46 practice questions staged for parent push: MCQ apush-mcq-3001-3036
+  (12 stimulus sets of 3, sets hard-2026-12-07-set-001..012), SAQ
+  apush-saq-0301-0306, DBQ apush-dbq-0101-0102, LEQ apush-leq-0101-0102.
+  All difficulty 4, practice pool, status final. Source pack:
+  hard-ap-2026-12-07/apush (blind-verified 36/36 MCQ; FRQ rubrics
+  solve-checked). Stems, choices, keys, per-option explanations, SAQ part
+  prompts, DBQ prompts and document texts carried byte-true; stimuli and
+  documents are original compositions in period voice, disclosed in
+  source/source_note. Grounding reuses the bank's book passages per primary
+  topic.
+- Bank totals: 3,546 (MCQ 3,036; SAQ 306; DBQ 102; LEQ 102; practice
+  2,946; test 600 unchanged). Validator EXT_RANGES/QUOTAS and SPEC/
+  BLUEPRINT 1.1 encode the tranche; schema rubric items gain
+  workedExample (shipped DBQ convention). Strict validator on the staged
+  overlay: 3,546 questions, 0 errors, 507 warnings (baseline count; the
+  tranche adds none).
+- Dedupe vs the 3,500-question bank: 0 exact stem collisions, 0 shared
+  8-word shingles between any new stimulus/document and any bank
+  stimulus/document. Drops: none.
+- Sample pool: Day-5 short item apush-mcq-3004 plus apush-mcq-3001,
+  apush-mcq-3016, apush-mcq-3025, apush-mcq-3034 marked sample-eligible
+  in the lane report (no bank field carries sample marking).

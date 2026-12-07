@@ -32,11 +32,16 @@ RANGES = {  # (type, unit) -> (lo, hi) for id numbers
 FRQ_BLOCKS = {  # type -> (practice_total, total); FIX-E renumber 2026-12-01
     "saq": (270, 300), "dbq": (90, 100), "leq": (90, 100),
 }
-QUOTAS = {  # unit -> {type: total}
-    1:{"mcq":150,"saq":33,"dbq":0,"leq":11}, 2:{"mcq":210,"saq":33,"dbq":0,"leq":11},
-    3:{"mcq":415,"saq":34,"dbq":17,"leq":11}, 4:{"mcq":415,"saq":33,"dbq":17,"leq":11},
-    5:{"mcq":415,"saq":34,"dbq":17,"leq":11}, 6:{"mcq":415,"saq":33,"dbq":17,"leq":11},
-    7:{"mcq":415,"saq":34,"dbq":16,"leq":11}, 8:{"mcq":415,"saq":33,"dbq":16,"leq":11},
+EXT_RANGES = {  # hard-2026-12-07 extension tranche (2026-12-07): practice-only ids
+    # beyond the original 3,500-question bank; unit correctness via topics/lesson.
+    "mcq": (3001, 3036), "saq": (301, 306), "dbq": (101, 102), "leq": (101, 102),
+}
+QUOTAS = {  # unit -> {type: total}; hard-2026-12-07 tranche adds 46 practice
+    # questions (MCQ +36, SAQ +6, DBQ +2, LEQ +2); test quotas unchanged.
+    1:{"mcq":150,"saq":33,"dbq":0,"leq":11}, 2:{"mcq":213,"saq":33,"dbq":0,"leq":11},
+    3:{"mcq":418,"saq":35,"dbq":17,"leq":11}, 4:{"mcq":421,"saq":34,"dbq":17,"leq":11},
+    5:{"mcq":421,"saq":35,"dbq":17,"leq":11}, 6:{"mcq":424,"saq":34,"dbq":18,"leq":11},
+    7:{"mcq":421,"saq":35,"dbq":16,"leq":13}, 8:{"mcq":418,"saq":34,"dbq":17,"leq":11},
     9:{"mcq":150,"saq":33,"dbq":0,"leq":12},
 }
 TEST_QUOTAS = {  # unit -> {type: test count}
@@ -195,7 +200,10 @@ def check_common(f, q):
     typ, num = m.group(1), int(m.group(2))
     if typ != q.get("type"): err(f"{f}: id infix {typ} != type {q.get('type')}")
     if f != f"{q.get('id')}.json": err(f"{f}: filename does not match id")
-    if typ == "mcq":
+    elo, ehi = EXT_RANGES[typ]
+    if elo <= num <= ehi:
+        if q.get("pool") != "practice": err(f"{f}: extension id {num} must be practice pool for {typ}")
+    elif typ == "mcq":
         lo, hi = RANGES.get((typ, q.get("unit")), (None, None))
         if lo is None: err(f"{f}: no id range for {typ} unit {q.get('unit')}")
         elif not (lo <= num <= hi): err(f"{f}: id {num} outside range {lo}-{hi} for {typ} U{q.get('unit')}")

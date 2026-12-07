@@ -1,0 +1,93 @@
+{
+ "id": "apush-saq-0302",
+ "lesson": "apush-u4-l3",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 4,
+ "topics": [
+  "4.5",
+  "4.6"
+ ],
+ "skills": [
+  "1.B",
+  "5.B"
+ ],
+ "themes": [
+  "WXT",
+  "SOC"
+ ],
+ "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "A Lowell mill operative in 1836 writes home that she earns wages of her own for the first time, boards with other young women under a matron's rules, and has joined coworkers protesting a wage cut and increased boarding charges.",
+  "source_note": "Original summary composition, written for this question (hard-2026-12-07)."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original summary composition written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.5 Market Revolution: Economic Transformations, B. Advances in Technology"
+   },
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 6",
+    "section": "Topic 4.5 Market Revolution: Economic Transformations, D. Regional Specialization"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 13",
+    "section": "The Rise of Manufacturing"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Briefly describe ONE ECONOMIC change for women illustrated by the stimulus.",
+   "modelAnswer": "Mill work gave young women cash wages of their own, though boarding charges were deducted from pay, making them wage earners outside a family farm. Wages of her own moved a young woman's labor from the family farm into the cash economy.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for a specific economic fact about women, such as wage labor outside the home, cash wages, or board charges deducted from pay, linked to factory employment.",
+     "notEarned": "A social or political fact offered where an economic change is asked, such as citing the cult of domesticity without wages or work, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly describe ONE SOCIAL change or constraint affecting women in the same era.",
+   "modelAnswer": "Socially, boardinghouse matrons enforced curfews and church attendance, reflecting expectations that respectable women remained under supervision even while working. Supervision followed women into wage work, so independence at the loom coexisted with discipline at home.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for a specific social fact affecting women in the era, such as boardinghouse discipline, cult of domesticity expectations, delayed marriage, or female reform societies, with specific detail.",
+     "notEarned": "Repeating the wage fact from part a does not earn the point; a purely economic claim with no social content does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE way the Market Revolution affected a group OTHER than mill women.",
+   "modelAnswer": "Western farmers were drawn into market production as canals lowered freight costs, so they grew wheat for distant buyers and became dependent on prices and store credit. Market ties brought higher prices and new dependence on distant buyers and store credit together.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a group other than mill women, such as western farmers, enslaved people in the cotton South, immigrant laborers, or artisans, with a specific fact and an explained link to market expansion.",
+     "notEarned": "A fact stated with no link to market expansion explained does not earn the point; returning to mill women when another group is required does not earn the point."
+    }
+   ]
+  }
+ ],
+ "title": "Lowell Mill Women and the Market Revolution, 1836"
+}

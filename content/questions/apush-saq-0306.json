@@ -1,0 +1,93 @@
+{
+ "id": "apush-saq-0306",
+ "lesson": "apush-u8-l4",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 8,
+ "topics": [
+  "8.10",
+  "8.14"
+ ],
+ "skills": [
+  "3.C",
+  "5.B"
+ ],
+ "themes": [
+  "PCE",
+  "SOC"
+ ],
+ "reasoning": "causation",
+ "difficulty": 4,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "A 1968 commission report on civil disorders, summarized in a newspaper, concludes that white racism and concentrated poverty in segregated cities produced unrest, and recommends federal investment in jobs, housing, and schools; a governor responds that law and order, not federal spending, will restore safety.",
+  "source_note": "Original summary composition, written for this question (hard-2026-12-07)."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original summary composition written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 10",
+    "section": "Topic 8.10 The African-American Civil Rights Movement (1960s)"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 27",
+    "section": "The Civil Rights Movement in the 1960s: From Integration to Black Power"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 12",
+    "section": "The Civil Rights Movement"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Briefly describe ONE argument in the commission's position.",
+   "modelAnswer": "The commission argued that segregated housing, concentrated poverty, and discriminatory policing caused urban unrest, so it recommended federal investment in jobs, housing, and schools. Unrest, in this account, grew from conditions policy could change.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for stating the commission's causal claim that segregation and poverty produced unrest, with a specific recommended remedy such as federal investment in jobs, housing, or schools.",
+     "notEarned": "Restating the governor's view for part a does not earn the point; naming a remedy with no causal claim does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly describe ONE argument in the governor's opposing position.",
+   "modelAnswer": "The governor argued that unrest resulted from lawlessness and weak enforcement, so safety required stronger policing rather than federal social spending. Order, in this account, had to precede any remedy spending could offer.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for stating the governor's opposing claim that order through policing and punishment, rather than federal social spending, would restore safety, with specific detail.",
+     "notEarned": "Blending both positions into one does not earn the point; a purely economic fact with no law-and-order claim does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE development after 1968 that reflected either position.",
+   "modelAnswer": "The Nixon administration's law-and-order policies after 1969, including expanded federal support for policing, reflected the governor's position, shifting national politics toward order over the commission's structural remedies. The governor's remedy, not the commission's investment program, set the direction after 1968.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a development after 1968, such as Great Society retrenchment, Nixon law-and-order politics, expanded federal housing or education aid, or growth of mass incarceration, and explaining its link to one of the two positions.",
+     "notEarned": "A pre-1968 development offered as after 1968 does not earn the point; a development named with no link to either argument explained does not earn the point."
+    }
+   ]
+  }
+ ],
+ "title": "Civil Disorders and Law and Order, 1968"
+}

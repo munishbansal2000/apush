@@ -1,0 +1,93 @@
+{
+ "id": "apush-saq-0303",
+ "lesson": "apush-u5-l5",
+ "type": "saq",
+ "pool": "practice",
+ "unit": 5,
+ "topics": [
+  "5.10",
+  "5.11"
+ ],
+ "skills": [
+  "1.B",
+  "5.B"
+ ],
+ "themes": [
+  "SOC",
+  "PCE"
+ ],
+ "reasoning": "continuity-change",
+ "difficulty": 4,
+ "stimulus_set": null,
+ "stimulus": {
+  "kind": "text",
+  "text": "In 1867 a Mississippi freedman petitions a Freedmen's Bureau office for help recovering wages withheld by a planter and for protection of a school his neighbors built, noting that local courts will not hear testimony from Black witnesses against white men.",
+  "source_note": "Original summary composition, written for this question (hard-2026-12-07)."
+ },
+ "source": "original; hard-2026-12-07 tranche; stimulus is an original summary composition written for this question",
+ "grounding": {
+  "books": [
+   {
+    "book": "barrons-2027",
+    "chapter": "Chapter 7",
+    "section": "Topic 5.10 Reconstruction"
+   },
+   {
+    "book": "5steps-2024",
+    "chapter": "Chapter 16",
+    "section": "Era of Reconstruction (1865–1877)"
+   },
+   {
+    "book": "princeton-25e",
+    "chapter": "Chapter 9",
+    "section": "Unit 5: Toward the Civil War and Reconstruction (1844–1877)"
+   }
+  ],
+  "primary_sources": []
+ },
+ "status": "final",
+ "saq_slot": 1,
+ "totalPoints": 3,
+ "parts": [
+  {
+   "part": "a",
+   "points": 1,
+   "prompt": "Briefly describe ONE goal freedpeople pursued during Reconstruction.",
+   "modelAnswer": "Freedpeople pursued education, building schools and attending classes after field labor to gain literacy. Literacy promised contracts read before signing and ballots cast with understanding.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a specific goal freedpeople pursued, such as education, land ownership, fair wages or contracts, family reunification, or voting, with a concrete fact.",
+     "notEarned": "An abstract appeal to freedom or equality with no specific goal or fact does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "b",
+   "points": 1,
+   "prompt": "Briefly describe ONE obstacle freedpeople faced in pursuing that goal.",
+   "modelAnswer": "Planters withheld wages and local courts refused Black testimony, while violence against schoolhouses went unpunished, blocking both income and schooling. Without courts willing to hear Black testimony, withheld wages and burned schools carried no legal remedy.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a specific obstacle, such as Black Codes, withheld wages, Klan violence, exclusion from courts, or land refusal, tied to the goal in part a or another named goal.",
+     "notEarned": "An obstacle unrelated to any goal does not earn the point; an obstacle from the wrong period, such as Jim Crow literacy tests of the 1890s offered as an 1867 obstacle, does not earn the point."
+    }
+   ]
+  },
+  {
+   "part": "c",
+   "points": 1,
+   "prompt": "Briefly explain ONE way the federal government responded to conditions like those in the stimulus.",
+   "modelAnswer": "Congress passed the Civil Rights Act of 1866 and later the Fourteenth Amendment to guarantee equal protection, giving federal courts and the Bureau authority to override state practices that denied freedpeople legal standing. Federal law thus answered the courtroom exclusion the petition described.",
+   "scoring": [
+    {
+     "points": 1,
+     "criterion": "Earns the point for naming a federal action, such as the Freedmen's Bureau, the Civil Rights Act of 1866, the Fourteenth or Fifteenth Amendments, the Enforcement Acts, or military Reconstruction, and explaining how it addressed the obstacle.",
+     "notEarned": "A federal action named with no explained link to the obstacle does not earn the point; a state action offered where a federal response is asked does not earn the point."
+    }
+   ]
+  }
+ ],
+ "title": "Freedpeople Petition for Wages and Schools, 1867"
+}
