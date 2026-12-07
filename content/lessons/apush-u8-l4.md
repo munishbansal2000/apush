@@ -171,6 +171,8 @@ questions:
 - apush-saq-0232
 - apush-saq-0233
 - apush-saq-0234
+  - apush-mcq-3034
+  - apush-mcq-3035
 status: final
 ---
 The civil rights movement began with lawsuits and boycotts, and by the early 1960s it had become a mass movement of students, marchers, and voters. Then it widened: other groups claimed the same language of equality, and young people remade the culture around them. This lesson answers how the movement won its laws, how it split over what came next, and how its language spread to new causes.

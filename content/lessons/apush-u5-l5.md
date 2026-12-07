@@ -177,6 +177,9 @@ questions:
   - apush-mcq-1597
   - apush-saq-0149
   - apush-saq-0150
+  - apush-mcq-3016
+  - apush-mcq-3017
+  - apush-mcq-3018
 status: final
 ---
 

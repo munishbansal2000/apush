@@ -199,6 +199,8 @@ questions:
   - apush-saq-0081
   - apush-saq-0082
   - apush-saq-0083
+  - apush-mcq-3004
+  - apush-mcq-3006
 status: final
 ---
 

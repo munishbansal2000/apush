@@ -146,6 +146,9 @@ questions:
   - apush-dbq-0037
   - apush-dbq-0038
   - apush-leq-0045
+  - apush-mcq-3013
+  - apush-mcq-3014
+  - apush-mcq-3015
 status: final
 ---
 

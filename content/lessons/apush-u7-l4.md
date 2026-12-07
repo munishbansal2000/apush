@@ -102,6 +102,8 @@ questions:
 - apush-saq-0201
 - apush-saq-0202
 - apush-dbq-0071
+  - apush-mcq-3028
+  - apush-mcq-3029
 status: final
 ---
 The Depression broke the old idea that the government should leave the economy alone. This lesson answers the question of what took its place: how Franklin Roosevelt rebuilt the federal government in four years, where his New Deal stopped short, and why the country that rebuilt itself at home still tried to stay out of the world's wars.

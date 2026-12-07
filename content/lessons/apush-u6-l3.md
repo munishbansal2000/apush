@@ -124,6 +124,9 @@ questions:
 - apush-dbq-0052
 - apush-dbq-0053
 - apush-leq-0055
+  - apush-mcq-3019
+  - apush-mcq-3020
+  - apush-mcq-3021
 status: final
 ---
 

@@ -134,6 +134,7 @@ questions:
 - apush-dbq-0068
 - apush-dbq-0069
 - apush-leq-0067
+  - apush-mcq-3030
 status: final
 ---
 The 1920s looked like triumph: assembly lines, radios, cars, a consumer economy built on credit. This lesson answers a question the decade itself could not settle: who shared in the prosperity, and what happened when the credit ran out? The answer runs from the factory floor to the farm, and from the radio studio to the bank door.

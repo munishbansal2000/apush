@@ -92,6 +92,7 @@ questions:
   - apush-saq-0040
   - apush-saq-0041
   - apush-leq-0013
+  - apush-mcq-3002
 status: final
 ---
 

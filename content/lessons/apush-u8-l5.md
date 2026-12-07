@@ -166,6 +166,7 @@ questions:
 - apush-saq-0238
 - apush-saq-0239
 - apush-saq-0240
+  - apush-mcq-3036
 status: final
 ---
 By 1970 the postwar boom was over, and Americans learned what limits felt like: limits on growth, on energy, on money, and on trust in their government. The decade ended with a new conservatism rising and an old confidence gone. This lesson answers how the environmental movement, the energy crisis, stagflation, and Watergate changed what Americans expected from their country.

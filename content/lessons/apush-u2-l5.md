@@ -125,6 +125,7 @@ questions:
   - apush-saq-0059
   - apush-saq-0060
   - apush-leq-0020
+  - apush-mcq-3003
 status: final
 ---
 

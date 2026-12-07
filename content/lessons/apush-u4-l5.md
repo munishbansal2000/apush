@@ -261,6 +261,9 @@ questions:
   - apush-mcq-1182
   - apush-saq-0119
   - apush-saq-0120
+  - apush-mcq-3010
+  - apush-mcq-3011
+  - apush-mcq-3012
 status: final
 ---
 

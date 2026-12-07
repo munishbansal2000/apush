@@ -138,6 +138,9 @@ questions:
   - apush-saq-0283
   - apush-dbq-0021
   - apush-leq-0035
+  - apush-mcq-3007
+  - apush-mcq-3008
+  - apush-mcq-3009
 status: final
 ---
 
