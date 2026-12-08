@@ -66,8 +66,9 @@ toward the bank questions for its topics. Lessons live under
 - Stimuli replace prose: a section with a map or document keeps its
   surrounding text short and points at what to see in it.
 - The verifier checks length as part of the student read: any paragraph
-  over 90 words, any lesson over about 1,800 words of narrative, fails and
-  goes back to the writer to cut.
+  over 90 words fails and goes back to the writer to cut; a lesson over
+  1,800 words of narrative draws a validator warning, and over 1,850
+  fails.
 
 ## 4. Mapping rule
 
@@ -77,10 +78,13 @@ toward the bank questions for its topics. Lessons live under
   toward in frontmatter `questions`.
 - Tie-out runs at the end of each unit's tranche, after that unit's
   questions are final: the lesson writer adds the `lesson` field to the
-  unit's question files and the `questions` list to the lesson files, and
-  the validator confirms every question in the unit names a lesson in the
-  unit and every lesson's questions exist. Until tie-out, a missing
-  `lesson` field is a validator warning, not an error.
+  unit's question files and the `questions` list to the lesson files.
+  Tie-out is complete for every unit (3,546/3,546 at 2026-12-07), and
+  the validator enforces the mapping bidirectionally as errors: every
+  question names an existing lesson in its own unit and appears in that
+  lesson's `questions` list; every listed id exists in the bank and
+  names that lesson back; no id is listed twice. A missing `lesson`
+  field is an error.
 
 ## 5. Grounding (same rule as questions, SPEC section 13)
 

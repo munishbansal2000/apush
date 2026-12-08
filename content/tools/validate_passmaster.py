@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""PassMaster validator (stdlib only). Checks questions/*.json against the
-SPEC: required fields, id ranges, topic/skill/theme codes, MCQ option and
-rationale rules, FRQ point totals, stimulus-set sizes, duplicate stems,
-figure references, and pool quotas. Usage: python3 validate_passmaster.py
-[--strict] (strict fails on quota shortfalls; default reports them).
-Exit 0 = pass, 1 = fail.
+"""PassMaster validator. Checks questions/*.json against the SPEC and
+schemas/question.schema.json: required fields, id ranges, topic/skill/theme
+codes, MCQ option and rationale rules, FRQ point totals, stimulus-set
+sizes, duplicate stems, figure references and canonical figure form, pool
+quotas, JSON-schema conformance, LESSON-SPEC section 4 lesson<->question
+coherence (bidirectional), and exams/*.json section counts, timing, and
+question resolution. Usage: python3 validate_passmaster.py [--strict]
+(strict fails on quota shortfalls; default reports them). Schema
+conformance needs the jsonschema package; without it the validator fails
+loudly instead of skipping the check. Exit 0 = pass, 1 = fail.
 """
 import json, os, re, sys
 from collections import Counter, defaultdict
@@ -114,36 +118,59 @@ def main():
         if len(ids) > 1: err(f"duplicate stem across {ids}: {stem[:80]!r}")
     check_sets(questions)
     check_figures(questions)
+    check_schema(questions)
     check_quotas(questions, strict)
     check_key_distribution(questions)
-    n_lessons = check_lessons()
-    print(f"checked {len(questions)} questions, {n_lessons} lessons: {len(errors)} errors, {len(warnings)} warnings")
+    lessons = parse_lessons()
+    n_lessons = check_lessons(lessons)
+    check_lesson_coherence(questions, lessons)
+    n_exams = check_exams(questions)
+    print(f"checked {len(questions)} questions, {n_lessons} lessons, {n_exams} exams: {len(errors)} errors, {len(warnings)} warnings")
     for w in warnings: print("WARN:", w)
     for e in errors: print("ERROR:", e)
     return 1 if errors else 0
 
 LESSON_DIR = os.path.join(ROOT, "lessons")
 
-def check_lessons():
-    """LESSON-SPEC sections 2-3, 8: narrative/length/tone bounds."""
-    if not os.path.isdir(LESSON_DIR): return 0
-    files = sorted(f for f in os.listdir(LESSON_DIR) if f.endswith(".md"))
-    for f in files:
+def parse_lessons():
+    """Parse lesson frontmatter (id, unit, topics, questions list) and body.
+    Returns {lesson_id: record}. Frontmatter defects are errors here so the
+    coherence gate below never runs on half-parsed lessons."""
+    lessons = {}
+    if not os.path.isdir(LESSON_DIR): return lessons
+    for f in sorted(os.listdir(LESSON_DIR)):
+        if not f.endswith(".md"): continue
         text = open(os.path.join(LESSON_DIR, f), encoding="utf-8").read()
-        fm, body = {}, text
         m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
-        if m:
-            for line in m.group(1).split("\n"):
-                if ":" in line:
-                    k, v = line.split(":", 1)
-                    fm[k.strip()] = v.strip()
-            body = m.group(2)
-        else:
-            warn(f"lessons/{f}: no YAML frontmatter")
-        if not fm.get("id"): err(f"lessons/{f}: frontmatter missing id")
-        if fm.get("id") and f != f"{fm['id']}.md": err(f"lessons/{f}: filename does not match frontmatter id")
-        if not fm.get("topics"): err(f"lessons/{f}: frontmatter missing topics")
-        if "grounding:" not in m.group(1): warn(f"lessons/{f}: frontmatter missing grounding")
+        if not m:
+            err(f"lessons/{f}: no YAML frontmatter"); continue
+        rec = {"file": f, "body": m.group(2), "fm_text": m.group(1), "questions": []}
+        cur = None
+        for line in m.group(1).split("\n"):
+            km = re.match(r"^([A-Za-z_]+):\s*(.*)$", line)
+            if km:
+                cur, val = km.group(1), km.group(2).strip()
+                if cur == "questions" and val.startswith("["):
+                    rec["questions"] = [x.strip().strip("\"'") for x in val.strip("[]").split(",") if x.strip()]
+                elif cur in ("id", "unit", "topics", "status"):
+                    rec[cur] = val
+                continue
+            if cur == "questions":
+                im = re.match(r"^\s*-\s*(\S+)\s*$", line)
+                if im: rec["questions"].append(im.group(1))
+        if not rec.get("id"):
+            err(f"lessons/{f}: frontmatter missing id"); continue
+        if f != f"{rec['id']}.md": err(f"lessons/{f}: filename does not match frontmatter id")
+        if rec["id"] in lessons: err(f"lessons/{f}: duplicate lesson id {rec['id']}")
+        lessons[rec["id"]] = rec
+    return lessons
+
+def check_lessons(lessons):
+    """LESSON-SPEC sections 2-3, 8: narrative/length/tone bounds."""
+    for lid, rec in sorted(lessons.items()):
+        f, body = rec["file"], rec["body"]
+        if not rec.get("topics"): err(f"lessons/{f}: frontmatter missing topics")
+        if "grounding:" not in rec["fm_text"]: warn(f"lessons/{f}: frontmatter missing grounding")
         # Split body into H2 sections.
         sections = re.split(r"(?m)^##\s+", body)
         opening = sections[0] if sections else ""
@@ -188,7 +215,117 @@ def check_lessons():
                 w = len(line.split())
                 if w > 35: err(f"lessons/{f}: figure caption {w} words (max about 30)")
                 elif w > 30: warn(f"lessons/{f}: figure caption {w} words (over 30)")
-    return len(files)
+    return len(lessons)
+
+def check_lesson_coherence(questions, lessons):
+    """LESSON-SPEC section 4: the lesson<->question mapping is bidirectional.
+    Every question appears in its lesson-field lesson's questions list;
+    every listed id exists in the bank and names that lesson back; the
+    question's unit matches its lesson's unit; no id is listed twice."""
+    bank = {q.get("id"): q for _, q in questions}
+    listed_in = {}
+    for lid, rec in sorted(lessons.items()):
+        seen = set()
+        for qid in rec["questions"]:
+            if qid in seen:
+                err(f"lessons/{rec['file']}: question {qid} listed twice (LESSON-SPEC section 4)")
+            seen.add(qid)
+            if qid in listed_in and listed_in[qid] != lid:
+                err(f"lessons/{rec['file']}: question {qid} also listed in {listed_in[qid]} (LESSON-SPEC section 4)")
+            listed_in[qid] = lid
+            q = bank.get(qid)
+            if q is None:
+                err(f"lessons/{rec['file']}: lists {qid}, which does not exist in the bank (LESSON-SPEC section 4)")
+            elif q.get("lesson") != lid:
+                err(f"lessons/{rec['file']}: lists {qid}, whose lesson field is {q.get('lesson')!r} (LESSON-SPEC section 4)")
+    for f, q in questions:
+        lid = q.get("lesson")
+        if not lid: continue  # missing field already errored in check_common
+        rec = lessons.get(lid)
+        if rec is None:
+            err(f"{f}: lesson {lid!r} has no lesson file (LESSON-SPEC section 4)")
+            continue
+        if q.get("id") not in rec["questions"]:
+            err(f"{f}: not listed in {lid}'s questions (lessons/{rec['file']}) — LESSON-SPEC section 4 requires every question to appear in its lesson's list")
+        try:
+            lunit = int(rec.get("unit", ""))
+        except ValueError:
+            lunit = None
+        if lunit is not None and lunit != q.get("unit"):
+            err(f"{f}: unit {q.get('unit')} != lesson {lid} unit {lunit} (LESSON-SPEC section 4)")
+
+SCHEMA_PATH = os.path.join(ROOT, "schemas", "question.schema.json")
+EXAM_SCHEMA_PATH = os.path.join(ROOT, "schemas", "exam.schema.json")
+EXAM_DIR = os.path.join(ROOT, "exams")
+
+def _schema_validator(path):
+    import jsonschema
+    return jsonschema.Draft7Validator(json.load(open(path, encoding="utf-8")))
+
+def _schema_errors(validator, obj, where):
+    errs = sorted(validator.iter_errors(obj), key=lambda e: list(e.path))
+    for e in errs[:3]:
+        path = ".".join(str(p) for p in e.path) or "<root>"
+        err(f"{where}: schema violation at {path}: {e.message}")
+    if len(errs) > 3:
+        err(f"{where}: {len(errs) - 3} further schema violations")
+
+def check_schema(questions):
+    """JSON-schema conformance for every bank question (SPEC section 12).
+    Fails loudly when jsonschema is unavailable — never a silent skip."""
+    try:
+        validator = _schema_validator(SCHEMA_PATH)
+    except ImportError:
+        err("schema conformance unchecked: the jsonschema package is not installed (pip install jsonschema) — refusing to pass silently")
+        return
+    for f, q in questions:
+        _schema_errors(validator, q, f)
+
+EXAM_SECTIONS = [("mcq", 55, 55), ("saq", 3, 40), ("dbq", 1, 60), ("leq", 1, 40)]
+
+def check_exams(questions):
+    """SPEC section 12: exam schema conformance, May 2027 section counts
+    and timing, and every section id resolving to a test-pool bank
+    question or an examOnly item of the section's kind."""
+    if not os.path.isdir(EXAM_DIR): return 0
+    bank = {q.get("id"): q for _, q in questions}
+    try:
+        exam_validator = _schema_validator(EXAM_SCHEMA_PATH)
+        q_validator = _schema_validator(SCHEMA_PATH)
+    except ImportError:
+        exam_validator = q_validator = None  # check_schema already errored loudly
+    n = 0
+    for f in sorted(os.listdir(EXAM_DIR)):
+        if not f.endswith(".json"): continue
+        n += 1
+        try:
+            e = json.load(open(os.path.join(EXAM_DIR, f), encoding="utf-8"))
+        except Exception as ex:
+            err(f"exams/{f}: unparsable JSON: {ex}"); continue
+        if exam_validator is not None:
+            _schema_errors(exam_validator, e, f"exams/{f}")
+        eo = {q.get("id"): q for q in e.get("examOnly") or []}
+        if q_validator is not None:
+            for qid, q in sorted(eo.items()):
+                probe = dict(q)
+                probe["id"] = "apush-mcq-0001"  # exam-scoped ids waive the bank id pattern only
+                _schema_errors(q_validator, probe, f"exams/{f} examOnly {qid}")
+        sections = e.get("sections") or []
+        got = [(s.get("kind"), len(s.get("questionIds") or []), s.get("timeMinutes")) for s in sections]
+        if got != EXAM_SECTIONS:
+            err(f"exams/{f}: sections {got} != May 2027 format {EXAM_SECTIONS} (SPEC section 12)")
+        for s in sections:
+            kind = s.get("kind")
+            for qid in s.get("questionIds") or []:
+                if qid in bank:
+                    q = bank[qid]
+                    if q.get("pool") != "test": err(f"exams/{f}: {qid} is pool {q.get('pool')!r}; exams draw the test pool")
+                    if q.get("type") != kind: err(f"exams/{f}: {qid} type {q.get('type')!r} in {kind} section")
+                elif qid in eo:
+                    if eo[qid].get("type") != kind: err(f"exams/{f}: examOnly {qid} type {eo[qid].get('type')!r} in {kind} section")
+                else:
+                    err(f"exams/{f}: section id {qid} resolves to neither the bank nor examOnly")
+    return n
 
 def check_common(f, q):
     for field in ("id","type","pool","unit","topics","skills","themes",
@@ -230,7 +367,7 @@ def check_common(f, q):
     if not (1 <= q.get("difficulty", 0) <= 5): err(f"{f}: difficulty out of 1-5")
     if q.get("pool") not in ("practice","test"): err(f"{f}: bad pool {q.get('pool')!r}")
     if q.get("status") not in ("draft","review","final"): err(f"{f}: bad status {q.get('status')!r}")
-    if not q.get("lesson"): warn(f"{f}: no lesson field (tie-out pending, LESSON-SPEC section 4)")
+    if not q.get("lesson"): err(f"{f}: missing lesson field (LESSON-SPEC section 4: tie-out is complete for every unit; every question names its lesson)")
     elif not re.match(r"^apush-u[1-9]-l[0-9]+$", str(q.get("lesson"))): err(f"{f}: bad lesson {q.get('lesson')!r}")
     g = q.get("grounding") or {}
     books = g.get("books") or []
@@ -343,11 +480,21 @@ def check_sets(questions):
 
 def check_figures(questions):
     for f, q in questions:
-        for fig in list(q.get("figures") or []) + list(q.get("explanation_figures") or []):
-            path = os.path.join(POOL, fig.get("file",""))
-            if not os.path.isfile(path): err(f"{f}: figure file missing in pool: {fig.get('file')}")
-            if len(str(fig.get("alt",""))) < 20: err(f"{f}: figure {fig.get('id')} alt too short")
-            if len(str(fig.get("caption","")).split()) > 35: err(f"{f}: figure {fig.get('id')} caption over 35 words")
+        for field in ("figures", "explanation_figures"):
+            if field not in q: continue
+            figs = q[field]
+            if not isinstance(figs, list):
+                err(f"{f}: {field} must be a list of figure objects (schema type array); got {type(figs).__name__} — omit the key when the question has no figures")
+                continue
+            if not figs:
+                err(f"{f}: {field} is an empty list — omit the key when the question has no figures (canonical form)")
+                continue
+            for fig in figs:
+                path = os.path.join(POOL, fig.get("file",""))
+                if not os.path.isfile(path): err(f"{f}: figure file missing in pool: {fig.get('file')}")
+                if len(str(fig.get("alt",""))) < 20: err(f"{f}: figure {fig.get('id')} alt too short")
+                if len(str(fig.get("caption",""))) < 5: err(f"{f}: figure {fig.get('id')} caption too short")
+                if len(str(fig.get("caption","")).split()) > 35: err(f"{f}: figure {fig.get('id')} caption over 35 words")
 
 def check_key_distribution(questions):
     # SPEC section 6: no key position may hold more than 40% or fewer than 10%

@@ -58,7 +58,7 @@ passmaster/
   banks/             merged bank files, one per unit (generated, never hand-edited)
   exams/             full exam files, one per practice exam (generated from banks)
   tools/
-    validate_passmaster.py   stdlib-only validator (schema + counts + pool rules)
+    validate_passmaster.py   validator (schema + counts + pool rules + lesson coherence + exams)
 ```
 
 Rules: never edit a bank or exam file by hand; edit the question file and
@@ -280,10 +280,16 @@ is: steps are reasoning steps about evidence, not computation steps.
   40 min. Each section lists `questionIds` referencing `questions/*.json`
   and a `timeMinutes`. Exam files are assembled only when their units'
   test pools are complete.
-- The validator (`tools/validate_passmaster.py`) checks: schema conformance,
-  id ranges, per-unit and per-topic quotas, pool disjointness (no id in
-  both pools), exam section counts and timing, duplicate stems, and
-  figure references resolving to the shared pool.
+- The validator (`tools/validate_passmaster.py`) checks: JSON-schema
+  conformance of every question against `schemas/question.schema.json`
+  (and of every exam against `schemas/exam.schema.json`), id ranges,
+  per-unit quotas and Unit 1 per-topic quotas, pool-block id rules,
+  duplicate stems and ids, figure references resolving to the shared
+  pool with canonical figure form (the `figures` key is omitted when a
+  question has no figures), LESSON-SPEC section 4 lesson<->question
+  coherence in both directions, exam section counts and timing against
+  the May 2027 format, and every exam section id resolving to a
+  test-pool bank question or an examOnly item.
 
 ## 13. Grounding (locked 2026-11-26)
 
