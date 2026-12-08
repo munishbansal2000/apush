@@ -160,9 +160,10 @@ questions:
 - apush-saq-0210
 - apush-dbq-0075
 - apush-leq-0070
-  - apush-mcq-3031
-  - apush-mcq-3032
-  - apush-mcq-3033
+- apush-mcq-3031
+- apush-mcq-3032
+- apush-mcq-3033
+- apush-saq-0305
 status: final
 ---
 Between 1890 and 1945, the United States went from a continental republic to the world's richest and most powerful nation. This lesson answers the question of how the Second World War finished that change: how the country mobilized, how it fought, and what kind of peace it built when the fighting stopped.

@@ -141,6 +141,7 @@ questions:
   - apush-mcq-3007
   - apush-mcq-3008
   - apush-mcq-3009
+  - apush-saq-0302
 status: final
 ---
 

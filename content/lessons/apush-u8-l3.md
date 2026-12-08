@@ -175,6 +175,7 @@ questions:
 - apush-saq-0226
 - apush-saq-0227
 - apush-saq-0228
+- apush-dbq-0102
 status: final
 ---
 By 1960 the United States had spent fifteen years containing communism, and the next fifteen would test that policy harder than the first. The tests came in Vietnam, where a war grew beyond control, and at home, where President Johnson tried to build a Great Society while fighting that war. This lesson answers how America became a world power, why Vietnam broke its confidence, and what the Great Society built.

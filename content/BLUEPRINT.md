@@ -18,29 +18,30 @@ practice questions to the 3,500-question bank above (MCQ +36, SAQ +6,
 DBQ +2, LEQ +2; test pool unchanged). Per-unit practice additions:
 U2 MCQ +3; U3 MCQ +3, SAQ +1; U4 MCQ +6, SAQ +1; U5 MCQ +6, SAQ +1;
 U6 MCQ +9, SAQ +1, DBQ +1; U7 MCQ +6, SAQ +1, LEQ +2; U8 MCQ +3, SAQ +1,
-DBQ +1. Section 2 and 3 tables below record the original 3,500 quotas;
-the validator QUOTAS table carries the extended totals.
+DBQ +1. Section 2 and 3 tables below carry these extended totals,
+matching the validator QUOTAS and TEST_QUOTAS tables; the original
+3,500 quotas are the extended totals minus the additions above.
 
 Test pool = 10 full-length practice exams, each 55 MCQ + 3 SAQ + 1 DBQ +
 1 LEQ = 60 questions. No question in both pools.
 
 ## 2. Per-unit quotas
 
-MCQ shares: U1 5.0%, U2 7.0%, U3-U8 13.8% each, U9 5.0%. All inside the
-CB exam-weight bands (U1 4-6%, U2 6-8%, U3-U8 10-17%, U9 4-6%).
+MCQ shares: U1 4.9%, U2 7.0%, U3-U8 13.8-14.0% each, U9 4.9%. All inside
+the CB exam-weight bands (U1 4-6%, U2 6-8%, U3-U8 10-17%, U9 4-6%).
 
 | Unit | MCQ | SAQ | DBQ | LEQ | Unit total |
 |---|---:|---:|---:|---:|---:|
 | U1 | 150 | 33 | 0 | 11 | 194 |
-| U2 | 210 | 33 | 0 | 11 | 254 |
-| U3 | 415 | 34 | 17 | 11 | 477 |
-| U4 | 415 | 33 | 17 | 11 | 476 |
-| U5 | 415 | 34 | 17 | 11 | 477 |
-| U6 | 415 | 33 | 17 | 11 | 476 |
-| U7 | 415 | 34 | 16 | 11 | 476 |
-| U8 | 415 | 33 | 16 | 11 | 475 |
+| U2 | 213 | 33 | 0 | 11 | 257 |
+| U3 | 418 | 35 | 17 | 11 | 481 |
+| U4 | 421 | 34 | 17 | 11 | 483 |
+| U5 | 421 | 35 | 17 | 11 | 484 |
+| U6 | 424 | 34 | 18 | 11 | 487 |
+| U7 | 421 | 35 | 16 | 13 | 485 |
+| U8 | 418 | 34 | 17 | 11 | 480 |
 | U9 | 150 | 33 | 0 | 12 | 195 |
-| **Total** | **3,000** | **300** | **100** | **100** | **3,500** |
+| **Total** | **3,036** | **306** | **102** | **102** | **3,546** |
 
 DBQ only in Units 3-8: the DBQ range is 1754-1980, so Units 1, 2, and 9
 cannot carry one.
@@ -50,20 +51,21 @@ cannot carry one.
 Test MCQ is proportional to the unit MCQ quota, rounded to integers that
 sum to 550. Test SAQ is 3 per unit, with U3, U5, U7 carrying 4. Test DBQ
 is 2 per unit for U3-U6 and 1 each for U7-U8. Test LEQ is 1 per unit,
-U9 carrying 2.
+U9 carrying 2. Practice columns are the section 2 totals minus the
+test columns, tranche additions included.
 
 | Unit | MCQ test | MCQ prac | SAQ test | SAQ prac | DBQ test | DBQ prac | LEQ test | LEQ prac | Test total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | U1 | 28 | 122 | 3 | 30 | 0 | 0 | 1 | 10 | 32 |
-| U2 | 39 | 171 | 3 | 30 | 0 | 0 | 1 | 10 | 43 |
-| U3 | 76 | 339 | 4 | 30 | 2 | 15 | 1 | 10 | 83 |
-| U4 | 76 | 339 | 3 | 30 | 2 | 15 | 1 | 10 | 82 |
-| U5 | 76 | 339 | 4 | 30 | 2 | 15 | 1 | 10 | 83 |
-| U6 | 76 | 339 | 3 | 30 | 2 | 15 | 1 | 10 | 82 |
-| U7 | 76 | 339 | 4 | 30 | 1 | 15 | 1 | 10 | 82 |
-| U8 | 76 | 339 | 3 | 30 | 1 | 15 | 1 | 10 | 81 |
+| U2 | 39 | 174 | 3 | 30 | 0 | 0 | 1 | 10 | 43 |
+| U3 | 76 | 342 | 4 | 31 | 2 | 15 | 1 | 10 | 83 |
+| U4 | 76 | 345 | 3 | 31 | 2 | 15 | 1 | 10 | 82 |
+| U5 | 76 | 345 | 4 | 31 | 2 | 15 | 1 | 10 | 83 |
+| U6 | 76 | 348 | 3 | 31 | 2 | 16 | 1 | 10 | 82 |
+| U7 | 76 | 345 | 4 | 31 | 1 | 15 | 1 | 12 | 82 |
+| U8 | 76 | 342 | 3 | 31 | 1 | 16 | 1 | 10 | 81 |
 | U9 | 27 | 123 | 3 | 30 | 0 | 0 | 2 | 10 | 32 |
-| **Total** | **550** | **2,450** | **30** | **270** | **10** | **90** | **10** | **90** | **600** |
+| **Total** | **550** | **2,486** | **30** | **276** | **10** | **92** | **10** | **92** | **600** |
 
 Check: 32+43+83+82+83+82+82+81+32 = 600. Ten exams of 60 questions each.
 

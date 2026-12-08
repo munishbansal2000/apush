@@ -188,9 +188,10 @@ questions:
 - apush-mcq-2012
 - apush-saq-0179
 - apush-saq-0180
-  - apush-mcq-3022
-  - apush-mcq-3023
-  - apush-mcq-3024
+- apush-mcq-3022
+- apush-mcq-3023
+- apush-mcq-3024
+- apush-saq-0304
 status: final
 ---
 

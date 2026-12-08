@@ -134,6 +134,7 @@ questions:
 - apush-saq-0186
 - apush-dbq-0062
 - apush-leq-0062
+- apush-leq-0102
 status: final
 ---
 By 1890 the United States had filled its continent, coast to coast. The frontier the census called closed left a new question: what would a country that had always grown by taking land do next? This lesson answers that question. Between 1890 and 1902, Americans argued over empire, fought a short war with Spain, and kept the argument going for years after the fighting stopped.

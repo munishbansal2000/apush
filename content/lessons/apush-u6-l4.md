@@ -148,9 +148,9 @@ questions:
 - apush-saq-0169
 - apush-dbq-0055
 - apush-leq-0057
-  - apush-mcq-3025
-  - apush-mcq-3026
-  - apush-mcq-3027
+- apush-mcq-3025
+- apush-mcq-3026
+- apush-mcq-3027
 status: final
 ---
 

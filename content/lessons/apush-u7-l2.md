@@ -144,6 +144,7 @@ questions:
 - apush-saq-0192
 - apush-dbq-0065
 - apush-leq-0065
+- apush-leq-0101
 status: final
 ---
 By 1900, Americans could see that industrial growth had made the country rich and unequal at once. This lesson answers a question that ran through the next twenty years: could the government fix what the market had broken, and could it do so without breaking the country's freedoms? Reformers tried at home, and then a world war tested their answers.
