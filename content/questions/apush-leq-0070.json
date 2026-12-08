@@ -44,46 +44,46 @@
   "source_note": "No stimulus; LEQ prompt only."
  },
  "source": "original; prompt written for this question",
- "title": "World Wars vs. Progressive/New Deal: Federal Role, 1890–1945",
- "prompt": "Evaluate the extent to which the two world wars changed the federal government's role in American life more than Progressive Era and New Deal reforms did between 1890 and 1945.",
+ "title": "World Wars vs. Progressive/New Deal: Federal Role, 1800\u2013Present",
+ "prompt": "The two world wars expanded the federal government's role enormously, as did Progressive and New Deal reforms. Comparing war and reform as engines of federal growth across two centuries shows which changed American life more, and how they reinforced each other.\n\nEvaluate the extent to which the two world wars changed the federal government's role in American life more than Progressive Era and New Deal reforms did from 1800 to the present.\n\nYour argument must address both similarities and differences, and must be supported by specific evidence from the period 1800 to the present.",
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the two world wars changed the federal government's role more than Progressive Era and New Deal reforms did between 1890 and 1945, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or the weight of the causes, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about extent or causation, or a claim that does not address the prompt's period, does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Gilded Age's limited federal government, the Progressive movement's attack on trusts, or the Depression that brought the New Deal.",
-   "notEarned": "A sentence of background with no link to the argument, or background from outside 1890-1945, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the limited federal government of 1800, or the Civil War's earlier wartime expansion.",
+   "notEarned": "A sentence of background with no link to the argument, or background from outside the prompt's period with no connection to it, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of the world wars changing the federal role, such as the Espionage and Sedition Acts, the War Industries Board, internment under Executive Order 9066, or the War Production Board.",
-   "notEarned": "General statements about the wars, with no specific example, do not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of evidence, such as First World War conscription, war industries, and taxation, Second World War mobilization and the permanent defense state, or wartime precedents for federal action.",
+   "notEarned": "General statements with no specific example, or examples outside the prompt's period, do not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Evidence (second point): earns the point for describing specific and relevant examples of Progressive Era and New Deal reforms, such as the Hepburn Act, the Federal Reserve, the Social Security Act, or the Wagner Act.",
-   "notEarned": "Repeating a first-point example, or naming a reform with no specific detail, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for supporting an argument in response to the prompt using specific and relevant examples of evidence, such as Progressive and New Deal reforms, such as regulation, Social Security, and labor law, or later peacetime expansions such as civil rights enforcement and health programs.",
+   "notEarned": "Listing evidence without using it to support the argument, or supporting the argument only with general statements, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Analysis and reasoning (comparison): earns the point for explaining how the wars and the reforms each changed the federal role, comparing their scale, speed, or permanence rather than listing them.",
-   "notEarned": "Listing examples with no comparison of their effects does not earn the point."
+   "criterion": "Analysis and reasoning (comparison): earns the point for explaining how wars and reforms each changed the federal role, comparing their scale, permanence, and mechanisms.",
+   "notEarned": "Listing examples with no explanation of how they connect to the thesis does not earn the point."
   },
   {
    "points": 1,
-   "skill": "6.B",
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the claim by area of government, showing that the wars built on reforms already made, or weighing wartime change against peacetime change.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point."
+   "skill": "6.D",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by showing that wars expanded federal power faster while reforms made expansion permanent in peacetime, or that war and reform repeatedly built on each other's machinery.",
+   "notEarned": "A one-sided argument that treats the period as uniform, with no qualification or counterweight, does not earn the point."
   }
  ],
- "modelOutline": "Thesis: the two world wars changed the federal government's role more than Progressive Era and New Deal reforms did, because the wars gave Washington sweeping powers over speech, movement, and production in a matter of months, while the reforms built the same role more slowly and within peacetime limits.\nContext: in 1890 the federal government was small beside the states and the trusts, and Progressives set out to referee a market economy that had grown beyond state control.\nEvidence for the wars: the Espionage and Sedition Acts jailed critics in 1917-1918, the War Industries Board ran production, Executive Order 9066 interned about 120,000 Japanese Americans, and the War Production Board directed factories in World War II.\nEvidence for the reforms: the Hepburn Act and the Pure Food and Drug Act regulated business, the Federal Reserve and the income tax gave Washington new tools in 1913, and the New Deal added Social Security, the Wagner Act, and the WPA.\nComparison: the reforms grew the government step by step and left racial exclusion intact, while the wars grew it in leaps and touched speech, migration, and factory work at once.\nComplexity: the wars built on the reforms, since the income tax and the Federal Reserve paid for mobilization, and some wartime powers faded after 1918 while New Deal programs such as Social Security lasted.",
+ "modelOutline": "Thesis: the two world wars changed the federal government's role in American life more dramatically than Progressive and New Deal reforms from 1800 to the present \u2014 war built the fiscal and administrative state at wartime speed \u2014 though reforms converted wartime capacity into permanent peacetime government.\nContext: the federal government of 1800 was small; the Civil War showed war's expanding power, and progressives began building regulatory government before 1914.\nEvidence: the First World War brought conscription, mass taxation, and war industries; the Second World War mobilized the whole economy and left a permanent defense establishment, veterans' benefits, and federal research funding.\nEvidence: Progressive regulation created agencies and the income tax, the New Deal built Social Security and labor law, and civil rights and health programs later expanded the peacetime state reforms had founded.\nComparison: wars expanded federal power suddenly and coercively, reforms expanded it durably and by law; war supplied capacity, reform supplied permanence.\nComplexity: the two engines reinforced each other \u2014 New Deal administrators reused wartime machinery, and wartime government legitimized peacetime activism \u2014 so ranking them understates their interaction.",
  "totalPoints": 6
 }

@@ -22,35 +22,47 @@
  },
  "id": "apush-leq-0091",
  "lesson": "apush-u1-l3",
- "modelOutline": "Thesis: the Columbian Exchange transformed both the Americas and Europe deeply, but unevenly: Europe gained foods that fed population growth, while the Americas lost people to disease and gained new animals and crops at the cost of conquest.\nContext: European demand for Asian trade, the costly overland routes, and Portugal's voyages down the African coast; Native societies ranging from empires to farming towns before contact.\nEvidence of change in Europe: maize and potatoes feeding population growth; tobacco and sugar changing diets and trade; by the 1800s American cotton feeding British textile mills.\nEvidence of change in the Americas: smallpox and measles killing between 50 and 90 percent of Native peoples; horses transforming Plains cultures; wheat and sugar reshaping farming; plantation slavery built on exchanged crops lasting into the 1800s.\nEvidence of connection: silver from Potosi flowing into world trade; the labor crisis leading to enslaved African labor; by the nineteenth century the exchange's crop regime underwrote the cotton South and the transatlantic slave trade's legacy.\nComplexity: the Exchange was not a fair trade; its gains and losses fell on different sides, so the extent of transformation was great but its direction was uneven, and its effects were still shaping American life in 1877.",
+ "modelOutline": "Thesis: the Columbian Exchange transformed life in the Americas and Europe profoundly from 1491 to 1877 \u2014 it destroyed Native populations with disease while feeding European growth with American crops, and it built the plantation and silver economies that structured the Atlantic world.\nContext: before 1492 the Americas and Europe had developed apart for thousands of years, with different crops, animals, and diseases.\nEvidence: smallpox and other diseases killed half to nine-tenths of many Native populations; maize and potatoes crossed to Europe and Africa; horses, cattle, and sugar crossed to the Americas; American silver financed European empires and Asian trade.\nEvidence: plantation slavery grew on exchanged sugar, tobacco, and cotton; European populations grew on American foods; by 1877 the Exchange's crops and animals had remade farming and diet on every continent.\nContinuity and change: the Exchange's transfers continued for centuries, while Native peoples preserved and rebuilt cultures inside the transformed world.\nComplexity: the Exchange transformed the two sides unequally \u2014 catastrophe and conquest in the Americas, enrichment and population growth in Europe \u2014 so its extent cannot be measured on one side alone.",
  "pool": "test",
- "title": "The Columbian Exchange, 1491–1877",
- "prompt": "Evaluate the extent to which the Columbian Exchange transformed life in the Americas and Europe from 1491 to 1877.",
+ "title": "The Columbian Exchange, 1491\u20131877",
+ "prompt": "The Columbian Exchange moved plants, animals, diseases, and people between the Americas and Europe after 1492, transforming diets, populations, and economies on both sides of the Atlantic. Its effects unfolded from first contact through the age of cotton and industrialization.\n\nEvaluate the extent to which the Columbian Exchange transformed life in the Americas and Europe from 1491 to 1877.\n\nYour argument must address both change and continuity, and must be supported by specific evidence from the period 1491\u20131877.",
  "reasoning": "continuity-change",
  "rubric": [
   {
    "points": 1,
-   "criterion": "The thesis takes a clear, defensible position that answers the prompt, naming the extent of the change or cause, and sets up the argument that follows.",
-   "notEarned": "Restating that the Exchange moved plants, animals, and diseases, with no claim about how deeply life changed, does not earn the point.",
-   "skill": "6.A"
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or the weight of the causes, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about extent or causation, or a claim that does not address the prompt's period, does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "The response describes a broader historical context relevant to the prompt, such as European demand for Asian trade, the Reconquista, or the diversity of Native societies before contact.",
-   "notEarned": "A sentence about 1492 with no link to Asian trade demand or Native societies before contact does not earn the point.",
-   "skill": "4.B"
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the separate development of the Americas and Europe before 1492, or Native farming systems and European demand for trade goods.",
+   "notEarned": "A sentence of background with no link to the argument, or background from outside the prompt's period with no connection to it, does not earn the point."
   },
   {
-   "points": 2,
-   "criterion": "The response supports its argument with at least two specific, accurate pieces of evidence about the Exchange, such as the movement of maize and potatoes, the spread of smallpox, the introduction of horses, or the growth of the silver economy.",
-   "notEarned": "Naming only one transfer, such as potatoes reaching Europe, with no second specific example from the Exchange, does not earn the point.",
-   "skill": "6.B"
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of evidence, such as the movement of maize, potatoes, horses, cattle, and sugar across the Atlantic, smallpox and population collapse in the Americas, or the silver economy linking the Americas to Europe and Asia.",
+   "notEarned": "General statements with no specific example, or examples outside the prompt's period, do not earn the point."
   },
   {
-   "points": 2,
-   "criterion": "The response explains how the evidence supports the argument and shows awareness that the Exchange changed both sides unevenly, such as Europe gaining food while the Americas lost people to disease and forced labor.",
-   "notEarned": "Listing transfers on both sides with no explanation of how the gains and losses fell unevenly does not earn the point.",
-   "skill": "6.B"
+   "points": 1,
+   "skill": "6.B",
+   "criterion": "Evidence (second point): earns the point for supporting an argument in response to the prompt using specific and relevant examples of evidence, such as later transformations, such as plantation slavery built on exchanged crops, European population growth fed by American foods, or the Exchange's role in the cotton economy and industrialization by 1877.",
+   "notEarned": "Listing evidence without using it to support the argument, or supporting the argument only with general statements, does not earn the point."
+  },
+  {
+   "points": 1,
+   "skill": "6.C",
+   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how the Exchange transformed life over time, linking biological transfers to demographic, economic, and social change.",
+   "notEarned": "Listing examples with no explanation of how they connect to the thesis does not earn the point."
+  },
+  {
+   "points": 1,
+   "skill": "6.D",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by showing that the Exchange transformed the Americas catastrophically while enriching Europe, or that its effects continued for centuries as crops, animals, and diseases kept spreading.",
+   "notEarned": "A one-sided argument that treats the period as uniform, with no qualification or counterweight, does not earn the point."
   }
  ],
  "skills": [

@@ -19,47 +19,47 @@
  ],
  "reasoning": "causation",
  "stimulus_set": null,
- "title": "Innovation: Economic and Social Change, 1865–1898",
- "prompt": "Evaluate the extent to which technological innovation caused economic and social change in the United States in the period from 1865 to 1898.",
+ "title": "Innovation: Economic and Social Change, 1800\u2013Present",
+ "prompt": "Technological innovation \u2014 railroads, steel, electricity, the automobile, the computer \u2014 repeatedly remade American economic and social life. Each wave of innovation created new industries, new work, and new inequalities, and Americans argued over each wave's costs and benefits.\n\nEvaluate the extent to which technological innovation caused economic and social change in the United States from 1800 to the present.\n\nYour argument must address causation, and must be supported by specific evidence from the period 1800 to the present.",
  "rubric": [
   {
    "points": 1,
    "skill": "6.A",
-   "criterion": "Earns the point for a thesis that makes a historically defensible claim about the extent to which technological innovation caused economic and social change between 1865 and 1898.",
-   "notEarned": "A thesis that merely restates the prompt, or one that makes no causal claim, does not earn the point."
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or the weight of the causes, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about extent or causation, or a claim that does not address the prompt's period, does not earn the point."
   },
   {
    "points": 1,
    "skill": "4.B",
-   "criterion": "Earns the point for describing a broader historical context relevant to the prompt, such as the Civil War's end, the settlement of the West, or the rise of industrial capitalism.",
-   "notEarned": "A context that is only background on one example, or one set outside the period, does not earn the point."
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the hand-tool and water-power economy of 1800, or British industrial innovation crossing the Atlantic.",
+   "notEarned": "A sentence of background with no link to the argument, or background from outside the prompt's period with no connection to it, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Earns the point for supporting the argument with specific evidence about at least one technology, such as railroads, steel, electricity, or the telephone.",
-   "notEarned": "General claims about technology without specific examples do not earn the point."
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of evidence, such as railroads, steel, and electricity transforming industry and cities, the telephone and mass production, or innovations' effects on work, family life, and inequality in the Gilded Age.",
+   "notEarned": "General statements with no specific example, or examples outside the prompt's period, do not earn the point."
   },
   {
    "points": 1,
    "skill": "6.B",
-   "criterion": "Earns the point for supporting the argument with specific evidence about a second technology or a second kind of change, such as daily life, work, or the growth of cities.",
-   "notEarned": "Repeating the same example, or adding examples without connecting them to the argument, does not earn the point."
+   "criterion": "Evidence (second point): earns the point for supporting an argument in response to the prompt using specific and relevant examples of evidence, such as later innovations, such as the automobile and suburbanization, television and mass media, or computers, the internet, and automation by the present.",
+   "notEarned": "Listing evidence without using it to support the argument, or supporting the argument only with general statements, does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.C",
-   "criterion": "Earns the point for using historical reasoning to explain how the evidence connects, such as showing a chain from cheaper steel to more track to larger markets.",
-   "notEarned": "Listing evidence without explaining the links between the pieces does not earn the point."
+   "criterion": "Analysis and reasoning (causation): earns the point for explaining how innovation caused change, showing chains from new technology to production, work, and social organization.",
+   "notEarned": "Listing examples with no explanation of how they connect to the thesis does not earn the point."
   },
   {
    "points": 1,
    "skill": "6.D",
-   "criterion": "Earns the point for a complex argument, such as showing that innovation transformed some parts of American life while leaving others unchanged, or that the same technology helped some Americans and hurt others.",
-   "notEarned": "A one-sided argument that ignores counter-evidence does not earn the point."
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by showing that innovation transformed economic life while social hierarchies adapted, or that government policy and markets decided which innovations spread and who benefited.",
+   "notEarned": "A one-sided argument that treats the period as uniform, with no qualification or counterweight, does not earn the point."
   }
  ],
- "modelOutline": "Thesis: Between 1865 and 1898 technological innovation was the main engine of economic and social change in the United States, remaking transport, production, communication, and daily life, though its gains went mostly to owners and cities while farmers and workers paid much of the cost.\nContext: The Civil War left a continent to settle, a government willing to grant land and patents, and an economy ready to industrialize.\nEvidence: Railroads grew from about 35,000 miles to more than 193,000, carrying settlers west and beef and grain east, and they set the nation's clocks with standard time in 1883. The Bessemer process cut the price of steel rails from about $160 to about $75 a ton, and steel output rose from 69 thousand tons in 1870 to over 10 million in 1900, building bridges and skyscrapers.\nEvidence continued: Bell's telephone reached almost 50,000 users by 1880, and Edison's Pearl Street station of 1882 brought electric light and longer working days. Farm machines doubled grain output while prices fell.\nComplexity: the same changes that lowered prices and shrank distance squeezed small farmers, exposed workers to dangerous machines, and helped dispossess Native peoples, so the transformation was real but uneven.",
+ "modelOutline": "Thesis: technological innovation caused profound economic and social change in the United States from 1800 to the present \u2014 each wave from railroads to computers reorganized production, work, and daily life \u2014 though markets and government decided who gained from each wave.\nContext: in 1800 Americans worked with hand tools, animal power, and water mills, and most goods were made locally.\nEvidence: railroads and steel built a national industrial economy, electricity and the telephone remade cities and business, and mass production put automobiles and appliances in ordinary homes while creating new industrial inequalities.\nEvidence: automobiles and highways suburbanized America, television created a national mass culture, and computers and the internet reorganized work, commerce, and communication by the present.\nCausation: innovation lowered the cost of transport, production, and communication, and cheaper production repeatedly reorganized jobs, cities, and families around it.\nComplexity: innovation transformed economic life faster than social hierarchy \u2014 each wave helped some Americans and hurt others, and policy choices shaped whether gains were shared.",
  "totalPoints": 6,
  "grounding": {
   "books": [

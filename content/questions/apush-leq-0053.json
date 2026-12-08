@@ -31,7 +31,7 @@
    {
     "book": "barrons-2027",
     "chapter": "Chapter 8",
-    "section": "Topic 6.4 The “New South”"
+    "section": "Topic 6.4 The \u201cNew South\u201d"
    },
    {
     "book": "5steps-2024",
@@ -45,45 +45,45 @@
   ],
   "primary_sources": []
  },
- "title": "Southern Economy and Society, 1865–1898",
- "prompt": "The end of the Civil War remade the South’s economy and society, yet much of the old order survived into the twentieth century.\n\nEvaluate the extent to which the South changed economically and socially in the period 1865–1898.\n\nYour argument must address both change and continuity, and must be supported by specific evidence from the period 1865–1898.",
- "modelOutline": "Thesis: The South changed economically and socially between 1865 and 1898, but the change was partial: new industries, cities, and a free-labor system replaced slavery, while sharecropping, segregation, and disenfranchisement rebuilt white supremacy in new forms.\n\nEconomic change: textile mills multiplied across the Piedmont, Birmingham built an iron and steel industry, and tobacco factories grew in North Carolina, all drawing on cheap labor and Northern capital.\n\nEconomic continuity: most Southerners still farmed, and sharecropping and the crop-lien system kept Black and poor white farmers landless and in debt, so the plantation’s dependence survived emancipation.\n\nSocial and political change: emancipation made Black Southerners citizens, and Reconstruction briefly gave them the vote, schools, and office.\n\nSocial and political continuity: after 1877, Southern states rewrote constitutions with poll taxes, literacy tests, and grandfather clauses, the Supreme Court blessed segregation in Plessy, and lynching enforced the new order, so Black citizenship was hollowed out.\n\nComplexity: the New South was genuinely new in its industry and its cities, and genuinely old in its racial order, so the extent of change depends on whether one measures the economy or the distribution of power.",
+ "title": "Southern Economy and Society, 1607\u20131877",
+ "prompt": "The end of the Civil War remade the South's economy and society, yet much of the old order survived into the twentieth century. That tension between change and continuity runs from slavery's colonial beginnings through emancipation to the modern South.\n\nEvaluate the extent to which the South changed economically and socially in the period 1607\u20131877.\n\nYour argument must address both change and continuity, and must be supported by specific evidence from the period 1607\u20131877.",
+ "modelOutline": "Thesis: the South changed economically and socially between 1607 and 1877 above all through emancipation, which destroyed slavery's labor system and made Black southerners citizens, yet white landownership and racial hierarchy survived in sharecropping and Jim Crow's beginnings.\nContext: the colonial South built plantation slavery, and cotton made it the world's great slave economy by 1860.\nEvidence: emancipation ended legal slavery, freedpeople built schools, churches, and political organizations, and Reconstruction governments taxed planters and funded public education.\nEvidence: land stayed in white hands, sharecropping and crop liens bound Black farmers to landlords, and white violence and the Compromise of 1877 restored white political rule.\nContinuity and change: the labor system and Black legal status changed revolutionarily while the distribution of land and power changed far less.\nComplexity: southern change was real but reversible in politics and stubborn in economics, so 1877 marks both a transformed South and a restored racial order.",
  "rubric": [
   {
    "points": 1,
-   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent to which the South changed economically and socially, with a clear line of reasoning.",
-   "notEarned": "Restating the prompt with no claim about the extent of change does not earn the point.",
-   "skill": "6.A"
+   "skill": "6.A",
+   "criterion": "Thesis: earns the point for a historically defensible claim that answers the prompt, stating the extent of the change or the weight of the causes, with a clear line of reasoning.",
+   "notEarned": "Restating the prompt with no claim about extent or causation, or a claim that does not address the prompt's period, does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the Civil War and emancipation, Reconstruction, or the industrialization of the United States.",
-   "notEarned": "A sentence of background with no link to the argument, or background from a later century, does not earn the point.",
-   "skill": "4.B"
+   "skill": "4.B",
+   "criterion": "Contextualization: earns the point for describing a broader historical context relevant to the prompt, such as the establishment of plantation slavery in the colonial South, or the cotton economy's growth after 1793.",
+   "notEarned": "A sentence of background with no link to the argument, or background from outside the prompt's period with no connection to it, does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Evidence (first point): earns the point for describing at least two specific and relevant pieces of evidence, such as sharecropping and the crop-lien system, Southern textile mills, Birmingham steel, Jim Crow laws, or the disenfranchising constitutions.",
-   "notEarned": "General statements about the South with no specific example do not earn the point.",
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Evidence (first point): earns the point for describing specific and relevant examples of evidence, such as emancipation destroying the slave labor system, sharecropping and crop liens replacing it, or Black education, churches, and political organizing after 1865.",
+   "notEarned": "General statements with no specific example, or examples outside the prompt's period, do not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Evidence (second point): earns the point for using evidence to support the argument throughout, not as a list, such as showing how industrial growth and racial retrenchment advanced together.",
-   "notEarned": "Listing examples with no explanation of how they support the argument does not earn the point.",
-   "skill": "6.B"
+   "skill": "6.B",
+   "criterion": "Evidence (second point): earns the point for supporting an argument in response to the prompt using specific and relevant examples of evidence, such as continuities in the postwar South, such as white landownership and racial hierarchy, the survival of plantation agriculture in new forms, or the white political restoration completed by 1877.",
+   "notEarned": "Listing evidence without using it to support the argument, or supporting the argument only with general statements, does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how the evidence shows the South changing and staying the same, linking examples to the thesis rather than listing them.",
-   "notEarned": "Listing examples with no explanation of how they show change or continuity does not earn the point.",
-   "skill": "6.C"
+   "skill": "6.C",
+   "criterion": "Analysis and reasoning (continuity and change): earns the point for explaining how the South changed and continued over time, linking emancipation to labor, land, and race rather than listing changes.",
+   "notEarned": "Listing examples with no explanation of how they connect to the thesis does not earn the point."
   },
   {
    "points": 1,
-   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by region or by group, showing that industrial change benefited some Southerners while racial retrenchment harmed others, or weighing economic change against political continuity.",
-   "notEarned": "A second example with no qualification or weighing does not earn the point.",
-   "skill": "6.D"
+   "skill": "6.D",
+   "criterion": "Analysis and reasoning (complexity): earns the point for a complex argument, such as qualifying the thesis by showing that the South changed most in labor law and Black citizenship while landownership and white supremacy persisted, or that change was deepest during Reconstruction and partially reversed after 1877.",
+   "notEarned": "A one-sided argument that treats the period as uniform, with no qualification or counterweight, does not earn the point."
   }
  ]
 }
