@@ -1,0 +1,1105 @@
+{
+  "metadata": {
+    "title": "AP U.S. History — Practice Test 1",
+    "edition": "Revised Edition",
+    "format": "2027 Format (May 2027 College Board format)",
+    "total_time": "3 hours, 15 minutes",
+    "sections": [
+      {
+        "section": "I-A",
+        "name": "Multiple Choice",
+        "questions": 55,
+        "time_minutes": 55,
+        "share": "40%"
+      },
+      {
+        "section": "I-B",
+        "name": "Short Answer",
+        "questions": 3,
+        "time_minutes": 40,
+        "share": "20%"
+      },
+      {
+        "section": "II-A",
+        "name": "Document-Based Question",
+        "questions": 1,
+        "time_minutes": 60,
+        "share": "25%"
+      },
+      {
+        "section": "II-B",
+        "name": "Long Essay Question",
+        "questions": 1,
+        "time_minutes": 40,
+        "share": "15%"
+      }
+    ],
+    "notes": "Practice test, not a released College Board exam. Figures 1-5 are authentic public-domain / Library of Congress sources, not AI-generated illustrations. Figures 6-7 are charts plotted from simplified U.S. Census Bureau figures. Full explanations, SAQ scoring notes, and DBQ/LEQ rubrics are in the companion .md file and in this JSON.",
+    "files": {
+      "html": "APUSH_Practice_Test_01_2027_Format_Revised.html",
+      "markdown": "APUSH_Practice_Test_01_2027_Format.md",
+      "json": "test.json",
+      "images_dir": "images/"
+    }
+  },
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "images/fig1_lowell_1856_bachelder.jpg",
+      "title": "View of Lowell, Massachusetts, 1856",
+      "creator": "John Bachelder",
+      "date": "1856",
+      "source": "Center for Lowell History, UMass Lowell; see also Library of Congress, LC-DIG-pga-07376",
+      "loc_url": "https://www.loc.gov/pictures/item/2009631980/",
+      "license": "Public domain",
+      "alt": "1856 view of Lowell, Massachusetts",
+      "caption": "Figure 1 — View of Lowell, Massachusetts, 1856. Panoramic view from Christian Hill across the Merrimack River, showing the brick textile mills that made Lowell famous. The mills, church steeples, and covered bridge are the same system described in the stimulus, a decade after the 1840s letters. Source: John Bachelder, 1856, via Center for Lowell History, UMass Lowell. See also Library of Congress, “View of Lowell, Massachusetts” (LC-DIG-pga-07376) — loc.gov."
+    },
+    {
+      "id": "fig2",
+      "file": "images/fig2_removal_map_1836_loc.jpg",
+      "title": "Map showing the lands assigned to emigrant Indians west of Arkansas and Missouri, 1836",
+      "creator": "Topographical Bureau",
+      "date": "1836-02-23",
+      "source": "Library of Congress, Geography and Map Division",
+      "loc_url": "https://www.loc.gov/item/99446197/",
+      "license": "Public domain",
+      "alt": "1836 map of lands assigned to emigrant Indians",
+      "caption": "Figure 2 — Map showing the lands assigned to emigrant Indians west of Arkansas and Missouri, 1836. Prepared at the Topographical Bureau, Feb. 23, 1836. Yellow-outlined tracts show lands assigned to Cherokees, Creeks, Choctaws, Seminoles, Shawnees, Delawares, and others west of the Mississippi — the destination side of removal. It was drawn two years before the 1838–39 Cherokee removal, so it shows the policy’s plan, not the Trail itself. Source: Library of Congress, Geography and Map Division — loc.gov/item/99446197."
+    },
+    {
+      "id": "fig3",
+      "file": "images/fig3_bosses_of_senate_1889_keppler.jpg",
+      "title": "The Bosses of the Senate, Puck, Jan. 23, 1889",
+      "creator": "Joseph Keppler (lith. J. Ottmann)",
+      "date": "1889-01-23",
+      "source": "Library of Congress, Prints and Photographs Division, LC-USZC4-494",
+      "loc_url": "https://www.loc.gov/pictures/item/2002718861/",
+      "license": "No known restrictions on publication",
+      "alt": "Bosses of the Senate cartoon 1889",
+      "caption": "Figure 3 — Joseph Keppler, “The Bosses of the Senate,” Puck, Jan. 23, 1889. Giant figures labeled “Steel Beam Trust,” “Copper Trust,” “Sugar Trust,” “Oil Trust,” and others loom over tiny senators. The caption in the gallery reads “This is a Senate of the Monopolists, by the Monopolists, and for the Monopolists.” Source: Library of Congress, Prints and Photographs Division, LC-USZC4-494 — loc.gov/pictures/item/2002718861. No known restrictions on publication."
+    },
+    {
+      "id": "fig4",
+      "file": "images/fig4_colored_waiting_room_1943_bubley.jpg",
+      "title": "Colored Waiting Room sign, Greyhound bus station, Rome, Georgia, Sept. 1943",
+      "creator": "Esther Bubley",
+      "date": "1943-09",
+      "source": "Library of Congress, Prints and Photographs Division, LC-USW3-037939-E / cph.3b22541; FSA/OWI",
+      "loc_url": "https://www.loc.gov/pictures/resource/cph.3b22541/",
+      "license": "Public domain (FSA/OWI)",
+      "alt": "Colored Waiting Room sign 1943",
+      "caption": "Figure 4 — Esther Bubley, “Colored Waiting Room” sign, Greyhound bus station, Rome, Georgia, Sept. 1943. A sign directing Black travelers to a separate waiting room. Wells criticized this system in the 1890s; this Farm Security Administration / Office of War Information photograph shows the same Jim Crow system still in force fifty years later. Source: Library of Congress, Prints and Photographs Division, LC-USW3-037939-E / cph.3b22541 — loc.gov/pictures/resource/cph.3b22541."
+    },
+    {
+      "id": "fig5",
+      "file": "images/fig5_barnard_school_1955_ohalloran.jpg",
+      "title": "School integration, Barnard School, Washington, D.C., May 27, 1955",
+      "creator": "Thomas J. O'Halloran",
+      "date": "1955-05-27",
+      "source": "Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-03119",
+      "loc_url": "https://www.loc.gov/pictures/item/2003654384/",
+      "license": "No known restrictions on publication",
+      "alt": "Barnard School integration 1955",
+      "caption": "Figure 5 — Thomas J. O’Halloran, “School integration, Barnard School, Washington, D.C.,” May 27, 1955. Black and white schoolgirls stand together in an integrated classroom, with boys seated behind them, one year after Brown. Source: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-03119 — loc.gov/pictures/item/2003654384. No known restrictions on publication. Exhibited in “With an even hand: Brown v. Board of Education at fifty years.”"
+    },
+    {
+      "id": "fig6",
+      "file": "images/fig6_foreign_born_1970_2020_chart.jpg",
+      "title": "Share of U.S. population that was foreign-born, 1970-2020",
+      "creator": "Chart plotted for this test",
+      "date": "1970-2020 (data)",
+      "source": "U.S. Census Bureau, decennial censuses. Simplified for this test.",
+      "loc_url": "",
+      "license": "Chart data: public U.S. government data",
+      "alt": "Figure 6 — Share of U.S. population that was foreign-born, 1970–2020. Source: U.S. Census Bureau, decennial censuses. Simplified for this test.",
+      "caption": "Figure 6 — Share of U.S. population that was foreign-born, 1970–2020. Source: U.S. Census Bureau, decennial censuses. Simplified for this test."
+    },
+    {
+      "id": "fig7",
+      "file": "images/fig7_urban_share_1860_1920_chart.jpg",
+      "title": "Share of U.S. population living in urban places, 1860-1920",
+      "creator": "Chart plotted for this test",
+      "date": "1860-1920 (data)",
+      "source": "U.S. Census Bureau. Simplified for this test.",
+      "loc_url": "",
+      "license": "Chart data: public U.S. government data",
+      "alt": "Figure 7 — Share of U.S. population living in urban places, 1860–1920. Source: U.S. Census Bureau. Simplified for this test.",
+      "caption": "Figure 7 — Share of U.S. population living in urban places, 1860–1920. Source: U.S. Census Bureau. Simplified for this test."
+    }
+  ],
+  "multiple_choice": {
+    "time_minutes": 55,
+    "instructions": "Read the stimulus first, name what it is showing, then answer from stimulus + knowledge. Eliminate two options before you pick.",
+    "sets": [
+      {
+        "range": "1-4",
+        "title": "Las Casas and the Spanish Empire, Period 1",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: Bartolomé de las Casas, A Short Account of the Destruction of the Indies, 1542",
+        "stimulus": "Las Casas, a Dominican friar who had lived in the Caribbean, wrote to the Spanish crown to describe what he had witnessed after two generations of conquest. He portrayed Indigenous peoples as gentle, humble, and peaceable — people who lived without quarrels, who welcomed strangers, and who were skilled farmers and artisans. Against that portrait he set the behavior of the conquerors, whom he described as ravening wolves, tigers, and lions who had been starved for many days. He catalogued killings, enslavement, forced labor in mines and fields, and the destruction of villages, and he argued that such cruelty was not only morally indefensible but was also destroying the very peoples Spain claimed to be bringing to Christianity. His account circulated widely in Europe and became a central text in debates over conquest.",
+        "questions": [
+          {
+            "number": 1,
+            "stem": "Las Casas wrote in 1542 after witnessing Spanish colonization in the Caribbean, where encomienda labor had devastated Indigenous communities. In that context, his description most directly reflects which of the following debates in the Spanish Empire?",
+            "options": {
+              "A": "Whether Indigenous peoples should be enslaved or paid wages for mining labor",
+              "B": "Whether Spanish treatment of Indigenous peoples was morally justified",
+              "C": "Whether Spanish missionaries should learn Indigenous languages",
+              "D": "Whether Spain should ally with France against England in the Americas"
+            },
+            "answer": "B",
+            "explanation": "Las Casas wrote to condemn Spanish cruelty, and his account fueled the Valladolid debate over whether conquest and encomienda treatment could be morally justified. **A** narrows the debate to wages, which was not his focus. **C** is about missionary language, not in the excerpt. **D** puts France and England in a conflict that does not explain a 1542 Spanish text."
+          },
+          {
+            "number": 2,
+            "stem": "Las Casas describes a system in which Spaniards seized Indigenous labor and treated communities with extreme violence in the early 1500s. That situation was most directly caused by which of the following?",
+            "options": {
+              "A": "Competition among European powers for control of the fur trade",
+              "B": "The introduction of African slavery in the Chesapeake colonies",
+              "C": "The establishment of the encomienda system in the Caribbean",
+              "D": "The spread of Protestant missionaries into New Spain"
+            },
+            "answer": "C",
+            "explanation": "The encomienda system granted Spaniards control over Indigenous labor in the Caribbean and led directly to the abuses Las Casas describes. **A** describes a later fur-trade rivalry, not the Caribbean in the 1500s. **B** is Chesapeake and later. **D** reverses the story — Protestant missionaries were not the actors in New Spain."
+          },
+          {
+            "number": 3,
+            "stem": "Las Casas helped spark a moral and legal debate in Spain about conquest in the 1540s and 1550s. Which of the following most directly resulted from debates like the one he helped start?",
+            "options": {
+              "A": "The Spanish crown issued new laws limiting abuses in the encomienda system",
+              "B": "Spain abandoned all of its colonies in the Americas",
+              "C": "England ended its colonization of North America",
+              "D": "Indigenous peoples gained full political equality in New Spain"
+            },
+            "answer": "A",
+            "explanation": "Pressure from Las Casas contributed to the New Laws of 1542, which attempted to limit encomienda abuses. **B** is false — Spain kept its colonies. **C** is false — England expanded colonization. **D** overstates the result — no political equality followed."
+          },
+          {
+            "number": 4,
+            "stem": "A historian wants to use Las Casas as evidence about how conquest was understood at the time, not as a neutral count of deaths. His account is most useful as evidence for which of the following?",
+            "options": {
+              "A": "The daily religious practices of Indigenous peoples before contact",
+              "B": "The population size of Indigenous communities in 1492",
+              "C": "A Spanish critic’s perspective on conquest and its effects",
+              "D": "The military strategies used by Indigenous peoples against Spain"
+            },
+            "answer": "C",
+            "explanation": "The value of the source is as a Spanish critic’s perspective, shaped by his religious position and reform purpose. **A** is not what the excerpt documents. **B** cannot be established from a polemical account alone. **D** is about Indigenous military strategy, which Las Casas does not describe."
+          }
+        ]
+      },
+      {
+        "range": "5-8",
+        "title": "Bacon’s Rebellion, Period 2",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: Contemporary accounts of Bacon’s Rebellion in Virginia, 1676",
+        "stimulus": "In 1676, Virginia was torn by rebellion. Former indentured servants who had completed their terms found little good land left to claim, because wealthy planters and speculators had already engrossed the best tidewater land. At the same time, small farmers on the frontier demanded protection from Indigenous attacks and resented taxes imposed by a government they felt served the planter elite. Nathaniel Bacon, a young planter, gathered a force of discontented frontiersmen, servants, and enslaved people and marched against both Indigenous peoples and Governor William Berkeley’s government. The rebels burned Jamestown before the uprising collapsed with Bacon’s death. Observers at the time noted the depth of anger over land, taxes, and who controlled the colony’s government.",
+        "questions": [
+          {
+            "number": 5,
+            "stem": "In Virginia in 1676, former servants, small farmers, and frontier settlers complained that they were kept from land and forced to pay heavy taxes while a few men engrossed power. That discontent most directly reflected which of the following tensions in colonial Virginia?",
+            "options": {
+              "A": "Conflict between royal governors and the British Parliament over taxation",
+              "B": "Conflict between Anglican clergy and Puritan dissenters over church governance",
+              "C": "Conflict between former indentured servants seeking land and wealthy planters who controlled it",
+              "D": "Conflict between enslaved Africans and Indigenous nations over trade routes"
+            },
+            "answer": "C",
+            "explanation": "The excerpt centers on land hunger and taxes — former servants and small farmers against wealthy planters who monopolized land and government. **A** is the same idea but phrased as royal-governor conflict, which is not the axis here. **B** is a religious conflict not in the source. **D** pairs two groups whose conflict does not explain Virginia’s internal rebellion."
+          },
+          {
+            "number": 6,
+            "stem": "After Bacon’s Rebellion collapsed, Virginia’s planter elite worried about a large, armed, landless class that had shown it would rebel. Which of the following was a most direct consequence of Bacon’s Rebellion?",
+            "options": {
+              "A": "Virginia abolished the House of Burgesses",
+              "B": "Virginia granted voting rights to all free men regardless of property",
+              "C": "Virginia ended tobacco cultivation in favor of wheat farming",
+              "D": "Virginia planters increasingly turned to enslaved African labor"
+            },
+            "answer": "D",
+            "explanation": "After the rebellion, planters distrusted a large class of armed, landless former servants and shifted toward enslaved African labor, which they saw as more controllable. **A** is false — the House of Burgesses continued. **B** overstates — no broad suffrage expansion followed. **C** reverses the consequence — tobacco remained central."
+          },
+          {
+            "number": 7,
+            "stem": "Bacon’s Rebellion was not the last time colonists challenged established authority — from the Pueblo Revolt to the Revolution, that pattern recurred. Bacon’s Rebellion best illustrates which of the following continuities in colonial history?",
+            "options": {
+              "A": "The growing willingness of colonists to challenge established political authority",
+              "B": "The steady decline of conflict between colonists and Indigenous peoples",
+              "C": "The weakening of ties between the colonies and the Atlantic economy",
+              "D": "The spread of religious tolerance throughout the Southern colonies"
+            },
+            "answer": "A",
+            "explanation": "Bacon’s Rebellion is an early example of colonists organizing against established authority — a pattern that recurs through the Revolution. **B** is wrong — conflict with Indigenous peoples continued. **C** is wrong — Atlantic ties deepened. **D** is wrong — the Southern colonies remained religiously restrictive."
+          },
+          {
+            "number": 8,
+            "stem": "In the same period, other peoples in North America also rose against colonial rule when they felt oppressed and displaced. Which of the following developments most closely parallels the grievances in the excerpt?",
+            "options": {
+              "A": "The Salem witch trials in Massachusetts",
+              "B": "The Pueblo Revolt against Spanish rule in New Mexico",
+              "C": "The establishment of Georgia as a debtor colony",
+              "D": "The founding of Pennsylvania as a refuge for Quakers"
+            },
+            "answer": "B",
+            "explanation": "The Pueblo Revolt (1680) was also a revolt against oppressive colonial rule and for control of land and autonomy, though by Indigenous peoples against Spain. **A** is a religious panic, not a revolt over land and authority. **C** and **D** are foundings, not rebellions."
+          }
+        ]
+      },
+      {
+        "range": "9-12",
+        "title": "Paine’s Common Sense, Period 3",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: Thomas Paine, Common Sense, 1776",
+        "stimulus": "Paine wrote in January 1776, when many colonists still hoped for reconciliation with Britain. He argued that monarchy itself was absurd — that a single man, often a brute, should not inherit the right to rule millions — and that the colonies, by geography, trade, and population, were already a distinct society. He called on readers who loved mankind to stand forth against not only tyranny but the tyrant, and he insisted that freedom, hunted from Asia to Africa to Europe, had found a final asylum in America. The pamphlet sold in enormous numbers, was reprinted in newspapers, and was read aloud in taverns and camps, helping to shift public opinion toward independence in the months before the Declaration of Independence.",
+        "questions": [
+          {
+            "number": 9,
+            "stem": "Paine in 1776 calls on readers who love mankind to receive freedom as a fugitive and prepare an asylum for humanity. In the context of the debate over independence, his argument most directly appealed to which of the following ideas?",
+            "options": {
+              "A": "That monarchy was the most stable form of government",
+              "B": "That the colonies should remain loyal to Britain to preserve trade",
+              "C": "That independence was a cause with significance beyond North America",
+              "D": "That the colonies should seek protection from France without declaring independence"
+            },
+            "answer": "C",
+            "explanation": "Paine frames independence as a refuge for freedom worldwide, not a narrow colonial dispute. **A** defends monarchy, the opposite of Paine. **B** defends loyalty, the opposite of his call. **D** misreads him — he demands independence, not protection without it."
+          },
+          {
+            "number": 10,
+            "stem": "Paine’s pamphlet reached ordinary farmers, artisans, and soldiers in 1776, not just educated elites in Philadelphia. Which of the following most directly helps explain why it reached such a wide audience?",
+            "options": {
+              "A": "It was written in Latin for an educated, university-trained readership",
+              "B": "It was endorsed by the British Parliament and distributed by royal officials",
+              "C": "It was written in plain, accessible language and widely reprinted in colonial newspapers and pamphlets",
+              "D": "It was read aloud only in the Continental Congress and kept from the public"
+            },
+            "answer": "C",
+            "explanation": "Plain language and cheap reprinting let *Common Sense* circulate far beyond elites. **A** reverses the language — it was deliberately non-Latin. **B** reverses the politics — Parliament opposed it. **D** reverses the distribution — it was meant for public circulation."
+          },
+          {
+            "number": 11,
+            "stem": "When Paine writes that freedom had been hunted round the globe and expelled from Asia, Africa, and Europe, he is invoking a larger intellectual context. That claim most directly reflects which of the following contexts?",
+            "options": {
+              "A": "The growing influence of Enlightenment ideas about natural rights and government by consent",
+              "B": "The success of the British Empire in spreading representative government worldwide",
+              "C": "The decline of slavery in the British Atlantic world by 1776",
+              "D": "The alliance between Britain and Spain to suppress colonial revolts"
+            },
+            "answer": "A",
+            "explanation": "“Hunted round the globe” invokes Enlightenment natural-rights language: government by consent, not hereditary tyranny. **B** is false — Britain was not spreading representative government. **C** is chronologically wrong — slavery expanded. **D** invents an alliance that does not explain Paine."
+          },
+          {
+            "number": 12,
+            "stem": "Paine’s ideas did not end in 1776 — pamphlets, newspapers, and claims to natural rights kept shaping democratic movements afterward. Which of the following later developments best demonstrates the continuing influence of the ideas in Common Sense?",
+            "options": {
+              "A": "The use of popular pamphlets and newspapers to mobilize support during the French Revolution and later democratic movements",
+              "B": "The adoption of a hereditary monarchy in the United States under the Constitution",
+              "C": "The decision by the United States to remain neutral in all European wars after 1783",
+              "D": "The rejection of written constitutions by all new American states after independence"
+            },
+            "answer": "A",
+            "explanation": "Paine’s model — pamphlets and newspapers mobilizing ordinary readers — was reused in the French Revolution and later democratic movements. **B** is the opposite of Paine’s republicanism. **C** is false — the U.S. did not stay neutral in all wars. **D** is false — states wrote constitutions."
+          }
+        ]
+      },
+      {
+        "range": "13-16",
+        "title": "Madison, Federalist No. 10, Period 3",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: James Madison, Federalist No. 10, 1787",
+        "stimulus": "Writing to persuade New Yorkers to ratify the new Constitution, Madison confronted the Anti-Federalist fear that a large republic would be ungovernable and would crush liberty. He argued that the latent causes of faction — zeal for different opinions about religion, government, and property, and the unequal distribution of property itself — are sown in human nature and cannot be removed without destroying liberty. The question, he said, is not how to eliminate factions but how to control their effects. His answer was to extend the republic over a large territory and population, so that many competing interests would check one another and no single faction could easily become a majority and oppress the rest.",
+        "questions": [
+          {
+            "number": 13,
+            "stem": "Madison in 1787 is answering Anti-Federalists who warned that a large, distant central government would be unable to protect liberty. In that ratification debate, his argument in the excerpt was most directly intended to address which of the following concerns about the proposed Constitution?",
+            "options": {
+              "A": "That the president would have too little power to enforce federal laws",
+              "B": "That a large republic would be unable to control factions and protect liberty",
+              "C": "That the states would lose all power to regulate commerce",
+              "D": "That the federal judiciary would be too weak to resolve disputes"
+            },
+            "answer": "B",
+            "explanation": "Madison wrote to answer Anti-Federalist fears that a large republic could not control factions or protect liberty. **A** reverses the concern — it was about presidential weakness, not his focus here. **C** is about commerce, not faction. **D** is about the judiciary, not faction."
+          },
+          {
+            "number": 14,
+            "stem": "Madison argues that the causes of faction cannot be eliminated without destroying liberty itself, so government must control faction’s effects. Which of the following best describes Madison’s proposed solution to the problem of faction, as argued in Federalist No. 10?",
+            "options": {
+              "A": "Extending the republic over a large territory so no single faction could dominate",
+              "B": "Eliminating the causes of faction by imposing a single religion and opinion",
+              "C": "Giving the president authority to ban political parties",
+              "D": "Returning most political power to small, local governments"
+            },
+            "answer": "A",
+            "explanation": "Madison’s solution was to extend the sphere: in a large republic, many competing factions would check one another. **B** is the opposite — Madison says causes of faction cannot be eliminated without destroying liberty. **C** invents a presidential ban. **D** reverses Madison — he favored a large republic over small local governments."
+          },
+          {
+            "number": 15,
+            "stem": "The debate over ratification in 1787–1788 divided Americans who had just fought a revolution against centralized power. That debate, as reflected in Federalist No. 10, most directly involved which of the following disagreements?",
+            "options": {
+              "A": "Whether the United States should adopt the British system of monarchy",
+              "B": "Whether the United States should expand slavery into western territories",
+              "C": "Whether a stronger central government would protect or threaten liberty",
+              "D": "Whether the United States should establish a national bank"
+            },
+            "answer": "C",
+            "explanation": "Ratification turned on whether a stronger central government would protect or threaten liberty. **A** mislabels the debate as monarchy. **B** is about slavery expansion, not the ratification debate in *Federalist No. 10*. **D** is about the Bank, a 1790s debate, not 1787–1788."
+          },
+          {
+            "number": 16,
+            "stem": "Madison predicted factions would persist even in a well-designed republic. The decades after ratification tested that prediction. Which of the following later developments best illustrates the persistence of the concern Madison describes?",
+            "options": {
+              "A": "The unanimous election of George Washington as president",
+              "B": "The rapid disappearance of political disagreement after 1800",
+              "C": "The emergence of organized political parties in the 1790s over economic and foreign policy",
+              "D": "The decision to exclude all discussion of factions from the Bill of Rights"
+            },
+            "answer": "C",
+            "explanation": "The emergence of Federalists and Democratic-Republicans in the 1790s shows factions persisted exactly as Madison predicted. **A** is a moment of consensus, not faction. **B** is false — disagreement intensified. **D** is false — faction was central to the debate."
+          }
+        ]
+      },
+      {
+        "range": "17-20",
+        "title": "Lowell Mills and the Market Revolution, Period 4",
+        "figure_id": "fig1",
+        "stimulus_title": "Stimulus: Lowell textile mill, 1840s — 1856 view + letter",
+        "stimulus": "By the 1840s, Lowell, Massachusetts, had become the most famous factory town in America. Corporations built large brick mills along the Merrimack River, recruited young women from New England farms to tend power looms for 12–14 hours a day, housed them in company boardinghouses, and imposed bell-regulated schedules, curfews, and moral codes. In letters home, many mill workers described hard, repetitive work — rising before daylight, tending looms until dark, breathing cotton dust — but also described earning wages, sending money to families, attending lectures, reading in circulating libraries, and saving for education or marriage. The Lowell system became a symbol both of new economic opportunity and of new debates about wage labor, time discipline, and women’s lives.Figure 1 — View of Lowell, Massachusetts, 1856. Panoramic view from Christian Hill across the Merrimack River, showing the brick textile mills that made Lowell famous. The mills, church steeples, and covered bridge are the same system described in the stimulus, a decade after the 1840s letters. Source: John Bachelder, 1856, via Center for Lowell History, UMass Lowell. See also Library of Congress, “View of Lowell, Massachusetts” (LC-DIG-pga-07376) — loc.gov.17. The letter and illustration together show young women leaving farms to work long hours tending power looms in Lowell in the early 1840s. That experience most directly reflects which of the following changes in the early nineteenth century?A. The decline of textile manufacturing in the United States B. The replacement of factory labor by enslaved labor in the North C. The end of all agricultural work in New England D. The movement of young women from farms into wage labor in textile factories",
+        "questions": [
+          {
+            "number": 17,
+            "stem": "The letter and illustration together show young women leaving farms to work long hours tending power looms in Lowell in the early 1840s. That experience most directly reflects which of the following changes in the early nineteenth century?",
+            "options": {
+              "A": "The decline of textile manufacturing in the United States",
+              "B": "The replacement of factory labor by enslaved labor in the North",
+              "C": "The end of all agricultural work in New England",
+              "D": "The movement of young women from farms into wage labor in textile factories"
+            },
+            "answer": "D",
+            "explanation": "Lowell recruited young farm women into wage labor in textile factories — the core Market Revolution labor shift. **A** reverses the trend — textile manufacturing grew. **B** misplaces slavery — Northern factories used wage labor. **C** overstates — agriculture continued."
+          },
+          {
+            "number": 18,
+            "stem": "Lowell’s mills could not have operated without cheap cotton, distant markets, and a way to move cloth and workers. The Lowell system described in the excerpt was most directly made possible by which of the following?",
+            "options": {
+              "A": "The expansion of canals, railroads, and other transportation that linked factories to markets",
+              "B": "The prohibition of all immigration into the United States",
+              "C": "The adoption of a national policy of free trade with Britain",
+              "D": "The discovery of gold in California"
+            },
+            "answer": "A",
+            "explanation": "Canals, railroads, and improved roads let factories get raw cotton in and finished cloth out to a national market. **B** is false — immigration continued. **C** is false — the U.S. used protective tariffs. **D** is chronologically wrong — California gold came later and does not explain Lowell."
+          },
+          {
+            "number": 19,
+            "stem": "Factory towns like Lowell created a new kind of worker — a wage laborer who sold time, not a crop — and that change produced new conflicts. Which of the following was a most direct effect of the factory system described in the excerpt?",
+            "options": {
+              "A": "A sharp decline in the number of women working outside the home",
+              "B": "A strengthening of the traditional household economy as the dominant form of production",
+              "C": "New debates about working hours, wages, and the conditions of wage labor",
+              "D": "The immediate end of child labor in all American industries"
+            },
+            "answer": "C",
+            "explanation": "Factory labor produced new disputes over hours, wages, discipline, and the meaning of “free labor.” **A** reverses the trend — more women worked outside the home. **B** reverses the trend — household production declined. **D** overstates — child labor persisted for decades."
+          },
+          {
+            "number": 20,
+            "stem": "The mill worker emphasizes both hardship and agency — reading, learning, and sending money home to help her family. That emphasis best supports which of the following conclusions about mill workers?",
+            "options": {
+              "A": "Wage laborers were passive victims with no goals of their own",
+              "B": "Mill workers had no connection to their families or communities",
+              "C": "Factory work offered no opportunities for personal advancement",
+              "D": "Many workers viewed factory labor as a temporary means to support family goals"
+            },
+            "answer": "D",
+            "explanation": "Reading and remittances show workers using mill wages strategically for family and self-improvement, often as a temporary stage. **A** denies the agency the letter shows. **B** contradicts the letter’s focus on sending money home. **C** contradicts the letter’s evidence of learning and saving."
+          }
+        ]
+      },
+      {
+        "range": "21-24",
+        "title": "Worcester v. Georgia and Removal, Period 4",
+        "figure_id": "fig2",
+        "stimulus_title": "Stimulus: Worcester v. Georgia, 1832, and the map of removal",
+        "stimulus": "In 1832, the Supreme Court decided Worcester v. Georgia, holding that the Cherokee Nation was a distinct community occupying its own territory in which Georgia’s laws had no force, and that Georgia’s acts were repugnant to the Constitution, laws, and treaties of the United States. The decision came after Georgia had extended its laws over Cherokee land, in a context of gold discovery, land hunger, and the Indian Removal Act of 1830. Despite the ruling, President Andrew Jackson declined to use federal power to protect the Cherokee, and in 1838–1839 the U.S. Army forced most Cherokee west to Indian Territory in a journey remembered as the Trail of Tears, in which thousands died from disease, exposure, and starvation.Figure 2 — Map showing the lands assigned to emigrant Indians west of Arkansas and Missouri, 1836. Prepared at the Topographical Bureau, Feb. 23, 1836. Yellow-outlined tracts show lands assigned to Cherokees, Creeks, Choctaws, Seminoles, Shawnees, Delawares, and others west of the Mississippi — the destination side of removal. It was drawn two years before the 1838–39 Cherokee removal, so it shows the policy’s plan, not the Trail itself. Source: Library of Congress, Geography and Map Division — loc.gov/item/99446197.21. In Worcester v. Georgia (1832), Chief Justice John Marshall writes that the Cherokee are a distinct community and that Georgia law can have no force in their territory. That decision most directly addressed which of the following questions?A. Whether Congress could regulate interstate commerce B. Whether enslaved people could sue for freedom in federal court C. Whether state law could override federal treaties with Indigenous nations D. Whether the president could declare war without Congress",
+        "questions": [
+          {
+            "number": 21,
+            "stem": "In Worcester v. Georgia (1832), Chief Justice John Marshall writes that the Cherokee are a distinct community and that Georgia law can have no force in their territory. That decision most directly addressed which of the following questions?",
+            "options": {
+              "A": "Whether Congress could regulate interstate commerce",
+              "B": "Whether enslaved people could sue for freedom in federal court",
+              "C": "Whether state law could override federal treaties with Indigenous nations",
+              "D": "Whether the president could declare war without Congress"
+            },
+            "answer": "C",
+            "explanation": "*Worcester* held that Georgia law had no force in Cherokee territory because federal treaties governed relations with Indigenous nations. **A** misplaces the case in commerce. **B** is *Dred Scott*, not *Worcester*. **D** is about war powers, not this case."
+          },
+          {
+            "number": 22,
+            "stem": "Although the Court ruled for the Cherokee in 1832, removal still happened within a few years. Which of the following most directly explains why the Worcester decision had limited practical effect in the 1830s?",
+            "options": {
+              "A": "President Andrew Jackson declined to enforce federal protection for the Cherokee",
+              "B": "The Supreme Court reversed the decision within one year",
+              "C": "Georgia voluntarily repealed all of its laws affecting the Cherokee",
+              "D": "The Cherokee Nation agreed to accept Georgia’s authority over its territory"
+            },
+            "answer": "A",
+            "explanation": "Jackson declined to use federal power to protect the Cherokee, so the legal victory did not prevent removal. **B** is false — the decision was not reversed. **C** is false — Georgia did not repeal its laws. **D** is false — the Cherokee did not accept Georgia’s authority."
+          },
+          {
+            "number": 23,
+            "stem": "The Worcester case and the Trail of Tears sit in a longer story of American expansion colliding with Indigenous sovereignty, from the 1700s through the West. Those events most directly reflect which of the following continuities?",
+            "options": {
+              "A": "Consistent federal protection of Indigenous sovereignty throughout the nineteenth century",
+              "B": "Ongoing conflict between the expansion of the United States and Indigenous sovereignty",
+              "C": "The steady decline of presidential power in Indian affairs",
+              "D": "The refusal of Southern states to participate in westward expansion"
+            },
+            "answer": "B",
+            "explanation": "The case sits in a long pattern: U.S. expansion repeatedly colliding with Indigenous sovereignty. **A** is false — federal protection was inconsistent and often absent. **C** is false — presidential power in Indian affairs remained significant. **D** is false — Southern states actively pushed expansion."
+          },
+          {
+            "number": 24,
+            "stem": "Federal removal policy in the 1830s used treaties, legislation, and military force to clear Indigenous land for white settlement. Which of the following later developments most closely parallels the federal government’s role in Cherokee removal?",
+            "options": {
+              "A": "The Homestead Act’s distribution of western land to settlers",
+              "B": "The passage of the Indian Removal Act and the forced migration known as the Trail of Tears",
+              "C": "The establishment of the Freedmen’s Bureau after the Civil War",
+              "D": "The creation of the Interstate Commerce Commission"
+            },
+            "answer": "B",
+            "explanation": "The Indian Removal Act and Trail of Tears are the direct policy expression of the same expansionist pressure. **A** is about land distribution to settlers, not federal removal policy toward Indigenous nations. **C** is Reconstruction, a different context. **D** is about railroad regulation, not removal."
+          }
+        ]
+      },
+      {
+        "range": "25-28",
+        "title": "Seneca Falls, Period 5",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: Declaration of Sentiments, Seneca Falls Convention, 1848",
+        "stimulus": "In July 1848, about 300 people gathered in Seneca Falls, New York, for the first women’s rights convention in the United States. Organizers Elizabeth Cady Stanton and Lucretia Mott, both active in abolitionism, drafted a Declaration of Sentiments that deliberately rewrote the Declaration of Independence: “We hold these truths to be self-evident: that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights.” The document listed grievances — that women were denied the vote, property rights, education, and professions, and were subject to laws made without their consent — and demanded legal and social equality. The convention did not win immediate suffrage, but it launched an organized women’s rights movement.",
+        "questions": [
+          {
+            "number": 25,
+            "stem": "The Seneca Falls authors open with “We hold these truths to be self-evident: that all men and women are created equal,” echoing a famous 1776 text. They most directly modeled their argument on which of the following?",
+            "options": {
+              "A": "The Monroe Doctrine",
+              "B": "The Articles of Confederation",
+              "C": "The Declaration of Independence",
+              "D": "The Missouri Compromise"
+            },
+            "answer": "C",
+            "explanation": "The Declaration of Sentiments deliberately rewrites the Declaration of Independence, substituting “all men and women are created equal.” **A** is the Monroe Doctrine, a foreign-policy statement. **B** is the Articles, a governing document, not a rights model. **D** is the Missouri Compromise, a slavery settlement."
+          },
+          {
+            "number": 26,
+            "stem": "Seneca Falls in 1848 did not appear from nowhere — its organizers met through earlier reform work in the 1830s and 1840s. The convention most directly emerged from which of the following contexts?",
+            "options": {
+              "A": "The movement to annex Texas as a slave state",
+              "B": "The debate over the National Bank",
+              "C": "The campaign for American neutrality in the Napoleonic Wars",
+              "D": "The abolitionist and other antebellum reform movements"
+            },
+            "answer": "D",
+            "explanation": "Seneca Falls grew out of abolitionism and antebellum reform — many organizers met through anti-slavery work. **A** is Texas annexation, a separate political issue. **B** is the Bank debate. **C** is Napoleonic neutrality, decades earlier."
+          },
+          {
+            "number": 27,
+            "stem": "The women at Seneca Falls demanded more than a single law — they listed grievances about property, education, professions, and voting. Which of the following was a most direct goal of the women who organized the convention?",
+            "options": {
+              "A": "Immediate passage of a federal amendment granting women the right to vote in all elections",
+              "B": "Legal and social equality for women, including property rights, education, and suffrage",
+              "C": "The abolition of all religious institutions in the United States",
+              "D": "The end of all factory labor by women"
+            },
+            "answer": "B",
+            "explanation": "The convention demanded legal and social equality — property, education, and suffrage — not a single immediate federal amendment. **A** overstates the timing and scope. **C** invents an anti-religion goal. **D** invents an end-to-factory-labor goal."
+          },
+          {
+            "number": 28,
+            "stem": "The claim that women are created equal and endowed with inalienable rights kept reappearing long after 1848. Which of the following later developments best demonstrates a continuity with the ideas in the Declaration of Sentiments?",
+            "options": {
+              "A": "The rapid achievement of full political equality for women by 1850",
+              "B": "The continued use of claims to natural rights to support movements for women’s suffrage and civil rights",
+              "C": "The decision by reformers to abandon all claims to equality after the Civil War",
+              "D": "The rejection of the Declaration of Independence as a model by later reformers"
+            },
+            "answer": "B",
+            "explanation": "Later reformers kept invoking natural-rights language for suffrage and civil rights, from the Nineteenth Amendment to the modern civil rights movement. **A** is false — equality was not achieved by 1850. **C** is false — reformers persisted. **D** is false — the Declaration remained a central model."
+          }
+        ]
+      },
+      {
+        "range": "29-32",
+        "title": "Emancipation Proclamation, Period 5",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: Abraham Lincoln, Emancipation Proclamation, January 1, 1863",
+        "stimulus": "On January 1, 1863, after the Union victory at Antietam gave him political cover, Lincoln issued the Emancipation Proclamation as a military measure. It declared that all persons held as slaves within designated Confederate states “are, and henceforward shall be free,” and that the Executive government would recognize and maintain that freedom. It exempted border states that remained loyal and areas already under Union control, and it did not by itself end slavery everywhere. But it transformed the war’s meaning: the Union was now fighting not only to preserve the nation but also to destroy slavery, it encouraged enslaved people to flee to Union lines, and it made British recognition of the Confederacy politically far harder.",
+        "questions": [
+          {
+            "number": 29,
+            "stem": "Lincoln issues the Proclamation in 1863 as a war measure, after Antietam, declaring enslaved people in Confederate areas free. That action most directly changed the Civil War by which of the following?",
+            "options": {
+              "A": "Ending slavery everywhere in the United States immediately",
+              "B": "Granting citizenship to all formerly enslaved people",
+              "C": "Ending all military recruitment of Black soldiers",
+              "D": "Adding the destruction of slavery to the Union’s war aims"
+            },
+            "answer": "D",
+            "explanation": "The Proclamation made ending slavery an explicit Union war aim, not just preserving the Union. **A** overstates — it exempted border states and Union-held areas. **B** is citizenship, which came later with the Fourteenth Amendment. **C** reverses the effect — Black recruitment increased."
+          },
+          {
+            "number": 30,
+            "stem": "Lincoln justified emancipation as a military necessity, not as a general moral proclamation covering all states. Which of the following most directly explains why he issued it as a military measure?",
+            "options": {
+              "A": "He believed Congress lacked the power to end slavery by statute",
+              "B": "He sought to weaken the Confederacy by depriving it of enslaved labor and discouraging European support",
+              "C": "He wanted to punish border states that had remained loyal to the Union",
+              "D": "He hoped to end the war by negotiating a compromise with Confederate leaders"
+            },
+            "answer": "B",
+            "explanation": "As a war measure, emancipation deprived the Confederacy of labor, encouraged enslaved people to flee to Union lines, and made British recognition of the Confederacy politically harder. **A** misstates Lincoln’s reasoning — he used war powers precisely because he doubted a peacetime route. **C** reverses the target — border states were exempted. **D** reverses the intent — Lincoln sought to strengthen, not negotiate away, the Union cause."
+          },
+          {
+            "number": 31,
+            "stem": "The Proclamation did not by itself abolish slavery everywhere, but it opened the door to a permanent constitutional change. It most directly contributed to which of the following later developments?",
+            "options": {
+              "A": "The end of all racial discrimination in the United States",
+              "B": "The immediate granting of voting rights to all Black men in the North",
+              "C": "The passage of the Thirteenth Amendment abolishing slavery",
+              "D": "The repeal of the Fugitive Slave Act before the Civil War began"
+            },
+            "answer": "C",
+            "explanation": "The Proclamation paved the way for the Thirteenth Amendment, which abolished slavery nationwide. **A** overstates — voting rights came unevenly and later. **B** overstates — discrimination persisted. **D** is chronologically wrong — the Fugitive Slave Act was not repealed before the war."
+          },
+          {
+            "number": 32,
+            "stem": "In 1863, abolitionists, Confederate planters, European governments, and Northern Democrats all reacted very differently to emancipation. Which of the following groups would have been most likely to support Lincoln’s action in 1863?",
+            "options": {
+              "A": "Abolitionists who had long demanded an end to slavery",
+              "B": "Confederate planters who supported secession",
+              "C": "European governments seeking to recognize the Confederacy",
+              "D": "Northern Democrats who opposed any action against slavery"
+            },
+            "answer": "A",
+            "explanation": "Abolitionists had long demanded emancipation and welcomed the Proclamation, even while pressing for more. **B** is the opposite — Confederate planters opposed it. **C** is the opposite — European governments did not rally to the Confederacy because of it. **D** is the opposite — many Northern Democrats who opposed action against slavery criticized it."
+          }
+        ]
+      },
+      {
+        "range": "33-36",
+        "title": "Carnegie and the Gilded Age, Period 6",
+        "figure_id": "fig3",
+        "stimulus_title": "Stimulus: Andrew Carnegie, “The Gospel of Wealth,” 1889, and Puck cartoon, 1889",
+        "stimulus": "By 1889, Andrew Carnegie had built one of the largest steel empires in the world through vertical integration, cost-cutting, and fierce competition. In “The Gospel of Wealth,” he argued that the concentration of wealth in a few hands was the inevitable result of industrial civilization, but that the wealthy had a duty to administer surplus wealth for public benefit — building libraries, universities, and concert halls — rather than hoarding it or leaving it to heirs. He wrote that “the man who dies thus rich dies disgraced.” At the same time, workers in Carnegie’s mills labored 12-hour shifts for low wages, and labor unions argued that justice required fair wages and conditions in the first place, not charity afterward.Figure 3 — Joseph Keppler, “The Bosses of the Senate,” Puck, Jan. 23, 1889. Giant figures labeled “Steel Beam Trust,” “Copper Trust,” “Sugar Trust,” “Oil Trust,” and others loom over tiny senators. The caption in the gallery reads “This is a Senate of the Monopolists, by the Monopolists, and for the Monopolists.” Source: Library of Congress, Prints and Photographs Division, LC-USZC4-494 — loc.gov/pictures/item/2002718861. No known restrictions on publication.33. Carnegie in 1889 writes that the problem of the age is the proper administration of wealth, and that a man who dies rich dies disgraced. In the context of Gilded Age industrial fortunes, his argument most directly reflects which of the following views of wealth?A. That the government should confiscate all large fortunes B. That the wealthy had a responsibility to use fortunes for public benefit C. That workers should own all factories collectively D. That wealth should be inherited without any public obligations",
+        "questions": [
+          {
+            "number": 33,
+            "stem": "Carnegie in 1889 writes that the problem of the age is the proper administration of wealth, and that a man who dies rich dies disgraced. In the context of Gilded Age industrial fortunes, his argument most directly reflects which of the following views of wealth?",
+            "options": {
+              "A": "That the government should confiscate all large fortunes",
+              "B": "That the wealthy had a responsibility to use fortunes for public benefit",
+              "C": "That workers should own all factories collectively",
+              "D": "That wealth should be inherited without any public obligations"
+            },
+            "answer": "B",
+            "explanation": "Carnegie argued the wealthy should administer surplus wealth for public benefit — libraries, universities, and similar institutions — rather than hoard or waste it. **A** is confiscation, the opposite of voluntary philanthropy. **C** is worker ownership, not Carnegie’s view. **D** is inheritance without obligation, which Carnegie criticized."
+          },
+          {
+            "number": 34,
+            "stem": "Carnegie could write about surplus wealth only because a small number of men had amassed enormous fortunes by the 1880s. Which of the following most directly helps explain the concentration of wealth Carnegie describes?",
+            "options": {
+              "A": "The growth of large-scale industrial corporations and new business organization",
+              "B": "The decline of railroad and steel production after the Civil War",
+              "C": "The end of immigration to the United States",
+              "D": "The federal government’s ban on all corporate activity"
+            },
+            "answer": "A",
+            "explanation": "Large-scale corporations, vertical integration, and new forms of business organization concentrated wealth in the Gilded Age. **B** reverses the trend — railroad and steel production boomed. **C** is false — immigration increased. **D** is false — the government did not ban corporations."
+          },
+          {
+            "number": 35,
+            "stem": "Not everyone accepted Carnegie’s answer — that the wealthy should give fortunes away after accumulating them. Which of the following groups would have been most likely to challenge Carnegie’s perspective?",
+            "options": {
+              "A": "Industrialists who supported laissez-faire policies",
+              "B": "Supporters of Social Darwinism who defended inequality as natural",
+              "C": "Labor union members who argued that workers deserved higher wages and better conditions rather than philanthropy",
+              "D": "Advocates for lower tariffs on imported goods"
+            },
+            "answer": "C",
+            "explanation": "Union members argued workers deserved fair wages and conditions in the first place, not charity after exploitation. **A** and **B** are groups that would largely agree with Carnegie’s defense of inequality. **D** is about tariffs, not the core dispute over wealth and labor."
+          },
+          {
+            "number": 36,
+            "stem": "A generation later, Progressives argued that government itself, not private generosity, should protect the public. Carnegie’s ideas about wealth most directly contrast with which of the following later developments?",
+            "options": {
+              "A": "The Progressive Era argument that government should regulate business to protect the public interest",
+              "B": "The establishment of public libraries and universities funded by private philanthropy",
+              "C": "The growth of charitable giving by wealthy industrialists",
+              "D": "The expansion of private business in the late nineteenth century"
+            },
+            "answer": "A",
+            "explanation": "Progressives argued government itself should regulate business and protect the public — a direct contrast to relying on private philanthropy. **B** is an example of Carnegie’s approach, not a contrast. **C** is also Carnegie’s approach. **D** is the background condition, not a contrasting idea."
+          }
+        ]
+      },
+      {
+        "range": "37-40",
+        "title": "Ida B. Wells and Jim Crow, Period 6",
+        "figure_id": "fig4",
+        "stimulus_title": "Stimulus: Ida B. Wells on Jim Crow, 1890s, and 1943 photograph of a Jim Crow sign",
+        "stimulus": "In the 1890s, after Reconstruction’s gains were rolled back, Southern states built a system of Jim Crow segregation — separate schools, trains, waiting rooms, parks, and hospitals — enforced by law, custom, and violence, including lynching. Ida B. Wells, a Black journalist and activist who had been forcibly removed from a train car for refusing to move to a segregated car, investigated lynchings, published the findings in newspapers and pamphlets, and argued that the United States was violating its own constitutional promise of equal protection. She demanded not special favors but justice and equal protection under the law, and she used journalism, organizing, and appeals to constitutional ideals to challenge the system.Figure 4 — Esther Bubley, “Colored Waiting Room” sign, Greyhound bus station, Rome, Georgia, Sept. 1943. A sign directing Black travelers to a separate waiting room. Wells criticized this system in the 1890s; this Farm Security Administration / Office of War Information photograph shows the same Jim Crow system still in force fifty years later. Source: Library of Congress, Prints and Photographs Division, LC-USW3-037939-E / cph.3b22541 — loc.gov/pictures/resource/cph.3b22541.37. Wells in the 1890s writes that white men have made laws separating the races in schools, trains, and every public place, and she demands justice and equal protection. Her argument most directly responded to which of the following developments?A. The end of immigration from Europe B. The passage of women’s suffrage at the federal level C. The decline of railroad construction in the West D. The expansion of Jim Crow segregation and racial violence in the South",
+        "questions": [
+          {
+            "number": 37,
+            "stem": "Wells in the 1890s writes that white men have made laws separating the races in schools, trains, and every public place, and she demands justice and equal protection. Her argument most directly responded to which of the following developments?",
+            "options": {
+              "A": "The end of immigration from Europe",
+              "B": "The passage of women’s suffrage at the federal level",
+              "C": "The decline of railroad construction in the West",
+              "D": "The expansion of Jim Crow segregation and racial violence in the South"
+            },
+            "answer": "D",
+            "explanation": "Wells responded to Jim Crow segregation and the epidemic of lynching and racial violence in the South. **A** is immigration, not Wells’s subject. **B** is women’s suffrage, not yet passed federally. **C** is railroad construction, not the target of her critique."
+          },
+          {
+            "number": 38,
+            "stem": "Wells’s campaign ran directly against a legal doctrine the Supreme Court would soon endorse. Which of the following Supreme Court decisions most directly upheld the system Wells criticized?",
+            "options": {
+              "A": "*Brown v. Board of Education* (1954)",
+              "B": "*Marbury v. Madison* (1803)",
+              "C": "*Dred Scott v. Sandford* (1857)",
+              "D": "*Plessy v. Ferguson* (1896)"
+            },
+            "answer": "D",
+            "explanation": "*Plessy v. Ferguson* (1896) upheld “separate but equal” and legitimized the segregation Wells attacked. **A** overturned *Plessy*, the opposite. **B** is judicial review, not segregation. **C** is about slavery and citizenship in 1857, not the 1890s segregation system."
+          },
+          {
+            "number": 39,
+            "stem": "Wells did not work alone — she was part of a longer Black tradition of using the press, organizing, and constitutional claims to fight inequality. Her activism best illustrates which of the following continuities?",
+            "options": {
+              "A": "The steady decline of Black activism after Reconstruction",
+              "B": "The use of journalism, organizing, and appeals to constitutional ideals to challenge racial inequality",
+              "C": "The acceptance of segregation by all Black leaders in the 1890s",
+              "D": "The withdrawal of the federal government from all civil rights issues until 1954"
+            },
+            "answer": "B",
+            "explanation": "Wells exemplifies a long tradition: Black journalists and organizers using investigation, publicity, and constitutional claims to challenge inequality. **A** is false — Black activism continued. **C** is false — many Black leaders, including Wells, opposed segregation. **D** overstates — federal retreat was real, but activism did not stop."
+          },
+          {
+            "number": 40,
+            "stem": "The tools Wells used — investigation, publicity, and legal challenge — did not disappear with her generation. Which of the following later developments best demonstrates the continuing influence of the strategies Wells used?",
+            "options": {
+              "A": "The exclusive reliance on violent resistance by civil rights activists in the 1960s",
+              "B": "The use of investigative reporting and legal challenges in the civil rights movement of the 1950s and 1960s",
+              "C": "The decision by civil rights organizations to avoid all use of the press",
+              "D": "The end of all segregation immediately after Wells’s campaigns"
+            },
+            "answer": "B",
+            "explanation": "The 1950s–1960s movement reused Wells’s tools: investigative reporting, legal challenges, and moral appeals to constitutional ideals. **A** misstates the movement — it was predominantly nonviolent. **C** reverses the strategy — the press was central. **D** overstates — segregation did not end immediately after Wells."
+          }
+        ]
+      },
+      {
+        "range": "41-44",
+        "title": "FDR and the Great Depression, Period 7",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: Franklin D. Roosevelt, First Inaugural Address, March 4, 1933",
+        "stimulus": "When Roosevelt took the oath in March 1933, the United States was in the depths of the Great Depression. Banks had collapsed, unemployment had reached roughly one in four workers, and confidence had evaporated. In his inaugural address, broadcast by radio, Roosevelt declared that “the only thing we have to fear is fear itself — nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance.” He promised action — bold, persistent experimentation by the federal government to restore confidence, provide relief, and pursue recovery and reform. Within weeks, Congress passed emergency banking legislation and created the first New Deal agencies.",
+        "questions": [
+          {
+            "number": 41,
+            "stem": "Roosevelt speaks on March 4, 1933, after bank failures, mass unemployment, and collapsing confidence. In that moment of crisis, his address most directly responded to which of the following conditions?",
+            "options": {
+              "A": "The outbreak of World War II in Europe",
+              "B": "The attack on Pearl Harbor",
+              "C": "The passage of the Civil Rights Act",
+              "D": "The economic collapse and bank failures of the Great Depression"
+            },
+            "answer": "D",
+            "explanation": "The 1933 inaugural addressed bank failures, unemployment, and collapsing confidence in the Great Depression. **A** is World War II, years later. **B** is Pearl Harbor, 1941. **C** is the Civil Rights Act, 1964."
+          },
+          {
+            "number": 42,
+            "stem": "Roosevelt promises to convert retreat into advance and to act decisively, not to wait for the economy to heal itself. Which of the following best describes the approach he promised in his inaugural address?",
+            "options": {
+              "A": "Complete withdrawal of the federal government from economic affairs",
+              "B": "Immediate return to the gold standard and balanced budgets at all costs",
+              "C": "Active federal government action to restore confidence and provide relief, recovery, and reform",
+              "D": "Isolation from all international trade and diplomacy"
+            },
+            "answer": "C",
+            "explanation": "Roosevelt promised active federal action — relief, recovery, and reform — to restore confidence. **A** is withdrawal, the opposite. **B** is a return to orthodoxy Roosevelt rejected. **D** is isolation, not his economic program."
+          },
+          {
+            "number": 43,
+            "stem": "Within months, Roosevelt’s promise became concrete programs — jobs, conservation, banking reform, and relief. Which of the following New Deal developments most directly illustrates the approach Roosevelt described?",
+            "options": {
+              "A": "The repeal of all federal regulation of business",
+              "B": "The establishment of a national sales tax on all goods",
+              "C": "The abolition of the Federal Reserve System",
+              "D": "The Civilian Conservation Corps providing jobs and conservation work"
+            },
+            "answer": "D",
+            "explanation": "The CCC is a textbook New Deal program: federal jobs, conservation work, and direct relief. **A** is repeal of regulation, the opposite. **B** invents a national sales tax. **C** invents abolition of the Federal Reserve."
+          },
+          {
+            "number": 44,
+            "stem": "Roosevelt used radio and public address to shape national morale, as Theodore Roosevelt, Wilson, and later presidents also did. His call to overcome fear most directly reflects which of the following continuities in presidential leadership?",
+            "options": {
+              "A": "The refusal of presidents to address the public during economic crises",
+              "B": "The use of public communication to shape national morale during crisis",
+              "C": "The belief that presidents should remain silent on domestic policy",
+              "D": "The rejection of radio as a tool of presidential communication"
+            },
+            "answer": "B",
+            "explanation": "Roosevelt’s use of radio and public address to shape morale continues a presidential pattern from Theodore Roosevelt through Reagan and beyond. **A** is the opposite — presidents did address the public. **C** is the opposite — presidents spoke on domestic policy. **D** is false — radio was central to FDR’s presidency."
+          }
+        ]
+      },
+      {
+        "range": "45-48",
+        "title": "Brown v. Board of Education, Period 8",
+        "figure_id": "fig5",
+        "stimulus_title": "Stimulus: Brown v. Board of Education, 1954, and 1955 photograph of an integrated classroom",
+        "stimulus": "In 1954, in a unanimous opinion by Chief Justice Earl Warren, the Supreme Court held in Brown v. Board of Education that segregation of white and Black children in public schools had a detrimental effect on Black children, and that “separate educational facilities are inherently unequal.” The decision overturned Plessy v. Ferguson (1896) in the context of schools. It did not immediately desegregate all schools — implementation was slow, resisted, and litigated for years — but it gave the civil rights movement a major legal precedent and renewed momentum for challenges to segregation in other areas of public life.Figure 5 — Thomas J. O’Halloran, “School integration, Barnard School, Washington, D.C.,” May 27, 1955. Black and white schoolgirls stand together in an integrated classroom, with boys seated behind them, one year after Brown. Source: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-03119 — loc.gov/pictures/item/2003654384. No known restrictions on publication. Exhibited in “With an even hand: Brown v. Board of Education at fifty years.”45. In Brown (1954), the Court holds that separate educational facilities are inherently unequal and that segregation harms Black children. That decision most directly overturned which of the following precedents?A. *Marbury v. Madison* (1803) B. *McCulloch v. Maryland* (1819) C. *Gibbons v. Ogden* (1824) D. *Plessy v. Ferguson* (1896)",
+        "questions": [
+          {
+            "number": 45,
+            "stem": "In Brown (1954), the Court holds that separate educational facilities are inherently unequal and that segregation harms Black children. That decision most directly overturned which of the following precedents?",
+            "options": {
+              "A": "*Marbury v. Madison* (1803)",
+              "B": "*McCulloch v. Maryland* (1819)",
+              "C": "*Gibbons v. Ogden* (1824)",
+              "D": "*Plessy v. Ferguson* (1896)"
+            },
+            "answer": "D",
+            "explanation": "*Brown* explicitly rejected the “separate but equal” doctrine of *Plessy v. Ferguson*. **A** is judicial review. **B** is federal supremacy and the Bank. **C** is interstate commerce. None was overturned by *Brown*."
+          },
+          {
+            "number": 46,
+            "stem": "The Brown decision came in 1954, not in 1896 or 1965, in a specific Cold War and domestic context. Which of the following most directly helps explain why it was issued in 1954?",
+            "options": {
+              "A": "The passage of the Voting Rights Act in 1965",
+              "B": "The election of a president who opposed all civil rights legislation",
+              "C": "The end of all segregation in Southern states before the case was decided",
+              "D": "The Cold War context and growing pressure to address racial inequality in American democracy"
+            },
+            "answer": "D",
+            "explanation": "The Cold War made American segregation a global liability, and domestic pressure made the Court’s action more urgent in 1954. **A** is the Voting Rights Act, 1965, after *Brown*. **B** invents an anti-civil-rights president. **C** is false — segregation persisted."
+          },
+          {
+            "number": 47,
+            "stem": "Although Brown did not immediately desegregate all schools, it changed the legal landscape for the movement that followed. It most directly contributed to which of the following developments?",
+            "options": {
+              "A": "Renewed legal challenges to segregation and momentum for the civil rights movement",
+              "B": "The immediate desegregation of all public schools without resistance",
+              "C": "The repeal of the Fourteenth Amendment",
+              "D": "The end of federal involvement in education"
+            },
+            "answer": "A",
+            "explanation": "*Brown* energized legal challenges and gave the civil rights movement a major precedent, even though implementation was slow and resisted. **B** is the opposite — resistance was intense. **C** is false — the Fourteenth Amendment was the basis for *Brown*. **D** is false — federal involvement in education grew."
+          },
+          {
+            "number": 48,
+            "stem": "Debates over equal education did not end with Brown — funding, busing, and opportunity remained contested for decades. Which of the following later developments best illustrates a continuity with the struggle addressed in Brown?",
+            "options": {
+              "A": "Ongoing debates over school funding, busing, and equal educational opportunity",
+              "B": "The complete elimination of debates over equality in American schools by 1960",
+              "C": "The decision to abolish public schools entirely",
+              "D": "The unanimous agreement on school policy in all regions after 1954"
+            },
+            "answer": "A",
+            "explanation": "Debates over funding, busing, and equal opportunity show the same struggle over equal education continuing. **B** overstates — debates did not end. **C** invents abolition of public schools. **D** invents unanimity."
+          }
+        ]
+      },
+      {
+        "range": "49-52",
+        "title": "Vietnam and the Cold War, Period 8",
+        "figure_id": null,
+        "stimulus_title": "Stimulus: Lyndon B. Johnson on Vietnam, 1964–1965",
+        "stimulus": "In 1964–1965, President Lyndon B. Johnson framed the U.S. commitment in Vietnam as part of a larger Cold War struggle. He argued that the United States could continue to help the people of South Vietnam defend their freedom, or it could abandon them — and that he had chosen to continue the commitment. That framing reflected the containment doctrine that had guided U.S. foreign policy since the late 1940s: the United States would resist the spread of communism, in Europe and in Asia. After the Gulf of Tonkin Resolution in 1964, Johnson escalated the military commitment, sending hundreds of thousands of troops. By the late 1960s, rising casualties, costs, and doubts about the war’s purpose and the government’s credibility fueled a large antiwar movement.",
+        "questions": [
+          {
+            "number": 49,
+            "stem": "Johnson in 1964–1965 frames Vietnam as a choice between helping South Vietnam defend freedom and abandoning it. That position most directly reflected which of the following Cold War policies?",
+            "options": {
+              "A": "Détente with the Soviet Union",
+              "B": "Containment of communism",
+              "C": "Isolationism and withdrawal from all alliances",
+              "D": "The Good Neighbor Policy toward Latin America"
+            },
+            "answer": "B",
+            "explanation": "Johnson framed Vietnam as containment — stopping the spread of communism in Southeast Asia. **A** is détente, a later Nixon policy. **C** is isolationism, the opposite. **D** is Latin America policy, not Vietnam."
+          },
+          {
+            "number": 50,
+            "stem": "Between 1964 and 1965, the U.S. moved from advisers and aid to a large-scale war in Vietnam. Which of the following most directly led to that expanded involvement in the mid-1960s?",
+            "options": {
+              "A": "The signing of the Camp David Accords",
+              "B": "The passage of the Civil Rights Act of 1964",
+              "C": "The end of the Korean War in 1953",
+              "D": "The Gulf of Tonkin Resolution and the escalation of military commitment"
+            },
+            "answer": "D",
+            "explanation": "The Gulf of Tonkin Resolution gave Johnson broad authority and preceded major escalation. **A** is Camp David, 1978. **B** is the Civil Rights Act, domestic policy. **C** is the Korean War’s end, a decade earlier."
+          },
+          {
+            "number": 51,
+            "stem": "By the late 1960s, opposition to the war had grown from campuses to Congress to living rooms watching television coverage. That growing opposition most directly reflected which of the following?",
+            "options": {
+              "A": "Widespread belief that the war was being won quickly and easily",
+              "B": "Doubts about the war’s purpose, costs, and the credibility of government claims",
+              "C": "Unanimous support for the war among college students",
+              "D": "The absence of television coverage of the war"
+            },
+            "answer": "B",
+            "explanation": "Opposition grew as costs rose, casualties mounted, and the credibility gap widened. **A** reverses the mood — belief in quick victory faded. **C** is false — students were prominent opponents. **D** is false — television brought the war home."
+          },
+          {
+            "number": 52,
+            "stem": "The Vietnam experience left a lasting mark on how Americans thought about presidential war power. Which of the following later developments best illustrates a change resulting from that experience?",
+            "options": {
+              "A": "The War Powers Resolution’s attempt to limit presidential war-making power",
+              "B": "The repeal of all congressional authority over foreign policy",
+              "C": "The establishment of a permanent military draft without end",
+              "D": "The end of all U.S. alliances in Asia"
+            },
+            "answer": "A",
+            "explanation": "The War Powers Resolution (1973) tried to reassert congressional limits after Vietnam. **B** reverses the intent — Congress sought more, not less, authority. **C** is false — the draft ended. **D** is false — Asian alliances continued."
+          }
+        ]
+      },
+      {
+        "range": "53-55",
+        "title": "Immigration Since 1965, Period 9",
+        "figure_id": "fig6",
+        "stimulus_title": "Stimulus: Share of U.S. population that was foreign-born",
+        "stimulus": "The chart below shows the foreign-born share of the U.S. population from 1970 to 2020. In 1970, after decades of restrictive quotas, the share was at a historic low. After the Immigration and Nationality Act of 1965 ended national-origins quotas, immigration increased — especially from Latin America and Asia — and the foreign-born share rose steadily for five decades.Figure 6 — Share of U.S. population that was foreign-born, 1970–2020. Source: U.S. Census Bureau, decennial censuses. Simplified for this test.53. The chart shows the foreign-born share rising from 4.7% in 1970 to 13.6% in 2020, more than doubling over five decades. That trend most directly reflects which of the following?A. A steady decline in immigration to the United States after 1970 B. The end of all immigration from Europe by 1970 C. A decline in the total U.S. population after 1970 D. An increase in immigration to the United States after 1965, especially from Latin America and Asia",
+        "questions": [
+          {
+            "number": 53,
+            "stem": "The chart shows the foreign-born share rising from 4.7% in 1970 to 13.6% in 2020, more than doubling over five decades. That trend most directly reflects which of the following?",
+            "options": {
+              "A": "A steady decline in immigration to the United States after 1970",
+              "B": "The end of all immigration from Europe by 1970",
+              "C": "A decline in the total U.S. population after 1970",
+              "D": "An increase in immigration to the United States after 1965, especially from Latin America and Asia"
+            },
+            "answer": "D",
+            "explanation": "The foreign-born share more than doubled from 1970 to 2020, reflecting rising immigration, especially from Latin America and Asia. **A** reverses the trend. **B** invents an end to European immigration. **C** confuses share with total population, which grew."
+          },
+          {
+            "number": 54,
+            "stem": "The rise in the chart does not start in 1970 by accident — it follows a specific change in immigration law in the mid-1960s. Which of the following most directly helps explain the trend shown in the chart?",
+            "options": {
+              "A": "The Chinese Exclusion Act of 1882",
+              "B": "The Emergency Quota Act of 1921",
+              "C": "The Immigration and Nationality Act of 1965, which ended national-origins quotas",
+              "D": "The passage of the Homestead Act"
+            },
+            "answer": "C",
+            "explanation": "The 1965 Act ended national-origins quotas and opened immigration from Asia, Latin America, and elsewhere. **A** is the 1882 exclusion, which restricted immigration. **B** is the 1921 quota law, which restricted immigration. **D** is land policy, not immigration law."
+          },
+          {
+            "number": 55,
+            "stem": "Rising immigration after 1965 reshaped communities, workplaces, and politics, and it became a central issue in national debate. The trend in the chart most directly contributed to which of the following debates in the late twentieth and early twenty-first centuries?",
+            "options": {
+              "A": "Debates over whether the United States should abolish the Census Bureau",
+              "B": "Debates over immigration policy, border enforcement, and the cultural and economic effects of immigration",
+              "C": "Debates over whether the United States should end all trade with Asia",
+              "D": "Debates over whether English should be banned as the language of government"
+            },
+            "answer": "B",
+            "explanation": "Rising immigration fueled recurring debates over border enforcement, legal status, and economic and cultural effects. **A** invents abolishing the Census. **C** invents ending trade with Asia. **D** invents banning English. ---"
+          }
+        ]
+      }
+    ]
+  },
+  "short_answer": {
+    "time_minutes": 40,
+    "instructions": "Answer all three. Each SAQ is in a different period. Write 2-4 sentences per part (A, B, C). No thesis required. Use specific evidence.",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Secondary Source — Market Revolution",
+        "period": "Period 4 (1800-1848)",
+        "source_type": "Secondary source",
+        "stimulus_title": "Secondary source on the Market Revolution",
+        "stimulus": "The Market Revolution did more than increase production. It reshaped how Americans understood time, work, and community. Factories introduced clock-regulated labor, where a bell — not the sun or the season — set the day. Canals and railroads linked distant regions into a national market, so a farmer in Ohio could sell to a buyer in New York. At the same time, these changes created new inequalities and new debates about who benefited from economic growth — owners, workers, farmers, or enslaved people — and they subordinated older forms of household and communal life to the discipline of the market. — Adapted from Charles Sellers, The Market Revolution: Jacksonian America, 1815–1846 (1991)",
+        "parts": [
+          {
+            "label": "A",
+            "prompt": "Briefly describe Sellers’s argument about the Market Revolution."
+          },
+          {
+            "label": "B",
+            "prompt": "Briefly explain how ONE specific historical event or development that is not explicitly mentioned in the excerpt could be used to support Sellers’s argument."
+          },
+          {
+            "label": "C",
+            "prompt": "Briefly explain how ONE specific historical event or development that is not explicitly mentioned in the excerpt could be used to challenge Sellers’s argument."
+          }
+        ],
+        "figure_id": null,
+        "scoring_notes": "### SAQ 1 — Market Revolution (Secondary Source) **A — 1 point.** The historian argues the Market Revolution was not just more production. It changed how Americans experienced time, work, and community: clock-regulated factory labor, a national market linking distant regions, and new inequalities and debates about who benefited. *Common miss:* Restating “things changed” without naming time, work, community, inequality, or debate. **B — 1 point. Must use outside evidence not in the excerpt and explain HOW it supports Sellers.** Examples: Erie Canal (1825) — explain how it tied the Great Lakes to New York City and created a national market; Lowell textile mills — explain how power looms and wage labor imposed clock-regulated work; spread of railroads in the 1830s–1840s — explain how they sped goods and standardized time. Copying “canals and railroads” from the excerpt without a specific, explained example does not earn the point. **C — 1 point. Must use outside evidence not in the excerpt and explain HOW it challenges Sellers.** Examples: Persistence of household and farm production for many Americans; expansion of enslaved labor in the South rather than replacement by factory wage labor; Indigenous dispossession and removal, which show market growth resting on coercion, not just new ideas about time and work. You must explain the challenge, not just name a different topic."
+      },
+      {
+        "number": 2,
+        "title": "Primary Source — Abigail Adams, 1776",
+        "period": "Period 3 (1754-1800)",
+        "source_type": "Primary source",
+        "stimulus_title": "Abigail Adams, letter to John Adams, March 31, 1776 — Primary Source, Period 3",
+        "stimulus": "“I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands. Remember all Men would be tyrants if they could. If perticuliar care and attention is not paid to the Laidies we are determined to foment a Rebelion, and will not hold ourselves bound by any Laws in which we have no voice, or Representation.” — Abigail Adams, letter to John Adams, March 31, 1776",
+        "parts": [
+          {
+            "label": "A",
+            "prompt": "Briefly describe the point of view expressed in the excerpt."
+          },
+          {
+            "label": "B",
+            "prompt": "Briefly explain how ONE specific historical event or development between 1754 and 1800 led to developments such as those described in the excerpt."
+          },
+          {
+            "label": "C",
+            "prompt": "Briefly explain how ONE specific historical event or development between 1800 and 1848 resulted from developments such as those described in the excerpt."
+          }
+        ],
+        "figure_id": null,
+        "scoring_notes": "### SAQ 2 — Abigail Adams, 1776 (Primary Source, Period 3) **A — 1 point.** Adams argues that women should not be subject to unlimited power by husbands, that men would be tyrants if they could, and that women will rebel and refuse to be bound by laws in which they have no voice or representation. The point of view is a claim to political voice and limits on male authority, framed in the language of the Revolution. *Common miss:* Summarizing “women were unhappy” without naming the claim to voice/representation and the threat to rebel. **B — 1 point. Must name ONE specific event/development, 1754–1800, and explain HOW it led to Adams’s claim.** Examples: The Revolution’s rhetoric of natural rights and consent of the governed — explain how it gave Adams a language to demand inclusion; the Stamp Act / boycotts and women’s participation in non-importation — explain how women’s political activity made the exclusion visible; Enlightenment ideas about rights — explain how they were applied to gender. The example must be dated in 1754–1800 and must explain causation, not just “women wanted rights.” **C — 1 point. Must name ONE specific event/development, 1800–1848, and explain HOW it resulted from the ideas in the excerpt.** Examples: Seneca Falls Convention and Declaration of Sentiments (1848) — explain how it reused the “all men and women are created equal” and consent language; expansion of women’s education and reform participation in the 1820s–1840s — explain how it grew from Revolutionary-era claims; married women’s property-rights campaigns — explain how they challenged coverture. The example must be dated in 1800–1848 and must explain the result, not just name a later women’s event."
+      },
+      {
+        "number": 3,
+        "title": "Non-Text Source — Urbanization",
+        "period": "Periods 6-7 (1865-1945)",
+        "source_type": "Non-text source (table/chart)",
+        "stimulus_title": "Share of U.S. population living in urban places",
+        "stimulus": "The table and chart below show urbanization from 1860 to 1920. In 1860, about one in five Americans lived in an urban place. By 1920, more than half did — a transformation driven by industrial jobs, immigration, railroads, and the growth of cities as centers of politics, culture, and reform.",
+        "parts": [
+          {
+            "label": "A",
+            "prompt": "Briefly describe the trend shown."
+          },
+          {
+            "label": "B",
+            "prompt": "Briefly explain ONE factor that contributed to the trend."
+          },
+          {
+            "label": "C",
+            "prompt": "Briefly explain ONE effect of the trend on American politics or society in 1865–1920."
+          }
+        ],
+        "figure_id": "fig7",
+        "scoring_notes": "### SAQ 3 — Urbanization Table (Non-Text Source) **A — 1 point.** The urban share rose steadily and sharply, from about 20% in 1860 to over half the population by 1920. **B — 1 point. Accept any one explained factor.** Examples: Industrialization created factory jobs in cities; immigration brought millions to urban ports and industrial centers; railroads and streetcars made urban growth possible; mechanization pushed some farm workers toward cities. Explain the mechanism. **C — 1 point. Accept any one explained effect, 1865–1920.** Examples: Growth of political machines that served immigrants and the urban poor; Progressive reforms for housing, sanitation, and labor; new debates over immigration, poverty, and municipal government; expansion of labor unions. Explain the effect — do not just name a reform. ---"
+      }
+    ]
+  },
+  "dbq": {
+    "time_minutes": 60,
+    "includes_reading_minutes": 15,
+    "share": "25%",
+    "prompt": "Evaluate the extent to which the Civil War and Reconstruction changed the meaning of freedom for African Americans in the United States in the period 1861–1877.",
+    "instructions": "Use the documents and your knowledge. Thesis in introduction or conclusion. Describe broader context. Use at least 6 of 7 documents. Add outside evidence. Source at least 3 documents (point of view, purpose, historical situation, audience). Demonstrate complexity.",
+    "documents": [
+      {
+        "label": "A",
+        "text": "Lincoln, Emancipation Proclamation, Jan. 1, 1863: “All persons held as slaves within said designated States … are, and henceforward shall be free.”"
+      },
+      {
+        "label": "B",
+        "text": "Freedmen’s Bureau report, 1865–66: Bureau issued rations, established schools, and reported that freedmen sought “above all things land and education as the foundations of freedom.”"
+      },
+      {
+        "label": "C",
+        "text": "Mississippi Black Code, Nov. 1865: Freedmen could acquire property, but if found without lawful employment could be deemed vagrants, fined, and hired out to labor."
+      },
+      {
+        "label": "D",
+        "text": "Fourteenth Amendment, ratified 1868: All persons born or naturalized in the U.S. are citizens; no state shall abridge privileges or immunities, deprive any person of life, liberty, or property without due process, or deny equal protection."
+      },
+      {
+        "label": "E",
+        "text": "Sharecropping contract, Georgia, 1867: Freedmen agree to work a plantation for one year for one-half the crop after debts for supplies are paid; landowner furnishes tools, seed, and housing."
+      },
+      {
+        "label": "F",
+        "text": "Harper’s Weekly illustration, 1868, “The First Vote”: A Black man casts a ballot while others watch. The image presents voting as orderly and dignified."
+      },
+      {
+        "label": "G",
+        "text": "Testimony of a formerly enslaved woman to Congress, 1871: Night riders in disguise told them they must not vote or hold meetings. “We had thought freedom meant we could live without fear and make our own choices.”"
+      }
+    ],
+    "guidance": "## Guidance for the Document-Based Question **Prompt:** Evaluate the extent to which the Civil War and Reconstruction changed the meaning of freedom for African Americans, 1861–1877. ### What earns each point (7 points total) **Thesis / Claim — 1 point.** Responds to the prompt with a historically defensible claim that establishes a line of reasoning. Place it in the introduction or conclusion. - *Strong:* “The Civil War and Reconstruction fundamentally redefined freedom for African Americans from a condition of enslavement to a claim to citizenship, political participation, and economic autonomy — but that redefinition remained incomplete because white violence, Black Codes, and sharecropping limited how fully freedom could be exercised.” - *Weak:* “Freedom changed a lot.” (No line of reasoning, no specificity.) **Contextualization — 1 point.** Describe a broader historical context relevant to the prompt, beyond the time frame or as background that explains why the prompt matters. - Use: Antebellum slavery, the sectional crisis, or the war’s transformation of federal power. Do not just summarize the documents. **Evidence from the Documents — 2 points.** - 1 point: Use the content of at least 3 documents to address the topic. - 2nd point: Use the content of at least 6 documents to support your argument. Do not just quote — explain how each document supports your claim. **Evidence Beyond the Documents — 1 point.** Add specific outside evidence: e.g., the Thirteenth, Fourteenth, and Fifteenth Amendments; the Freedmen’s Bureau’s schools; the Ku Klux Klan and Enforcement Acts; the Compromise of 1877 and withdrawal of federal troops. The outside evidence must support your argument, not sit in a separate paragraph. **Analysis and Reasoning: Sourcing — 1 point.** For at least 3 documents, explain how point of view, purpose, historical situation, and/or audience shapes the document. - Doc C (Black Code): A Southern state legislature writing to restore labor control — purpose is to limit freedom while using the language of rights. - Doc F (Harper’s Weekly): A Northern illustrated magazine presenting Black voting as orderly — purpose is to persuade Northern readers that Reconstruction is working. - Doc G (Testimony): A formerly enslaved woman testifying to Congress — purpose is to document violence and seek federal protection; her perspective as a victim of terror gives the account weight a state law does not. **Analysis and Reasoning: Complexity — 1 point.** Demonstrate a complex understanding — e.g., freedom expanded legally and politically but was constrained economically and by violence; or different groups defined freedom differently (land vs. wages vs. voting); or change was real but reversible. Complexity must be woven through the argument, not added as a single sentence at the end. ### Planning outline (one strong line of reasoning) 1. **Legal change:** Emancipation Proclamation (Doc A) + Fourteenth Amendment (Doc D) moved freedom from a wartime measure to constitutional citizenship. 2. **Institutional support:** Freedmen’s Bureau (Doc B) + voting (Doc F) show new schools, contracts, and political participation. 3. **Limits:** Black Codes (Doc C) + sharecropping (Doc E) + night violence (Doc G) show freedom constrained by law, debt, and terror. 4. **Judgment:** Change was profound but incomplete — the meaning of freedom expanded, the ability to exercise it did not keep pace. ---"
+  },
+  "leq": {
+    "time_minutes": 40,
+    "share": "15%",
+    "introduction": "From the Louisiana Purchase to the California Gold Rush to debates over slavery in new territories, westward expansion shaped American politics, economics, and identity in the nineteenth century. Different groups experienced expansion in very different ways.",
+    "prompt": "Evaluate the extent to which westward expansion changed American politics and society in the period 1800–1860.",
+    "instructions": "You may focus on political, social, economic change, or a combination. Address both change and continuity. Support with specific evidence from 1800–1860. Thesis + context + at least 2 pieces of evidence + complexity.",
+    "guidance": "## Guidance for the Long Essay Question **Prompt:** Evaluate the extent to which westward expansion changed American politics and society in the period 1800–1860. **LEQ is worth 6 points:** Thesis (1), Contextualization (1), Evidence (2), Analysis and Reasoning (2: using historical reasoning + complexity). ### What earns each point **Thesis — 1 point.** A defensible claim that establishes a line of reasoning. - *Strong:* “Westward expansion transformed American politics by intensifying sectional conflict over slavery, even as it extended democratic participation and economic opportunity for many white men — but it did so at the cost of Indigenous dispossession and deepened racial inequality.” - *Weak:* “Westward expansion was important.” **Contextualization — 1 point.** Broader context: Louisiana Purchase, Jeffersonian expansion, the Market Revolution, or the legacy of the Revolution and the Constitution’s silence on slavery in territories. **Evidence — 2 points.** - 1 point: Provide at least 2 specific, relevant pieces of evidence. - 2nd point: Use evidence to support the argument throughout, not as a list. Examples: Missouri Compromise (1820), Indian Removal Act / Trail of Tears, Texas annexation, Mexican-American War and Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Homestead debates, California Gold Rush. **Analysis and Reasoning — 2 points.** - *Historical reasoning (1 point):* Use causation, continuity and change, or comparison to build the argument. E.g., explain *how* expansion caused sectional crisis, not just that both happened. - *Complexity (1 point):* Show nuance — e.g., expansion expanded opportunity for some and destroyed it for others; or political change was profound while social hierarchies of race and gender persisted; or expansion both strengthened national identity and threatened national unity. ### Planning outline (one strong line) 1. **Politics:** Expansion forced repeated compromises over slavery in territories, from Missouri to Kansas-Nebraska, and eventually broke the party system. 2. **Society / Economy:** Expansion created new opportunities for white settlers and new markets, while dispossessing Indigenous nations and expanding slavery. 3. **Continuity:** Racial and gender hierarchies persisted; expansion did not create equality. 4. **Judgment:** Change was extensive in politics and demography, limited in who fully shared in its benefits. ---"
+  },
+  "answer_key": {
+    "1": "B",
+    "2": "C",
+    "3": "A",
+    "4": "C",
+    "5": "C",
+    "6": "D",
+    "7": "A",
+    "8": "B",
+    "9": "C",
+    "10": "C",
+    "11": "A",
+    "12": "A",
+    "13": "B",
+    "14": "A",
+    "15": "C",
+    "16": "C",
+    "17": "D",
+    "18": "A",
+    "19": "C",
+    "20": "D",
+    "21": "C",
+    "22": "A",
+    "23": "B",
+    "24": "B",
+    "25": "C",
+    "26": "D",
+    "27": "B",
+    "28": "B",
+    "29": "D",
+    "30": "B",
+    "31": "C",
+    "32": "A",
+    "33": "B",
+    "34": "A",
+    "35": "C",
+    "36": "A",
+    "37": "D",
+    "38": "D",
+    "39": "B",
+    "40": "B",
+    "41": "D",
+    "42": "C",
+    "43": "D",
+    "44": "B",
+    "45": "D",
+    "46": "D",
+    "47": "A",
+    "48": "A",
+    "49": "B",
+    "50": "D",
+    "51": "B",
+    "52": "A",
+    "53": "D",
+    "54": "C",
+    "55": "B"
+  },
+  "scoring": "## Scoring Conversion Score yourself honestly. For SAQ, give 1 point per correct part. For DBQ and LEQ, use the rubrics above. | Section | Max Raw Points | Your Score | | --- | --- | --- | | Multiple Choice (1 point each) | 55 | ____ / 55 | | Short Answer (3 points each) | 9 | ____ / 9 | | DBQ | 7 | ____ / 7 | | LEQ | 6 | ____ / 6 | | **Total Raw** | **77** | **____ / 77** | ### Approximate AP Score This is an approximation, not a College Board conversion. Real conversions vary by exam. | Total Raw (approx.) | Likely AP Score | | --- | --- | | 62–77 | 5 | | 50–61 | 4 | | 39–49 | 3 | | 27–38 | 2 | | 0–26 | 1 | **How to use your result:** If you missed questions in one period, review that period’s key developments and practice the skill those questions tested (e.g., sourcing, causation). If you lost DBQ/LEQ points, the fix is usually thesis + sourcing + complexity, not more facts. --- *All stimuli in this practice test are original or drawn from public-domain primary sources. Secondary passages were written for this test. Historical data in charts and tables is simplified from U.S. Census Bureau figures. This test is for practice only and is not a released College Board exam.* ---"
+}
